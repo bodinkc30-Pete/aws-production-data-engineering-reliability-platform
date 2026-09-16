@@ -40,6 +40,26 @@ def check_static_contract(cfg: dict[str, Any], baseline: dict[str, Any]) -> dict
     return {"passed": not errors, "errors": errors}
 
 
+def check_public_snapshot_contract(
+    policy: dict[str, Any], baseline: dict[str, Any]
+) -> dict[str, Any]:
+    errors: list[str] = []
+    if policy.get("visibility_target") != "PUBLIC":
+        errors.append("PUBLIC_VISIBILITY_NOT_DECLARED")
+    if policy.get("history_mode") != "SANITIZED_SNAPSHOT":
+        errors.append("PUBLIC_HISTORY_MODE_INVALID")
+    if policy.get("private_history_excluded") is not True:
+        errors.append("PRIVATE_HISTORY_NOT_EXCLUDED")
+    pairs = (
+        ("source_baseline_release", "release", "PUBLIC_BASELINE_RELEASE_MISMATCH"),
+        ("source_baseline_commit", "commit", "PUBLIC_BASELINE_COMMIT_MISMATCH"),
+        ("source_baseline_ci_run", "ci_run", "PUBLIC_BASELINE_CI_MISMATCH"),
+    )
+    for policy_key, baseline_key, error in pairs:
+        if policy.get(policy_key) != baseline.get(baseline_key):
+            errors.append(error)
+    return {"passed": not errors, "errors": errors}
+
 def check_git_state(
     repo: Path,
     *,
@@ -47,6 +67,7 @@ def check_git_state(
     baseline_commit: str,
     expected_branch: str | None = None,
     expected_upstream: str | None = None,
+    require_baseline_tag: bool = True,
 ) -> dict[str, Any]:
     errors: list[str] = []
     status = _git(repo, "status", "--porcelain")
@@ -70,7 +91,7 @@ def check_git_state(
     except RuntimeError:
         tag_target = None
         tag_matches = False
-    if not tag_matches:
+    if require_baseline_tag and not tag_matches:
         errors.append("BASELINE_TAG_MISMATCH")
 
     return {
@@ -79,6 +100,7 @@ def check_git_state(
         "worktree_clean": worktree_clean,
         "tag_target": tag_target,
         "tag_matches_baseline": tag_matches,
+        "baseline_tag_required": require_baseline_tag,
         "errors": errors,
         "passed": not errors,
     }

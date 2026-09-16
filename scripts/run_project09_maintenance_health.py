@@ -16,6 +16,7 @@ sys.path.insert(0, str(ROOT))
 
 from src.maintenance.health import (
     check_git_state,
+    check_public_snapshot_contract,
     check_static_contract,
     summarize_health,
     validate_health_snapshot,
@@ -25,6 +26,7 @@ from src.release.repo_hygiene import run_hygiene
 
 CONFIG = ROOT / "config" / "project_finalization.json"
 BASELINE = ROOT / "evidence" / "final" / "maintenance_baseline.json"
+PUBLIC_POLICY = ROOT / "config" / "public_release_policy.json"
 
 
 def run(command: list[str], *, cwd: Path = ROOT) -> subprocess.CompletedProcess[str]:
@@ -97,15 +99,20 @@ def main() -> int:
     args = parse_args()
     cfg = load_json(CONFIG)
     baseline = load_json(BASELINE)
+    public_policy = load_json(PUBLIC_POLICY) if PUBLIC_POLICY.exists() else {}
+    is_public_snapshot = public_policy.get("history_mode") == "SANITIZED_SNAPSHOT"
 
     gates: dict[str, dict[str, object]] = {}
     gates["static_contract"] = check_static_contract(cfg, baseline)
+    if is_public_snapshot:
+        gates["public_snapshot_contract"] = check_public_snapshot_contract(public_policy, baseline)
     gates["git_state"] = check_git_state(
         ROOT,
         baseline_release=str(baseline["release"]),
         baseline_commit=str(baseline["commit"]),
         expected_branch=None if args.ci else "main",
-        expected_upstream=None if args.ci else "p09proof/main",
+        expected_upstream=None if args.ci else ("origin/main" if is_public_snapshot else "p09proof/main"),
+        require_baseline_tag=not is_public_snapshot,
     )
     gates["finalization"] = command_gate(
         [sys.executable, "scripts/validate_project09_finalization.py"]

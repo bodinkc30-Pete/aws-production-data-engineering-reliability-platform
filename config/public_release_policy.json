@@ -1,21 +1,26 @@
 {
-  "schema_version": "1.0",
-  "visibility_target": "PUBLIC",
-  "allow_company_names": true,
-  "allow_nonpublic_company_data": false,
-  "require_synthetic_or_sanitized_data": true,
-  "allowed_email_domains": [
-    "example.com",
-    "example.invalid"
-  ],
-  "forbidden_data_categories": [
-    "credentials_and_tokens",
-    "private_keys",
-    "aws_account_identifiers",
-    "personal_email_or_phone",
-    "national_tax_bank_or_card_identifiers",
-    "real_customer_or_transaction_records",
-    "nonpublic_contract_pricing_or_commercial_terms"
-  ],
-  "synthetic_seed_glob": "analytics/dbt/p09_analytics/seeds/*.csv"
+    "schema_version":  "1.0",
+    "visibility_target":  "PUBLIC",
+    "allow_company_names":  true,
+    "allow_nonpublic_company_data":  false,
+    "require_synthetic_or_sanitized_data":  true,
+    "allowed_email_domains":  [
+                                  "example.com",
+                                  "example.invalid"
+                              ],
+    "forbidden_data_categories":  [
+                                      "credentials_and_tokens",
+                                      "private_keys",
+                                      "aws_account_identifiers",
+                                      "personal_email_or_phone",
+                                      "national_tax_bank_or_card_identifiers",
+                                      "real_customer_or_transaction_records",
+                                      "nonpublic_contract_pricing_or_commercial_terms"
+                                  ],
+    "synthetic_seed_glob":  "analytics/dbt/p09_analytics/seeds/*.csv",
+    "history_mode":  "SANITIZED_SNAPSHOT",
+    "private_history_excluded":  true,
+    "source_baseline_release":  "v2.0.1",
+    "source_baseline_commit":  "653e230c5a80fff90232ad56b4e16ff393f95111",
+    "source_baseline_ci_run":  35070068492
 }

@@ -6,6 +6,7 @@ import pytest
 
 from src.maintenance.health import (
     check_git_state,
+    check_public_snapshot_contract,
     check_static_contract,
     summarize_health,
 )
@@ -159,3 +160,39 @@ def test_runbook_documents_ci_health_snapshot_mode():
     assert "--ci --output" in text
     assert "CI artifact" in text
     assert "does not replace" in text
+def test_public_snapshot_contract_matches_immutable_source_baseline():
+    policy = {
+        "visibility_target": "PUBLIC",
+        "history_mode": "SANITIZED_SNAPSHOT",
+        "private_history_excluded": True,
+        "source_baseline_release": "v2.0.1",
+        "source_baseline_commit": "653e230c5a80fff90232ad56b4e16ff393f95111",
+        "source_baseline_ci_run": 35070068492,
+    }
+    baseline = {
+        "release": "v2.0.1",
+        "commit": "653e230c5a80fff90232ad56b4e16ff393f95111",
+        "ci_run": 35070068492,
+    }
+    result = check_public_snapshot_contract(policy, baseline)
+    assert result["passed"] is True
+    assert result["errors"] == []
+
+
+def test_sanitized_public_snapshot_can_exclude_private_baseline_tag(tmp_path: Path):
+    repo = tmp_path / "public"
+    repo.mkdir()
+    git(repo, "init")
+    git(repo, "config", "user.email", "test@example.com")
+    git(repo, "config", "user.name", "Public Snapshot Test")
+    (repo / "README.md").write_text("sanitized public snapshot\n", encoding="utf-8")
+    git(repo, "add", "README.md")
+    git(repo, "commit", "-m", "public snapshot")
+    state = check_git_state(
+        repo,
+        baseline_release="v2.0.1",
+        baseline_commit="653e230c5a80fff90232ad56b4e16ff393f95111",
+        require_baseline_tag=False,
+    )
+    assert state["baseline_tag_required"] is False
+    assert state["passed"] is True

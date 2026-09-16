@@ -1,8 +1,8 @@
-# Project 09 Maintenance Runbook
+# AWS Production Data Engineering & Reliability Platform - Maintenance Runbook
 
 ## Operating state
 
-Project 09 is COMPLETE. Part 0-38 and Extended Phase 2 are CLOSED.
+The platform is COMPLETE. Part 0-38 and Extended Phase 2 are CLOSED.
 The immutable maintenance baseline is release `v2.0.1` at commit `653e230c5a80fff90232ad56b4e16ff393f95111`.
 The baseline CI run is `35070068492` with conclusion `success`.
 
@@ -30,7 +30,7 @@ Do not restart Part 0, reopen a closed Part, or invent Part 39 without an explic
 
 Run maintenance verification in this order:
 
-1. Confirm `main` is clean and tracking `p09proof/main`.
+1. Confirm `main` is clean. The private source archive tracks `p09proof/main`; the sanitized public snapshot tracks `origin/main`.
 2. Run `python -m pytest tests/test_project09_finalization.py -q`.
 3. Run `python scripts/validate_project09_finalization.py`.
 4. Prepare Part 32 dbt artifacts before a full clean-runner regression when required.
@@ -68,13 +68,27 @@ For the complete local maintenance gate, including Part 32 artifact preparation,
 python scripts/run_project09_maintenance_health.py --full
 ```
 
-To also verify the immutable baseline GitHub Actions run, add `--remote`:
+From the private source archive, the immutable baseline GitHub Actions run can also be verified with `--remote`:
 
 ```powershell
 python scripts/run_project09_maintenance_health.py --full --remote
 ```
 
 The command is read-only with respect to AWS. It never creates cloud resources or moves the immutable maintenance baseline.
+
+## Sanitized public snapshot mode
+
+The public repository is a sanitized snapshot of the completed platform, not a rewrite of the immutable source baseline.
+Its Git history intentionally excludes the private source history and therefore does not contain the `v2.0.1` tag or baseline commit object.
+
+Public maintenance health verifies `config/public_release_policy.json` against `evidence/final/maintenance_baseline.json` instead of requiring the private baseline tag to exist locally. The public contract requires:
+
+- `history_mode = SANITIZED_SNAPSHOT`;
+- `private_history_excluded = true`;
+- source baseline release, commit and CI run to match the immutable maintenance manifest;
+- a clean `main` branch tracking `origin/main` for local public checks.
+
+Do not import the private Git history or old baseline tag into the public repository merely to satisfy a tag check. `--remote` is intended for the private source archive; the public snapshot preserves baseline provenance through the public-snapshot contract.
 
 
 ## CI health snapshot

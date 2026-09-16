@@ -34,3 +34,11 @@ def test_dbt_seed_business_data_is_explicitly_synthetic():
     for csv_path in seed_dir.glob("*.csv"):
         header = csv_path.read_text(encoding="utf-8-sig").splitlines()[0].split(",")
         assert "is_synthetic" in header, csv_path.name
+
+def test_public_policy_declares_sanitized_snapshot_provenance():
+    policy = json.loads((ROOT / "config/public_release_policy.json").read_text(encoding="utf-8"))
+    assert policy["history_mode"] == "SANITIZED_SNAPSHOT"
+    assert policy["private_history_excluded"] is True
+    assert policy["source_baseline_release"] == "v2.0.1"
+    assert policy["source_baseline_commit"] == "653e230c5a80fff90232ad56b4e16ff393f95111"
+    assert policy["source_baseline_ci_run"] == 35070068492
