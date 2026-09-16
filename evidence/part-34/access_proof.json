@@ -1,0 +1,83 @@
+{
+  "results": [
+    {
+      "status": "ALLOW",
+      "reason": "MATCHING_GOVERNANCE_GRANT",
+      "principal": "role:retail-analyst",
+      "resource": "retail.orders",
+      "action": "SELECT",
+      "column": "amount",
+      "grant_type": "NAMED_COLUMN",
+      "allowed": true
+    },
+    {
+      "status": "DENY",
+      "reason": "COLUMN_NOT_GRANTED",
+      "principal": "role:retail-analyst",
+      "resource": "retail.orders",
+      "action": "SELECT",
+      "column": "customer_id",
+      "grant_type": null,
+      "allowed": false
+    },
+    {
+      "status": "DENY",
+      "reason": "NO_MATCHING_GRANT",
+      "principal": "role:retail-analyst",
+      "resource": "finance.payments",
+      "action": "SELECT",
+      "column": "amount",
+      "grant_type": null,
+      "allowed": false
+    },
+    {
+      "status": "ALLOW",
+      "reason": "MATCHING_GOVERNANCE_GRANT",
+      "principal": "role:finance-analyst",
+      "resource": "finance.payments",
+      "action": "SELECT",
+      "column": "settlement_account",
+      "grant_type": "LF_TAG_POLICY",
+      "allowed": true
+    },
+    {
+      "status": "DENY",
+      "reason": "NO_MATCHING_GRANT",
+      "principal": "role:finance-analyst",
+      "resource": "retail.orders",
+      "action": "SELECT",
+      "column": "amount",
+      "grant_type": null,
+      "allowed": false
+    },
+    {
+      "status": "ALLOW",
+      "reason": "MATCHING_GOVERNANCE_GRANT",
+      "principal": "account:external-consumer",
+      "resource": "retail.orders",
+      "action": "SELECT",
+      "column": "amount",
+      "grant_type": "GOVERNED_SHARE",
+      "allowed": true
+    },
+    {
+      "status": "DENY",
+      "reason": "COLUMN_NOT_GRANTED",
+      "principal": "account:external-consumer",
+      "resource": "retail.orders",
+      "action": "SELECT",
+      "column": "customer_id",
+      "grant_type": null,
+      "allowed": false
+    }
+  ],
+  "allow_count": 3,
+  "deny_count": 4,
+  "part": 34,
+  "policy_errors": [],
+  "truth_classification": "DETERMINISTIC_LOCAL_ENFORCEMENT_PLUS_VALIDATED_TERRAFORM_DESIGN",
+  "authenticated_aws_enforcement": false,
+  "persistent_resources_created": false,
+  "sanitized_identifiers": true,
+  "passed": true
+}

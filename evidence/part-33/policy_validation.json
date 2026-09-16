@@ -1,0 +1,13 @@
+{
+  "part": 33,
+  "versioned_contracts_present": true,
+  "compatibility_gate_valid": true,
+  "ownership_and_semantic_policy_valid": true,
+  "deprecation_window_valid": true,
+  "pr_style_checks_valid": true,
+  "failure_lab_valid": true,
+  "ci_contract_gate_present": true,
+  "persistent_resources_created": false,
+  "errors": [],
+  "passed": true
+}

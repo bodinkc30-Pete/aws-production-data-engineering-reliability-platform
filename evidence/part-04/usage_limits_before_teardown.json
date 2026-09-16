@@ -1,0 +1,13 @@
+{
+    "usageLimits": [
+        {
+            "amount": 1,
+            "breachAction": "deactivate",
+            "period": "daily",
+            "resourceArn": "arn:aws:redshift-serverless:ap-southeast-1:REDACTED_AWS_ACCOUNT_ID:workgroup/e5394c2e-1f14-4859-b023-ab2785e121e0",
+            "usageLimitArn": "arn:aws:redshift-serverless:ap-southeast-1:REDACTED_AWS_ACCOUNT_ID:usagelimit/3d31b340-6e7d-4b94-a128-2771663df63f",
+            "usageLimitId": "3d31b340-6e7d-4b94-a128-2771663df63f",
+            "usageType": "serverless-compute"
+        }
+    ]
+}

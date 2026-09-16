@@ -1,0 +1,12 @@
+{
+    "AttachedPolicies": [
+        {
+            "PolicyName": "p09-dev-glue-s3",
+            "PolicyArn": "arn:aws:iam::REDACTED_AWS_ACCOUNT_ID:policy/p09-dev-glue-s3"
+        },
+        {
+            "PolicyName": "AWSGlueServiceRole",
+            "PolicyArn": "arn:aws:iam::aws:policy/service-role/AWSGlueServiceRole"
+        }
+    ]
+}

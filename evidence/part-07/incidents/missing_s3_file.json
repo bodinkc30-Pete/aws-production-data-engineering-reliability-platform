@@ -1,0 +1,23 @@
+{
+  "incident_id": "P09-P7-MISSING_S3_FILE",
+  "status": "DETECTED",
+  "expected_behavior": "Missing dependency must stop publication before downstream processing.",
+  "actual_behavior": "Dependency path was absent.",
+  "detection": "EXISTS check failed before processing.",
+  "incident": {
+    "slug": "missing_s3_file",
+    "title": "Missing S3 file",
+    "execution_mode": "LOCAL_REAL_FILE_CHECK",
+    "severity": "HIGH",
+    "expected_behavior": "Missing dependency must stop publication before downstream processing.",
+    "actual_behavior": "Dependency path was absent.",
+    "detection": "EXISTS check failed before processing.",
+    "technical_status": "FAILED",
+    "data_status": "FAIL",
+    "publication_status": "BLOCKED",
+    "passed": true,
+    "details": {
+      "path": "data\\part-07\\does_not_exist.csv"
+    }
+  }
+}

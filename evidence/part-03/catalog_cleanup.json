@@ -1,0 +1,26 @@
+{
+  "excluded_patterns": [
+    "**/.keep",
+    "**/_metrics/**"
+  ],
+  "deleted_noise_tables": [
+    "bronze__keep",
+    "silver__keep",
+    "silver__metrics"
+  ],
+  "remaining_tables": [
+    "bronze_campaign_daily",
+    "bronze_orders",
+    "bronze_payments",
+    "bronze_shop_daily",
+    "bronze_transactions",
+    "bronze_vending_sales",
+    "silver_campaign_daily",
+    "silver_orders",
+    "silver_payments",
+    "silver_shop_daily",
+    "silver_transactions",
+    "silver_vending_sales"
+  ],
+  "noise_removed": true
+}

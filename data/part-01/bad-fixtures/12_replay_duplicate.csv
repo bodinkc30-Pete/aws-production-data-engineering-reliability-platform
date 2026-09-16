@@ -1,0 +1,3 @@
+transaction_id,amount,expected
+DUP01,10.00,ONE_ROW_ONLY
+DUP01,10.00,ONE_ROW_ONLY

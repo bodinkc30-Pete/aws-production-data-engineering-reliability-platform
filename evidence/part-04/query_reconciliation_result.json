@@ -1,0 +1,128 @@
+{
+  "Records": [
+    [
+      {
+        "stringValue": "orders_row_count"
+      },
+      {
+        "stringValue": "2.0000"
+      },
+      {
+        "stringValue": "2.0000"
+      },
+      {
+        "stringValue": "0.0000"
+      },
+      {
+        "stringValue": "PASS"
+      }
+    ],
+    [
+      {
+        "stringValue": "payments_amount"
+      },
+      {
+        "stringValue": "300.0000"
+      },
+      {
+        "stringValue": "300.0000"
+      },
+      {
+        "stringValue": "0.0000"
+      },
+      {
+        "stringValue": "PASS"
+      }
+    ],
+    [
+      {
+        "stringValue": "vending_sales_amount"
+      },
+      {
+        "stringValue": "300.0000"
+      },
+      {
+        "stringValue": "300.0000"
+      },
+      {
+        "stringValue": "0.0000"
+      },
+      {
+        "stringValue": "PASS"
+      }
+    ]
+  ],
+  "ColumnMetadata": [
+    {
+      "isCaseSensitive": true,
+      "isCurrency": false,
+      "isSigned": false,
+      "label": "check_name",
+      "name": "check_name",
+      "nullable": 0,
+      "precision": 128,
+      "scale": 0,
+      "schemaName": "audit",
+      "tableName": "ctl_reconciliation",
+      "typeName": "varchar",
+      "length": 0
+    },
+    {
+      "isCaseSensitive": false,
+      "isCurrency": false,
+      "isSigned": true,
+      "label": "source_value",
+      "name": "source_value",
+      "nullable": 1,
+      "precision": 38,
+      "scale": 4,
+      "schemaName": "audit",
+      "tableName": "ctl_reconciliation",
+      "typeName": "numeric",
+      "length": 0
+    },
+    {
+      "isCaseSensitive": false,
+      "isCurrency": false,
+      "isSigned": true,
+      "label": "target_value",
+      "name": "target_value",
+      "nullable": 1,
+      "precision": 38,
+      "scale": 4,
+      "schemaName": "audit",
+      "tableName": "ctl_reconciliation",
+      "typeName": "numeric",
+      "length": 0
+    },
+    {
+      "isCaseSensitive": false,
+      "isCurrency": false,
+      "isSigned": true,
+      "label": "difference_value",
+      "name": "difference_value",
+      "nullable": 1,
+      "precision": 38,
+      "scale": 4,
+      "schemaName": "audit",
+      "tableName": "ctl_reconciliation",
+      "typeName": "numeric",
+      "length": 0
+    },
+    {
+      "isCaseSensitive": true,
+      "isCurrency": false,
+      "isSigned": false,
+      "label": "status",
+      "name": "status",
+      "nullable": 0,
+      "precision": 16,
+      "scale": 0,
+      "schemaName": "audit",
+      "tableName": "ctl_reconciliation",
+      "typeName": "varchar",
+      "length": 0
+    }
+  ],
+  "TotalNumRows": 3
+}

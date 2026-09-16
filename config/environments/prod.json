@@ -1,0 +1,13 @@
+{
+  "environment": "prod",
+  "resource_prefix": "p09-prod",
+  "data_policy": "synthetic_only",
+  "allows_real_pii": false,
+  "approval_required": true,
+  "promotion_from": ["test"],
+  "cross_environment_references": [],
+  "required_variables": [
+    "P09_PROD_BUCKET",
+    "P09_PROD_DEPLOY_ROLE_ARN"
+  ]
+}

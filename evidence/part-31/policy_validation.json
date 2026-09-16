@@ -1,0 +1,12 @@
+{
+  "part": 31,
+  "routing_contract_valid": true,
+  "terraform_design_valid": true,
+  "runbooks_present": true,
+  "failure_lab_valid": true,
+  "ci_incident_gate_present": true,
+  "aws_runtime_status": "NOT_RUN_SESSION_EXPIRED_COST_NOT_APPROVED",
+  "persistent_resources_created": false,
+  "errors": [],
+  "passed": true
+}

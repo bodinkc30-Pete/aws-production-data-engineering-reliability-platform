@@ -1,0 +1,50 @@
+{
+  "part": 30,
+  "freshness_breach": true,
+  "dq_rate_breach": true,
+  "near_threshold_degradation": [
+    "p19"
+  ],
+  "technical_status": "HEALTHY",
+  "data_status": "BREACH",
+  "noisy_alert_notifications": 2,
+  "noisy_alert_suppressed": 3,
+  "alert_decisions": [
+    {
+      "metric": "freshness",
+      "period_index": 18,
+      "severity": "BREACH",
+      "notify": true,
+      "reason": "NEW_OR_COOLDOWN_EXPIRED"
+    },
+    {
+      "metric": "freshness",
+      "period_index": 19,
+      "severity": "BREACH",
+      "notify": false,
+      "reason": "SUPPRESSED_DUPLICATE"
+    },
+    {
+      "metric": "freshness",
+      "period_index": 20,
+      "severity": "BREACH",
+      "notify": false,
+      "reason": "SUPPRESSED_DUPLICATE"
+    },
+    {
+      "metric": "freshness",
+      "period_index": 21,
+      "severity": "BREACH",
+      "notify": true,
+      "reason": "NEW_OR_COOLDOWN_EXPIRED"
+    },
+    {
+      "metric": "freshness",
+      "period_index": 22,
+      "severity": "BREACH",
+      "notify": false,
+      "reason": "SUPPRESSED_DUPLICATE"
+    }
+  ],
+  "passed": true
+}

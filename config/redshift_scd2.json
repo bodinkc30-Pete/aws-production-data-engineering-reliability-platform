@@ -1,0 +1,22 @@
+{
+  "part": 26,
+  "dimension": "customer",
+  "natural_key": "customer_id",
+  "surrogate_key": "customer_sk",
+  "validity_model": "[effective_from,effective_to)",
+  "current_rule": "effective_to IS NULL",
+  "delete_rule": "tombstone_history_row",
+  "late_change_rule": "rebuild_affected_natural_key_timeline",
+  "duplicate_event_rule": "event_id_idempotency",
+  "duplicate_change_rule": "same_key_time_operation_payload_is_noop",
+  "same_time_conflict_rule": "reject_ambiguous_change",
+  "source_payload_rule": "full_snapshot_for_upsert",
+  "null_rule": "preserve_null_do_not_blanket_coalesce_to_zero",
+  "redshift_merge_rule": "dedupe_stage_before_merge",
+  "redshift_transaction_rule": "history_rebuild_and_current_merge_are_atomic",
+  "surrogate_strategy": "stable_event_based_bigint",
+  "runtime_claim": "actual_local_duckdb_plus_redshift_sql_design",
+  "aws_runtime": "NOT_RUN_SESSION_EXPIRED_COST_NOT_APPROVED",
+  "persistent_resources_created": false,
+  "incremental_aws_resource_cost": 0
+}

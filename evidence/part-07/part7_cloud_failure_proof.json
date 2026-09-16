@@ -1,0 +1,36 @@
+{
+  "authenticated": true,
+  "principal": "ASSUMED_ROLE_REDACTED",
+  "region": "ap-southeast-1",
+  "probes": [
+    {
+      "name": "s3_missing_object",
+      "returncode": 254,
+      "error_code": "404",
+      "expected_failure_observed": true
+    },
+    {
+      "name": "glue_missing_job_start",
+      "returncode": 254,
+      "error_code": "EntityNotFoundException",
+      "expected_failure_observed": true
+    },
+    {
+      "name": "redshift_missing_workgroup_query",
+      "returncode": 254,
+      "error_code": "ValidationException",
+      "expected_failure_observed": true
+    }
+  ],
+  "cloud_runtime_service_proof": true,
+  "compute_resources_created": 0,
+  "cost_boundary": "Authenticated AWS control-plane failures only; no Glue DPU or Redshift Serverless compute created solely to fail.",
+  "iam_access_denied_incident_mode": "DETERMINISTIC_SIMULATION_ONLY",
+  "iam_access_denied_safe_cloud_probe": "NOT_FORCED_WITH_CURRENT_BROAD_ROLE",
+  "simulation_boundary": [
+    "api_timeout_5xx",
+    "db_unavailable",
+    "spark_skew_oom",
+    "iam_access_denied"
+  ]
+}

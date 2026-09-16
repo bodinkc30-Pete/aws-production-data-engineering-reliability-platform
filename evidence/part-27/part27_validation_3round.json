@@ -1,0 +1,38 @@
+﻿{
+    "part":  27,
+    "status":  "CLOSED",
+    "portfolio_claim":  "Actual local DuckDB measured MV-equivalent/workload runtime plus Redshift-compatible MV/WLM/QMR design and remote CI proof",
+    "round_1_requirements_structure":  {
+                                           "materialized_view_candidates":  true,
+                                           "refresh_logic":  true,
+                                           "concurrency_behavior":  true,
+                                           "queue_workload_concepts":  true,
+                                           "query_plan_comparison":  true,
+                                           "passed":  true
+                                       },
+    "round_2_runtime_tests_failure_behavior":  {
+                                                   "part27_tests_passed":  17,
+                                                   "full_regression_passed":  381,
+                                                   "actual_duckdb_runtime_passed":  true,
+                                                   "base_median_ms":  0.9071,
+                                                   "mv_median_ms":  0.3807,
+                                                   "tuning_outcome":  "FASTER",
+                                                   "stale_mv_proved":  true,
+                                                   "expensive_query_proved":  true,
+                                                   "concurrency_spike_proved":  true,
+                                                   "refresh_failure_proved":  true,
+                                                   "remote_ci_run":  34958506758,
+                                                   "remote_ci_passed":  true,
+                                                   "passed":  true
+                                               },
+    "round_3_evidence_security_cost":  {
+                                           "repository_hygiene_passed":  true,
+                                           "sensitive_findings":  0,
+                                           "terraform_root_validate_passed":  true,
+                                           "persistent_aws_resources_created":  false,
+                                           "authenticated_aws_runtime_claimed":  false,
+                                           "incremental_aws_resource_cost":  0,
+                                           "passed":  true
+                                       },
+    "all_rounds_passed":  true
+}

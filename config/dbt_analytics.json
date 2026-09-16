@@ -1,0 +1,20 @@
+﻿{
+  "part": 25,
+  "engine": "DuckDB",
+  "adapter": "dbt-duckdb",
+  "adapter_version": "1.11.0",
+  "dbt_core_version": "1.12.4",
+  "python_runtime": "3.12",
+  "layers": ["staging", "intermediate", "marts"],
+  "source_count": 2,
+  "model_count": 4,
+  "generic_test_types": ["unique", "not_null", "relationships"],
+  "singular_test_count": 2,
+  "documentation": true,
+  "lineage": true,
+  "ci_invocation": true,
+  "aws_runtime_required": false,
+  "persistent_resources_created": false,
+  "portfolio_claim": "Actual local dbt Core + DuckDB runtime; no AWS dbt runtime claimed"
+}
+

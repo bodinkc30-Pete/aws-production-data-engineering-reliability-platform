@@ -1,0 +1,2 @@
+# Portfolio presentation: expose real SQL source files in GitHub Linguist statistics.
+*.sql linguist-detectable=true

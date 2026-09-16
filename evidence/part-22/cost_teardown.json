@@ -1,0 +1,13 @@
+{
+  "part": 22,
+  "aws_runtime_status": "NOT_RUN_SESSION_EXPIRED_COST_NOT_APPROVED",
+  "aws_identity_exit_code": 255,
+  "persistent_resources_created": false,
+  "sqs_queues_created": 0,
+  "sns_topics_created": 0,
+  "dynamodb_tables_created": 0,
+  "cloudwatch_alarms_created": 0,
+  "incremental_aws_cost": 0,
+  "teardown_required": false,
+  "passed": true
+}

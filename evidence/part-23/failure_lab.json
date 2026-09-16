@@ -1,0 +1,76 @@
+{
+  "part": 23,
+  "runtime": "deterministic_simulation",
+  "conflicting_write_blocked": true,
+  "bad_schema_evolution_blocked": true,
+  "snapshot_history": [
+    {
+      "snapshot_id": 1,
+      "parent_snapshot_id": null,
+      "operation": "create",
+      "schema_id": 1,
+      "partition_spec_id": 1,
+      "file_count": 0,
+      "row_count": 0
+    },
+    {
+      "snapshot_id": 2,
+      "parent_snapshot_id": 1,
+      "operation": "append",
+      "schema_id": 1,
+      "partition_spec_id": 1,
+      "file_count": 6,
+      "row_count": 6
+    },
+    {
+      "snapshot_id": 3,
+      "parent_snapshot_id": 2,
+      "operation": "compact_binpack",
+      "schema_id": 1,
+      "partition_spec_id": 1,
+      "file_count": 2,
+      "row_count": 6
+    },
+    {
+      "snapshot_id": 4,
+      "parent_snapshot_id": 3,
+      "operation": "rollback_to_2",
+      "schema_id": 1,
+      "partition_spec_id": 1,
+      "file_count": 6,
+      "row_count": 6
+    }
+  ],
+  "before_compaction": {
+    "file_count": 6,
+    "small_file_count": 6,
+    "small_file_ratio": 1.0,
+    "total_bytes": 201326592
+  },
+  "after_compaction": {
+    "file_count": 2,
+    "small_file_count": 0,
+    "small_file_ratio": 0.0,
+    "total_bytes": 201326592
+  },
+  "compaction_snapshot_id": 3,
+  "compaction_query_consistency": {
+    "before_count": 6,
+    "after_count": 6,
+    "missing": [],
+    "extra": [],
+    "mismatched": [],
+    "passed": true
+  },
+  "rollback_target_snapshot_id": 2,
+  "rollback_snapshot_id": 4,
+  "rollback_query_consistency": {
+    "before_count": 6,
+    "after_count": 6,
+    "missing": [],
+    "extra": [],
+    "mismatched": [],
+    "passed": true
+  },
+  "passed": true
+}

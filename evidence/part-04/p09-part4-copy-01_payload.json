@@ -1,0 +1,22 @@
+{
+  "Sqls": [
+    "delete from staging.products;",
+    "copy staging.products(product_id,sku,product_name,category,unit_price,is_synthetic) from 's3://REDACTED_PROJECT_BUCKET/raw/products/ingest_date=2026-09-11/run_id=20260911T005822Z-d58b0cc2/products.csv' iam_role default csv ignoreheader 1 blanksasnull emptyasnull trimblanks timeformat 'auto' dateformat 'auto';",
+    "delete from staging.orders;",
+    "copy staging.orders(order_id,order_date,product_id,quantity,gross_amount,payment_status,is_synthetic) from 's3://REDACTED_PROJECT_BUCKET/raw/orders/ingest_date=2026-09-11/run_id=20260911T005822Z-d58b0cc2/orders.csv' iam_role default csv ignoreheader 1 blanksasnull emptyasnull trimblanks timeformat 'auto' dateformat 'auto';",
+    "delete from staging.shop_daily;",
+    "copy staging.shop_daily(business_date,shop_id,orders,units,revenue,ad_spend,is_synthetic) from 's3://REDACTED_PROJECT_BUCKET/raw/shop_daily/ingest_date=2026-09-11/run_id=20260911T005822Z-d58b0cc2/shop_daily.csv' iam_role default csv ignoreheader 1 blanksasnull emptyasnull trimblanks timeformat 'auto' dateformat 'auto';",
+    "delete from staging.campaign_daily;",
+    "copy staging.campaign_daily(business_date,campaign_id,impressions,clicks,spend,revenue,is_synthetic) from 's3://REDACTED_PROJECT_BUCKET/raw/campaign_daily/ingest_date=2026-09-11/run_id=20260911T005822Z-d58b0cc2/campaign_daily.csv' iam_role default csv ignoreheader 1 blanksasnull emptyasnull trimblanks timeformat 'auto' dateformat 'auto';",
+    "delete from staging.vending_machines;",
+    "copy staging.vending_machines(machine_id,location_code,machine_model,status,is_synthetic) from 's3://REDACTED_PROJECT_BUCKET/raw/vending_machines/ingest_date=2026-09-11/run_id=20260911T005822Z-d58b0cc2/vending_machines.csv' iam_role default csv ignoreheader 1 blanksasnull emptyasnull trimblanks timeformat 'auto' dateformat 'auto';",
+    "delete from staging.vending_sales;",
+    "copy staging.vending_sales(sale_id,machine_id,business_ts,product_id,quantity,amount,payment_method,is_synthetic) from 's3://REDACTED_PROJECT_BUCKET/raw/vending_sales/ingest_date=2026-09-11/run_id=20260911T005822Z-d58b0cc2/vending_sales.csv' iam_role default csv ignoreheader 1 blanksasnull emptyasnull trimblanks timeformat 'auto' dateformat 'auto';"
+  ],
+  "Database": "p09db",
+  "WorkgroupName": "p09-dev-wg",
+  "StatementName": "p09-part4-copy-01",
+  "ClientToken": "1b0112c3de674e34a9311777124e8aa6",
+  "ExecutionMode": "TRANSACTION",
+  "ResultFormat": "JSON"
+}

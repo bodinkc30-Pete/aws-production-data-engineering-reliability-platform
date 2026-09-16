@@ -1,0 +1,31 @@
+{
+  "project_id": "P09",
+  "canonical_name": "Project 09 - AWS Production Data Engineering & Reliability Platform",
+  "project_status": "COMPLETE",
+  "parts_closed": "0-38",
+  "phase2_status": "CLOSED",
+  "canonical_release": "v2.0.0",
+  "canonical_release_commit": "1a38ecf41f3440da82f65c58444001f226018f45",
+  "closure_ci_run": 35067291189,
+  "post_release_patch_target": "v2.0.1",
+  "next_mode": "MAINTENANCE_ONLY",
+  "part39_exists": false,
+  "truth_boundary": {
+    "production_style_portfolio_evidence": true,
+    "real_enterprise_production_ownership_claim": false,
+    "all_components_authenticated_aws_runtime_claim": false,
+    "exact_aws_bill_claim": false,
+    "credit_balance_claim": false
+  },
+  "fresh_clone_v2_0_0": {
+    "tag_target_verified": true,
+    "phase2_closed_verified": true,
+    "repository_hygiene_passed": true,
+    "files_scanned": 1183,
+    "sensitive_scan_passed": true
+  },
+  "maintenance_baseline_release": "v2.0.1",
+  "maintenance_baseline_commit": "653e230c5a80fff90232ad56b4e16ff393f95111",
+  "maintenance_ci_run": 35070068492,
+  "maintenance_policy": "IMMUTABLE_BASELINE_PLUS_MAINTENANCE_ONLY"
+}

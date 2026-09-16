@@ -1,0 +1,18 @@
+{
+  "repository_visibility": "PRIVATE",
+  "required_checks": ["regression", "repository-hygiene", "terraform-validate"],
+  "codeowners_present": true,
+  "pr_risk_classification_present": true,
+  "failure_gate_tests": {
+    "regression_failure_blocks": true,
+    "sensitive_scan_failure_blocks": true,
+    "malformed_iac_failure_blocks": true
+  },
+  "github_branch_protection": {
+    "enforced": false,
+    "api_status": 403,
+    "reason": "current GitHub plan/private repository does not expose branch protection or rulesets",
+    "upgrade_or_public_required": true
+  },
+  "overclaim_protection": "No protected-main enforcement is claimed until GitHub enables the feature for this repository."
+}

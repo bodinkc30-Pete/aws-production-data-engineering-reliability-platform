@@ -1,0 +1,14 @@
+﻿{
+    "project":  "P09",
+    "post_release_finalization":  "PASS",
+    "targeted_tests":  5,
+    "full_regression_tests":  612,
+    "full_regression_failures":  0,
+    "hygiene_files_scanned":  1189,
+    "hygiene_passed":  true,
+    "baseline_release":  "v2.0.0",
+    "baseline_commit":  "1a38ecf41f3440da82f65c58444001f226018f45",
+    "patch_target":  "v2.0.1",
+    "aws_resources_created":  false,
+    "incremental_aws_resource_cost":  0
+}

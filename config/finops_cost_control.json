@@ -1,0 +1,47 @@
+{
+  "part": 37,
+  "required_tags": ["Project", "Environment", "Owner", "CostCenter", "Workload", "ManagedBy", "TTL"],
+  "ownership_model": {
+    "platform_owner": "data-platform",
+    "cost_owner_source": "Owner tag",
+    "cost_center_source": "CostCenter tag",
+    "workload_source": "Workload tag"
+  },
+  "budget_design": {
+    "monthly_portfolio_limit_usd": 10.0,
+    "warning_percent": 80,
+    "hard_percent": 100,
+    "billing_claim": "DESIGN_THRESHOLD_ONLY"
+  },
+  "anomaly_design": {
+    "minimum_absolute_usd": 1.0,
+    "minimum_percentage": 50,
+    "scope": "service_and_workload_cost_signal"
+  },
+  "usage_limits": {
+    "athena_scan_gb_per_query": 1.0,
+    "redshift_serverless_max_runtime_hours": 4,
+    "ephemeral_resource_ttl_hours": 8
+  },
+  "teardown_enforcement": {
+    "required": true,
+    "remaining_resource_policy": "BLOCK_CLOSURE",
+    "evidence_required": true
+  },
+  "per_workload_cost_notes": {
+    "ingestion": {"cost_drivers": ["requests", "object storage", "transfer"], "controls": ["batching", "lifecycle", "bounded retries"]},
+    "streaming": {"cost_drivers": ["shard-hours", "throughput"], "controls": ["on-demand review", "idle teardown", "retention limit"]},
+    "lakehouse": {"cost_drivers": ["storage", "catalog operations", "query scan"], "controls": ["partitioning", "compaction", "lifecycle"]},
+    "warehouse": {"cost_drivers": ["RPU-hours", "storage"], "controls": ["auto-pause", "runtime cap", "workload tuning"]},
+    "orchestration": {"cost_drivers": ["scheduler runtime", "task retries"], "controls": ["retry limits", "bounded schedules", "local-first tests"]},
+    "observability": {"cost_drivers": ["log ingestion", "metric volume", "retention"], "controls": ["retention policy", "sampling", "cardinality control"]}
+  },
+  "truth_boundary": {
+    "cost_samples": "SANITIZED_SYNTHETIC_ESTIMATES",
+    "billing_data_verified": false,
+    "credits_verified": false,
+    "authenticated_aws_runtime": false,
+    "persistent_resources_created": false,
+    "incremental_aws_resource_cost": 0
+  }
+}

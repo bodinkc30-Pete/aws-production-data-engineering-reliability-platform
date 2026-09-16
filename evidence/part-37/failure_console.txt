@@ -1,0 +1,53 @@
+{
+  "part": 37,
+  "failure_cases": {
+    "untagged_resource": {
+      "passed": false,
+      "missing_tags": [
+        "CostCenter"
+      ],
+      "reason": "UNTAGGED_RESOURCE",
+      "expected_reason": "UNTAGGED_RESOURCE",
+      "detected": true
+    },
+    "unexpected_always_on": {
+      "passed": false,
+      "resource_type": "redshift-serverless",
+      "runtime_hours": 25,
+      "expected_max_hours": 4,
+      "reason": "UNEXPECTED_ALWAYS_ON_RESOURCE",
+      "expected_reason": "UNEXPECTED_ALWAYS_ON_RESOURCE",
+      "detected": true
+    },
+    "threshold_breach": {
+      "status": "BLOCKED",
+      "reason": "BUDGET_THRESHOLD_BREACH",
+      "percent_used": 100.1,
+      "threshold_breached": true,
+      "expected_reason": "BUDGET_THRESHOLD_BREACH",
+      "detected": true
+    },
+    "teardown_failure": {
+      "passed": false,
+      "reason": "TEARDOWN_FAILURE",
+      "expected_resource_ids": [
+        "r1",
+        "r2"
+      ],
+      "remaining_resource_ids": [
+        "r2"
+      ],
+      "expected_reason": "TEARDOWN_FAILURE",
+      "detected": true
+    },
+    "cost_anomaly": {
+      "anomaly": true,
+      "reason": "COST_ANOMALY_DETECTED",
+      "delta_usd": 2.0,
+      "percentage_change": 100.0,
+      "expected_reason": "COST_ANOMALY_DETECTED",
+      "detected": true
+    }
+  },
+  "passed": true
+}

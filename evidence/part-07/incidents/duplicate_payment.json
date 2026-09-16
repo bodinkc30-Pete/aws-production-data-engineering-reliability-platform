@@ -1,0 +1,25 @@
+{
+  "incident_id": "P09-P7-DUPLICATE_PAYMENT",
+  "status": "DETECTED",
+  "expected_behavior": "Corruption must be detected and publication blocked.",
+  "actual_behavior": "Fixture evaluated as EXPECTED_FAIL_DETECTED.",
+  "detection": "REPLAY_DUPLICATE",
+  "incident": {
+    "slug": "duplicate_payment",
+    "title": "Duplicate payment",
+    "execution_mode": "LOCAL_REAL_DATA_FIXTURE",
+    "severity": "CRITICAL",
+    "expected_behavior": "Corruption must be detected and publication blocked.",
+    "actual_behavior": "Fixture evaluated as EXPECTED_FAIL_DETECTED.",
+    "detection": "REPLAY_DUPLICATE",
+    "technical_status": "FAILED",
+    "data_status": "FAIL",
+    "publication_status": "BLOCKED",
+    "passed": true,
+    "details": {
+      "fixture": "12_replay_duplicate.csv",
+      "rule": "REPLAY_DUPLICATE",
+      "outcome": "EXPECTED_FAIL_DETECTED"
+    }
+  }
+}

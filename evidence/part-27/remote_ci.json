@@ -1,0 +1,17 @@
+﻿{
+    "part":  27,
+    "run_id":  34958506758,
+    "branch":  "part27-redshift-workload-proof",
+    "head_sha":  "b8597f0d8c5291d55ed5a13059de676db5844167",
+    "overall_conclusion":  "success",
+    "redshift_workload_policy":  "success",
+    "regression":  "success",
+    "terraform_validate":  "success",
+    "repository_hygiene":  "success",
+    "dbt_analytics_policy":  "success",
+    "scd2_warehouse_policy":  "success",
+    "terraform_authenticated":  "skipped",
+    "runtime":  "remote_ci_local_duckdb",
+    "authenticated_aws_runtime":  false,
+    "aws_runtime_status":  "NOT_RUN_SESSION_EXPIRED_COST_NOT_APPROVED"
+}

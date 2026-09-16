@@ -1,0 +1,107 @@
+{
+  "dimensions": [
+    "completeness",
+    "validity",
+    "uniqueness",
+    "consistency",
+    "referential_integrity",
+    "freshness",
+    "accuracy",
+    "truth_preservation",
+    "reconciliation",
+    "governance"
+  ],
+  "rules": [
+    {
+      "id": "DQ001",
+      "name": "critical_required_present",
+      "severity": "BLOCK",
+      "dimension": "completeness"
+    },
+    {
+      "id": "DQ002",
+      "name": "required_string_not_empty",
+      "severity": "QUARANTINE",
+      "dimension": "completeness"
+    },
+    {
+      "id": "DQ003",
+      "name": "required_string_not_whitespace",
+      "severity": "QUARANTINE",
+      "dimension": "validity"
+    },
+    {
+      "id": "DQ004",
+      "name": "zero_not_converted_to_null",
+      "severity": "BLOCK",
+      "dimension": "truth_preservation"
+    },
+    {
+      "id": "DQ005",
+      "name": "null_not_converted_to_zero",
+      "severity": "BLOCK",
+      "dimension": "truth_preservation"
+    },
+    {
+      "id": "DQ006",
+      "name": "optional_null_allowed",
+      "severity": "METRIC_ONLY",
+      "dimension": "completeness"
+    },
+    {
+      "id": "DQ007",
+      "name": "conditional_required_present",
+      "severity": "BLOCK",
+      "dimension": "completeness"
+    },
+    {
+      "id": "DQ008",
+      "name": "required_column_present",
+      "severity": "BLOCK",
+      "dimension": "validity"
+    },
+    {
+      "id": "DQ009",
+      "name": "parse_to_null_detected",
+      "severity": "QUARANTINE",
+      "dimension": "validity"
+    },
+    {
+      "id": "DQ010",
+      "name": "reference_integrity",
+      "severity": "BLOCK",
+      "dimension": "referential_integrity"
+    },
+    {
+      "id": "DQ011",
+      "name": "late_record_detected",
+      "severity": "BACKFILL",
+      "dimension": "freshness"
+    },
+    {
+      "id": "DQ012",
+      "name": "replay_duplicate_detected",
+      "severity": "DEDUP",
+      "dimension": "uniqueness"
+    },
+    {
+      "id": "DQ013",
+      "name": "missingness_profile_matches",
+      "severity": "BLOCK",
+      "dimension": "reconciliation"
+    },
+    {
+      "id": "DQ014",
+      "name": "missing_rate_spike_alert",
+      "severity": "ALERT",
+      "dimension": "completeness"
+    },
+    {
+      "id": "DQ015",
+      "name": "estimated_not_presented_as_actual",
+      "severity": "BLOCK",
+      "dimension": "governance"
+    }
+  ],
+  "publication_rule": "Gold/warehouse publication requires applicable blocking DQ and reconciliation checks to PASS"
+}

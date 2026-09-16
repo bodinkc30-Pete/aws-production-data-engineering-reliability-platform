@@ -1,0 +1,19 @@
+{
+    "part":  18,
+    "run_id":  34858353712,
+    "branch":  "part18-kinesis-proof",
+    "head_sha":  "6ebd3c50e146b0d8a833c48605d6f29e47613335",
+    "overall_conclusion":  "success",
+    "streaming_reliability_policy":  "success",
+    "regression":  "success",
+    "terraform_validate":  "success",
+    "repository_hygiene":  "success",
+    "event_ingestion_policy":  "success",
+    "environment_policy":  "success",
+    "oidc_policy":  "success",
+    "oidc_claim_proof":  "success",
+    "terraform_authenticated":  "skipped",
+    "authenticated_aws_runtime":  false,
+    "aws_runtime_status":  "NOT_RUN_SESSION_EXPIRED",
+    "terraform_setup_action":  "hashicorp/setup-terraform@v4"
+}

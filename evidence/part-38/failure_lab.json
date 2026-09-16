@@ -1,0 +1,44 @@
+{
+  "part": 38,
+  "failure_cases": {
+    "part_closure_incomplete": {
+      "status": "BLOCKED",
+      "reason": "PART_CLOSURE_INCOMPLETE",
+      "passed": false,
+      "detected": true
+    },
+    "failure_evidence_missing": {
+      "status": "BLOCKED",
+      "reason": "FAILURE_EVIDENCE_MISSING",
+      "passed": false,
+      "detected": true
+    },
+    "cross_wave_regression_failed": {
+      "status": "BLOCKED",
+      "reason": "CROSS_WAVE_REGRESSION_FAILED",
+      "passed": false,
+      "detected": true
+    },
+    "portfolio_package_incomplete": {
+      "status": "BLOCKED",
+      "reason": "PORTFOLIO_PACKAGE_INCOMPLETE",
+      "passed": false,
+      "detected": true
+    },
+    "billing_overclaim": {
+      "passed": false,
+      "violations": [
+        "UNSUPPORTED_BILLING_CLAIM"
+      ],
+      "detected": true
+    },
+    "credit_overclaim": {
+      "passed": false,
+      "violations": [
+        "UNSUPPORTED_CREDIT_CLAIM"
+      ],
+      "detected": true
+    }
+  },
+  "passed": true
+}

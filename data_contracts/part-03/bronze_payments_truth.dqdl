@@ -1,0 +1,10 @@
+Rules = [
+    RowCount > 0,
+    ColumnValues "payment_id" != NULL,
+    ColumnValues "payment_id" != EMPTY,
+    ColumnValues "payment_id" != WHITESPACES_ONLY,
+    ColumnValues "transaction_id" != NULL,
+    ColumnValues "transaction_id" != EMPTY,
+    ColumnValues "transaction_id" != WHITESPACES_ONLY,
+    Completeness "amount" = 1.0
+]

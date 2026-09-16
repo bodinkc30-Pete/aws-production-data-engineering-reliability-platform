@@ -1,0 +1,102 @@
+{
+    "workgroup": {
+        "baseCapacity": 4,
+        "configParameters": [
+            {
+                "parameterKey": "auto_mv",
+                "parameterValue": "true"
+            },
+            {
+                "parameterKey": "datestyle",
+                "parameterValue": "ISO, MDY"
+            },
+            {
+                "parameterKey": "enable_case_sensitive_identifier",
+                "parameterValue": "false"
+            },
+            {
+                "parameterKey": "enable_large_strings_opt_in",
+                "parameterValue": ""
+            },
+            {
+                "parameterKey": "enable_user_activity_logging",
+                "parameterValue": "true"
+            },
+            {
+                "parameterKey": "query_group",
+                "parameterValue": "default"
+            },
+            {
+                "parameterKey": "require_ssl",
+                "parameterValue": "true"
+            },
+            {
+                "parameterKey": "search_path",
+                "parameterValue": "$user, public"
+            },
+            {
+                "parameterKey": "use_fips_ssl",
+                "parameterValue": "false"
+            },
+            {
+                "parameterKey": "max_query_execution_time",
+                "parameterValue": "14400"
+            }
+        ],
+        "creationDate": "2026-09-11T02:25:27.366000+00:00",
+        "endpoint": {
+            "address": "p09-dev-wg.REDACTED_AWS_ACCOUNT_ID.ap-southeast-1.redshift-serverless.amazonaws.com",
+            "port": 5439,
+            "vpcEndpoints": [
+                {
+                    "networkInterfaces": [
+                        {
+                            "availabilityZone": "ap-southeast-1c",
+                            "networkInterfaceId": "REDACTED_NETWORK_INTERFACE_ID",
+                            "privateIpAddress": "REDACTED_PRIVATE_IP",
+                            "subnetId": "REDACTED_SUBNET_ID"
+                        },
+                        {
+                            "availabilityZone": "ap-southeast-1b",
+                            "networkInterfaceId": "REDACTED_NETWORK_INTERFACE_ID",
+                            "privateIpAddress": "REDACTED_PRIVATE_IP",
+                            "subnetId": "REDACTED_SUBNET_ID"
+                        },
+                        {
+                            "availabilityZone": "ap-southeast-1a",
+                            "networkInterfaceId": "REDACTED_NETWORK_INTERFACE_ID",
+                            "privateIpAddress": "REDACTED_PRIVATE_IP",
+                            "subnetId": "REDACTED_SUBNET_ID"
+                        }
+                    ],
+                    "vpcEndpointId": "REDACTED_VPC_ENDPOINT_ID",
+                    "vpcId": "REDACTED_VPC_ID"
+                }
+            ]
+        },
+        "enhancedVpcRouting": false,
+        "extraComputeForAutomaticOptimization": false,
+        "ipAddressType": "ipv4",
+        "maxCapacity": 4,
+        "namespaceName": "p09-dev-ns",
+        "patchVersion": "204",
+        "pricePerformanceTarget": {
+            "status": "DISABLED"
+        },
+        "publiclyAccessible": false,
+        "securityGroupIds": [
+            "REDACTED_SECURITY_GROUP_ID"
+        ],
+        "status": "AVAILABLE",
+        "subnetIds": [
+            "REDACTED_SUBNET_ID",
+            "REDACTED_SUBNET_ID",
+            "REDACTED_SUBNET_ID"
+        ],
+        "trackName": "current",
+        "workgroupArn": "arn:aws:redshift-serverless:ap-southeast-1:REDACTED_AWS_ACCOUNT_ID:workgroup/e5394c2e-1f14-4859-b023-ab2785e121e0",
+        "workgroupId": "e5394c2e-1f14-4859-b023-ab2785e121e0",
+        "workgroupName": "p09-dev-wg",
+        "workgroupVersion": "1.0.416217"
+    }
+}

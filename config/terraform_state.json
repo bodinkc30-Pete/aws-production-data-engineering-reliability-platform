@@ -1,0 +1,22 @@
+{
+  "part": 15,
+  "state_mode": "local_portfolio_runtime",
+  "local_state_gitignored": true,
+  "remote_backend_status": "template_only_not_applied",
+  "remote_backend_template": "infra/terraform/backend_remote.tf.example",
+  "remote_backend_config_template": "infra/terraform/backend.s3.hcl.example",
+  "allowed_environments": ["dev", "test", "prod"],
+  "state_key_pattern": "project-09/{environment}/terraform.tfstate",
+  "locking_strategy": "s3_use_lockfile",
+  "drift_detection": {
+    "command": "terraform plan -detailed-exitcode",
+    "exit_codes": {
+      "0": "no_drift",
+      "1": "plan_error",
+      "2": "drift_or_change_detected"
+    }
+  },
+  "destructive_plan_policy": "block_and_require_manual_review",
+  "portfolio_claim": "Local-compatible runtime",
+  "notes": "No remote state bucket, lockfile runtime, or persistent AWS resource is created without explicit runtime approval."
+}

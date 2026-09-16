@@ -1,0 +1,3 @@
+settlement_id,payment_id,settlement_date,settlement_amount,status,is_synthetic
+SETTLEMENT001,PAYMENT001,2026-09-01,100.00,ACTIVE,TRUE
+SETTLEMENT002,PAYMENT002,2026-09-02,200.00,ACTIVE,TRUE

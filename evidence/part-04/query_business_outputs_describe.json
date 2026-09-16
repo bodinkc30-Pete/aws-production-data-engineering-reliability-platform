@@ -1,0 +1,17 @@
+{
+  "Id": "c9ef4520-6739-4551-b7b7-4cf4c71ad8d5",
+  "DbUser": "IAMR:project06-terraform-deployer",
+  "Database": "p09db",
+  "Duration": 309477781,
+  "Status": "FINISHED",
+  "CreatedAt": "2026-09-11T09:35:24.761000+07:00",
+  "UpdatedAt": "2026-09-11T09:35:25.565000+07:00",
+  "RedshiftPid": 1073742365,
+  "HasResultSet": true,
+  "QueryString": "select 'commerce' mart,date_key::varchar k,orders::varchar m1,gross_revenue::varchar m2 from mart.daily_commerce union all select 'vending',date_key::varchar,sales_count::varchar,sales_amount::varchar from mart.vending_daily union all select 'financial',date_key::varchar,transaction_count::varchar,transaction_amount::varchar from mart.financial_daily order by 1,2",
+  "ResultRows": 6,
+  "ResultSize": 138,
+  "RedshiftQueryId": 2647,
+  "WorkgroupName": "p09-dev-wg",
+  "ResultFormat": "json"
+}

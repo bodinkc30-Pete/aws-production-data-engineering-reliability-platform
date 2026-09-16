@@ -1,0 +1,32 @@
+{
+  "part": 31,
+  "event_bus": "p09-incident-events",
+  "target_retry_attempts": 3,
+  "target_max_event_age_seconds": 300,
+  "duplicate_cooldown_seconds": 300,
+  "retry_storm_threshold": 4,
+  "severity_order": ["SEV1", "SEV2", "SEV3", "SEV4"],
+  "owners": {
+    "data_quality": "data-platform-oncall",
+    "freshness": "data-platform-oncall",
+    "pipeline": "platform-oncall",
+    "infrastructure": "platform-oncall",
+    "security": "security-oncall"
+  },
+  "safe_auto_actions": [
+    "RETRY_HEALTH_CHECK",
+    "REFRESH_METADATA_CACHE",
+    "OPEN_INCIDENT_TICKET"
+  ],
+  "approval_required_actions": [
+    "REPLAY_PRODUCTION_DATA",
+    "REDRIVE_DLQ",
+    "ALTER_SCHEMA",
+    "DELETE_DATA",
+    "APPLY_TERRAFORM",
+    "DISABLE_SECURITY_CONTROL"
+  ],
+  "aws_runtime_status": "NOT_RUN_SESSION_EXPIRED_COST_NOT_APPROVED",
+  "persistent_resources_created": false,
+  "portfolio_claim": "Deterministic incident routing and controlled-remediation model plus validated EventBridge/SNS/SQS-DLQ Terraform design and remote CI proof"
+}

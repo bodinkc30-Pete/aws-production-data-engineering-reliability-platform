@@ -1,0 +1,12 @@
+{
+  "part": 30,
+  "required_slis_present": true,
+  "error_budget_logic_present": true,
+  "dashboard_evidence_present": true,
+  "breach_timeline_present": true,
+  "action_policy_present": true,
+  "failure_lab_passed": true,
+  "ci_observability_gate_present": true,
+  "errors": [],
+  "passed": true
+}

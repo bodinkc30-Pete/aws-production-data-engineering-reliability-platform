@@ -1,0 +1,25 @@
+﻿regression	Full regression	๏ปฟ2026-09-15T01:52:32.5789833Z ##[group]Run python -m pytest tests -q --disable-warnings --junitxml=evidence/part-11/ci_full_regression.xml
+regression	Full regression	2026-09-15T01:52:32.5790695Z ^[[36;1mpython -m pytest tests -q --disable-warnings --junitxml=evidence/part-11/ci_full_regression.xml^[[0m
+regression	Full regression	2026-09-15T01:52:32.5829222Z shell: /usr/bin/bash -e {0}
+regression	Full regression	2026-09-15T01:52:32.5829486Z env:
+regression	Full regression	2026-09-15T01:52:32.5829786Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.14/x64
+regression	Full regression	2026-09-15T01:52:32.5830235Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.14/x64/lib/pkgconfig
+regression	Full regression	2026-09-15T01:52:32.5830673Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.14/x64
+regression	Full regression	2026-09-15T01:52:32.5831056Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.14/x64
+regression	Full regression	2026-09-15T01:52:32.5831443Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.14/x64
+regression	Full regression	2026-09-15T01:52:32.5831824Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.14/x64/lib
+regression	Full regression	2026-09-15T01:52:32.5832142Z ##[endgroup]
+regression	Full regression	2026-09-15T01:52:33.4706608Z ........................................................................ [ 24%]
+regression	Full regression	2026-09-15T01:52:33.5510350Z ........................................................................ [ 48%]
+regression	Full regression	2026-09-15T01:52:33.6081718Z ........................................................................ [ 73%]
+regression	Full regression	2026-09-15T01:52:33.6648879Z ........................................................................ [ 97%]
+regression	Full regression	2026-09-15T01:52:33.6911344Z .......                                                                  [100%]
+regression	Full regression	2026-09-15T01:52:33.6912211Z 295 passed in 0.81s
+regression	Production-style acceptance	2026-09-15T01:52:33.7670737Z     "part5_quality_passed": true,
+regression	Production-style acceptance	2026-09-15T01:52:33.7671477Z     "part5_regression_passed": true,
+regression	Production-style acceptance	2026-09-15T01:52:33.7672278Z     "part5_uat_passed": true,
+regression	Production-style acceptance	2026-09-15T01:52:33.7674605Z     "recovery_and_reconciliation_passed": true,
+regression	Production-style acceptance	2026-09-15T01:52:33.7675644Z     "performance_evidence_passed": true,
+regression	Production-style acceptance	2026-09-15T01:52:33.7676438Z     "security_governance_passed": true,
+regression	Production-style acceptance	2026-09-15T01:52:33.7677170Z     "full_regression_minimum_155_passed": true
+regression	Production-style acceptance	2026-09-15T01:52:33.7678360Z   "passed": true

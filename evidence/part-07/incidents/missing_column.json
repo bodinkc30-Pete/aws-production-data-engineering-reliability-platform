@@ -1,0 +1,25 @@
+{
+  "incident_id": "P09-P7-MISSING_COLUMN",
+  "status": "DETECTED",
+  "expected_behavior": "Corruption must be detected and publication blocked.",
+  "actual_behavior": "Fixture evaluated as EXPECTED_FAIL_DETECTED.",
+  "detection": "SCHEMA_MISSING_COLUMN",
+  "incident": {
+    "slug": "missing_column",
+    "title": "Missing column",
+    "execution_mode": "LOCAL_REAL_DATA_FIXTURE",
+    "severity": "HIGH",
+    "expected_behavior": "Corruption must be detected and publication blocked.",
+    "actual_behavior": "Fixture evaluated as EXPECTED_FAIL_DETECTED.",
+    "detection": "SCHEMA_MISSING_COLUMN",
+    "technical_status": "FAILED",
+    "data_status": "FAIL",
+    "publication_status": "BLOCKED",
+    "passed": true,
+    "details": {
+      "fixture": "08_missing_required_column.csv",
+      "rule": "SCHEMA_MISSING_COLUMN",
+      "outcome": "EXPECTED_FAIL_DETECTED"
+    }
+  }
+}

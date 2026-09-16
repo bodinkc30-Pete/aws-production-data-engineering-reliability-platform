@@ -1,0 +1,84 @@
+{
+  "upload": {
+    "run_id": "20260911T012240Z-e001426c",
+    "fixture_key": "raw/payments/ingest_date=2026-09-11/run_id=20260911T012240Z-e001426c/payments_truth_cases.csv",
+    "uploaded_at": "2026-09-11T01:22:40.579778+00:00"
+  },
+  "job": {
+    "job_run": {
+      "Id": "jr_685bdbdc767247756f9337064f7523dfef1bf7103d518d0bd3f7a981dcf04fb8",
+      "Attempt": 0,
+      "JobName": "p09-bronze-silver",
+      "JobMode": "SCRIPT",
+      "JobRunQueuingEnabled": false,
+      "StartedOn": "2026-09-11T08:22:47.650000+07:00",
+      "LastModifiedOn": "2026-09-11T08:24:58.839000+07:00",
+      "CompletedOn": "2026-09-11T08:24:58.839000+07:00",
+      "JobRunState": "SUCCEEDED",
+      "PredecessorRuns": [],
+      "AllocatedCapacity": 2,
+      "ExecutionTime": 123,
+      "Timeout": 10,
+      "MaxCapacity": 2.0,
+      "WorkerType": "G.1X",
+      "NumberOfWorkers": 2,
+      "LogGroupName": "/aws-glue/jobs",
+      "GlueVersion": "5.0",
+      "DPUSeconds": 247.0
+    },
+    "history": [
+      {
+        "state": "RUNNING",
+        "checked_at": "2026-09-11T01:22:50.015030+00:00"
+      },
+      {
+        "state": "RUNNING",
+        "checked_at": "2026-09-11T01:23:00.976339+00:00"
+      },
+      {
+        "state": "RUNNING",
+        "checked_at": "2026-09-11T01:23:12.114957+00:00"
+      },
+      {
+        "state": "RUNNING",
+        "checked_at": "2026-09-11T01:23:23.184361+00:00"
+      },
+      {
+        "state": "RUNNING",
+        "checked_at": "2026-09-11T01:23:34.314602+00:00"
+      },
+      {
+        "state": "RUNNING",
+        "checked_at": "2026-09-11T01:23:45.451139+00:00"
+      },
+      {
+        "state": "RUNNING",
+        "checked_at": "2026-09-11T01:23:56.369544+00:00"
+      },
+      {
+        "state": "RUNNING",
+        "checked_at": "2026-09-11T01:24:07.305210+00:00"
+      },
+      {
+        "state": "RUNNING",
+        "checked_at": "2026-09-11T01:24:18.265972+00:00"
+      },
+      {
+        "state": "RUNNING",
+        "checked_at": "2026-09-11T01:24:29.184597+00:00"
+      },
+      {
+        "state": "RUNNING",
+        "checked_at": "2026-09-11T01:24:40.103843+00:00"
+      },
+      {
+        "state": "RUNNING",
+        "checked_at": "2026-09-11T01:24:51.062416+00:00"
+      },
+      {
+        "state": "SUCCEEDED",
+        "checked_at": "2026-09-11T01:25:02.073265+00:00"
+      }
+    ]
+  }
+}

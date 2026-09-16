@@ -1,0 +1,29 @@
+version: 2
+
+sources:
+  - name: raw
+    description: Seeded raw retail source used for deterministic dbt proof.
+    schema: raw
+    tables:
+      - name: raw_customers
+        description: Raw customer master fixture.
+        columns:
+          - name: customer_id
+            description: Stable customer business key.
+          - name: customer_name
+            description: Customer display name.
+          - name: region
+            description: Source region code.
+      - name: raw_orders
+        description: Raw order transaction fixture.
+        columns:
+          - name: order_id
+            description: Stable order business key.
+          - name: customer_id
+            description: Customer foreign key.
+          - name: order_ts
+            description: Order timestamp.
+          - name: amount
+            description: Order amount.
+          - name: status
+            description: Order status.

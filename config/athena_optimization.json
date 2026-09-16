@@ -1,0 +1,21 @@
+{
+  "part": 24,
+  "table_format": "PARQUET",
+  "projection_enabled": true,
+  "projection_columns": ["event_date", "region"],
+  "date_projection_type": "date",
+  "region_projection_type": "enum",
+  "predicate_pushdown": true,
+  "column_pruning": true,
+  "target_file_size_mib": 128,
+  "small_file_threshold_mib": 32,
+  "bytes_scanned_cutoff_per_query": 1073741824,
+  "workgroup_metrics_enabled": true,
+  "full_scan_policy": "BLOCK_OR_FLAG",
+  "missing_partition_policy": "MISSING_PARTITION_NOT_ZERO",
+  "malformed_parquet_policy": "FAIL_QUERY",
+  "stale_catalog_policy": "BLOCK_UNTIL_REFRESH",
+  "aws_runtime_status": "NOT_RUN_SESSION_EXPIRED_COST_NOT_APPROVED",
+  "persistent_resources_created": false,
+  "portfolio_claim": "Deterministic Athena optimization model plus validated Glue partition-projection and Athena workgroup design"
+}

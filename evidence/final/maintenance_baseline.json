@@ -1,0 +1,17 @@
+{
+  "project_id": "P09",
+  "release": "v2.0.1",
+  "commit": "653e230c5a80fff90232ad56b4e16ff393f95111",
+  "ci_run": 35070068492,
+  "ci_conclusion": "success",
+  "project_status": "COMPLETE",
+  "parts_closed": "0-38",
+  "phase2_status": "CLOSED",
+  "mode": "MAINTENANCE_ONLY",
+  "part39_defined": false,
+  "fresh_clone_verified": true,
+  "finalization_tests": 5,
+  "full_regression_tests": 612,
+  "sensitive_findings": 0,
+  "truth_boundary": "PRODUCTION_STYLE_PORTFOLIO_EVIDENCE"
+}

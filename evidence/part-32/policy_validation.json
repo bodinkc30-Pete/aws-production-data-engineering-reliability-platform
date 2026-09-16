@@ -1,0 +1,13 @@
+{
+  "part": 32,
+  "openlineage_contract_valid": true,
+  "graph_export_valid": true,
+  "field_lineage_present": true,
+  "change_impact_valid": true,
+  "failure_lab_valid": true,
+  "ci_lineage_gate_present": true,
+  "reproducible_artifact_build_present": true,
+  "persistent_resources_created": false,
+  "errors": [],
+  "passed": true
+}

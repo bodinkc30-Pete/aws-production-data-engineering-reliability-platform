@@ -1,0 +1,11 @@
+phase2_name: "Project 09 Extended Roadmap / Phase 2"
+canonical_baseline_commit: "d0a573c"
+canonical_parts_closed: "0-11"
+extended_parts: "12-38"
+phase2_status: "CLOSED"
+current_extended_part: 38
+current_extended_status: "CLOSED"
+execution_rule: "Complete one whole Extended Part at a time with the same 3-round closure gate"
+portfolio_rule: "Never claim a planned or simulated service as authenticated AWS runtime"
+cost_rule: "Use local-first or short-lived bounded AWS runtime; persistent/high-cost resources require explicit approval"
+truth_rule: "Technical SUCCESS does not imply Data SUCCESS; Missing does not equal Zero; Synthetic does not equal Real"

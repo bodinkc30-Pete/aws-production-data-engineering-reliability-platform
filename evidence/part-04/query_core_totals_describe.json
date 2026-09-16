@@ -1,0 +1,17 @@
+{
+  "Id": "1ddc1772-9f8a-490f-958c-204c8a618636",
+  "DbUser": "IAMR:project06-terraform-deployer",
+  "Database": "p09db",
+  "Duration": 693779309,
+  "Status": "FINISHED",
+  "CreatedAt": "2026-09-11T09:35:00.996000+07:00",
+  "UpdatedAt": "2026-09-11T09:35:02.253000+07:00",
+  "RedshiftPid": 1073750511,
+  "HasResultSet": true,
+  "QueryString": "select (select coalesce(sum(gross_amount),0) from core.fact_order_item) orders_gross,(select coalesce(sum(amount),0) from core.fact_payment) payments_amount,(select coalesce(sum(amount),0) from core.fact_transaction) transactions_amount,(select coalesce(sum(settlement_amount),0) from core.fact_settlement) settlements_amount,(select coalesce(sum(amount),0) from core.fact_vending_sale) vending_amount",
+  "ResultRows": 1,
+  "ResultSize": 30,
+  "RedshiftQueryId": 2609,
+  "WorkgroupName": "p09-dev-wg",
+  "ResultFormat": "json"
+}

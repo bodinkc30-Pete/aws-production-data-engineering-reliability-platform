@@ -1,0 +1,35 @@
+{
+  "round1_requirements_structure": {
+    "required_docs_exist": true,
+    "local_scales_complete": true,
+    "partition_metrics_present": true,
+    "skew_metrics_present": true,
+    "dq_overhead_measured": true,
+    "cost_notes_present": true
+  },
+  "round2_runtime_performance": {
+    "glue_runtime_passed": true,
+    "glue_one_million_rows": true,
+    "glue_partitioning_proof": true,
+    "glue_teardown_zero": true,
+    "redshift_runtime_passed": true,
+    "redshift_same_data": true,
+    "redshift_benchmark_measured": true,
+    "redshift_teardown_zero": true
+  },
+  "round3_evidence_security_cost": {
+    "pytest_final_pass": true,
+    "summary_passed": true,
+    "redshift_live_final_zero": true,
+    "visuals_three_png": true,
+    "readme_embeds_visuals": true,
+    "readme_part9_closed": true,
+    "closure_closed": true,
+    "sensitive_scan_clean": true
+  },
+  "secret_hits": [],
+  "round1_passed": true,
+  "round2_passed": true,
+  "round3_passed": true,
+  "passed": true
+}

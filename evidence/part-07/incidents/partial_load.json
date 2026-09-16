@@ -1,0 +1,24 @@
+{
+  "incident_id": "P09-P7-PARTIAL_LOAD",
+  "status": "DETECTED",
+  "expected_behavior": "Source and target counts must reconcile before publish.",
+  "actual_behavior": "Only 8 of 10 source rows reached target.",
+  "detection": "Row-count reconciliation mismatch.",
+  "incident": {
+    "slug": "partial_load",
+    "title": "Partial load",
+    "execution_mode": "LOCAL_DETERMINISTIC_RECONCILIATION",
+    "severity": "CRITICAL",
+    "expected_behavior": "Source and target counts must reconcile before publish.",
+    "actual_behavior": "Only 8 of 10 source rows reached target.",
+    "detection": "Row-count reconciliation mismatch.",
+    "technical_status": "FAILED",
+    "data_status": "FAIL",
+    "publication_status": "BLOCKED",
+    "passed": true,
+    "details": {
+      "source_rows": 10,
+      "target_rows": 8
+    }
+  }
+}

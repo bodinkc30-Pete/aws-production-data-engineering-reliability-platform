@@ -1,0 +1,443 @@
+﻿scd2-warehouse-policy	Set up job	๏ปฟ2026-09-15T03:43:12.6426424Z Current runner version: '2.337.0'
+scd2-warehouse-policy	Set up job	2026-09-15T03:43:12.6460379Z ##[group]Runner Image Provisioner
+scd2-warehouse-policy	Set up job	2026-09-15T03:43:12.6461297Z Hosted Compute Agent
+scd2-warehouse-policy	Set up job	2026-09-15T03:43:12.6461950Z Version: 20260828.587
+scd2-warehouse-policy	Set up job	2026-09-15T03:43:12.6462534Z Commit: abac92662cab4cc7352de4f9f9d2e2419aad9c29
+scd2-warehouse-policy	Set up job	2026-09-15T03:43:12.6463191Z Build Date: 2026-08-28T16:44:25Z
+scd2-warehouse-policy	Set up job	2026-09-15T03:43:12.6463870Z Worker ID: {628d4515-73fd-4409-ab6b-45b6c90c22d6}
+scd2-warehouse-policy	Set up job	2026-09-15T03:43:12.6464550Z Azure Region: westcentralus
+scd2-warehouse-policy	Set up job	2026-09-15T03:43:12.6465104Z ##[endgroup]
+scd2-warehouse-policy	Set up job	2026-09-15T03:43:12.6466640Z ##[group]Operating System
+scd2-warehouse-policy	Set up job	2026-09-15T03:43:12.6467224Z Ubuntu
+scd2-warehouse-policy	Set up job	2026-09-15T03:43:12.6467745Z 24.04.5
+scd2-warehouse-policy	Set up job	2026-09-15T03:43:12.6468255Z LTS
+scd2-warehouse-policy	Set up job	2026-09-15T03:43:12.6468773Z ##[endgroup]
+scd2-warehouse-policy	Set up job	2026-09-15T03:43:12.6469295Z ##[group]Runner Image
+scd2-warehouse-policy	Set up job	2026-09-15T03:43:12.6470189Z Image: ubuntu-24.04
+scd2-warehouse-policy	Set up job	2026-09-15T03:43:12.6470770Z Version: 20260907.300.1
+scd2-warehouse-policy	Set up job	2026-09-15T03:43:12.6471780Z Included Software: https://github.com/actions/runner-images/blob/ubuntu24/20260907.300/images/ubuntu/Ubuntu2404-Readme.md
+scd2-warehouse-policy	Set up job	2026-09-15T03:43:12.6473504Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu24%2F20260907.300
+scd2-warehouse-policy	Set up job	2026-09-15T03:43:12.6474396Z ##[endgroup]
+scd2-warehouse-policy	Set up job	2026-09-15T03:43:12.6475464Z ##[group]GITHUB_TOKEN Permissions
+scd2-warehouse-policy	Set up job	2026-09-15T03:43:12.6477584Z Contents: read
+scd2-warehouse-policy	Set up job	2026-09-15T03:43:12.6478209Z Metadata: read
+scd2-warehouse-policy	Set up job	2026-09-15T03:43:12.6478728Z ##[endgroup]
+scd2-warehouse-policy	Set up job	2026-09-15T03:43:12.6481292Z Secret source: Actions
+scd2-warehouse-policy	Set up job	2026-09-15T03:43:12.6482331Z Cache mode: write
+scd2-warehouse-policy	Set up job	2026-09-15T03:43:12.6482991Z Prepare workflow directory
+scd2-warehouse-policy	Set up job	2026-09-15T03:43:12.6833373Z Prepare all required actions
+scd2-warehouse-policy	Set up job	2026-09-15T03:43:12.6900732Z Getting action download info
+scd2-warehouse-policy	Set up job	2026-09-15T03:43:12.9667990Z Download action repository 'actions/checkout@v7' (SHA:3d3c42e5aac5ba805825da76410c181273ba90b1)
+scd2-warehouse-policy	Set up job	2026-09-15T03:43:13.0543505Z Download action repository 'actions/setup-python@v7' (SHA:5fda3b95a4ea91299a34e894583c3862153e4b97)
+scd2-warehouse-policy	Set up job	2026-09-15T03:43:13.2387705Z Complete job name: scd2-warehouse-policy
+scd2-warehouse-policy	Run actions/checkout@v7	๏ปฟ2026-09-15T03:43:13.3296038Z ##[group]Run actions/checkout@v7
+scd2-warehouse-policy	Run actions/checkout@v7	2026-09-15T03:43:13.3297056Z with:
+scd2-warehouse-policy	Run actions/checkout@v7	2026-09-15T03:43:13.3297865Z   repository: bodinkc30-Pete/project-09-aws-production-data-engineering-reliability-platform
+scd2-warehouse-policy	Run actions/checkout@v7	2026-09-15T03:43:13.3302158Z   token: ***
+scd2-warehouse-policy	Run actions/checkout@v7	2026-09-15T03:43:13.3302637Z   ssh-strict: true
+scd2-warehouse-policy	Run actions/checkout@v7	2026-09-15T03:43:13.3303160Z   ssh-user: git
+scd2-warehouse-policy	Run actions/checkout@v7	2026-09-15T03:43:13.3303664Z   persist-credentials: true
+scd2-warehouse-policy	Run actions/checkout@v7	2026-09-15T03:43:13.3304189Z   clean: true
+scd2-warehouse-policy	Run actions/checkout@v7	2026-09-15T03:43:13.3304702Z   sparse-checkout-cone-mode: true
+scd2-warehouse-policy	Run actions/checkout@v7	2026-09-15T03:43:13.3305268Z   fetch-depth: 1
+scd2-warehouse-policy	Run actions/checkout@v7	2026-09-15T03:43:13.3305745Z   fetch-tags: false
+scd2-warehouse-policy	Run actions/checkout@v7	2026-09-15T03:43:13.3306259Z   show-progress: true
+scd2-warehouse-policy	Run actions/checkout@v7	2026-09-15T03:43:13.3306785Z   lfs: false
+scd2-warehouse-policy	Run actions/checkout@v7	2026-09-15T03:43:13.3307259Z   submodules: false
+scd2-warehouse-policy	Run actions/checkout@v7	2026-09-15T03:43:13.3307746Z   set-safe-directory: true
+scd2-warehouse-policy	Run actions/checkout@v7	2026-09-15T03:43:13.3308290Z   allow-unsafe-pr-checkout: false
+scd2-warehouse-policy	Run actions/checkout@v7	2026-09-15T03:43:13.3309254Z ##[endgroup]
+scd2-warehouse-policy	Run actions/checkout@v7	2026-09-15T03:43:13.4730411Z Syncing repository: bodinkc30-Pete/project-09-aws-production-data-engineering-reliability-platform
+scd2-warehouse-policy	Run actions/checkout@v7	2026-09-15T03:43:13.4735986Z ##[group]Getting Git version info
+scd2-warehouse-policy	Run actions/checkout@v7	2026-09-15T03:43:13.4738638Z Working directory is '/home/runner/work/project-09-aws-production-data-engineering-reliability-platform/project-09-aws-production-data-engineering-reliability-platform'
+scd2-warehouse-policy	Run actions/checkout@v7	2026-09-15T03:43:13.4768161Z [command]/usr/bin/git version
+scd2-warehouse-policy	Run actions/checkout@v7	2026-09-15T03:43:13.4947818Z git version 2.55.0
+scd2-warehouse-policy	Run actions/checkout@v7	2026-09-15T03:43:13.5025628Z ##[endgroup]
+scd2-warehouse-policy	Run actions/checkout@v7	2026-09-15T03:43:13.5037674Z Temporarily overriding HOME='/home/runner/work/_temp/39f0a9f6-ff27-4cda-b359-774c451e4296' before making global git config changes
+scd2-warehouse-policy	Run actions/checkout@v7	2026-09-15T03:43:13.5049106Z Adding repository directory to the temporary git global config as a safe directory
+scd2-warehouse-policy	Run actions/checkout@v7	2026-09-15T03:43:13.5053357Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/project-09-aws-production-data-engineering-reliability-platform/project-09-aws-production-data-engineering-reliability-platform
+scd2-warehouse-policy	Run actions/checkout@v7	2026-09-15T03:43:13.5131124Z Deleting the contents of '/home/runner/work/project-09-aws-production-data-engineering-reliability-platform/project-09-aws-production-data-engineering-reliability-platform'
+scd2-warehouse-policy	Run actions/checkout@v7	2026-09-15T03:43:13.5135866Z ##[group]Determining repository object format
+scd2-warehouse-policy	Run actions/checkout@v7	2026-09-15T03:43:13.5137617Z ##[endgroup]
+scd2-warehouse-policy	Run actions/checkout@v7	2026-09-15T03:43:13.5139028Z ##[group]Initializing the repository
+scd2-warehouse-policy	Run actions/checkout@v7	2026-09-15T03:43:13.5141509Z [command]/usr/bin/git init /home/runner/work/project-09-aws-production-data-engineering-reliability-platform/project-09-aws-production-data-engineering-reliability-platform
+scd2-warehouse-policy	Run actions/checkout@v7	2026-09-15T03:43:13.5284336Z hint: Using 'master' as the name for the initial branch. This default branch name
+scd2-warehouse-policy	Run actions/checkout@v7	2026-09-15T03:43:13.5293868Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+scd2-warehouse-policy	Run actions/checkout@v7	2026-09-15T03:43:13.5312412Z hint: to use in all of your new repositories, which will suppress this warning,
+scd2-warehouse-policy	Run actions/checkout@v7	2026-09-15T03:43:13.5331468Z hint: call:
+scd2-warehouse-policy	Run actions/checkout@v7	2026-09-15T03:43:13.5340593Z hint:
+scd2-warehouse-policy	Run actions/checkout@v7	2026-09-15T03:43:13.5360991Z hint: 	git config --global init.defaultBranch <name>
+scd2-warehouse-policy	Run actions/checkout@v7	2026-09-15T03:43:13.5366786Z hint:
+scd2-warehouse-policy	Run actions/checkout@v7	2026-09-15T03:43:13.5369714Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+scd2-warehouse-policy	Run actions/checkout@v7	2026-09-15T03:43:13.5373398Z hint: 'development'. The just-created branch can be renamed via this command:
+scd2-warehouse-policy	Run actions/checkout@v7	2026-09-15T03:43:13.5376804Z hint:
+scd2-warehouse-policy	Run actions/checkout@v7	2026-09-15T03:43:13.5377729Z hint: 	git branch -m <name>
+scd2-warehouse-policy	Run actions/checkout@v7	2026-09-15T03:43:13.5382613Z hint:
+scd2-warehouse-policy	Run actions/checkout@v7	2026-09-15T03:43:13.5384224Z hint: Disable this message with "git config set advice.defaultBranchName false"
+scd2-warehouse-policy	Run actions/checkout@v7	2026-09-15T03:43:13.5410677Z Initialized empty Git repository in /home/runner/work/project-09-aws-production-data-engineering-reliability-platform/project-09-aws-production-data-engineering-reliability-platform/.git/
+scd2-warehouse-policy	Run actions/checkout@v7	2026-09-15T03:43:13.5502313Z [command]/usr/bin/git remote add origin https://github.com/bodinkc30-Pete/project-09-aws-production-data-engineering-reliability-platform
+scd2-warehouse-policy	Run actions/checkout@v7	2026-09-15T03:43:13.5505181Z ##[endgroup]
+scd2-warehouse-policy	Run actions/checkout@v7	2026-09-15T03:43:13.5506254Z ##[group]Disabling automatic garbage collection
+scd2-warehouse-policy	Run actions/checkout@v7	2026-09-15T03:43:13.5507387Z [command]/usr/bin/git config --local gc.auto 0
+scd2-warehouse-policy	Run actions/checkout@v7	2026-09-15T03:43:13.5513932Z ##[endgroup]
+scd2-warehouse-policy	Run actions/checkout@v7	2026-09-15T03:43:13.5516711Z ##[group]Setting up auth
+scd2-warehouse-policy	Run actions/checkout@v7	2026-09-15T03:43:13.5518134Z Removing SSH command configuration
+scd2-warehouse-policy	Run actions/checkout@v7	2026-09-15T03:43:13.5519704Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+scd2-warehouse-policy	Run actions/checkout@v7	2026-09-15T03:43:13.5630036Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+scd2-warehouse-policy	Run actions/checkout@v7	2026-09-15T03:43:13.6337577Z Removing HTTP extra header
+scd2-warehouse-policy	Run actions/checkout@v7	2026-09-15T03:43:13.6339926Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+scd2-warehouse-policy	Run actions/checkout@v7	2026-09-15T03:43:13.6344988Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+scd2-warehouse-policy	Run actions/checkout@v7	2026-09-15T03:43:13.6525640Z Removing includeIf entries pointing to credentials config files
+scd2-warehouse-policy	Run actions/checkout@v7	2026-09-15T03:43:13.6530800Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+scd2-warehouse-policy	Run actions/checkout@v7	2026-09-15T03:43:13.6586075Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+scd2-warehouse-policy	Run actions/checkout@v7	2026-09-15T03:43:13.6821535Z [command]/usr/bin/git config --file /home/runner/work/_temp/git-credentials-350cacd7-e29f-437e-80b7-6c14af4f44ce.config http.https://github.com/.extraheader AUTHORIZATION: basic ***
+scd2-warehouse-policy	Run actions/checkout@v7	2026-09-15T03:43:13.6893328Z [command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/project-09-aws-production-data-engineering-reliability-platform/project-09-aws-production-data-engineering-reliability-platform/.git.path /home/runner/work/_temp/git-credentials-350cacd7-e29f-437e-80b7-6c14af4f44ce.config
+scd2-warehouse-policy	Run actions/checkout@v7	2026-09-15T03:43:13.6943350Z [command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/project-09-aws-production-data-engineering-reliability-platform/project-09-aws-production-data-engineering-reliability-platform/.git/worktrees/*.path /home/runner/work/_temp/git-credentials-350cacd7-e29f-437e-80b7-6c14af4f44ce.config
+scd2-warehouse-policy	Run actions/checkout@v7	2026-09-15T03:43:13.6993258Z [command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git.path /github/runner_temp/git-credentials-350cacd7-e29f-437e-80b7-6c14af4f44ce.config
+scd2-warehouse-policy	Run actions/checkout@v7	2026-09-15T03:43:13.7042896Z [command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git/worktrees/*.path /github/runner_temp/git-credentials-350cacd7-e29f-437e-80b7-6c14af4f44ce.config
+scd2-warehouse-policy	Run actions/checkout@v7	2026-09-15T03:43:13.7121427Z ##[endgroup]
+scd2-warehouse-policy	Run actions/checkout@v7	2026-09-15T03:43:13.7140183Z ##[group]Fetching the repository
+scd2-warehouse-policy	Run actions/checkout@v7	2026-09-15T03:43:13.7145903Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +971da8671ec03f41c02a0f78b4a06ea54ba9f108:refs/remotes/origin/part26-scd2-proof
+scd2-warehouse-policy	Run actions/checkout@v7	2026-09-15T03:43:14.6609429Z From https://github.com/bodinkc30-Pete/project-09-aws-production-data-engineering-reliability-platform
+scd2-warehouse-policy	Run actions/checkout@v7	2026-09-15T03:43:14.6619318Z  * [new ref]         971da8671ec03f41c02a0f78b4a06ea54ba9f108 -> origin/part26-scd2-proof
+scd2-warehouse-policy	Run actions/checkout@v7	2026-09-15T03:43:14.6626718Z [command]/usr/bin/git branch --list --remote origin/part26-scd2-proof
+scd2-warehouse-policy	Run actions/checkout@v7	2026-09-15T03:43:14.6655402Z   origin/part26-scd2-proof
+scd2-warehouse-policy	Run actions/checkout@v7	2026-09-15T03:43:14.6669026Z [command]/usr/bin/git rev-parse refs/remotes/origin/part26-scd2-proof
+scd2-warehouse-policy	Run actions/checkout@v7	2026-09-15T03:43:14.6697585Z 971da8671ec03f41c02a0f78b4a06ea54ba9f108
+scd2-warehouse-policy	Run actions/checkout@v7	2026-09-15T03:43:14.6704624Z ##[endgroup]
+scd2-warehouse-policy	Run actions/checkout@v7	2026-09-15T03:43:14.6707374Z ##[group]Determining the checkout info
+scd2-warehouse-policy	Run actions/checkout@v7	2026-09-15T03:43:14.6710944Z ##[endgroup]
+scd2-warehouse-policy	Run actions/checkout@v7	2026-09-15T03:43:14.6713093Z [command]/usr/bin/git sparse-checkout disable
+scd2-warehouse-policy	Run actions/checkout@v7	2026-09-15T03:43:14.6778389Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+scd2-warehouse-policy	Run actions/checkout@v7	2026-09-15T03:43:14.6819402Z ##[group]Checking out the ref
+scd2-warehouse-policy	Run actions/checkout@v7	2026-09-15T03:43:14.6824558Z [command]/usr/bin/git checkout --progress --force -B part26-scd2-proof refs/remotes/origin/part26-scd2-proof
+scd2-warehouse-policy	Run actions/checkout@v7	2026-09-15T03:43:14.7220837Z Switched to a new branch 'part26-scd2-proof'
+scd2-warehouse-policy	Run actions/checkout@v7	2026-09-15T03:43:14.7224153Z branch 'part26-scd2-proof' set up to track 'origin/part26-scd2-proof'.
+scd2-warehouse-policy	Run actions/checkout@v7	2026-09-15T03:43:14.7241375Z ##[endgroup]
+scd2-warehouse-policy	Run actions/checkout@v7	2026-09-15T03:43:14.7293458Z [command]/usr/bin/git log -1 --format=%H
+scd2-warehouse-policy	Run actions/checkout@v7	2026-09-15T03:43:14.7322319Z 971da8671ec03f41c02a0f78b4a06ea54ba9f108
+scd2-warehouse-policy	Run actions/setup-python@v7	๏ปฟ2026-09-15T03:43:14.7740709Z ##[group]Run actions/setup-python@v7
+scd2-warehouse-policy	Run actions/setup-python@v7	2026-09-15T03:43:14.7742067Z with:
+scd2-warehouse-policy	Run actions/setup-python@v7	2026-09-15T03:43:14.7742977Z   python-version: 3.12
+scd2-warehouse-policy	Run actions/setup-python@v7	2026-09-15T03:43:14.7743980Z   check-latest: false
+scd2-warehouse-policy	Run actions/setup-python@v7	2026-09-15T03:43:14.7752845Z   token: ***
+scd2-warehouse-policy	Run actions/setup-python@v7	2026-09-15T03:43:14.7753785Z   update-environment: true
+scd2-warehouse-policy	Run actions/setup-python@v7	2026-09-15T03:43:14.7754878Z   allow-prereleases: false
+scd2-warehouse-policy	Run actions/setup-python@v7	2026-09-15T03:43:14.7755944Z   freethreaded: false
+scd2-warehouse-policy	Run actions/setup-python@v7	2026-09-15T03:43:14.7756927Z ##[endgroup]
+scd2-warehouse-policy	Run actions/setup-python@v7	2026-09-15T03:43:14.9172386Z ##[group]Installed versions
+scd2-warehouse-policy	Run actions/setup-python@v7	2026-09-15T03:43:14.9266379Z Successfully set up CPython (3.12.14)
+scd2-warehouse-policy	Run actions/setup-python@v7	2026-09-15T03:43:14.9271131Z ##[endgroup]
+scd2-warehouse-policy	Install Part 26 test dependencies	๏ปฟ2026-09-15T03:43:14.9566648Z ##[group]Run python -m pip install --upgrade pytest duckdb==1.5.5
+scd2-warehouse-policy	Install Part 26 test dependencies	2026-09-15T03:43:14.9570263Z ^[[36;1mpython -m pip install --upgrade pytest duckdb==1.5.5^[[0m
+scd2-warehouse-policy	Install Part 26 test dependencies	2026-09-15T03:43:14.9647150Z shell: /usr/bin/bash -e {0}
+scd2-warehouse-policy	Install Part 26 test dependencies	2026-09-15T03:43:14.9649412Z env:
+scd2-warehouse-policy	Install Part 26 test dependencies	2026-09-15T03:43:14.9651369Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.14/x64
+scd2-warehouse-policy	Install Part 26 test dependencies	2026-09-15T03:43:14.9654111Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.14/x64/lib/pkgconfig
+scd2-warehouse-policy	Install Part 26 test dependencies	2026-09-15T03:43:14.9656863Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.14/x64
+scd2-warehouse-policy	Install Part 26 test dependencies	2026-09-15T03:43:14.9659327Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.14/x64
+scd2-warehouse-policy	Install Part 26 test dependencies	2026-09-15T03:43:14.9661986Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.14/x64
+scd2-warehouse-policy	Install Part 26 test dependencies	2026-09-15T03:43:14.9664596Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.14/x64/lib
+scd2-warehouse-policy	Install Part 26 test dependencies	2026-09-15T03:43:14.9666807Z ##[endgroup]
+scd2-warehouse-policy	Install Part 26 test dependencies	2026-09-15T03:43:16.0773868Z Collecting pytest
+scd2-warehouse-policy	Install Part 26 test dependencies	2026-09-15T03:43:16.1771153Z   Downloading pytest-9.1.1-py3-none-any.whl.metadata (7.6 kB)
+scd2-warehouse-policy	Install Part 26 test dependencies	2026-09-15T03:43:16.4712005Z Collecting duckdb==1.5.5
+scd2-warehouse-policy	Install Part 26 test dependencies	2026-09-15T03:43:16.4932340Z   Downloading duckdb-1.5.5-cp312-cp312-manylinux_2_26_x86_64.manylinux_2_28_x86_64.whl.metadata (4.2 kB)
+scd2-warehouse-policy	Install Part 26 test dependencies	2026-09-15T03:43:16.5272830Z Collecting iniconfig>=1.0.1 (from pytest)
+scd2-warehouse-policy	Install Part 26 test dependencies	2026-09-15T03:43:16.5468605Z   Downloading iniconfig-2.3.0-py3-none-any.whl.metadata (2.5 kB)
+scd2-warehouse-policy	Install Part 26 test dependencies	2026-09-15T03:43:16.5785589Z Collecting packaging>=22 (from pytest)
+scd2-warehouse-policy	Install Part 26 test dependencies	2026-09-15T03:43:16.5988021Z   Downloading packaging-26.3-py3-none-any.whl.metadata (3.5 kB)
+scd2-warehouse-policy	Install Part 26 test dependencies	2026-09-15T03:43:16.6299904Z Collecting pluggy<2,>=1.5 (from pytest)
+scd2-warehouse-policy	Install Part 26 test dependencies	2026-09-15T03:43:16.6494681Z   Downloading pluggy-1.6.0-py3-none-any.whl.metadata (4.8 kB)
+scd2-warehouse-policy	Install Part 26 test dependencies	2026-09-15T03:43:16.6846183Z Collecting pygments>=2.7.2 (from pytest)
+scd2-warehouse-policy	Install Part 26 test dependencies	2026-09-15T03:43:16.7044094Z   Downloading pygments-2.21.0-py3-none-any.whl.metadata (2.5 kB)
+scd2-warehouse-policy	Install Part 26 test dependencies	2026-09-15T03:43:16.7299278Z Downloading duckdb-1.5.5-cp312-cp312-manylinux_2_26_x86_64.manylinux_2_28_x86_64.whl (21.5 MB)
+scd2-warehouse-policy	Install Part 26 test dependencies	2026-09-15T03:43:17.0021688Z    โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ” 21.5/21.5 MB 96.9 MB/s  0:00:00
+scd2-warehouse-policy	Install Part 26 test dependencies	2026-09-15T03:43:17.0235193Z Downloading pytest-9.1.1-py3-none-any.whl (386 kB)
+scd2-warehouse-policy	Install Part 26 test dependencies	2026-09-15T03:43:17.0501502Z Downloading pluggy-1.6.0-py3-none-any.whl (20 kB)
+scd2-warehouse-policy	Install Part 26 test dependencies	2026-09-15T03:43:17.0725827Z Downloading iniconfig-2.3.0-py3-none-any.whl (7.5 kB)
+scd2-warehouse-policy	Install Part 26 test dependencies	2026-09-15T03:43:17.0956187Z Downloading packaging-26.3-py3-none-any.whl (129 kB)
+scd2-warehouse-policy	Install Part 26 test dependencies	2026-09-15T03:43:17.1190268Z Downloading pygments-2.21.0-py3-none-any.whl (1.3 MB)
+scd2-warehouse-policy	Install Part 26 test dependencies	2026-09-15T03:43:17.1294997Z    โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ” 1.3/1.3 MB 132.9 MB/s  0:00:00
+scd2-warehouse-policy	Install Part 26 test dependencies	2026-09-15T03:43:17.2091900Z Installing collected packages: pygments, pluggy, packaging, iniconfig, duckdb, pytest
+scd2-warehouse-policy	Install Part 26 test dependencies	2026-09-15T03:43:18.6528538Z 
+scd2-warehouse-policy	Install Part 26 test dependencies	2026-09-15T03:43:18.6561218Z Successfully installed duckdb-1.5.5 iniconfig-2.3.0 packaging-26.3 pluggy-1.6.0 pygments-2.21.0 pytest-9.1.1
+scd2-warehouse-policy	Validate SCD2 behavior	๏ปฟ2026-09-15T03:43:18.7589285Z ##[group]Run python -m pytest tests/test_part26_scd2.py -q
+scd2-warehouse-policy	Validate SCD2 behavior	2026-09-15T03:43:18.7590080Z ^[[36;1mpython -m pytest tests/test_part26_scd2.py -q^[[0m
+scd2-warehouse-policy	Validate SCD2 behavior	2026-09-15T03:43:18.7616695Z shell: /usr/bin/bash -e {0}
+scd2-warehouse-policy	Validate SCD2 behavior	2026-09-15T03:43:18.7616988Z env:
+scd2-warehouse-policy	Validate SCD2 behavior	2026-09-15T03:43:18.7617289Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.14/x64
+scd2-warehouse-policy	Validate SCD2 behavior	2026-09-15T03:43:18.7617725Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.14/x64/lib/pkgconfig
+scd2-warehouse-policy	Validate SCD2 behavior	2026-09-15T03:43:18.7618210Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.14/x64
+scd2-warehouse-policy	Validate SCD2 behavior	2026-09-15T03:43:18.7618599Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.14/x64
+scd2-warehouse-policy	Validate SCD2 behavior	2026-09-15T03:43:18.7619002Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.14/x64
+scd2-warehouse-policy	Validate SCD2 behavior	2026-09-15T03:43:18.7619387Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.14/x64/lib
+scd2-warehouse-policy	Validate SCD2 behavior	2026-09-15T03:43:18.7620034Z ##[endgroup]
+scd2-warehouse-policy	Validate SCD2 behavior	2026-09-15T03:43:19.1879340Z ...................                                                      [100%]
+scd2-warehouse-policy	Validate SCD2 behavior	2026-09-15T03:43:19.1900686Z 19 passed in 0.09s
+scd2-warehouse-policy	Run Part 26 DuckDB runtime	๏ปฟ2026-09-15T03:43:19.2347706Z ##[group]Run python scripts/run_part26_duckdb_runtime.py
+scd2-warehouse-policy	Run Part 26 DuckDB runtime	2026-09-15T03:43:19.2348132Z ^[[36;1mpython scripts/run_part26_duckdb_runtime.py^[[0m
+scd2-warehouse-policy	Run Part 26 DuckDB runtime	2026-09-15T03:43:19.2374588Z shell: /usr/bin/bash -e {0}
+scd2-warehouse-policy	Run Part 26 DuckDB runtime	2026-09-15T03:43:19.2374872Z env:
+scd2-warehouse-policy	Run Part 26 DuckDB runtime	2026-09-15T03:43:19.2375144Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.14/x64
+scd2-warehouse-policy	Run Part 26 DuckDB runtime	2026-09-15T03:43:19.2375571Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.14/x64/lib/pkgconfig
+scd2-warehouse-policy	Run Part 26 DuckDB runtime	2026-09-15T03:43:19.2375997Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.14/x64
+scd2-warehouse-policy	Run Part 26 DuckDB runtime	2026-09-15T03:43:19.2376359Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.14/x64
+scd2-warehouse-policy	Run Part 26 DuckDB runtime	2026-09-15T03:43:19.2376726Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.14/x64
+scd2-warehouse-policy	Run Part 26 DuckDB runtime	2026-09-15T03:43:19.2377093Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.14/x64/lib
+scd2-warehouse-policy	Run Part 26 DuckDB runtime	2026-09-15T03:43:19.2377410Z ##[endgroup]
+scd2-warehouse-policy	Run Part 26 DuckDB runtime	2026-09-15T03:43:19.3939020Z {
+scd2-warehouse-policy	Run Part 26 DuckDB runtime	2026-09-15T03:43:19.3940340Z   "part": 26,
+scd2-warehouse-policy	Run Part 26 DuckDB runtime	2026-09-15T03:43:19.3941142Z   "runtime": "actual_local_duckdb",
+scd2-warehouse-policy	Run Part 26 DuckDB runtime	2026-09-15T03:43:19.3941955Z   "duckdb_version": "1.5.5",
+scd2-warehouse-policy	Run Part 26 DuckDB runtime	2026-09-15T03:43:19.3942723Z   "before_late_correction": [
+scd2-warehouse-policy	Run Part 26 DuckDB runtime	2026-09-15T03:43:19.3943220Z     {
+scd2-warehouse-policy	Run Part 26 DuckDB runtime	2026-09-15T03:43:19.3943656Z       "customer_sk": 3233650339579011668,
+scd2-warehouse-policy	Run Part 26 DuckDB runtime	2026-09-15T03:43:19.3944194Z       "customer_id": "C001",
+scd2-warehouse-policy	Run Part 26 DuckDB runtime	2026-09-15T03:43:19.3944709Z       "customer_segment": "RETAIL",
+scd2-warehouse-policy	Run Part 26 DuckDB runtime	2026-09-15T03:43:19.3945267Z       "kyc_status": "PENDING",
+scd2-warehouse-policy	Run Part 26 DuckDB runtime	2026-09-15T03:43:19.3945793Z       "profile_status": "ACTIVE",
+scd2-warehouse-policy	Run Part 26 DuckDB runtime	2026-09-15T03:43:19.3946304Z       "is_synthetic": false,
+scd2-warehouse-policy	Run Part 26 DuckDB runtime	2026-09-15T03:43:19.3947137Z       "effective_from": "2026-01-01 00:00:00",
+scd2-warehouse-policy	Run Part 26 DuckDB runtime	2026-09-15T03:43:19.3947741Z       "effective_to": "2026-03-01 00:00:00",
+scd2-warehouse-policy	Run Part 26 DuckDB runtime	2026-09-15T03:43:19.3948279Z       "is_current": false,
+scd2-warehouse-policy	Run Part 26 DuckDB runtime	2026-09-15T03:43:19.3948777Z       "is_deleted": false,
+scd2-warehouse-policy	Run Part 26 DuckDB runtime	2026-09-15T03:43:19.3949261Z       "source_event_id": "e1",
+scd2-warehouse-policy	Run Part 26 DuckDB runtime	2026-09-15T03:43:19.3949997Z       "source_operation": "UPSERT",
+scd2-warehouse-policy	Run Part 26 DuckDB runtime	2026-09-15T03:43:19.3950744Z       "row_hash": "683ba2bdefffa58219afd4734b513df8b067fa83b6529a36ffb1074eab3745c3"
+scd2-warehouse-policy	Run Part 26 DuckDB runtime	2026-09-15T03:43:19.3951504Z     },
+scd2-warehouse-policy	Run Part 26 DuckDB runtime	2026-09-15T03:43:19.3951981Z     {
+scd2-warehouse-policy	Run Part 26 DuckDB runtime	2026-09-15T03:43:19.3952486Z       "customer_sk": 8681618901479798234,
+scd2-warehouse-policy	Run Part 26 DuckDB runtime	2026-09-15T03:43:19.3953090Z       "customer_id": "C001",
+scd2-warehouse-policy	Run Part 26 DuckDB runtime	2026-09-15T03:43:19.3953703Z       "customer_segment": "PREMIUM",
+scd2-warehouse-policy	Run Part 26 DuckDB runtime	2026-09-15T03:43:19.3954330Z       "kyc_status": "VERIFIED",
+scd2-warehouse-policy	Run Part 26 DuckDB runtime	2026-09-15T03:43:19.3954932Z       "profile_status": "ACTIVE",
+scd2-warehouse-policy	Run Part 26 DuckDB runtime	2026-09-15T03:43:19.3955473Z       "is_synthetic": false,
+scd2-warehouse-policy	Run Part 26 DuckDB runtime	2026-09-15T03:43:19.3956016Z       "effective_from": "2026-03-01 00:00:00",
+scd2-warehouse-policy	Run Part 26 DuckDB runtime	2026-09-15T03:43:19.3956602Z       "effective_to": null,
+scd2-warehouse-policy	Run Part 26 DuckDB runtime	2026-09-15T03:43:19.3957099Z       "is_current": true,
+scd2-warehouse-policy	Run Part 26 DuckDB runtime	2026-09-15T03:43:19.3957623Z       "is_deleted": false,
+scd2-warehouse-policy	Run Part 26 DuckDB runtime	2026-09-15T03:43:19.3958116Z       "source_event_id": "e4",
+scd2-warehouse-policy	Run Part 26 DuckDB runtime	2026-09-15T03:43:19.3960739Z       "source_operation": "UPSERT",
+scd2-warehouse-policy	Run Part 26 DuckDB runtime	2026-09-15T03:43:19.3961643Z       "row_hash": "8a226502981c004e4d70ff114b269087a46b99f94103cac328a6fe9eb62de2a8"
+scd2-warehouse-policy	Run Part 26 DuckDB runtime	2026-09-15T03:43:19.3971049Z     }
+scd2-warehouse-policy	Run Part 26 DuckDB runtime	2026-09-15T03:43:19.3971913Z   ],
+scd2-warehouse-policy	Run Part 26 DuckDB runtime	2026-09-15T03:43:19.3972669Z   "after_late_correction": [
+scd2-warehouse-policy	Run Part 26 DuckDB runtime	2026-09-15T03:43:19.3973621Z     {
+scd2-warehouse-policy	Run Part 26 DuckDB runtime	2026-09-15T03:43:19.3974339Z       "customer_sk": 3233650339579011668,
+scd2-warehouse-policy	Run Part 26 DuckDB runtime	2026-09-15T03:43:19.3975285Z       "customer_id": "C001",
+scd2-warehouse-policy	Run Part 26 DuckDB runtime	2026-09-15T03:43:19.3976146Z       "customer_segment": "RETAIL",
+scd2-warehouse-policy	Run Part 26 DuckDB runtime	2026-09-15T03:43:19.3976693Z       "kyc_status": "PENDING",
+scd2-warehouse-policy	Run Part 26 DuckDB runtime	2026-09-15T03:43:19.3977192Z       "profile_status": "ACTIVE",
+scd2-warehouse-policy	Run Part 26 DuckDB runtime	2026-09-15T03:43:19.3977708Z       "is_synthetic": false,
+scd2-warehouse-policy	Run Part 26 DuckDB runtime	2026-09-15T03:43:19.3978232Z       "effective_from": "2026-01-01 00:00:00",
+scd2-warehouse-policy	Run Part 26 DuckDB runtime	2026-09-15T03:43:19.3978810Z       "effective_to": "2026-02-01 00:00:00",
+scd2-warehouse-policy	Run Part 26 DuckDB runtime	2026-09-15T03:43:19.3979325Z       "is_current": false,
+scd2-warehouse-policy	Run Part 26 DuckDB runtime	2026-09-15T03:43:19.3979981Z       "is_deleted": false,
+scd2-warehouse-policy	Run Part 26 DuckDB runtime	2026-09-15T03:43:19.3980453Z       "source_event_id": "e1",
+scd2-warehouse-policy	Run Part 26 DuckDB runtime	2026-09-15T03:43:19.3980949Z       "source_operation": "UPSERT",
+scd2-warehouse-policy	Run Part 26 DuckDB runtime	2026-09-15T03:43:19.3981677Z       "row_hash": "683ba2bdefffa58219afd4734b513df8b067fa83b6529a36ffb1074eab3745c3"
+scd2-warehouse-policy	Run Part 26 DuckDB runtime	2026-09-15T03:43:19.3982424Z     },
+scd2-warehouse-policy	Run Part 26 DuckDB runtime	2026-09-15T03:43:19.3982810Z     {
+scd2-warehouse-policy	Run Part 26 DuckDB runtime	2026-09-15T03:43:19.3983228Z       "customer_sk": 5694286337569722015,
+scd2-warehouse-policy	Run Part 26 DuckDB runtime	2026-09-15T03:43:19.3984305Z       "customer_id": "C001",
+scd2-warehouse-policy	Run Part 26 DuckDB runtime	2026-09-15T03:43:19.3984804Z       "customer_segment": "RETAIL",
+scd2-warehouse-policy	Run Part 26 DuckDB runtime	2026-09-15T03:43:19.3985343Z       "kyc_status": "VERIFIED",
+scd2-warehouse-policy	Run Part 26 DuckDB runtime	2026-09-15T03:43:19.3985853Z       "profile_status": "ACTIVE",
+scd2-warehouse-policy	Run Part 26 DuckDB runtime	2026-09-15T03:43:19.3986351Z       "is_synthetic": false,
+scd2-warehouse-policy	Run Part 26 DuckDB runtime	2026-09-15T03:43:19.3986861Z       "effective_from": "2026-02-01 00:00:00",
+scd2-warehouse-policy	Run Part 26 DuckDB runtime	2026-09-15T03:43:19.3987390Z       "effective_to": "2026-03-01 00:00:00",
+scd2-warehouse-policy	Run Part 26 DuckDB runtime	2026-09-15T03:43:19.3987961Z       "is_current": false,
+scd2-warehouse-policy	Run Part 26 DuckDB runtime	2026-09-15T03:43:19.3988419Z       "is_deleted": false,
+scd2-warehouse-policy	Run Part 26 DuckDB runtime	2026-09-15T03:43:19.3988878Z       "source_event_id": "e5",
+scd2-warehouse-policy	Run Part 26 DuckDB runtime	2026-09-15T03:43:19.3989364Z       "source_operation": "UPSERT",
+scd2-warehouse-policy	Run Part 26 DuckDB runtime	2026-09-15T03:43:19.3990442Z       "row_hash": "706c4a1a74d6d0bd437dbf3869ef54f19d94c88e90642f378dfbfdeb89c2686c"
+scd2-warehouse-policy	Run Part 26 DuckDB runtime	2026-09-15T03:43:19.3991299Z     },
+scd2-warehouse-policy	Run Part 26 DuckDB runtime	2026-09-15T03:43:19.3991695Z     {
+scd2-warehouse-policy	Run Part 26 DuckDB runtime	2026-09-15T03:43:19.3992107Z       "customer_sk": 8681618901479798234,
+scd2-warehouse-policy	Run Part 26 DuckDB runtime	2026-09-15T03:43:19.3992629Z       "customer_id": "C001",
+scd2-warehouse-policy	Run Part 26 DuckDB runtime	2026-09-15T03:43:19.3993174Z       "customer_segment": "PREMIUM",
+scd2-warehouse-policy	Run Part 26 DuckDB runtime	2026-09-15T03:43:19.3993677Z       "kyc_status": "VERIFIED",
+scd2-warehouse-policy	Run Part 26 DuckDB runtime	2026-09-15T03:43:19.3994171Z       "profile_status": "ACTIVE",
+scd2-warehouse-policy	Run Part 26 DuckDB runtime	2026-09-15T03:43:19.3994683Z       "is_synthetic": false,
+scd2-warehouse-policy	Run Part 26 DuckDB runtime	2026-09-15T03:43:19.3995192Z       "effective_from": "2026-03-01 00:00:00",
+scd2-warehouse-policy	Run Part 26 DuckDB runtime	2026-09-15T03:43:19.3995755Z       "effective_to": null,
+scd2-warehouse-policy	Run Part 26 DuckDB runtime	2026-09-15T03:43:19.3996251Z       "is_current": true,
+scd2-warehouse-policy	Run Part 26 DuckDB runtime	2026-09-15T03:43:19.3997109Z       "is_deleted": false,
+scd2-warehouse-policy	Run Part 26 DuckDB runtime	2026-09-15T03:43:19.3997581Z       "source_event_id": "e4",
+scd2-warehouse-policy	Run Part 26 DuckDB runtime	2026-09-15T03:43:19.3998095Z       "source_operation": "UPSERT",
+scd2-warehouse-policy	Run Part 26 DuckDB runtime	2026-09-15T03:43:19.3998812Z       "row_hash": "8a226502981c004e4d70ff114b269087a46b99f94103cac328a6fe9eb62de2a8"
+scd2-warehouse-policy	Run Part 26 DuckDB runtime	2026-09-15T03:43:19.3999706Z     }
+scd2-warehouse-policy	Run Part 26 DuckDB runtime	2026-09-15T03:43:19.4000136Z   ],
+scd2-warehouse-policy	Run Part 26 DuckDB runtime	2026-09-15T03:43:19.4000595Z   "late_change_status": "APPLIED_LATE_CHANGE",
+scd2-warehouse-policy	Run Part 26 DuckDB runtime	2026-09-15T03:43:19.4001226Z   "duplicate_change_status": "DUPLICATE_EVENT_IGNORED",
+scd2-warehouse-policy	Run Part 26 DuckDB runtime	2026-09-15T03:43:19.4001933Z   "delete_status": "APPLIED",
+scd2-warehouse-policy	Run Part 26 DuckDB runtime	2026-09-15T03:43:19.4002443Z   "history_rows": 6,
+scd2-warehouse-policy	Run Part 26 DuckDB runtime	2026-09-15T03:43:19.4002895Z   "current_rows": 3,
+scd2-warehouse-policy	Run Part 26 DuckDB runtime	2026-09-15T03:43:19.4003325Z   "active_current_rows": 2,
+scd2-warehouse-policy	Run Part 26 DuckDB runtime	2026-09-15T03:43:19.4003821Z   "deleted_current_rows": 1,
+scd2-warehouse-policy	Run Part 26 DuckDB runtime	2026-09-15T03:43:19.4004313Z   "null_preserved": true,
+scd2-warehouse-policy	Run Part 26 DuckDB runtime	2026-09-15T03:43:19.4004830Z   "merge_matched_update_restored": true,
+scd2-warehouse-policy	Run Part 26 DuckDB runtime	2026-09-15T03:43:19.4005365Z   "overlap_count": 0,
+scd2-warehouse-policy	Run Part 26 DuckDB runtime	2026-09-15T03:43:19.4005825Z   "reconciliation": {
+scd2-warehouse-policy	Run Part 26 DuckDB runtime	2026-09-15T03:43:19.4006313Z     "source_events_received": 7,
+scd2-warehouse-policy	Run Part 26 DuckDB runtime	2026-09-15T03:43:19.4006806Z     "source_events_applied": 6,
+scd2-warehouse-policy	Run Part 26 DuckDB runtime	2026-09-15T03:43:19.4007326Z     "duplicate_or_noop_events": 1,
+scd2-warehouse-policy	Run Part 26 DuckDB runtime	2026-09-15T03:43:19.4007848Z     "rejected_events": 0,
+scd2-warehouse-policy	Run Part 26 DuckDB runtime	2026-09-15T03:43:19.4008307Z     "canonical_events": 6,
+scd2-warehouse-policy	Run Part 26 DuckDB runtime	2026-09-15T03:43:19.4008777Z     "target_history_rows": 6,
+scd2-warehouse-policy	Run Part 26 DuckDB runtime	2026-09-15T03:43:19.4009254Z     "current_rows": 3,
+scd2-warehouse-policy	Run Part 26 DuckDB runtime	2026-09-15T03:43:19.4010258Z     "active_current_rows": 2,
+scd2-warehouse-policy	Run Part 26 DuckDB runtime	2026-09-15T03:43:19.4010800Z     "passed": true
+scd2-warehouse-policy	Run Part 26 DuckDB runtime	2026-09-15T03:43:19.4011222Z   },
+scd2-warehouse-policy	Run Part 26 DuckDB runtime	2026-09-15T03:43:19.4011620Z   "passed": true
+scd2-warehouse-policy	Run Part 26 DuckDB runtime	2026-09-15T03:43:19.4012062Z }
+scd2-warehouse-policy	Run Part 26 failure lab	๏ปฟ2026-09-15T03:43:19.4213105Z ##[group]Run python scripts/run_part26_failure_lab.py
+scd2-warehouse-policy	Run Part 26 failure lab	2026-09-15T03:43:19.4213559Z ^[[36;1mpython scripts/run_part26_failure_lab.py^[[0m
+scd2-warehouse-policy	Run Part 26 failure lab	2026-09-15T03:43:19.4238452Z shell: /usr/bin/bash -e {0}
+scd2-warehouse-policy	Run Part 26 failure lab	2026-09-15T03:43:19.4238755Z env:
+scd2-warehouse-policy	Run Part 26 failure lab	2026-09-15T03:43:19.4239032Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.14/x64
+scd2-warehouse-policy	Run Part 26 failure lab	2026-09-15T03:43:19.4239459Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.14/x64/lib/pkgconfig
+scd2-warehouse-policy	Run Part 26 failure lab	2026-09-15T03:43:19.4240211Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.14/x64
+scd2-warehouse-policy	Run Part 26 failure lab	2026-09-15T03:43:19.4240583Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.14/x64
+scd2-warehouse-policy	Run Part 26 failure lab	2026-09-15T03:43:19.4240951Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.14/x64
+scd2-warehouse-policy	Run Part 26 failure lab	2026-09-15T03:43:19.4241335Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.14/x64/lib
+scd2-warehouse-policy	Run Part 26 failure lab	2026-09-15T03:43:19.4241656Z ##[endgroup]
+scd2-warehouse-policy	Run Part 26 failure lab	2026-09-15T03:43:19.5174483Z {
+scd2-warehouse-policy	Run Part 26 failure lab	2026-09-15T03:43:19.5182592Z   "part": 26,
+scd2-warehouse-policy	Run Part 26 failure lab	2026-09-15T03:43:19.5183244Z   "runtime": "deterministic_failure_lab",
+scd2-warehouse-policy	Run Part 26 failure lab	2026-09-15T03:43:19.5183828Z   "before_late_correction": [
+scd2-warehouse-policy	Run Part 26 failure lab	2026-09-15T03:43:19.5184381Z     {
+scd2-warehouse-policy	Run Part 26 failure lab	2026-09-15T03:43:19.5184806Z       "customer_sk": 3233650339579011668,
+scd2-warehouse-policy	Run Part 26 failure lab	2026-09-15T03:43:19.5185334Z       "customer_id": "C001",
+scd2-warehouse-policy	Run Part 26 failure lab	2026-09-15T03:43:19.5185828Z       "segment": "RETAIL",
+scd2-warehouse-policy	Run Part 26 failure lab	2026-09-15T03:43:19.5186308Z       "kyc_status": "PENDING",
+scd2-warehouse-policy	Run Part 26 failure lab	2026-09-15T03:43:19.5186832Z       "effective_from": "2026-01-01 00:00:00",
+scd2-warehouse-policy	Run Part 26 failure lab	2026-09-15T03:43:19.5187413Z       "effective_to": "2026-03-01 00:00:00",
+scd2-warehouse-policy	Run Part 26 failure lab	2026-09-15T03:43:19.5187973Z       "is_current": false,
+scd2-warehouse-policy	Run Part 26 failure lab	2026-09-15T03:43:19.5188495Z       "is_deleted": false,
+scd2-warehouse-policy	Run Part 26 failure lab	2026-09-15T03:43:19.5188969Z       "source_event_id": "e1"
+scd2-warehouse-policy	Run Part 26 failure lab	2026-09-15T03:43:19.5189434Z     },
+scd2-warehouse-policy	Run Part 26 failure lab	2026-09-15T03:43:19.5190059Z     {
+scd2-warehouse-policy	Run Part 26 failure lab	2026-09-15T03:43:19.5190478Z       "customer_sk": 4062861486665764332,
+scd2-warehouse-policy	Run Part 26 failure lab	2026-09-15T03:43:19.5191049Z       "customer_id": "C001",
+scd2-warehouse-policy	Run Part 26 failure lab	2026-09-15T03:43:19.5191541Z       "segment": "PREMIUM",
+scd2-warehouse-policy	Run Part 26 failure lab	2026-09-15T03:43:19.5191967Z       "kyc_status": "VERIFIED",
+scd2-warehouse-policy	Run Part 26 failure lab	2026-09-15T03:43:19.5192429Z       "effective_from": "2026-03-01 00:00:00",
+scd2-warehouse-policy	Run Part 26 failure lab	2026-09-15T03:43:19.5192962Z       "effective_to": null,
+scd2-warehouse-policy	Run Part 26 failure lab	2026-09-15T03:43:19.5193455Z       "is_current": true,
+scd2-warehouse-policy	Run Part 26 failure lab	2026-09-15T03:43:19.5193920Z       "is_deleted": false,
+scd2-warehouse-policy	Run Part 26 failure lab	2026-09-15T03:43:19.5194399Z       "source_event_id": "e2"
+scd2-warehouse-policy	Run Part 26 failure lab	2026-09-15T03:43:19.5194868Z     }
+scd2-warehouse-policy	Run Part 26 failure lab	2026-09-15T03:43:19.5195234Z   ],
+scd2-warehouse-policy	Run Part 26 failure lab	2026-09-15T03:43:19.5195637Z   "after_late_correction": [
+scd2-warehouse-policy	Run Part 26 failure lab	2026-09-15T03:43:19.5196093Z     {
+scd2-warehouse-policy	Run Part 26 failure lab	2026-09-15T03:43:19.5197071Z       "customer_sk": 3233650339579011668,
+scd2-warehouse-policy	Run Part 26 failure lab	2026-09-15T03:43:19.5198248Z       "customer_id": "C001",
+scd2-warehouse-policy	Run Part 26 failure lab	2026-09-15T03:43:19.5198746Z       "segment": "RETAIL",
+scd2-warehouse-policy	Run Part 26 failure lab	2026-09-15T03:43:19.5199892Z       "kyc_status": "PENDING",
+scd2-warehouse-policy	Run Part 26 failure lab	2026-09-15T03:43:19.5200597Z       "effective_from": "2026-01-01 00:00:00",
+scd2-warehouse-policy	Run Part 26 failure lab	2026-09-15T03:43:19.5201179Z       "effective_to": "2026-02-01 00:00:00",
+scd2-warehouse-policy	Run Part 26 failure lab	2026-09-15T03:43:19.5201771Z       "is_current": false,
+scd2-warehouse-policy	Run Part 26 failure lab	2026-09-15T03:43:19.5202256Z       "is_deleted": false,
+scd2-warehouse-policy	Run Part 26 failure lab	2026-09-15T03:43:19.5202727Z       "source_event_id": "e1"
+scd2-warehouse-policy	Run Part 26 failure lab	2026-09-15T03:43:19.5203169Z     },
+scd2-warehouse-policy	Run Part 26 failure lab	2026-09-15T03:43:19.5203543Z     {
+scd2-warehouse-policy	Run Part 26 failure lab	2026-09-15T03:43:19.5203967Z       "customer_sk": 5588108131439101407,
+scd2-warehouse-policy	Run Part 26 failure lab	2026-09-15T03:43:19.5204504Z       "customer_id": "C001",
+scd2-warehouse-policy	Run Part 26 failure lab	2026-09-15T03:43:19.5204987Z       "segment": "RETAIL",
+scd2-warehouse-policy	Run Part 26 failure lab	2026-09-15T03:43:19.5205460Z       "kyc_status": "VERIFIED",
+scd2-warehouse-policy	Run Part 26 failure lab	2026-09-15T03:43:19.5206001Z       "effective_from": "2026-02-01 00:00:00",
+scd2-warehouse-policy	Run Part 26 failure lab	2026-09-15T03:43:19.5206566Z       "effective_to": "2026-03-01 00:00:00",
+scd2-warehouse-policy	Run Part 26 failure lab	2026-09-15T03:43:19.5207107Z       "is_current": false,
+scd2-warehouse-policy	Run Part 26 failure lab	2026-09-15T03:43:19.5207602Z       "is_deleted": false,
+scd2-warehouse-policy	Run Part 26 failure lab	2026-09-15T03:43:19.5208128Z       "source_event_id": "e3"
+scd2-warehouse-policy	Run Part 26 failure lab	2026-09-15T03:43:19.5208600Z     },
+scd2-warehouse-policy	Run Part 26 failure lab	2026-09-15T03:43:19.5208995Z     {
+scd2-warehouse-policy	Run Part 26 failure lab	2026-09-15T03:43:19.5209433Z       "customer_sk": 4062861486665764332,
+scd2-warehouse-policy	Run Part 26 failure lab	2026-09-15T03:43:19.5210557Z       "customer_id": "C001",
+scd2-warehouse-policy	Run Part 26 failure lab	2026-09-15T03:43:19.5211104Z       "segment": "PREMIUM",
+scd2-warehouse-policy	Run Part 26 failure lab	2026-09-15T03:43:19.5211598Z       "kyc_status": "VERIFIED",
+scd2-warehouse-policy	Run Part 26 failure lab	2026-09-15T03:43:19.5212160Z       "effective_from": "2026-03-01 00:00:00",
+scd2-warehouse-policy	Run Part 26 failure lab	2026-09-15T03:43:19.5212730Z       "effective_to": null,
+scd2-warehouse-policy	Run Part 26 failure lab	2026-09-15T03:43:19.5213224Z       "is_current": true,
+scd2-warehouse-policy	Run Part 26 failure lab	2026-09-15T03:43:19.5214191Z       "is_deleted": false,
+scd2-warehouse-policy	Run Part 26 failure lab	2026-09-15T03:43:19.5214723Z       "source_event_id": "e2"
+scd2-warehouse-policy	Run Part 26 failure lab	2026-09-15T03:43:19.5215194Z     }
+scd2-warehouse-policy	Run Part 26 failure lab	2026-09-15T03:43:19.5215585Z   ],
+scd2-warehouse-policy	Run Part 26 failure lab	2026-09-15T03:43:19.5216046Z   "duplicate_update_status": "DUPLICATE_EVENT_IGNORED",
+scd2-warehouse-policy	Run Part 26 failure lab	2026-09-15T03:43:19.5216710Z   "out_of_order_status": "APPLIED_LATE_CHANGE",
+scd2-warehouse-policy	Run Part 26 failure lab	2026-09-15T03:43:19.5217470Z   "out_of_order_history_valid": true,
+scd2-warehouse-policy	Run Part 26 failure lab	2026-09-15T03:43:19.5218062Z   "overlapping_validity_detected": true,
+scd2-warehouse-policy	Run Part 26 failure lab	2026-09-15T03:43:19.5218671Z   "deleted_source_status": "APPLIED",
+scd2-warehouse-policy	Run Part 26 failure lab	2026-09-15T03:43:19.5219244Z   "deleted_source_tombstone_current": true,
+scd2-warehouse-policy	Run Part 26 failure lab	2026-09-15T03:43:19.5220242Z   "deleted_entity_excluded_from_active_current": true,
+scd2-warehouse-policy	Run Part 26 failure lab	2026-09-15T03:43:19.5220947Z   "source_to_target_reconciliation": {
+scd2-warehouse-policy	Run Part 26 failure lab	2026-09-15T03:43:19.5221565Z     "source_events_received": 6,
+scd2-warehouse-policy	Run Part 26 failure lab	2026-09-15T03:43:19.5222093Z     "source_events_applied": 5,
+scd2-warehouse-policy	Run Part 26 failure lab	2026-09-15T03:43:19.5222675Z     "duplicate_or_noop_events": 1,
+scd2-warehouse-policy	Run Part 26 failure lab	2026-09-15T03:43:19.5223198Z     "rejected_events": 0,
+scd2-warehouse-policy	Run Part 26 failure lab	2026-09-15T03:43:19.5223681Z     "canonical_events": 5,
+scd2-warehouse-policy	Run Part 26 failure lab	2026-09-15T03:43:19.5224171Z     "target_history_rows": 5,
+scd2-warehouse-policy	Run Part 26 failure lab	2026-09-15T03:43:19.5224724Z     "current_rows": 2,
+scd2-warehouse-policy	Run Part 26 failure lab	2026-09-15T03:43:19.5225185Z     "active_current_rows": 1,
+scd2-warehouse-policy	Run Part 26 failure lab	2026-09-15T03:43:19.5225662Z     "passed": true
+scd2-warehouse-policy	Run Part 26 failure lab	2026-09-15T03:43:19.5226084Z   },
+scd2-warehouse-policy	Run Part 26 failure lab	2026-09-15T03:43:19.5226481Z   "passed": true
+scd2-warehouse-policy	Run Part 26 failure lab	2026-09-15T03:43:19.5226924Z }
+scd2-warehouse-policy	Validate Part 26 policy	๏ปฟ2026-09-15T03:43:19.5256976Z ##[group]Run python scripts/validate_part26_scd2.py
+scd2-warehouse-policy	Validate Part 26 policy	2026-09-15T03:43:19.5257427Z ^[[36;1mpython scripts/validate_part26_scd2.py^[[0m
+scd2-warehouse-policy	Validate Part 26 policy	2026-09-15T03:43:19.5282684Z shell: /usr/bin/bash -e {0}
+scd2-warehouse-policy	Validate Part 26 policy	2026-09-15T03:43:19.5282977Z env:
+scd2-warehouse-policy	Validate Part 26 policy	2026-09-15T03:43:19.5283271Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.14/x64
+scd2-warehouse-policy	Validate Part 26 policy	2026-09-15T03:43:19.5283714Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.14/x64/lib/pkgconfig
+scd2-warehouse-policy	Validate Part 26 policy	2026-09-15T03:43:19.5284146Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.14/x64
+scd2-warehouse-policy	Validate Part 26 policy	2026-09-15T03:43:19.5284529Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.14/x64
+scd2-warehouse-policy	Validate Part 26 policy	2026-09-15T03:43:19.5284924Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.14/x64
+scd2-warehouse-policy	Validate Part 26 policy	2026-09-15T03:43:19.5285311Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.14/x64/lib
+scd2-warehouse-policy	Validate Part 26 policy	2026-09-15T03:43:19.5285650Z ##[endgroup]
+scd2-warehouse-policy	Validate Part 26 policy	2026-09-15T03:43:19.5590908Z {
+scd2-warehouse-policy	Validate Part 26 policy	2026-09-15T03:43:19.5592224Z   "part": 26,
+scd2-warehouse-policy	Validate Part 26 policy	2026-09-15T03:43:19.5593057Z   "contract_valid": true,
+scd2-warehouse-policy	Validate Part 26 policy	2026-09-15T03:43:19.5593694Z   "redshift_sql_design_valid": true,
+scd2-warehouse-policy	Validate Part 26 policy	2026-09-15T03:43:19.5594970Z   "null_semantics_valid": true,
+scd2-warehouse-policy	Validate Part 26 policy	2026-09-15T03:43:19.5595596Z   "ci_scd2_gate_present": true,
+scd2-warehouse-policy	Validate Part 26 policy	2026-09-15T03:43:19.5596459Z   "aws_runtime_status": "NOT_RUN_SESSION_EXPIRED_COST_NOT_APPROVED",
+scd2-warehouse-policy	Validate Part 26 policy	2026-09-15T03:43:19.5597315Z   "persistent_resources_created": false,
+scd2-warehouse-policy	Validate Part 26 policy	2026-09-15T03:43:19.5598087Z   "errors": [],
+scd2-warehouse-policy	Validate Part 26 policy	2026-09-15T03:43:19.5598625Z   "passed": true
+scd2-warehouse-policy	Validate Part 26 policy	2026-09-15T03:43:19.5599297Z }
+scd2-warehouse-policy	Post Run actions/setup-python@v7	๏ปฟ2026-09-15T03:43:19.5850327Z Post job cleanup.
+scd2-warehouse-policy	Post Run actions/checkout@v7	๏ปฟ2026-09-15T03:43:19.7551626Z Post job cleanup.
+scd2-warehouse-policy	Post Run actions/checkout@v7	2026-09-15T03:43:19.8705587Z [command]/usr/bin/git version
+scd2-warehouse-policy	Post Run actions/checkout@v7	2026-09-15T03:43:19.8706619Z git version 2.55.0
+scd2-warehouse-policy	Post Run actions/checkout@v7	2026-09-15T03:43:19.8794951Z Temporarily overriding HOME='/home/runner/work/_temp/7059709c-702f-4de2-90ec-c93f06b44202' before making global git config changes
+scd2-warehouse-policy	Post Run actions/checkout@v7	2026-09-15T03:43:19.8796647Z Adding repository directory to the temporary git global config as a safe directory
+scd2-warehouse-policy	Post Run actions/checkout@v7	2026-09-15T03:43:19.8798803Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/project-09-aws-production-data-engineering-reliability-platform/project-09-aws-production-data-engineering-reliability-platform
+scd2-warehouse-policy	Post Run actions/checkout@v7	2026-09-15T03:43:19.8942559Z Removing SSH command configuration
+scd2-warehouse-policy	Post Run actions/checkout@v7	2026-09-15T03:43:19.8943674Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+scd2-warehouse-policy	Post Run actions/checkout@v7	2026-09-15T03:43:19.8946296Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+scd2-warehouse-policy	Post Run actions/checkout@v7	2026-09-15T03:43:19.9821323Z Removing HTTP extra header
+scd2-warehouse-policy	Post Run actions/checkout@v7	2026-09-15T03:43:19.9831780Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+scd2-warehouse-policy	Post Run actions/checkout@v7	2026-09-15T03:43:20.0198193Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+scd2-warehouse-policy	Post Run actions/checkout@v7	2026-09-15T03:43:20.0502520Z Removing includeIf entries pointing to credentials config files
+scd2-warehouse-policy	Post Run actions/checkout@v7	2026-09-15T03:43:20.0534566Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+scd2-warehouse-policy	Post Run actions/checkout@v7	2026-09-15T03:43:20.0743145Z includeif.gitdir:/home/runner/work/project-09-aws-production-data-engineering-reliability-platform/project-09-aws-production-data-engineering-reliability-platform/.git.path
+scd2-warehouse-policy	Post Run actions/checkout@v7	2026-09-15T03:43:20.0745744Z includeif.gitdir:/home/runner/work/project-09-aws-production-data-engineering-reliability-platform/project-09-aws-production-data-engineering-reliability-platform/.git/worktrees/*.path
+scd2-warehouse-policy	Post Run actions/checkout@v7	2026-09-15T03:43:20.0940441Z includeif.gitdir:/github/workspace/.git.path
+scd2-warehouse-policy	Post Run actions/checkout@v7	2026-09-15T03:43:20.0941230Z includeif.gitdir:/github/workspace/.git/worktrees/*.path
+scd2-warehouse-policy	Post Run actions/checkout@v7	2026-09-15T03:43:20.1173884Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/project-09-aws-production-data-engineering-reliability-platform/project-09-aws-production-data-engineering-reliability-platform/.git.path
+scd2-warehouse-policy	Post Run actions/checkout@v7	2026-09-15T03:43:20.1176406Z /home/runner/work/_temp/git-credentials-350cacd7-e29f-437e-80b7-6c14af4f44ce.config
+scd2-warehouse-policy	Post Run actions/checkout@v7	2026-09-15T03:43:20.1181237Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/project-09-aws-production-data-engineering-reliability-platform/project-09-aws-production-data-engineering-reliability-platform/.git.path \/home\/runner\/work\/_temp\/git\-credentials\-350cacd7\-e29f\-437e\-80b7\-6c14af4f44ce\.config
+scd2-warehouse-policy	Post Run actions/checkout@v7	2026-09-15T03:43:20.1185300Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/project-09-aws-production-data-engineering-reliability-platform/project-09-aws-production-data-engineering-reliability-platform/.git/worktrees/*.path
+scd2-warehouse-policy	Post Run actions/checkout@v7	2026-09-15T03:43:20.1187380Z /home/runner/work/_temp/git-credentials-350cacd7-e29f-437e-80b7-6c14af4f44ce.config
+scd2-warehouse-policy	Post Run actions/checkout@v7	2026-09-15T03:43:20.1193927Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/project-09-aws-production-data-engineering-reliability-platform/project-09-aws-production-data-engineering-reliability-platform/.git/worktrees/*.path \/home\/runner\/work\/_temp\/git\-credentials\-350cacd7\-e29f\-437e\-80b7\-6c14af4f44ce\.config
+scd2-warehouse-policy	Post Run actions/checkout@v7	2026-09-15T03:43:20.1197429Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git.path
+scd2-warehouse-policy	Post Run actions/checkout@v7	2026-09-15T03:43:20.1198239Z /github/runner_temp/git-credentials-350cacd7-e29f-437e-80b7-6c14af4f44ce.config
+scd2-warehouse-policy	Post Run actions/checkout@v7	2026-09-15T03:43:20.1200317Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git.path \/github\/runner_temp\/git\-credentials\-350cacd7\-e29f\-437e\-80b7\-6c14af4f44ce\.config
+scd2-warehouse-policy	Post Run actions/checkout@v7	2026-09-15T03:43:20.1202617Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git/worktrees/*.path
+scd2-warehouse-policy	Post Run actions/checkout@v7	2026-09-15T03:43:20.1203669Z /github/runner_temp/git-credentials-350cacd7-e29f-437e-80b7-6c14af4f44ce.config
+scd2-warehouse-policy	Post Run actions/checkout@v7	2026-09-15T03:43:20.1205653Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git/worktrees/*.path \/github\/runner_temp\/git\-credentials\-350cacd7\-e29f\-437e\-80b7\-6c14af4f44ce\.config
+scd2-warehouse-policy	Post Run actions/checkout@v7	2026-09-15T03:43:20.1207678Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+scd2-warehouse-policy	Post Run actions/checkout@v7	2026-09-15T03:43:20.1611371Z Removing credentials config '/home/runner/work/_temp/git-credentials-350cacd7-e29f-437e-80b7-6c14af4f44ce.config'
+scd2-warehouse-policy	Complete job	๏ปฟ2026-09-15T03:43:20.1761628Z Cleaning up orphan processes

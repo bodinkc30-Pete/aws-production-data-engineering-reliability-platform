@@ -1,0 +1,258 @@
+﻿regression	Set up job	๏ปฟ2026-09-15T17:20:41.9042224Z Current runner version: '2.337.0'
+regression	Set up job	2026-09-15T17:20:41.9061172Z ##[group]Runner Image Provisioner
+regression	Set up job	2026-09-15T17:20:41.9061941Z Hosted Compute Agent
+regression	Set up job	2026-09-15T17:20:41.9062527Z Version: 20260828.587
+regression	Set up job	2026-09-15T17:20:41.9063249Z Commit: abac92662cab4cc7352de4f9f9d2e2419aad9c29
+regression	Set up job	2026-09-15T17:20:41.9063897Z Build Date: 2026-08-28T16:44:25Z
+regression	Set up job	2026-09-15T17:20:41.9064495Z Worker ID: {d2158ee1-b6e9-4afa-8faa-e88a520b06a4}
+regression	Set up job	2026-09-15T17:20:41.9065107Z Azure Region: westus3
+regression	Set up job	2026-09-15T17:20:41.9065653Z ##[endgroup]
+regression	Set up job	2026-09-15T17:20:41.9067077Z ##[group]Operating System
+regression	Set up job	2026-09-15T17:20:41.9067622Z Ubuntu
+regression	Set up job	2026-09-15T17:20:41.9068079Z 24.04.5
+regression	Set up job	2026-09-15T17:20:41.9068518Z LTS
+regression	Set up job	2026-09-15T17:20:41.9069062Z ##[endgroup]
+regression	Set up job	2026-09-15T17:20:41.9069523Z ##[group]Runner Image
+regression	Set up job	2026-09-15T17:20:41.9070011Z Image: ubuntu-24.04
+regression	Set up job	2026-09-15T17:20:41.9070514Z Version: 20260907.300.1
+regression	Set up job	2026-09-15T17:20:41.9071393Z Included Software: https://github.com/actions/runner-images/blob/ubuntu24/20260907.300/images/ubuntu/Ubuntu2404-Readme.md
+regression	Set up job	2026-09-15T17:20:41.9073158Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu24%2F20260907.300
+regression	Set up job	2026-09-15T17:20:41.9073969Z ##[endgroup]
+regression	Set up job	2026-09-15T17:20:41.9074939Z ##[group]GITHUB_TOKEN Permissions
+regression	Set up job	2026-09-15T17:20:41.9076862Z Contents: read
+regression	Set up job	2026-09-15T17:20:41.9077451Z Metadata: read
+regression	Set up job	2026-09-15T17:20:41.9077924Z ##[endgroup]
+regression	Set up job	2026-09-15T17:20:41.9079637Z Secret source: Actions
+regression	Set up job	2026-09-15T17:20:41.9080391Z Cache mode: write
+regression	Set up job	2026-09-15T17:20:41.9080991Z Prepare workflow directory
+regression	Set up job	2026-09-15T17:20:41.9336622Z Prepare all required actions
+regression	Set up job	2026-09-15T17:20:41.9378211Z Getting action download info
+regression	Set up job	2026-09-15T17:20:42.2479243Z Download action repository 'actions/checkout@v7' (SHA:3d3c42e5aac5ba805825da76410c181273ba90b1)
+regression	Set up job	2026-09-15T17:20:42.5435223Z Download action repository 'actions/setup-python@v7' (SHA:5fda3b95a4ea91299a34e894583c3862153e4b97)
+regression	Set up job	2026-09-15T17:20:42.8033534Z Complete job name: regression
+regression	Run actions/checkout@v7	๏ปฟ2026-09-15T17:20:42.8670665Z ##[group]Run actions/checkout@v7
+regression	Run actions/checkout@v7	2026-09-15T17:20:42.8671414Z with:
+regression	Run actions/checkout@v7	2026-09-15T17:20:42.8672189Z   repository: bodinkc30-Pete/project-09-aws-production-data-engineering-reliability-platform
+regression	Run actions/checkout@v7	2026-09-15T17:20:42.8676914Z   token: ***
+regression	Run actions/checkout@v7	2026-09-15T17:20:42.8677546Z   ssh-strict: true
+regression	Run actions/checkout@v7	2026-09-15T17:20:42.8678056Z   ssh-user: git
+regression	Run actions/checkout@v7	2026-09-15T17:20:42.8678551Z   persist-credentials: true
+regression	Run actions/checkout@v7	2026-09-15T17:20:42.8679249Z   clean: true
+regression	Run actions/checkout@v7	2026-09-15T17:20:42.8679851Z   sparse-checkout-cone-mode: true
+regression	Run actions/checkout@v7	2026-09-15T17:20:42.8680585Z   fetch-depth: 1
+regression	Run actions/checkout@v7	2026-09-15T17:20:42.8681160Z   fetch-tags: false
+regression	Run actions/checkout@v7	2026-09-15T17:20:42.8681722Z   show-progress: true
+regression	Run actions/checkout@v7	2026-09-15T17:20:42.8682346Z   lfs: false
+regression	Run actions/checkout@v7	2026-09-15T17:20:42.8683117Z   submodules: false
+regression	Run actions/checkout@v7	2026-09-15T17:20:42.8683702Z   set-safe-directory: true
+regression	Run actions/checkout@v7	2026-09-15T17:20:42.8684266Z   allow-unsafe-pr-checkout: false
+regression	Run actions/checkout@v7	2026-09-15T17:20:42.8685544Z ##[endgroup]
+regression	Run actions/checkout@v7	2026-09-15T17:20:43.0874237Z Syncing repository: bodinkc30-Pete/project-09-aws-production-data-engineering-reliability-platform
+regression	Run actions/checkout@v7	2026-09-15T17:20:43.0877446Z ##[group]Getting Git version info
+regression	Run actions/checkout@v7	2026-09-15T17:20:43.0879487Z Working directory is '/home/runner/work/project-09-aws-production-data-engineering-reliability-platform/project-09-aws-production-data-engineering-reliability-platform'
+regression	Run actions/checkout@v7	2026-09-15T17:20:43.0881948Z [command]/usr/bin/git version
+regression	Run actions/checkout@v7	2026-09-15T17:20:43.0882968Z git version 2.55.0
+regression	Run actions/checkout@v7	2026-09-15T17:20:43.0885660Z ##[endgroup]
+regression	Run actions/checkout@v7	2026-09-15T17:20:43.0891751Z Temporarily overriding HOME='/home/runner/work/_temp/7dbfa43c-1543-40bd-94c7-bf064d55a548' before making global git config changes
+regression	Run actions/checkout@v7	2026-09-15T17:20:43.0893912Z Adding repository directory to the temporary git global config as a safe directory
+regression	Run actions/checkout@v7	2026-09-15T17:20:43.0896350Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/project-09-aws-production-data-engineering-reliability-platform/project-09-aws-production-data-engineering-reliability-platform
+regression	Run actions/checkout@v7	2026-09-15T17:20:43.0903789Z Deleting the contents of '/home/runner/work/project-09-aws-production-data-engineering-reliability-platform/project-09-aws-production-data-engineering-reliability-platform'
+regression	Run actions/checkout@v7	2026-09-15T17:20:43.0909095Z ##[group]Determining repository object format
+regression	Run actions/checkout@v7	2026-09-15T17:20:43.0910364Z ##[endgroup]
+regression	Run actions/checkout@v7	2026-09-15T17:20:43.0911434Z ##[group]Initializing the repository
+regression	Run actions/checkout@v7	2026-09-15T17:20:43.0913509Z [command]/usr/bin/git init /home/runner/work/project-09-aws-production-data-engineering-reliability-platform/project-09-aws-production-data-engineering-reliability-platform
+regression	Run actions/checkout@v7	2026-09-15T17:20:43.0915715Z hint: Using 'master' as the name for the initial branch. This default branch name
+regression	Run actions/checkout@v7	2026-09-15T17:20:43.0917007Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+regression	Run actions/checkout@v7	2026-09-15T17:20:43.0918306Z hint: to use in all of your new repositories, which will suppress this warning,
+regression	Run actions/checkout@v7	2026-09-15T17:20:43.0919685Z hint: call:
+regression	Run actions/checkout@v7	2026-09-15T17:20:43.0920423Z hint:
+regression	Run actions/checkout@v7	2026-09-15T17:20:43.0921432Z hint: 	git config --global init.defaultBranch <name>
+regression	Run actions/checkout@v7	2026-09-15T17:20:43.0923194Z hint:
+regression	Run actions/checkout@v7	2026-09-15T17:20:43.0924044Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+regression	Run actions/checkout@v7	2026-09-15T17:20:43.0925355Z hint: 'development'. The just-created branch can be renamed via this command:
+regression	Run actions/checkout@v7	2026-09-15T17:20:43.0926351Z hint:
+regression	Run actions/checkout@v7	2026-09-15T17:20:43.0926973Z hint: 	git branch -m <name>
+regression	Run actions/checkout@v7	2026-09-15T17:20:43.0927718Z hint:
+regression	Run actions/checkout@v7	2026-09-15T17:20:43.0928564Z hint: Disable this message with "git config set advice.defaultBranchName false"
+regression	Run actions/checkout@v7	2026-09-15T17:20:43.0930894Z Initialized empty Git repository in /home/runner/work/project-09-aws-production-data-engineering-reliability-platform/project-09-aws-production-data-engineering-reliability-platform/.git/
+regression	Run actions/checkout@v7	2026-09-15T17:20:43.0934892Z [command]/usr/bin/git remote add origin https://github.com/bodinkc30-Pete/project-09-aws-production-data-engineering-reliability-platform
+regression	Run actions/checkout@v7	2026-09-15T17:20:43.0937662Z ##[endgroup]
+regression	Run actions/checkout@v7	2026-09-15T17:20:43.0938807Z ##[group]Disabling automatic garbage collection
+regression	Run actions/checkout@v7	2026-09-15T17:20:43.0939686Z [command]/usr/bin/git config --local gc.auto 0
+regression	Run actions/checkout@v7	2026-09-15T17:20:43.0941737Z ##[endgroup]
+regression	Run actions/checkout@v7	2026-09-15T17:20:43.0943698Z ##[group]Setting up auth
+regression	Run actions/checkout@v7	2026-09-15T17:20:43.0944589Z Removing SSH command configuration
+regression	Run actions/checkout@v7	2026-09-15T17:20:43.0945657Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+regression	Run actions/checkout@v7	2026-09-15T17:20:43.0948683Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+regression	Run actions/checkout@v7	2026-09-15T17:20:43.1197420Z Removing HTTP extra header
+regression	Run actions/checkout@v7	2026-09-15T17:20:43.1201043Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+regression	Run actions/checkout@v7	2026-09-15T17:20:43.1227752Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+regression	Run actions/checkout@v7	2026-09-15T17:20:43.1397225Z Removing includeIf entries pointing to credentials config files
+regression	Run actions/checkout@v7	2026-09-15T17:20:43.1401749Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+regression	Run actions/checkout@v7	2026-09-15T17:20:43.1428521Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+regression	Run actions/checkout@v7	2026-09-15T17:20:43.1606404Z [command]/usr/bin/git config --file /home/runner/work/_temp/git-credentials-8003ec4a-d700-4eae-b1db-5f002bb9c5c5.config http.https://github.com/.extraheader AUTHORIZATION: basic ***
+regression	Run actions/checkout@v7	2026-09-15T17:20:43.1631767Z [command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/project-09-aws-production-data-engineering-reliability-platform/project-09-aws-production-data-engineering-reliability-platform/.git.path /home/runner/work/_temp/git-credentials-8003ec4a-d700-4eae-b1db-5f002bb9c5c5.config
+regression	Run actions/checkout@v7	2026-09-15T17:20:43.1668043Z [command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/project-09-aws-production-data-engineering-reliability-platform/project-09-aws-production-data-engineering-reliability-platform/.git/worktrees/*.path /home/runner/work/_temp/git-credentials-8003ec4a-d700-4eae-b1db-5f002bb9c5c5.config
+regression	Run actions/checkout@v7	2026-09-15T17:20:43.1728934Z [command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git.path /github/runner_temp/git-credentials-8003ec4a-d700-4eae-b1db-5f002bb9c5c5.config
+regression	Run actions/checkout@v7	2026-09-15T17:20:43.1754246Z [command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git/worktrees/*.path /github/runner_temp/git-credentials-8003ec4a-d700-4eae-b1db-5f002bb9c5c5.config
+regression	Run actions/checkout@v7	2026-09-15T17:20:43.1776243Z ##[endgroup]
+regression	Run actions/checkout@v7	2026-09-15T17:20:43.1777431Z ##[group]Fetching the repository
+regression	Run actions/checkout@v7	2026-09-15T17:20:43.1782283Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +3a152ad8ff201275fd149a23b3d498e20849dae6:refs/remotes/origin/part31-incident-proof
+regression	Run actions/checkout@v7	2026-09-15T17:20:44.1819166Z From https://github.com/bodinkc30-Pete/project-09-aws-production-data-engineering-reliability-platform
+regression	Run actions/checkout@v7	2026-09-15T17:20:44.1834577Z  * [new ref]         3a152ad8ff201275fd149a23b3d498e20849dae6 -> origin/part31-incident-proof
+regression	Run actions/checkout@v7	2026-09-15T17:20:44.1867519Z [command]/usr/bin/git branch --list --remote origin/part31-incident-proof
+regression	Run actions/checkout@v7	2026-09-15T17:20:44.1896667Z   origin/part31-incident-proof
+regression	Run actions/checkout@v7	2026-09-15T17:20:44.1915296Z [command]/usr/bin/git rev-parse refs/remotes/origin/part31-incident-proof
+regression	Run actions/checkout@v7	2026-09-15T17:20:44.1917511Z 3a152ad8ff201275fd149a23b3d498e20849dae6
+regression	Run actions/checkout@v7	2026-09-15T17:20:44.1920575Z ##[endgroup]
+regression	Run actions/checkout@v7	2026-09-15T17:20:44.1922097Z ##[group]Determining the checkout info
+regression	Run actions/checkout@v7	2026-09-15T17:20:44.1923914Z ##[endgroup]
+regression	Run actions/checkout@v7	2026-09-15T17:20:44.1925212Z [command]/usr/bin/git sparse-checkout disable
+regression	Run actions/checkout@v7	2026-09-15T17:20:44.1977421Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+regression	Run actions/checkout@v7	2026-09-15T17:20:44.2002551Z ##[group]Checking out the ref
+regression	Run actions/checkout@v7	2026-09-15T17:20:44.2006765Z [command]/usr/bin/git checkout --progress --force -B part31-incident-proof refs/remotes/origin/part31-incident-proof
+regression	Run actions/checkout@v7	2026-09-15T17:20:44.2404666Z Switched to a new branch 'part31-incident-proof'
+regression	Run actions/checkout@v7	2026-09-15T17:20:44.2408503Z branch 'part31-incident-proof' set up to track 'origin/part31-incident-proof'.
+regression	Run actions/checkout@v7	2026-09-15T17:20:44.2418623Z ##[endgroup]
+regression	Run actions/checkout@v7	2026-09-15T17:20:44.2489562Z [command]/usr/bin/git log -1 --format=%H
+regression	Run actions/checkout@v7	2026-09-15T17:20:44.2510833Z 3a152ad8ff201275fd149a23b3d498e20849dae6
+regression	Run actions/setup-python@v7	๏ปฟ2026-09-15T17:20:44.2820370Z ##[group]Run actions/setup-python@v7
+regression	Run actions/setup-python@v7	2026-09-15T17:20:44.2821149Z with:
+regression	Run actions/setup-python@v7	2026-09-15T17:20:44.2821663Z   python-version: 3.12
+regression	Run actions/setup-python@v7	2026-09-15T17:20:44.2822233Z   check-latest: false
+regression	Run actions/setup-python@v7	2026-09-15T17:20:44.2830482Z   token: ***
+regression	Run actions/setup-python@v7	2026-09-15T17:20:44.2831048Z   update-environment: true
+regression	Run actions/setup-python@v7	2026-09-15T17:20:44.2831700Z   allow-prereleases: false
+regression	Run actions/setup-python@v7	2026-09-15T17:20:44.2832344Z   freethreaded: false
+regression	Run actions/setup-python@v7	2026-09-15T17:20:44.2833106Z ##[endgroup]
+regression	Run actions/setup-python@v7	2026-09-15T17:20:44.3884745Z ##[group]Installed versions
+regression	Run actions/setup-python@v7	2026-09-15T17:20:44.4043731Z Successfully set up CPython (3.12.14)
+regression	Run actions/setup-python@v7	2026-09-15T17:20:44.4064537Z ##[endgroup]
+regression	Install test dependencies	๏ปฟ2026-09-15T17:20:44.4221044Z ##[group]Run python -m pip install --upgrade pytest numpy pyarrow
+regression	Install test dependencies	2026-09-15T17:20:44.4223902Z ^[[36;1mpython -m pip install --upgrade pytest numpy pyarrow^[[0m
+regression	Install test dependencies	2026-09-15T17:20:44.4298249Z shell: /usr/bin/bash -e {0}
+regression	Install test dependencies	2026-09-15T17:20:44.4299347Z env:
+regression	Install test dependencies	2026-09-15T17:20:44.4300500Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.14/x64
+regression	Install test dependencies	2026-09-15T17:20:44.4302134Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.14/x64/lib/pkgconfig
+regression	Install test dependencies	2026-09-15T17:20:44.4304997Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.14/x64
+regression	Install test dependencies	2026-09-15T17:20:44.4307231Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.14/x64
+regression	Install test dependencies	2026-09-15T17:20:44.4309318Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.14/x64
+regression	Install test dependencies	2026-09-15T17:20:44.4312371Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.14/x64/lib
+regression	Install test dependencies	2026-09-15T17:20:44.4314730Z ##[endgroup]
+regression	Install test dependencies	2026-09-15T17:20:45.6394606Z Collecting pytest
+regression	Install test dependencies	2026-09-15T17:20:45.6873780Z   Downloading pytest-9.1.1-py3-none-any.whl.metadata (7.6 kB)
+regression	Install test dependencies	2026-09-15T17:20:45.9926951Z Collecting numpy
+regression	Install test dependencies	2026-09-15T17:20:45.9982121Z   Downloading numpy-2.5.3-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (6.6 kB)
+regression	Install test dependencies	2026-09-15T17:20:46.1099866Z Collecting pyarrow
+regression	Install test dependencies	2026-09-15T17:20:46.1137039Z   Downloading pyarrow-25.0.1-cp312-cp312-manylinux_2_28_x86_64.whl.metadata (3.0 kB)
+regression	Install test dependencies	2026-09-15T17:20:46.1308981Z Collecting iniconfig>=1.0.1 (from pytest)
+regression	Install test dependencies	2026-09-15T17:20:46.1345790Z   Downloading iniconfig-2.3.0-py3-none-any.whl.metadata (2.5 kB)
+regression	Install test dependencies	2026-09-15T17:20:46.2594898Z Collecting packaging>=22 (from pytest)
+regression	Install test dependencies	2026-09-15T17:20:46.2627520Z   Downloading packaging-26.3-py3-none-any.whl.metadata (3.5 kB)
+regression	Install test dependencies	2026-09-15T17:20:46.2809335Z Collecting pluggy<2,>=1.5 (from pytest)
+regression	Install test dependencies	2026-09-15T17:20:46.2840204Z   Downloading pluggy-1.6.0-py3-none-any.whl.metadata (4.8 kB)
+regression	Install test dependencies	2026-09-15T17:20:46.3055219Z Collecting pygments>=2.7.2 (from pytest)
+regression	Install test dependencies	2026-09-15T17:20:46.3086053Z   Downloading pygments-2.21.0-py3-none-any.whl.metadata (2.5 kB)
+regression	Install test dependencies	2026-09-15T17:20:46.3183803Z Downloading pytest-9.1.1-py3-none-any.whl (386 kB)
+regression	Install test dependencies	2026-09-15T17:20:46.3333951Z Downloading pluggy-1.6.0-py3-none-any.whl (20 kB)
+regression	Install test dependencies	2026-09-15T17:20:46.3401372Z Downloading numpy-2.5.3-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (16.7 MB)
+regression	Install test dependencies	2026-09-15T17:20:46.5775926Z    โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ” 16.7/16.7 MB 70.4 MB/s  0:00:00
+regression	Install test dependencies	2026-09-15T17:20:46.5810826Z Downloading pyarrow-25.0.1-cp312-cp312-manylinux_2_28_x86_64.whl (50.1 MB)
+regression	Install test dependencies	2026-09-15T17:20:47.6486102Z    โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ” 50.1/50.1 MB 46.8 MB/s  0:00:01
+regression	Install test dependencies	2026-09-15T17:20:47.6523322Z Downloading iniconfig-2.3.0-py3-none-any.whl (7.5 kB)
+regression	Install test dependencies	2026-09-15T17:20:47.7088982Z Downloading packaging-26.3-py3-none-any.whl (129 kB)
+regression	Install test dependencies	2026-09-15T17:20:48.2373684Z Downloading pygments-2.21.0-py3-none-any.whl (1.3 MB)
+regression	Install test dependencies	2026-09-15T17:20:48.3746621Z    โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ” 1.3/1.3 MB 7.3 MB/s  0:00:00
+regression	Install test dependencies	2026-09-15T17:20:48.6534182Z Installing collected packages: pygments, pyarrow, pluggy, packaging, numpy, iniconfig, pytest
+regression	Install test dependencies	2026-09-15T17:20:52.4058304Z 
+regression	Install test dependencies	2026-09-15T17:20:52.4069464Z Successfully installed iniconfig-2.3.0 numpy-2.5.3 packaging-26.3 pluggy-1.6.0 pyarrow-25.0.1 pygments-2.21.0 pytest-9.1.1
+regression	Full regression	๏ปฟ2026-09-15T17:20:52.4723276Z ##[group]Run python -m pytest tests -q --disable-warnings --junitxml=evidence/part-11/ci_full_regression.xml
+regression	Full regression	2026-09-15T17:20:52.4724042Z ^[[36;1mpython -m pytest tests -q --disable-warnings --junitxml=evidence/part-11/ci_full_regression.xml^[[0m
+regression	Full regression	2026-09-15T17:20:52.4747237Z shell: /usr/bin/bash -e {0}
+regression	Full regression	2026-09-15T17:20:52.4747584Z env:
+regression	Full regression	2026-09-15T17:20:52.4747948Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.14/x64
+regression	Full regression	2026-09-15T17:20:52.4748415Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.14/x64/lib/pkgconfig
+regression	Full regression	2026-09-15T17:20:52.4748871Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.14/x64
+regression	Full regression	2026-09-15T17:20:52.4749274Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.14/x64
+regression	Full regression	2026-09-15T17:20:52.4749703Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.14/x64
+regression	Full regression	2026-09-15T17:20:52.4750110Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.14/x64/lib
+regression	Full regression	2026-09-15T17:20:52.4750514Z ##[endgroup]
+regression	Full regression	2026-09-15T17:20:53.5296191Z ........................................................................ [ 15%]
+regression	Full regression	2026-09-15T17:20:53.5819431Z ........................................................................ [ 31%]
+regression	Full regression	2026-09-15T17:20:53.6194232Z ........................................................................ [ 47%]
+regression	Full regression	2026-09-15T17:20:53.6562238Z ........................................................................ [ 62%]
+regression	Full regression	2026-09-15T17:20:53.6973790Z ........................................................................ [ 78%]
+regression	Full regression	2026-09-15T17:20:53.7313635Z ........................................................................ [ 94%]
+regression	Full regression	2026-09-15T17:20:53.7630518Z ...........................                                              [100%]
+regression	Full regression	2026-09-15T17:20:53.7631581Z 459 passed in 0.84s
+regression	Production-style acceptance	๏ปฟ2026-09-15T17:20:53.7999455Z ##[group]Run python scripts/run_part11_acceptance.py
+regression	Production-style acceptance	2026-09-15T17:20:53.7999876Z ^[[36;1mpython scripts/run_part11_acceptance.py^[[0m
+regression	Production-style acceptance	2026-09-15T17:20:53.8021515Z shell: /usr/bin/bash -e {0}
+regression	Production-style acceptance	2026-09-15T17:20:53.8021852Z env:
+regression	Production-style acceptance	2026-09-15T17:20:53.8022162Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.14/x64
+regression	Production-style acceptance	2026-09-15T17:20:53.8022922Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.14/x64/lib/pkgconfig
+regression	Production-style acceptance	2026-09-15T17:20:53.8023384Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.14/x64
+regression	Production-style acceptance	2026-09-15T17:20:53.8023837Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.14/x64
+regression	Production-style acceptance	2026-09-15T17:20:53.8024243Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.14/x64
+regression	Production-style acceptance	2026-09-15T17:20:53.8024627Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.14/x64/lib
+regression	Production-style acceptance	2026-09-15T17:20:53.8025022Z   P09_REGRESSION_JUNIT: evidence/part-11/ci_full_regression.xml
+regression	Production-style acceptance	2026-09-15T17:20:53.8025386Z ##[endgroup]
+regression	Production-style acceptance	2026-09-15T17:20:53.8296126Z {
+regression	Production-style acceptance	2026-09-15T17:20:53.8297158Z   "run_type": "production-style portfolio acceptance using synthetic/local and previously authenticated AWS evidence",
+regression	Production-style acceptance	2026-09-15T17:20:53.8298201Z   "real_bank_production_claim": false,
+regression	Production-style acceptance	2026-09-15T17:20:53.8299991Z   "golden_datasets": 23,
+regression	Production-style acceptance	2026-09-15T17:20:53.8300406Z   "negative_fixtures": 15,
+regression	Production-style acceptance	2026-09-15T17:20:53.8300847Z   "full_regression": {
+regression	Production-style acceptance	2026-09-15T17:20:53.8301224Z     "tests": 459,
+regression	Production-style acceptance	2026-09-15T17:20:53.8301545Z     "failures": 0,
+regression	Production-style acceptance	2026-09-15T17:20:53.8301973Z     "errors": 0
+regression	Production-style acceptance	2026-09-15T17:20:53.8302343Z   },
+regression	Production-style acceptance	2026-09-15T17:20:53.8303041Z   "checks": {
+regression	Production-style acceptance	2026-09-15T17:20:53.8303499Z     "golden_dataset_count_23": true,
+regression	Production-style acceptance	2026-09-15T17:20:53.8303996Z     "negative_fixture_count_15": true,
+regression	Production-style acceptance	2026-09-15T17:20:53.8304536Z     "part5_quality_passed": true,
+regression	Production-style acceptance	2026-09-15T17:20:53.8304949Z     "part5_regression_passed": true,
+regression	Production-style acceptance	2026-09-15T17:20:53.8305390Z     "part5_uat_passed": true,
+regression	Production-style acceptance	2026-09-15T17:20:53.8305899Z     "silent_failure_detected": true,
+regression	Production-style acceptance	2026-09-15T17:20:53.8306375Z     "publication_blocked_on_data_fail": true,
+regression	Production-style acceptance	2026-09-15T17:20:53.8306896Z     "recovery_and_reconciliation_passed": true,
+regression	Production-style acceptance	2026-09-15T17:20:53.8307430Z     "performance_evidence_passed": true,
+regression	Production-style acceptance	2026-09-15T17:20:53.8307905Z     "security_governance_passed": true,
+regression	Production-style acceptance	2026-09-15T17:20:53.8308372Z     "full_regression_minimum_155_passed": true
+regression	Production-style acceptance	2026-09-15T17:20:53.8308822Z   },
+regression	Production-style acceptance	2026-09-15T17:20:53.8309168Z   "passed": true
+regression	Production-style acceptance	2026-09-15T17:20:53.8309522Z }
+regression	Post Run actions/setup-python@v7	๏ปฟ2026-09-15T17:20:53.8425904Z Post job cleanup.
+regression	Post Run actions/checkout@v7	๏ปฟ2026-09-15T17:20:53.9667742Z Post job cleanup.
+regression	Post Run actions/checkout@v7	2026-09-15T17:20:54.0683060Z [command]/usr/bin/git version
+regression	Post Run actions/checkout@v7	2026-09-15T17:20:54.0692205Z git version 2.55.0
+regression	Post Run actions/checkout@v7	2026-09-15T17:20:54.0696113Z Temporarily overriding HOME='/home/runner/work/_temp/04ddb9ca-0ba2-468e-bdb3-3cf354ca8bac' before making global git config changes
+regression	Post Run actions/checkout@v7	2026-09-15T17:20:54.0696933Z Adding repository directory to the temporary git global config as a safe directory
+regression	Post Run actions/checkout@v7	2026-09-15T17:20:54.0698081Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/project-09-aws-production-data-engineering-reliability-platform/project-09-aws-production-data-engineering-reliability-platform
+regression	Post Run actions/checkout@v7	2026-09-15T17:20:54.0699664Z Removing SSH command configuration
+regression	Post Run actions/checkout@v7	2026-09-15T17:20:54.0700292Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+regression	Post Run actions/checkout@v7	2026-09-15T17:20:54.0745024Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+regression	Post Run actions/checkout@v7	2026-09-15T17:20:54.1414185Z Removing HTTP extra header
+regression	Post Run actions/checkout@v7	2026-09-15T17:20:54.1434043Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+regression	Post Run actions/checkout@v7	2026-09-15T17:20:54.1859323Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+regression	Post Run actions/checkout@v7	2026-09-15T17:20:54.1905879Z Removing includeIf entries pointing to credentials config files
+regression	Post Run actions/checkout@v7	2026-09-15T17:20:54.1906993Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+regression	Post Run actions/checkout@v7	2026-09-15T17:20:54.1909627Z includeif.gitdir:/home/runner/work/project-09-aws-production-data-engineering-reliability-platform/project-09-aws-production-data-engineering-reliability-platform/.git.path
+regression	Post Run actions/checkout@v7	2026-09-15T17:20:54.1911504Z includeif.gitdir:/home/runner/work/project-09-aws-production-data-engineering-reliability-platform/project-09-aws-production-data-engineering-reliability-platform/.git/worktrees/*.path
+regression	Post Run actions/checkout@v7	2026-09-15T17:20:54.1913332Z includeif.gitdir:/github/workspace/.git.path
+regression	Post Run actions/checkout@v7	2026-09-15T17:20:54.1913850Z includeif.gitdir:/github/workspace/.git/worktrees/*.path
+regression	Post Run actions/checkout@v7	2026-09-15T17:20:54.1926689Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/project-09-aws-production-data-engineering-reliability-platform/project-09-aws-production-data-engineering-reliability-platform/.git.path
+regression	Post Run actions/checkout@v7	2026-09-15T17:20:54.1969098Z /home/runner/work/_temp/git-credentials-8003ec4a-d700-4eae-b1db-5f002bb9c5c5.config
+regression	Post Run actions/checkout@v7	2026-09-15T17:20:54.1993604Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/project-09-aws-production-data-engineering-reliability-platform/project-09-aws-production-data-engineering-reliability-platform/.git.path \/home\/runner\/work\/_temp\/git\-credentials\-8003ec4a\-d700\-4eae\-b1db\-5f002bb9c5c5\.config
+regression	Post Run actions/checkout@v7	2026-09-15T17:20:54.2057441Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/project-09-aws-production-data-engineering-reliability-platform/project-09-aws-production-data-engineering-reliability-platform/.git/worktrees/*.path
+regression	Post Run actions/checkout@v7	2026-09-15T17:20:54.2153768Z /home/runner/work/_temp/git-credentials-8003ec4a-d700-4eae-b1db-5f002bb9c5c5.config
+regression	Post Run actions/checkout@v7	2026-09-15T17:20:54.2158470Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/project-09-aws-production-data-engineering-reliability-platform/project-09-aws-production-data-engineering-reliability-platform/.git/worktrees/*.path \/home\/runner\/work\/_temp\/git\-credentials\-8003ec4a\-d700\-4eae\-b1db\-5f002bb9c5c5\.config
+regression	Post Run actions/checkout@v7	2026-09-15T17:20:54.2352942Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git.path
+regression	Post Run actions/checkout@v7	2026-09-15T17:20:54.2382949Z /github/runner_temp/git-credentials-8003ec4a-d700-4eae-b1db-5f002bb9c5c5.config
+regression	Post Run actions/checkout@v7	2026-09-15T17:20:54.2385647Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git.path \/github\/runner_temp\/git\-credentials\-8003ec4a\-d700\-4eae\-b1db\-5f002bb9c5c5\.config
+regression	Post Run actions/checkout@v7	2026-09-15T17:20:54.3835173Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git/worktrees/*.path
+regression	Post Run actions/checkout@v7	2026-09-15T17:20:54.3854162Z /github/runner_temp/git-credentials-8003ec4a-d700-4eae-b1db-5f002bb9c5c5.config
+regression	Post Run actions/checkout@v7	2026-09-15T17:20:54.3861949Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git/worktrees/*.path \/github\/runner_temp\/git\-credentials\-8003ec4a\-d700\-4eae\-b1db\-5f002bb9c5c5\.config
+regression	Post Run actions/checkout@v7	2026-09-15T17:20:54.4335578Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+regression	Post Run actions/checkout@v7	2026-09-15T17:20:54.4520470Z Removing credentials config '/home/runner/work/_temp/git-credentials-8003ec4a-d700-4eae-b1db-5f002bb9c5c5.config'
+regression	Complete job	๏ปฟ2026-09-15T17:20:54.4647586Z Cleaning up orphan processes

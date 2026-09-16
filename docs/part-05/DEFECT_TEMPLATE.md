@@ -1,0 +1,22 @@
+# Data / ETL Defect Template
+
+- **Defect ID:**
+- **Title:**
+- **Severity / Priority:**
+- **Environment / Run ID:**
+- **Source / Target:**
+- **Business impact:**
+- **Data quality dimension:**
+- **Preconditions:**
+- **Steps to reproduce:**
+- **Expected result:**
+- **Actual result:**
+- **Evidence:** query / log / sample / screenshot
+- **Root cause:**
+- **Containment:**
+- **Fix:**
+- **Recovery / backfill required:** yes / no
+- **Regression test added:**
+- **Prevention / guardrail:**
+- **Owner / status:**
+- **Detected at / resolved at:**

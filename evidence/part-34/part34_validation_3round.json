@@ -1,0 +1,35 @@
+{
+  "part": 34,
+  "status": "CLOSED",
+  "round_1_requirements_structure": {
+    "data_lake_administrator_model": true,
+    "lf_tags": true,
+    "table_column_access": true,
+    "governed_sharing": true,
+    "sanitized_audit_evidence": true,
+    "passed": true
+  },
+  "round_2_runtime_tests_failure_behavior": {
+    "targeted_tests_passed": 20,
+    "full_regression_passed": 520,
+    "unauthorized_column_blocked": true,
+    "unauthorized_table_blocked": true,
+    "wrong_lf_tag_grant_blocked": true,
+    "stale_grant_after_schema_change_blocked": true,
+    "remote_ci_run": 35049042898,
+    "remote_ci_passed": true,
+    "passed": true
+  },
+  "round_3_evidence_security_cost": {
+    "repository_hygiene_passed": true,
+    "files_scanned": 1061,
+    "sensitive_findings": 0,
+    "terraform_root_validate_passed": true,
+    "terraform_module_validate_passed": true,
+    "authenticated_aws_enforcement_claimed": false,
+    "persistent_aws_resources_created": false,
+    "incremental_aws_resource_cost": 0,
+    "passed": true
+  },
+  "all_rounds_passed": true
+}

@@ -1,0 +1,11 @@
+﻿{
+    "events": [
+        {
+            "timestamp": 1789089887794,
+            "message": "Running autoDebugger shutdown hook.\n",
+            "ingestionTime": 1789089888082
+        }
+    ],
+    "nextForwardToken": "f/39898037724961736812125914944569518147047757573935071232/s",
+    "nextBackwardToken": "b/39898037724961736812125914944569518147047757573935071232/s"
+}

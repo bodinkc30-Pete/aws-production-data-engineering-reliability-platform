@@ -1,0 +1,22 @@
+{
+  "Sqls": [
+    "delete from staging.customers;",
+    "copy staging.customers(customer_id,customer_segment,kyc_status,profile_status,is_synthetic) from 's3://REDACTED_PROJECT_BUCKET/raw/customers/ingest_date=2026-09-11/run_id=20260911T005822Z-d58b0cc2/customers.csv' iam_role default csv ignoreheader 1 blanksasnull emptyasnull trimblanks timeformat 'auto' dateformat 'auto';",
+    "delete from staging.accounts;",
+    "copy staging.accounts(account_id,customer_id,account_type,currency,status,is_synthetic) from 's3://REDACTED_PROJECT_BUCKET/raw/accounts/ingest_date=2026-09-11/run_id=20260911T005822Z-d58b0cc2/accounts.csv' iam_role default csv ignoreheader 1 blanksasnull emptyasnull trimblanks timeformat 'auto' dateformat 'auto';",
+    "delete from staging.merchants;",
+    "copy staging.merchants(merchant_id,merchant_category,region_code,status,is_synthetic) from 's3://REDACTED_PROJECT_BUCKET/raw/merchants/ingest_date=2026-09-11/run_id=20260911T005822Z-d58b0cc2/merchants.csv' iam_role default csv ignoreheader 1 blanksasnull emptyasnull trimblanks timeformat 'auto' dateformat 'auto';",
+    "delete from staging.transactions;",
+    "copy staging.transactions(transaction_id,account_id,merchant_id,transaction_ts,amount,state,is_synthetic) from 's3://REDACTED_PROJECT_BUCKET/raw/transactions/ingest_date=2026-09-11/run_id=20260911T005822Z-d58b0cc2/transactions.csv' iam_role default csv ignoreheader 1 blanksasnull emptyasnull trimblanks timeformat 'auto' dateformat 'auto';",
+    "delete from staging.card_transactions;",
+    "copy staging.card_transactions(card_txn_id,transaction_id,card_token,authorization_status,amount,is_synthetic) from 's3://REDACTED_PROJECT_BUCKET/raw/card_transactions/ingest_date=2026-09-11/run_id=20260911T005822Z-d58b0cc2/card_transactions.csv' iam_role default csv ignoreheader 1 blanksasnull emptyasnull trimblanks timeformat 'auto' dateformat 'auto';",
+    "delete from staging.payments;",
+    "copy staging.payments(payment_id,transaction_id,payment_ts,amount,payment_status,is_synthetic) from 's3://REDACTED_PROJECT_BUCKET/raw/payments/ingest_date=2026-09-11/run_id=20260911T005822Z-d58b0cc2/payments.csv' iam_role default csv ignoreheader 1 blanksasnull emptyasnull trimblanks timeformat 'auto' dateformat 'auto';"
+  ],
+  "Database": "p09db",
+  "WorkgroupName": "p09-dev-wg",
+  "StatementName": "p09-part4-copy-03",
+  "ClientToken": "32c56030b7564d5ea3e046f73b381e43",
+  "ExecutionMode": "TRANSACTION",
+  "ResultFormat": "JSON"
+}

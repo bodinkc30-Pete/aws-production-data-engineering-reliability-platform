@@ -1,0 +1,17 @@
+{
+  "Id": "a1c0d1ea-4b72-4fad-b19c-343102b69901",
+  "DbUser": "IAMR:project06-terraform-deployer",
+  "Database": "p09db",
+  "Duration": 724681215,
+  "Status": "FINISHED",
+  "CreatedAt": "2026-09-11T09:34:55.606000+07:00",
+  "UpdatedAt": "2026-09-11T09:34:56.862000+07:00",
+  "RedshiftPid": 1073758690,
+  "HasResultSet": true,
+  "QueryString": "select 'account_balances_daily' source_name,count(*)::bigint row_count from staging.account_balances_daily union all select 'accounts' source_name,count(*)::bigint row_count from staging.accounts union all select 'campaign_daily' source_name,count(*)::bigint row_count from staging.campaign_daily union all select 'card_transactions' source_name,count(*)::bigint row_count from staging.card_transactions union all select 'creator_payments' source_name,count(*)::bigint row_count from staging.creator_payments union all select 'creators' source_name,count(*)::bigint row_count from staging.creators union all select 'customers' source_name,count(*)::bigint row_count from staging.customers union all select 'deposits' source_name,count(*)::bigint row_count from staging.deposits union all select 'live_sessions' source_name,count(*)::bigint row_count from staging.live_sessions union all select 'loan_repayments' source_name,count(*)::bigint row_count from staging.loan_repayments union all select 'loans' source_name,count(*)::bigint row_count from staging.loans union all select 'machine_events' source_name,count(*)::bigint row_count from staging.machine_events union all select 'machine_inventory' source_name,count(*)::bigint row_count from staging.machine_inventory union all select 'merchants' source_name,count(*)::bigint row_count from staging.merchants union all select 'orders' source_name,count(*)::bigint row_count from staging.orders union all select 'payments' source_name,count(*)::bigint row_count from staging.payments union all select 'products' source_name,count(*)::bigint row_count from staging.products union all select 'semantic_states' source_name,count(*)::bigint row_count from staging.semantic_states union all select 'settlements' source_name,count(*)::bigint row_count from staging.settlements union all select 'shop_daily' source_name,count(*)::bigint row_count from staging.shop_daily union all select 'transactions' source_name,count(*)::bigint row_count from staging.transactions union all select 'vending_machines' source_name,count(*)::bigint row_count from staging.vending_machines union all select 'vending_sales' source_name,count(*)::bigint row_count from staging.vending_sales order by source_name",
+  "ResultRows": 23,
+  "ResultSize": 734,
+  "RedshiftQueryId": 2593,
+  "WorkgroupName": "p09-dev-wg",
+  "ResultFormat": "json"
+}

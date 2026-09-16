@@ -1,0 +1,12 @@
+{
+  "bucket": "REDACTED_PROJECT_BUCKET",
+  "region": "ap-southeast-1",
+  "object_count": 23,
+  "checks": {
+    "raw_object_count_at_least_23": true,
+    "all_objects_under_raw": true,
+    "nonzero_objects": true,
+    "audit_metadata_present": true
+  },
+  "passed": true
+}

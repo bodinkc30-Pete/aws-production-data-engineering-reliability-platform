@@ -1,0 +1,50 @@
+﻿dbt-analytics-policy	Run dbt seed models tests and docs	2026-09-15T02:53:13.6155189Z ^[[0m02:53:13  Running with dbt=1.12.4
+dbt-analytics-policy	Run dbt seed models tests and docs	2026-09-15T02:53:13.9807406Z ^[[0m02:53:13  Registered adapter: duckdb=1.11.0
+dbt-analytics-policy	Run dbt seed models tests and docs	2026-09-15T02:53:16.9700207Z ^[[0m02:53:16  ^[[32mCompleted successfully^[[0m
+dbt-analytics-policy	Run dbt seed models tests and docs	2026-09-15T02:53:16.9713817Z ^[[0m02:53:16  Done. PASS=2 WARN=0 ERROR=0 SKIP=0 NO-OP=0 REUSED=0 TOTAL=2
+dbt-analytics-policy	Run dbt seed models tests and docs	2026-09-15T02:53:19.1473309Z ^[[0m02:53:19  Running with dbt=1.12.4
+dbt-analytics-policy	Run dbt seed models tests and docs	2026-09-15T02:53:19.4855667Z ^[[0m02:53:19  Registered adapter: duckdb=1.11.0
+dbt-analytics-policy	Run dbt seed models tests and docs	2026-09-15T02:53:20.5891860Z ^[[0m02:53:20  ^[[32mCompleted successfully^[[0m
+dbt-analytics-policy	Run dbt seed models tests and docs	2026-09-15T02:53:20.5905717Z ^[[0m02:53:20  Done. PASS=4 WARN=0 ERROR=0 SKIP=0 NO-OP=0 REUSED=0 TOTAL=4
+dbt-analytics-policy	Run dbt seed models tests and docs	2026-09-15T02:53:22.7513313Z ^[[0m02:53:22  Running with dbt=1.12.4
+dbt-analytics-policy	Run dbt seed models tests and docs	2026-09-15T02:53:23.0847899Z ^[[0m02:53:23  Registered adapter: duckdb=1.11.0
+dbt-analytics-policy	Run dbt seed models tests and docs	2026-09-15T02:53:24.4692548Z ^[[0m02:53:24  ^[[32mCompleted successfully^[[0m
+dbt-analytics-policy	Run dbt seed models tests and docs	2026-09-15T02:53:24.4706453Z ^[[0m02:53:24  Done. PASS=24 WARN=0 ERROR=0 SKIP=0 NO-OP=0 REUSED=0 TOTAL=24
+dbt-analytics-policy	Run dbt seed models tests and docs	2026-09-15T02:53:26.5807345Z ^[[0m02:53:26  Running with dbt=1.12.4
+dbt-analytics-policy	Run dbt seed models tests and docs	2026-09-15T02:53:26.9610389Z ^[[0m02:53:26  Registered adapter: duckdb=1.11.0
+dbt-analytics-policy	Validate Part 25 project structure	๏ปฟ2026-09-15T02:53:28.4724202Z ##[group]Run python -m pytest tests/test_part25_dbt_project.py -q
+dbt-analytics-policy	Validate Part 25 project structure	2026-09-15T02:53:28.4724761Z ^[[36;1mpython -m pytest tests/test_part25_dbt_project.py -q^[[0m
+dbt-analytics-policy	Validate Part 25 project structure	2026-09-15T02:53:28.4761695Z shell: /usr/bin/bash -e {0}
+dbt-analytics-policy	Validate Part 25 project structure	2026-09-15T02:53:28.4761945Z env:
+dbt-analytics-policy	Validate Part 25 project structure	2026-09-15T02:53:28.4762219Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.14/x64
+dbt-analytics-policy	Validate Part 25 project structure	2026-09-15T02:53:28.4762670Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.14/x64/lib/pkgconfig
+dbt-analytics-policy	Validate Part 25 project structure	2026-09-15T02:53:28.4763108Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.14/x64
+dbt-analytics-policy	Validate Part 25 project structure	2026-09-15T02:53:28.4764036Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.14/x64
+dbt-analytics-policy	Validate Part 25 project structure	2026-09-15T02:53:28.4764464Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.14/x64
+dbt-analytics-policy	Validate Part 25 project structure	2026-09-15T02:53:28.4764863Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.14/x64/lib
+dbt-analytics-policy	Validate Part 25 project structure	2026-09-15T02:53:28.4765197Z ##[endgroup]
+dbt-analytics-policy	Validate Part 25 project structure	2026-09-15T02:53:28.7924755Z ...............                                                          [100%]
+dbt-analytics-policy	Validate Part 25 project structure	2026-09-15T02:53:28.7925730Z 15 passed in 0.04s
+dbt-analytics-policy	Run Part 25 failure lab	๏ปฟ2026-09-15T02:53:28.8263431Z ##[group]Run python scripts/run_part25_failure_lab.py
+dbt-analytics-policy	Run Part 25 failure lab	2026-09-15T02:53:28.8264287Z ^[[36;1mpython scripts/run_part25_failure_lab.py^[[0m
+dbt-analytics-policy	Run Part 25 failure lab	2026-09-15T02:54:07.5380226Z   "passed": true
+dbt-analytics-policy	Validate Part 25 policy	๏ปฟ2026-09-15T02:54:07.5538937Z ##[group]Run python scripts/validate_part25_dbt.py
+dbt-analytics-policy	Validate Part 25 policy	2026-09-15T02:54:07.5539361Z ^[[36;1mpython scripts/validate_part25_dbt.py^[[0m
+dbt-analytics-policy	Validate Part 25 policy	2026-09-15T02:54:07.5575033Z shell: /usr/bin/bash -e {0}
+dbt-analytics-policy	Validate Part 25 policy	2026-09-15T02:54:07.5575293Z env:
+dbt-analytics-policy	Validate Part 25 policy	2026-09-15T02:54:07.5575561Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.14/x64
+dbt-analytics-policy	Validate Part 25 policy	2026-09-15T02:54:07.5576002Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.14/x64/lib/pkgconfig
+dbt-analytics-policy	Validate Part 25 policy	2026-09-15T02:54:07.5576438Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.14/x64
+dbt-analytics-policy	Validate Part 25 policy	2026-09-15T02:54:07.5576828Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.14/x64
+dbt-analytics-policy	Validate Part 25 policy	2026-09-15T02:54:07.5577212Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.14/x64
+dbt-analytics-policy	Validate Part 25 policy	2026-09-15T02:54:07.5577595Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.14/x64/lib
+dbt-analytics-policy	Validate Part 25 policy	2026-09-15T02:54:07.5577916Z ##[endgroup]
+dbt-analytics-policy	Validate Part 25 policy	2026-09-15T02:54:07.5930527Z {
+dbt-analytics-policy	Validate Part 25 policy	2026-09-15T02:54:07.5931278Z   "part": 25,
+dbt-analytics-policy	Validate Part 25 policy	2026-09-15T02:54:07.5932085Z   "dbt_project_valid": true,
+dbt-analytics-policy	Validate Part 25 policy	2026-09-15T02:54:07.5932737Z   "manifest_lineage_valid": true,
+dbt-analytics-policy	Validate Part 25 policy	2026-09-15T02:54:07.5933794Z   "failure_lab_valid": true,
+dbt-analytics-policy	Validate Part 25 policy	2026-09-15T02:54:07.5934499Z   "ci_gate_present": true,
+dbt-analytics-policy	Validate Part 25 policy	2026-09-15T02:54:07.5935390Z   "errors": [],
+dbt-analytics-policy	Validate Part 25 policy	2026-09-15T02:54:07.5935929Z   "passed": true
+dbt-analytics-policy	Validate Part 25 policy	2026-09-15T02:54:07.5936452Z }

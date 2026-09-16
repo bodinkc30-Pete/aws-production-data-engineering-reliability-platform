@@ -1,0 +1,21 @@
+{
+  "part": 21,
+  "runtime": "deterministic_simulation",
+  "before": {
+    "row_count": 0,
+    "checkpoint": 100
+  },
+  "after": {
+    "row_count": 3,
+    "checkpoint": 100,
+    "amount": "30"
+  },
+  "overlapping_replay_blocked": true,
+  "duplicate_output_prevented": true,
+  "partial_backfill_not_committed": true,
+  "wrong_date_range_blocked": true,
+  "stale_checkpoint_blocked": true,
+  "checkpoint_preserved": true,
+  "exact_reconciliation_passed": true,
+  "passed": true
+}

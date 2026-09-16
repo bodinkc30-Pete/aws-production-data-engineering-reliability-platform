@@ -1,0 +1,8 @@
+Rules = [
+    RowCount > 0,
+    IsComplete "payment_id",
+    IsComplete "transaction_id",
+    IsComplete "amount",
+    Completeness "amount" = 1.0,
+    IsUnique "payment_id"
+]

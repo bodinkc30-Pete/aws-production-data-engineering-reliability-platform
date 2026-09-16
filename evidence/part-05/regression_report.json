@@ -1,0 +1,11 @@
+{
+  "legitimate_zero_preserved": true,
+  "parse_to_null_detected": true,
+  "duplicate_detected": true,
+  "catalog_exact_12_tables": true,
+  "warehouse_23_source_counts_exact": true,
+  "warehouse_reconciliation_pass": true,
+  "warehouse_publication_gate": true,
+  "branch_truth_preserved": true,
+  "passed": true
+}

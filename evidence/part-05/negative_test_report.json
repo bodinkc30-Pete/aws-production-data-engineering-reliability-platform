@@ -1,0 +1,129 @@
+{
+  "fixture_count": 15,
+  "expected_failures_detected": 14,
+  "valid_optional_cases_passed": 1,
+  "missed_failures": 0,
+  "cases": [
+    {
+      "fixture": "01_required_numeric_null.csv",
+      "rule": "REQUIRED_NUMERIC_MISSING",
+      "detected": true,
+      "expected_valid": false,
+      "outcome": "EXPECTED_FAIL_DETECTED",
+      "detail": ""
+    },
+    {
+      "fixture": "02_required_string_empty.csv",
+      "rule": "REQUIRED_STRING_EMPTY",
+      "detected": true,
+      "expected_valid": false,
+      "outcome": "EXPECTED_FAIL_DETECTED",
+      "detail": ""
+    },
+    {
+      "fixture": "03_required_string_whitespace.csv",
+      "rule": "REQUIRED_STRING_WHITESPACE",
+      "detected": true,
+      "expected_valid": false,
+      "outcome": "EXPECTED_FAIL_DETECTED",
+      "detail": ""
+    },
+    {
+      "fixture": "04_zero_incorrectly_to_null.csv",
+      "rule": "ZERO_TO_NULL",
+      "detected": true,
+      "expected_valid": false,
+      "outcome": "EXPECTED_FAIL_DETECTED",
+      "detail": ""
+    },
+    {
+      "fixture": "05_null_incorrectly_to_zero.csv",
+      "rule": "NULL_TO_ZERO",
+      "detected": true,
+      "expected_valid": false,
+      "outcome": "EXPECTED_FAIL_DETECTED",
+      "detail": ""
+    },
+    {
+      "fixture": "06_optional_null_valid.csv",
+      "rule": "OPTIONAL_NULL_VALID",
+      "detected": false,
+      "expected_valid": true,
+      "outcome": "PASS_VALID_OPTIONAL",
+      "detail": "Optional null is valid and must not be rejected"
+    },
+    {
+      "fixture": "07_conditional_required_missing.csv",
+      "rule": "CONDITIONAL_REQUIRED_MISSING",
+      "detected": true,
+      "expected_valid": false,
+      "outcome": "EXPECTED_FAIL_DETECTED",
+      "detail": ""
+    },
+    {
+      "fixture": "08_missing_required_column.csv",
+      "rule": "SCHEMA_MISSING_COLUMN",
+      "detected": true,
+      "expected_valid": false,
+      "outcome": "EXPECTED_FAIL_DETECTED",
+      "detail": ""
+    },
+    {
+      "fixture": "09_parse_to_null.csv",
+      "rule": "PARSE_TO_NULL",
+      "detected": true,
+      "expected_valid": false,
+      "outcome": "EXPECTED_FAIL_DETECTED",
+      "detail": ""
+    },
+    {
+      "fixture": "10_unexpected_missing_reference.csv",
+      "rule": "REFERENCE_INTEGRITY",
+      "detected": true,
+      "expected_valid": false,
+      "outcome": "EXPECTED_FAIL_DETECTED",
+      "detail": ""
+    },
+    {
+      "fixture": "11_late_record.csv",
+      "rule": "LATE_RECORD",
+      "detected": true,
+      "expected_valid": false,
+      "outcome": "EXPECTED_FAIL_DETECTED",
+      "detail": ""
+    },
+    {
+      "fixture": "12_replay_duplicate.csv",
+      "rule": "REPLAY_DUPLICATE",
+      "detected": true,
+      "expected_valid": false,
+      "outcome": "EXPECTED_FAIL_DETECTED",
+      "detail": ""
+    },
+    {
+      "fixture": "13_equal_rows_missingness_mismatch.csv",
+      "rule": "MISSINGNESS_MISMATCH",
+      "detected": true,
+      "expected_valid": false,
+      "outcome": "EXPECTED_FAIL_DETECTED",
+      "detail": ""
+    },
+    {
+      "fixture": "14_missing_rate_spike.csv",
+      "rule": "MISSING_RATE_SPIKE",
+      "detected": true,
+      "expected_valid": false,
+      "outcome": "EXPECTED_FAIL_DETECTED",
+      "detail": ""
+    },
+    {
+      "fixture": "15_estimated_presented_as_actual.csv",
+      "rule": "ESTIMATED_AS_ACTUAL",
+      "detected": true,
+      "expected_valid": false,
+      "outcome": "EXPECTED_FAIL_DETECTED",
+      "detail": ""
+    }
+  ],
+  "passed": true
+}

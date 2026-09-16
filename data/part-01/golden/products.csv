@@ -1,0 +1,3 @@
+product_id,sku,product_name,category,unit_price,is_synthetic
+PRODUCT001,SKU_1,PRODUCT_NAME_1,CATEGORY_1,100.00,TRUE
+PRODUCT002,SKU_2,PRODUCT_NAME_2,CATEGORY_2,200.00,TRUE

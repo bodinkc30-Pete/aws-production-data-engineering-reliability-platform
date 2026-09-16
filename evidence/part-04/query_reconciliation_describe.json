@@ -1,0 +1,17 @@
+{
+  "Id": "60b2294b-54dd-4639-aa08-4b36b5fc6f4f",
+  "DbUser": "IAMR:project06-terraform-deployer",
+  "Database": "p09db",
+  "Duration": 266085681,
+  "Status": "FINISHED",
+  "CreatedAt": "2026-09-11T09:35:06.374000+07:00",
+  "UpdatedAt": "2026-09-11T09:35:07.149000+07:00",
+  "RedshiftPid": 1073824228,
+  "HasResultSet": true,
+  "QueryString": "select check_name,source_value,target_value,difference_value,status from audit.ctl_reconciliation where run_id='p09-part4-20260911' order by check_name",
+  "ResultRows": 3,
+  "ResultSize": 125,
+  "RedshiftQueryId": 2616,
+  "WorkgroupName": "p09-dev-wg",
+  "ResultFormat": "json"
+}

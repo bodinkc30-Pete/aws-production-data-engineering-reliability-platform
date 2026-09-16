@@ -1,0 +1,15 @@
+﻿{
+  "project_id": "P09",
+  "release": "v2.0.0",
+  "release_commit": "1a38ecf41f3440da82f65c58444001f226018f45",
+  "closure_ci_run": 35067291189,
+  "closure_ci_conclusion": "success",
+  "parts_closed": "0-38",
+  "phase2_status": "CLOSED",
+  "cross_wave_regression": {"tests": 607, "failures": 0, "errors": 0},
+  "part38_targeted_tests": {"tests": 26, "failures": 0},
+  "fresh_clone_hygiene": {"files_scanned": 1183, "passed": true, "sensitive_findings": 0},
+  "release_boundary": "PRODUCTION_STYLE_PORTFOLIO_EVIDENCE",
+  "next_mode": "MAINTENANCE_ONLY",
+  "part39_defined": false
+}

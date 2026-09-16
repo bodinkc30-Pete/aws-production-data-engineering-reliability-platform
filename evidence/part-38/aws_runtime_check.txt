@@ -1,0 +1,6 @@
+part=38
+check=aws_sts_get_caller_identity
+status=NOT_AUTHENTICATED_OR_SESSION_EXPIRED
+note=Part 38 does not require authenticated AWS runtime and makes no billing/runtime claim from this check.
+persistent_resources_created=false
+incremental_aws_resource_cost=0

@@ -1,0 +1,37 @@
+{
+    "logGroups": [
+        {
+            "logGroupName": "/aws-glue/jobs/error",
+            "creationTime": 1789089775100,
+            "metricFilterCount": 0,
+            "arn": "arn:aws:logs:ap-southeast-1:REDACTED_AWS_ACCOUNT_ID:log-group:/aws-glue/jobs/error:*",
+            "storedBytes": 0,
+            "logGroupClass": "STANDARD",
+            "logGroupArn": "arn:aws:logs:ap-southeast-1:REDACTED_AWS_ACCOUNT_ID:log-group:/aws-glue/jobs/error",
+            "deletionProtectionEnabled": false,
+            "bearerTokenAuthenticationEnabled": false
+        },
+        {
+            "logGroupName": "/aws-glue/jobs/logs-v2",
+            "creationTime": 1789089787758,
+            "metricFilterCount": 0,
+            "arn": "arn:aws:logs:ap-southeast-1:REDACTED_AWS_ACCOUNT_ID:log-group:/aws-glue/jobs/logs-v2:*",
+            "storedBytes": 0,
+            "logGroupClass": "STANDARD",
+            "logGroupArn": "arn:aws:logs:ap-southeast-1:REDACTED_AWS_ACCOUNT_ID:log-group:/aws-glue/jobs/logs-v2",
+            "deletionProtectionEnabled": false,
+            "bearerTokenAuthenticationEnabled": false
+        },
+        {
+            "logGroupName": "/aws-glue/jobs/output",
+            "creationTime": 1789089888055,
+            "metricFilterCount": 0,
+            "arn": "arn:aws:logs:ap-southeast-1:REDACTED_AWS_ACCOUNT_ID:log-group:/aws-glue/jobs/output:*",
+            "storedBytes": 0,
+            "logGroupClass": "STANDARD",
+            "logGroupArn": "arn:aws:logs:ap-southeast-1:REDACTED_AWS_ACCOUNT_ID:log-group:/aws-glue/jobs/output",
+            "deletionProtectionEnabled": false,
+            "bearerTokenAuthenticationEnabled": false
+        }
+    ]
+}

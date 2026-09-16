@@ -1,0 +1,3 @@
+account_id,customer_id,account_type,currency,status,is_synthetic
+ACCOUNT001,CUSTOMER001,ACCOUNT_TYPE_1,THB,ACTIVE,TRUE
+ACCOUNT002,CUSTOMER002,ACCOUNT_TYPE_2,THB,ACTIVE,TRUE

@@ -1,0 +1,8 @@
+
+regression	Full regression	2026-09-15T01:38:58.0266058Z 281 passed in 0.65s
+dms-cdc-policy	Validate DMS CDC behavior	2026-09-15T01:38:48.1335341Z 13 passed in 0.07s
+replay-backfill-policy	Validate replay and backfill behavior	2026-09-15T01:38:53.2129673Z 15 passed in 0.08s
+schema-contract-policy	Validate schema evolution behavior	2026-09-15T01:38:49.7570839Z 17 passed in 0.05s
+event-ingestion-policy	Validate event-driven ingestion behavior	2026-09-15T01:38:49.2697172Z 14 passed in 0.05s
+oidc-policy	Validate OIDC and IAM boundaries	2026-09-15T01:38:52.6783157Z 12 passed in 0.02s
+streaming-reliability-policy	Validate Kinesis reliability behavior	2026-09-15T01:38:48.4256040Z 16 passed in 0.07s

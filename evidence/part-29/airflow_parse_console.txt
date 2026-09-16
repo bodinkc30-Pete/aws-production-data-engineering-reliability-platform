@@ -1,0 +1,28 @@
+2026-09-15T13:10:47.439265Z [info     ] Filling up the DagBag from /opt/airflow/p09/dags [airflow.dag_processing.dagbag.DagBag] loc=dagbag.py:460
+{
+  "part": 29,
+  "platform": "posix",
+  "airflow_version": "3.3.1",
+  "amazon_provider_version": "9.34.0",
+  "dag_found": true,
+  "dag_import_errors": {},
+  "task_ids": [
+    "data_quality",
+    "ingest",
+    "publish",
+    "reconcile",
+    "source_ready",
+    "transform",
+    "validate_params"
+  ],
+  "max_active_runs": 1,
+  "max_active_tasks": 4,
+  "schedule": "0 2 * * *",
+  "operator_imports": {
+    "s3_sensor": "airflow.providers.amazon.aws.sensors.s3.S3KeySensor",
+    "glue_job": "airflow.providers.amazon.aws.operators.glue.GlueJobOperator",
+    "athena_query": "airflow.providers.amazon.aws.operators.athena.AthenaOperator",
+    "redshift_data": "airflow.providers.amazon.aws.operators.redshift_data.RedshiftDataOperator"
+  },
+  "passed": true
+}

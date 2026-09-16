@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="1" failures="0" skipped="0" tests="1" time="0.363" timestamp="2026-09-11T10:10:14.258821+07:00" hostname="LAPTOP-B9D7AOFK"><testcase classname="" name="test_part5_quality" time="0.000"><error message="collection failure">..\..\..\..\..\..\..\Python\pythoncore-3.14-64\Lib\site-packages\_pytest\python.py:508: in importtestmodule
+    mod = import_path(
+..\..\..\..\..\..\..\Python\pythoncore-3.14-64\Lib\site-packages\_pytest\pathlib.py:596: in import_path
+    importlib.import_module(module_name)
+..\..\..\..\..\..\..\Python\pythoncore-3.14-64\Lib\importlib\__init__.py:88: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+&lt;frozen importlib._bootstrap&gt;:1406: in _gcd_import
+    ???
+&lt;frozen importlib._bootstrap&gt;:1371: in _find_and_load
+    ???
+&lt;frozen importlib._bootstrap&gt;:1342: in _find_and_load_unlocked
+    ???
+&lt;frozen importlib._bootstrap&gt;:938: in _load_unlocked
+    ???
+..\..\..\..\..\..\..\Python\pythoncore-3.14-64\Lib\site-packages\_pytest\assertion\rewrite.py:188: in exec_module
+    exec(co, module.__dict__)
+D:\Neo-Workspace\01-Active-Projects\PROJECT-09-AWS-PRODUCTION-DATA-ENGINEERING-RELIABILITY-PLATFORM\tests\part5\test_part5_quality.py:7: in &lt;module&gt;
+    from src.qa.dq_engine import check_contract, evaluate_bad_fixture, load_csv, profile_rows, run_quality_suite
+E     File "D:\Neo-Workspace\01-Active-Projects\PROJECT-09-AWS-PRODUCTION-DATA-ENGINEERING-RELIABILITY-PLATFORM\src\qa\dq_engine.py", line 34
+E       return "PRESENT"def profile_rows(headers, rows):
+E                       ^^^
+E   SyntaxError: invalid syntax</error></testcase></testsuite></testsuites>

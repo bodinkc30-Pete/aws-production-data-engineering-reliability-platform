@@ -1,0 +1,34 @@
+{
+  "round1_requirements_structure": {
+    "passed": true,
+    "required_docs_missing": 0,
+    "workflow_present": true,
+    "acceptance_runner_present": true,
+    "silent_data_failure_case_study_present": true,
+    "anchor_jd_preserved": true
+  },
+  "round2_runtime_tests": {
+    "passed": true,
+    "full_regression_tests": 164,
+    "failures": 0,
+    "errors": 0,
+    "e2e_acceptance_passed": true,
+    "dq_passed": true,
+    "recovery_reconciliation_passed": true,
+    "performance_evidence_passed": true,
+    "security_governance_passed": true,
+    "terraform_fmt_passed": true,
+    "terraform_validate_passed": true
+  },
+  "round3_evidence_security_git": {
+    "passed": true,
+    "final_visuals": 3,
+    "working_tree_sensitive_hits": 0,
+    "readme_final_refs_passed": true,
+    "config_closed": true,
+    "git_diff_check_passed": true
+  },
+  "overall_passed": true,
+  "remote_github_actions_run_claimed": false,
+  "final_local_terraform_plan_claimed_passed": false
+}

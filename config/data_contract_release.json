@@ -1,0 +1,17 @@
+{
+  "part": 33,
+  "contract_name": "order_event",
+  "compatibility_mode": "BACKWARD_ALL",
+  "minimum_deprecation_days": 30,
+  "required_semantic_states": [
+    "PRESENT", "ZERO", "MISSING", "UNKNOWN", "REDACTED", "NOT_APPLICABLE"
+  ],
+  "producer_change_documentation_required": true,
+  "consumer_owner_required": true,
+  "breaking_change_policy": "BLOCK_PR",
+  "deprecation_policy": "NOTICE_BEFORE_SUNSET",
+  "semantic_state_policy": "DISTINCT_STATES_MUST_NOT_COLLAPSE",
+  "ci_job": "data-contract-release-policy",
+  "aws_runtime_status": "NOT_REQUIRED_LOCAL_CI_CONTRACT_GATE",
+  "persistent_resources_created": false
+}

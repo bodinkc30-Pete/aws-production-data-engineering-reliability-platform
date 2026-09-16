@@ -1,0 +1,14 @@
+{
+  "files_scanned": 574,
+  "checks": {
+    "sensitive_scan_passed": true,
+    "oversized_artifact_check_passed": true,
+    "generated_file_check_passed": true,
+    "readme_link_check_passed": true
+  },
+  "sensitive_findings": [],
+  "oversized_files": [],
+  "generated_tracked_files": [],
+  "broken_readme_links": [],
+  "passed": true
+}

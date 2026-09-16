@@ -1,0 +1,48 @@
+{
+  "round1_requirements_structure": {
+    "required_artifacts_exist": true,
+    "scheduled_batch_documented": true,
+    "incremental_watermark_present": true,
+    "idempotency_present": true,
+    "backfill_present": true,
+    "retry_present": true,
+    "dependency_management_present": true,
+    "stepfunctions_template_present": true,
+    "streaming_validation_documented": true,
+    "missing_vs_zero_documented": true
+  },
+  "round2_runtime_data": {
+    "pytest_16_pass": true,
+    "summary_passed": true,
+    "local_incremental_passed": true,
+    "rerun_no_duplicates": true,
+    "checkpoint_safe_on_failure": true,
+    "late_then_backfill": true,
+    "missing_event_not_zero_event": true,
+    "bounded_retry": true,
+    "dependency_order": true,
+    "stepfunctions_succeeded": true,
+    "schedule_wired": true,
+    "kinesis_3_put_3_read": true,
+    "explicit_zero_stream_event": true
+  },
+  "round3_evidence_security_cost": {
+    "visual_evidence_three_png": true,
+    "readme_embeds_all_visuals": true,
+    "authenticated_teardown_passed": true,
+    "teardown_resources_zero": true,
+    "cleanup_errors_zero": true,
+    "schedule_disabled_for_cost_safety": true,
+    "aws_session_expiry_disclosed": true,
+    "no_false_live_recheck_claim": true,
+    "sensitive_scan_clean": true,
+    "readme_no_replacement_character": true,
+    "readme_part6_status_valid": true,
+    "closure_status_valid": true
+  },
+  "secret_hits": [],
+  "round1_passed": true,
+  "round2_passed": true,
+  "round3_passed": true,
+  "passed": true
+}

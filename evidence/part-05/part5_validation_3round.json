@@ -1,0 +1,47 @@
+{
+  "round1_requirements_structure": {
+    "required_artifacts_exist": true,
+    "test_strategy_present": true,
+    "test_plan_present": true,
+    "test_scenarios_present": true,
+    "test_cases_present": true,
+    "defect_template_present": true,
+    "uat_checklist_present": true,
+    "dq_rule_catalog_15": true,
+    "sql_validation_present": true,
+    "pytest_automation_present": true,
+    "master_test_types_documented": true
+  },
+  "round2_runtime_data": {
+    "pytest_67_pass": true,
+    "test_summary_passed": true,
+    "golden_contracts_23_pass": true,
+    "negative_fixture_count_15": true,
+    "expected_failures_detected_14": true,
+    "valid_optional_case_passed": true,
+    "missed_failures_zero": true,
+    "negative_report_passed": true,
+    "regression_report_passed": true,
+    "uat_report_passed": true,
+    "source_to_target_reconciled": true,
+    "publication_gate_published": true,
+    "sql_evidence_backed": true,
+    "initial_failure_preserved": true
+  },
+  "round3_evidence_security_cost": {
+    "visual_evidence_three_png": true,
+    "readme_embeds_all_visuals": true,
+    "visuals_labeled_as_evidence_summary": true,
+    "closure_has_cost_boundary": true,
+    "live_part4_redshift_workgroup_absent": true,
+    "live_part4_redshift_namespace_absent": true,
+    "sensitive_scan_clean": true,
+    "readme_part5_status_valid": true,
+    "initial_failure_not_misrepresented": true
+  },
+  "secret_hits": [],
+  "round1_passed": true,
+  "round2_passed": true,
+  "round3_passed": true,
+  "passed": true
+}

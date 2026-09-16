@@ -1,0 +1,20 @@
+version: 2
+
+models:
+  - name: int_order_enriched
+    description: Order facts enriched with customer attributes and derived paid amount.
+    columns:
+      - name: order_id
+        data_tests:
+          - not_null
+          - unique
+      - name: customer_id
+        data_tests:
+          - not_null
+      - name: customer_name
+        data_tests:
+          - not_null
+      - name: paid_amount
+        description: Amount recognized only for PAID orders; explicit zero otherwise.
+        data_tests:
+          - not_null

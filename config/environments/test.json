@@ -1,0 +1,13 @@
+{
+  "environment": "test",
+  "resource_prefix": "p09-test",
+  "data_policy": "synthetic_only",
+  "allows_real_pii": false,
+  "approval_required": true,
+  "promotion_from": ["dev"],
+  "cross_environment_references": [],
+  "required_variables": [
+    "P09_TEST_BUCKET",
+    "P09_TEST_DEPLOY_ROLE_ARN"
+  ]
+}

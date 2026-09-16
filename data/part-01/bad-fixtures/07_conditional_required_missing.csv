@@ -1,0 +1,2 @@
+payment_id,payment_status,settlement_id,expected
+PAY-COND,SETTLED,,FAIL

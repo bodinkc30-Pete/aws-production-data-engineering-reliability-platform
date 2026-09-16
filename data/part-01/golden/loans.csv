@@ -1,0 +1,3 @@
+loan_id,customer_id,principal_amount,status,origination_date,is_synthetic
+LOAN001,CUSTOMER001,100.00,ACTIVE,2026-09-01,TRUE
+LOAN002,CUSTOMER002,200.00,ACTIVE,2026-09-02,TRUE

@@ -1,0 +1,45 @@
+{
+  "Comment": "Project 09 Part 6 scheduled incremental orchestration",
+  "StartAt": "DependencyCheck",
+  "States": {
+    "DependencyCheck": {
+      "Type": "Task",
+      "Resource": "arn:aws:states:::aws-sdk:s3:headObject",
+      "Parameters": {
+        "Bucket": "__P09_BUCKET__",
+        "Key": "__DEPENDENCY_KEY__"
+      },
+      "Retry": [
+        {
+          "ErrorEquals": ["S3.S3Exception", "States.TaskFailed"],
+          "IntervalSeconds": 1,
+          "BackoffRate": 2.0,
+          "MaxAttempts": 2
+        }
+      ],
+      "ResultPath": "$.dependency",
+      "Next": "IncrementalLoad"
+    },
+    "IncrementalLoad": {
+      "Type": "Pass",
+      "Result": {"status": "INCREMENTAL_READY", "watermark": "CHECKPOINT_MANAGED_BY_PIPELINE"},
+      "ResultPath": "$.incremental",
+      "Next": "Reconciliation"
+    },
+    "Reconciliation": {
+      "Type": "Pass",
+      "Result": {"status": "PASS"},
+      "ResultPath": "$.reconciliation",
+      "Next": "PublicationGate"
+    },
+    "PublicationGate": {
+      "Type": "Choice",
+      "Choices": [
+        {"Variable": "$.reconciliation.status", "StringEquals": "PASS", "Next": "Published"}
+      ],
+      "Default": "Blocked"
+    },
+    "Published": {"Type": "Pass", "Result": {"publication": "PUBLISHED"}, "End": true},
+    "Blocked": {"Type": "Fail", "Error": "ReconciliationFailed"}
+  }
+}

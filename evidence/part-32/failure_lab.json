@@ -1,0 +1,59 @@
+{
+  "part": 32,
+  "missing_lineage_edge": {
+    "detected": true,
+    "details": [
+      {
+        "upstream": "model.p09_analytics.int_order_enriched",
+        "downstream": "model.p09_analytics.fct_orders"
+      }
+    ]
+  },
+  "renamed_field": {
+    "detected": true,
+    "affected_datasets": [
+      "model.p09_analytics.stg_orders",
+      "model.p09_analytics.int_order_enriched",
+      "model.p09_analytics.fct_orders",
+      "exposure.p09_analytics.retail_order_reporting"
+    ],
+    "affected_fields": [
+      {
+        "dataset": "model.p09_analytics.stg_orders",
+        "field": "amount",
+        "transformation": "CAST"
+      },
+      {
+        "dataset": "model.p09_analytics.int_order_enriched",
+        "field": "amount",
+        "transformation": "IDENTITY"
+      },
+      {
+        "dataset": "model.p09_analytics.int_order_enriched",
+        "field": "paid_amount",
+        "transformation": "CONDITIONAL"
+      },
+      {
+        "dataset": "model.p09_analytics.fct_orders",
+        "field": "amount",
+        "transformation": "IDENTITY"
+      },
+      {
+        "dataset": "model.p09_analytics.fct_orders",
+        "field": "paid_amount",
+        "transformation": "IDENTITY"
+      }
+    ]
+  },
+  "orphan_model": {
+    "detected": true,
+    "orphan_models": [
+      "model.p09_analytics.unlinked_model"
+    ]
+  },
+  "stale_lineage_metadata": {
+    "detected": true,
+    "metadata_age_hours": 137.8333
+  },
+  "passed": true
+}

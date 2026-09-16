@@ -1,0 +1,3 @@
+oidc-claim-proof	Request and validate GitHub OIDC claims	2026-09-14T09:32:45.2558428Z OIDC audience=sts.amazonaws.com
+oidc-claim-proof	Request and validate GitHub OIDC claims	2026-09-14T09:32:45.2563338Z OIDC subject=repo:bodinkc30-Pete@302559130/project-09-aws-production-data-engineering-reliability-platform@1369026583:environment:dev
+oidc-claim-proof	Request and validate GitHub OIDC claims	2026-09-14T09:32:45.2566588Z OIDC environment=dev

@@ -1,0 +1,20 @@
+{
+  "part": 18,
+  "stream_mode": "PROVISIONED",
+  "shard_count": 2,
+  "retention_hours": 24,
+  "partition_key_strategy": "tenant_id:entity_id high-cardinality stable key",
+  "checkpoint_scope": "per_shard",
+  "checkpoint_commit": "after_successful_batch",
+  "dedup_key": "event_id",
+  "allowed_lateness_seconds": 300,
+  "replay_start": "last_successful_checkpoint",
+  "checkpoint_loss_recovery": "TRIM_HORIZON_with_idempotent_dedup",
+  "iterator_age_alarm_ms": 43200000,
+  "hot_shard_record_rate_threshold": 1000,
+  "hot_shard_share_threshold": 0.60,
+  "enhanced_metrics": ["IncomingBytes", "IncomingRecords", "WriteProvisionedThroughputExceeded", "ReadProvisionedThroughputExceeded", "IteratorAgeMilliseconds"],
+  "aws_runtime_status": "NOT_RUN_SESSION_EXPIRED",
+  "persistent_resources_created": false,
+  "portfolio_claim": "Local-compatible reliability runtime plus Terraform design"
+}

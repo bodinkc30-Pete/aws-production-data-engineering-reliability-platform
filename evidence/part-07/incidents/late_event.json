@@ -1,0 +1,25 @@
+{
+  "incident_id": "P09-P7-LATE_EVENT",
+  "status": "DETECTED",
+  "expected_behavior": "Corruption must be detected and publication blocked.",
+  "actual_behavior": "Fixture evaluated as EXPECTED_FAIL_DETECTED.",
+  "detection": "LATE_RECORD",
+  "incident": {
+    "slug": "late_event",
+    "title": "Late event",
+    "execution_mode": "LOCAL_REAL_DATA_FIXTURE",
+    "severity": "HIGH",
+    "expected_behavior": "Corruption must be detected and publication blocked.",
+    "actual_behavior": "Fixture evaluated as EXPECTED_FAIL_DETECTED.",
+    "detection": "LATE_RECORD",
+    "technical_status": "FAILED",
+    "data_status": "FAIL",
+    "publication_status": "BLOCKED",
+    "passed": true,
+    "details": {
+      "fixture": "11_late_record.csv",
+      "rule": "LATE_RECORD",
+      "outcome": "EXPECTED_FAIL_DETECTED"
+    }
+  }
+}

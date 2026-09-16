@@ -1,0 +1,35 @@
+﻿{
+    "part":  23,
+    "status":  "CLOSED",
+    "portfolio_claim":  "Local-compatible Iceberg snapshot/evolution/compaction semantics plus validated Glue/S3 design and remote CI proof",
+    "round_1_requirements_structure":  {
+                                           "iceberg_table_design_present":  true,
+                                           "snapshot_time_travel_present":  true,
+                                           "compaction_strategy_present":  true,
+                                           "partition_evolution_present":  true,
+                                           "glue_catalog_integration_present":  true,
+                                           "passed":  true
+                                       },
+    "round_2_runtime_tests_failure_behavior":  {
+                                                   "part23_tests_passed":  17,
+                                                   "full_regression_passed":  312,
+                                                   "conflicting_write_blocked":  true,
+                                                   "bad_schema_evolution_blocked":  true,
+                                                   "small_file_compaction_proved":  true,
+                                                   "rollback_to_prior_snapshot_proved":  true,
+                                                   "query_consistency_proved":  true,
+                                                   "remote_ci_run":  34919978939,
+                                                   "remote_ci_passed":  true,
+                                                   "passed":  true
+                                               },
+    "round_3_evidence_security_cost":  {
+                                           "repository_hygiene_passed":  true,
+                                           "sensitive_findings":  0,
+                                           "terraform_fmt_validate_passed":  true,
+                                           "persistent_aws_resources_created":  false,
+                                           "authenticated_aws_runtime_claimed":  false,
+                                           "incremental_aws_cost":  0,
+                                           "passed":  true
+                                       },
+    "all_rounds_passed":  true
+}

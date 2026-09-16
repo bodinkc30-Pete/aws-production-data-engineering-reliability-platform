@@ -1,0 +1,12 @@
+{
+  "state_machine": "p09-part6-orchestrator",
+  "execution_name": "evidence-041008",
+  "status": "SUCCEEDED",
+  "input": {
+    "trigger": "manual_evidence"
+  },
+  "output": {
+    "publication": "PUBLISHED"
+  },
+  "passed": true
+}

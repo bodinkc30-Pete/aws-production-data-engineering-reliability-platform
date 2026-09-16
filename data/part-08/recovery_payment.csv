@@ -1,0 +1,2 @@
+transaction_id,amount,correction_status,is_synthetic
+BAD01,50.00,CONTROLLED_SOURCE_CORRECTION,TRUE

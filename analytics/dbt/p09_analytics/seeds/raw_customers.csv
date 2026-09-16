@@ -1,0 +1,4 @@
+customer_id,customer_name,region,is_synthetic
+C001,Alice,TH,TRUE
+C002,Bob,SG,TRUE
+C003,Carla,MY,TRUE

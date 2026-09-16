@@ -1,0 +1,22 @@
+{
+  "Sqls": [
+    "create schema if not exists staging;",
+    "create schema if not exists core;",
+    "create schema if not exists mart;",
+    "create schema if not exists audit;",
+    "create table if not exists staging.products(product_id varchar(64),sku varchar(64),product_name varchar(256),category varchar(128),unit_price varchar(64),is_synthetic varchar(16));",
+    "create table if not exists staging.orders(order_id varchar(64),order_date varchar(64),product_id varchar(64),quantity varchar(64),gross_amount varchar(64),payment_status varchar(64),is_synthetic varchar(16));",
+    "create table if not exists staging.shop_daily(business_date varchar(64),shop_id varchar(64),orders varchar(64),units varchar(64),revenue varchar(64),ad_spend varchar(64),is_synthetic varchar(16));",
+    "create table if not exists staging.campaign_daily(business_date varchar(64),campaign_id varchar(64),impressions varchar(64),clicks varchar(64),spend varchar(64),revenue varchar(64),is_synthetic varchar(16));",
+    "create table if not exists staging.vending_machines(machine_id varchar(64),location_code varchar(64),machine_model varchar(128),status varchar(64),is_synthetic varchar(16));",
+    "create table if not exists staging.vending_sales(sale_id varchar(64),machine_id varchar(64),business_ts varchar(64),product_id varchar(64),quantity varchar(64),amount varchar(64),payment_method varchar(64),is_synthetic varchar(16));",
+    "create table if not exists staging.machine_events(event_id varchar(64),machine_id varchar(64),event_ts varchar(64),event_type varchar(128),event_value varchar(256),is_synthetic varchar(16));",
+    "create table if not exists staging.machine_inventory(machine_id varchar(64),product_id varchar(64),business_ts varchar(64),on_hand_qty varchar(64),capacity_qty varchar(64),is_synthetic varchar(16));"
+  ],
+  "Database": "p09db",
+  "WorkgroupName": "p09-dev-wg",
+  "StatementName": "p09-part4-ddl-01",
+  "ClientToken": "813df3418a8242e1b63d97281a7d15f4",
+  "ExecutionMode": "TRANSACTION",
+  "ResultFormat": "JSON"
+}

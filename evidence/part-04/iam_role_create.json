@@ -1,0 +1,24 @@
+{
+    "Role": {
+        "Path": "/",
+        "RoleName": "p09-dev-redshift-role",
+        "RoleId": "REDACTED_IAM_ROLE_ID",
+        "Arn": "arn:aws:iam::REDACTED_AWS_ACCOUNT_ID:role/p09-dev-redshift-role",
+        "CreateDate": "2026-09-11T02:24:32+00:00",
+        "AssumeRolePolicyDocument": {
+            "Version": "2012-10-17",
+            "Statement": [
+                {
+                    "Effect": "Allow",
+                    "Principal": {
+                        "Service": [
+                            "redshift.amazonaws.com",
+                            "redshift-serverless.amazonaws.com"
+                        ]
+                    },
+                    "Action": "sts:AssumeRole"
+                }
+            ]
+        }
+    }
+}

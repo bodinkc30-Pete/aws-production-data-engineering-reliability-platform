@@ -1,0 +1,491 @@
+{
+  "Records": [
+    [
+      {
+        "stringValue": "audit"
+      },
+      {
+        "stringValue": "ctl_pipeline_run"
+      }
+    ],
+    [
+      {
+        "stringValue": "audit"
+      },
+      {
+        "stringValue": "ctl_publication_gate"
+      }
+    ],
+    [
+      {
+        "stringValue": "audit"
+      },
+      {
+        "stringValue": "ctl_reconciliation"
+      }
+    ],
+    [
+      {
+        "stringValue": "core"
+      },
+      {
+        "stringValue": "dim_account"
+      }
+    ],
+    [
+      {
+        "stringValue": "core"
+      },
+      {
+        "stringValue": "dim_branch"
+      }
+    ],
+    [
+      {
+        "stringValue": "core"
+      },
+      {
+        "stringValue": "dim_channel"
+      }
+    ],
+    [
+      {
+        "stringValue": "core"
+      },
+      {
+        "stringValue": "dim_creator"
+      }
+    ],
+    [
+      {
+        "stringValue": "core"
+      },
+      {
+        "stringValue": "dim_customer"
+      }
+    ],
+    [
+      {
+        "stringValue": "core"
+      },
+      {
+        "stringValue": "dim_date"
+      }
+    ],
+    [
+      {
+        "stringValue": "core"
+      },
+      {
+        "stringValue": "dim_financial_product"
+      }
+    ],
+    [
+      {
+        "stringValue": "core"
+      },
+      {
+        "stringValue": "dim_machine"
+      }
+    ],
+    [
+      {
+        "stringValue": "core"
+      },
+      {
+        "stringValue": "dim_merchant"
+      }
+    ],
+    [
+      {
+        "stringValue": "core"
+      },
+      {
+        "stringValue": "dim_product"
+      }
+    ],
+    [
+      {
+        "stringValue": "core"
+      },
+      {
+        "stringValue": "dim_sku"
+      }
+    ],
+    [
+      {
+        "stringValue": "core"
+      },
+      {
+        "stringValue": "dim_store"
+      }
+    ],
+    [
+      {
+        "stringValue": "core"
+      },
+      {
+        "stringValue": "fact_account_balance_daily"
+      }
+    ],
+    [
+      {
+        "stringValue": "core"
+      },
+      {
+        "stringValue": "fact_campaign_daily"
+      }
+    ],
+    [
+      {
+        "stringValue": "core"
+      },
+      {
+        "stringValue": "fact_card_transaction"
+      }
+    ],
+    [
+      {
+        "stringValue": "core"
+      },
+      {
+        "stringValue": "fact_creator_payment"
+      }
+    ],
+    [
+      {
+        "stringValue": "core"
+      },
+      {
+        "stringValue": "fact_deposit_balance"
+      }
+    ],
+    [
+      {
+        "stringValue": "core"
+      },
+      {
+        "stringValue": "fact_inventory_movement"
+      }
+    ],
+    [
+      {
+        "stringValue": "core"
+      },
+      {
+        "stringValue": "fact_loan"
+      }
+    ],
+    [
+      {
+        "stringValue": "core"
+      },
+      {
+        "stringValue": "fact_loan_repayment"
+      }
+    ],
+    [
+      {
+        "stringValue": "core"
+      },
+      {
+        "stringValue": "fact_order_item"
+      }
+    ],
+    [
+      {
+        "stringValue": "core"
+      },
+      {
+        "stringValue": "fact_payment"
+      }
+    ],
+    [
+      {
+        "stringValue": "core"
+      },
+      {
+        "stringValue": "fact_settlement"
+      }
+    ],
+    [
+      {
+        "stringValue": "core"
+      },
+      {
+        "stringValue": "fact_shop_daily"
+      }
+    ],
+    [
+      {
+        "stringValue": "core"
+      },
+      {
+        "stringValue": "fact_transaction"
+      }
+    ],
+    [
+      {
+        "stringValue": "core"
+      },
+      {
+        "stringValue": "fact_vending_event"
+      }
+    ],
+    [
+      {
+        "stringValue": "core"
+      },
+      {
+        "stringValue": "fact_vending_sale"
+      }
+    ],
+    [
+      {
+        "stringValue": "mart"
+      },
+      {
+        "stringValue": "creator_payment_summary"
+      }
+    ],
+    [
+      {
+        "stringValue": "mart"
+      },
+      {
+        "stringValue": "daily_commerce"
+      }
+    ],
+    [
+      {
+        "stringValue": "mart"
+      },
+      {
+        "stringValue": "financial_daily"
+      }
+    ],
+    [
+      {
+        "stringValue": "mart"
+      },
+      {
+        "stringValue": "vending_daily"
+      }
+    ],
+    [
+      {
+        "stringValue": "staging"
+      },
+      {
+        "stringValue": "account_balances_daily"
+      }
+    ],
+    [
+      {
+        "stringValue": "staging"
+      },
+      {
+        "stringValue": "accounts"
+      }
+    ],
+    [
+      {
+        "stringValue": "staging"
+      },
+      {
+        "stringValue": "campaign_daily"
+      }
+    ],
+    [
+      {
+        "stringValue": "staging"
+      },
+      {
+        "stringValue": "card_transactions"
+      }
+    ],
+    [
+      {
+        "stringValue": "staging"
+      },
+      {
+        "stringValue": "creator_payments"
+      }
+    ],
+    [
+      {
+        "stringValue": "staging"
+      },
+      {
+        "stringValue": "creators"
+      }
+    ],
+    [
+      {
+        "stringValue": "staging"
+      },
+      {
+        "stringValue": "customers"
+      }
+    ],
+    [
+      {
+        "stringValue": "staging"
+      },
+      {
+        "stringValue": "deposits"
+      }
+    ],
+    [
+      {
+        "stringValue": "staging"
+      },
+      {
+        "stringValue": "live_sessions"
+      }
+    ],
+    [
+      {
+        "stringValue": "staging"
+      },
+      {
+        "stringValue": "loan_repayments"
+      }
+    ],
+    [
+      {
+        "stringValue": "staging"
+      },
+      {
+        "stringValue": "loans"
+      }
+    ],
+    [
+      {
+        "stringValue": "staging"
+      },
+      {
+        "stringValue": "machine_events"
+      }
+    ],
+    [
+      {
+        "stringValue": "staging"
+      },
+      {
+        "stringValue": "machine_inventory"
+      }
+    ],
+    [
+      {
+        "stringValue": "staging"
+      },
+      {
+        "stringValue": "merchants"
+      }
+    ],
+    [
+      {
+        "stringValue": "staging"
+      },
+      {
+        "stringValue": "orders"
+      }
+    ],
+    [
+      {
+        "stringValue": "staging"
+      },
+      {
+        "stringValue": "payments"
+      }
+    ],
+    [
+      {
+        "stringValue": "staging"
+      },
+      {
+        "stringValue": "products"
+      }
+    ],
+    [
+      {
+        "stringValue": "staging"
+      },
+      {
+        "stringValue": "semantic_states"
+      }
+    ],
+    [
+      {
+        "stringValue": "staging"
+      },
+      {
+        "stringValue": "settlements"
+      }
+    ],
+    [
+      {
+        "stringValue": "staging"
+      },
+      {
+        "stringValue": "shop_daily"
+      }
+    ],
+    [
+      {
+        "stringValue": "staging"
+      },
+      {
+        "stringValue": "transactions"
+      }
+    ],
+    [
+      {
+        "stringValue": "staging"
+      },
+      {
+        "stringValue": "vending_machines"
+      }
+    ],
+    [
+      {
+        "stringValue": "staging"
+      },
+      {
+        "stringValue": "vending_sales"
+      }
+    ]
+  ],
+  "ColumnMetadata": [
+    {
+      "isCaseSensitive": true,
+      "isCurrency": false,
+      "isSigned": false,
+      "label": "table_schema",
+      "name": "table_schema",
+      "nullable": 1,
+      "precision": 65535,
+      "scale": 0,
+      "schemaName": "information_schema",
+      "tableName": "tables",
+      "typeName": "varchar",
+      "length": 0
+    },
+    {
+      "isCaseSensitive": true,
+      "isCurrency": false,
+      "isSigned": false,
+      "label": "table_name",
+      "name": "table_name",
+      "nullable": 1,
+      "precision": 65535,
+      "scale": 0,
+      "schemaName": "information_schema",
+      "tableName": "tables",
+      "typeName": "varchar",
+      "length": 0
+    }
+  ],
+  "TotalNumRows": 57
+}

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="900" viewBox="0 0 1400 900">
+<rect width="1400" height="900" fill="white"/>
+<text x="700" y="55" text-anchor="middle" font-family="Arial" font-size="28" font-weight="bold">Project 09 — AWS Production Data Engineering &amp; Reliability Platform</text>
+<text x="700" y="88" text-anchor="middle" font-family="Arial" font-size="18">Part 0 Target Architecture Baseline</text>
+<g font-family="Arial" font-size="17" text-anchor="middle">
+<rect x="70" y="180" width="210" height="100" rx="14" fill="#eef2f7" stroke="#333"/><text x="175" y="220">Sources</text><text x="175" y="248">Files / API / DB / Events</text>
+<rect x="350" y="180" width="210" height="100" rx="14" fill="#eef2f7" stroke="#333"/><text x="455" y="220">Amazon S3</text><text x="455" y="248">Raw → Bronze → Silver</text>
+<rect x="630" y="180" width="210" height="100" rx="14" fill="#eef2f7" stroke="#333"/><text x="735" y="220">AWS Glue / PySpark</text><text x="735" y="248">Catalog + Transform</text>
+<rect x="910" y="180" width="210" height="100" rx="14" fill="#eef2f7" stroke="#333"/><text x="1015" y="215">DQ + Contracts</text><text x="1015" y="243">Reconciliation + Tests</text>
+<rect x="1190" y="180" width="160" height="100" rx="14" fill="#eef2f7" stroke="#333"/><text x="1270" y="220">Redshift</text><text x="1270" y="248">Core / Marts</text>
+<rect x="350" y="440" width="250" height="100" rx="14" fill="#eef2f7" stroke="#333"/><text x="475" y="480">Rejected / Quarantine</text><text x="475" y="508">Traceable bad data</text>
+<rect x="750" y="440" width="300" height="100" rx="14" fill="#eef2f7" stroke="#333"/><text x="900" y="478">CloudWatch + Alerts</text><text x="900" y="506">Incident / RCA / Recovery</text>
+<rect x="550" y="650" width="300" height="100" rx="14" fill="#eef2f7" stroke="#333"/><text x="700" y="688">Prevent Recurrence</text><text x="700" y="716">Regression + Guardrail + Runbook</text>
+<rect x="930" y="650" width="330" height="100" rx="14" fill="#eef2f7" stroke="#333"/><text x="1095" y="688">Security / Governance / IaC</text><text x="1095" y="716">IAM + KMS + Terraform + CI/CD</text>
+</g>
+<g stroke="#333" stroke-width="3" fill="none" marker-end="url(#a)"><defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#333"/></marker></defs>
+<path d="M280 230 H350"/><path d="M560 230 H630"/><path d="M840 230 H910"/><path d="M1120 230 H1190"/><path d="M1015 280 C1015 360 600 360 475 440"/><path d="M735 280 V380 H900 V440"/><path d="M1270 280 C1270 370 1050 370 950 440"/><path d="M900 540 C900 600 760 600 700 650"/><path d="M700 650 C600 590 600 370 735 280"/></g>
+<text x="700" y="840" text-anchor="middle" font-family="Arial" font-size="16">Anchor domain: Retail / E-commerce / Vending / Payment • Expansion: Synthetic Banking / Financial</text>
+</svg>

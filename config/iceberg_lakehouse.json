@@ -1,0 +1,22 @@
+{
+  "part": 23,
+  "table_format": "apache_iceberg",
+  "format_version": 2,
+  "file_format": "parquet",
+  "catalog": "aws_glue_data_catalog",
+  "warehouse_prefix_template": "s3://${PROJECT_BUCKET_NAME}/lakehouse/",
+  "table_name": "orders_iceberg",
+  "primary_key": "order_id",
+  "snapshot_retention_count": 10,
+  "compaction_strategy": "binpack",
+  "target_file_size_bytes": 536870912,
+  "small_file_threshold_ratio": 0.75,
+  "partition_spec_v1": ["days(event_ts)"],
+  "partition_spec_v2": ["days(event_ts)", "bucket(16, tenant_id)"],
+  "schema_evolution_policy": "additive_nullable_only",
+  "commit_model": "optimistic_concurrency_base_snapshot",
+  "rollback_model": "new_snapshot_from_prior_snapshot_state",
+  "aws_runtime_status": "NOT_RUN_SESSION_EXPIRED_COST_NOT_APPROVED",
+  "persistent_resources_created": false,
+  "portfolio_claim": "Local-compatible Iceberg snapshot/evolution/compaction semantics plus validated AWS Glue/S3 design"
+}

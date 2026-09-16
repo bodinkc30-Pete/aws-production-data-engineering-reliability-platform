@@ -1,0 +1,37 @@
+﻿{
+    "part":  26,
+    "status":  "CLOSED",
+    "portfolio_claim":  "Actual local DuckDB SCD2/MERGE runtime plus Redshift-compatible temporal SQL design and remote CI proof",
+    "round_1_requirements_structure":  {
+                                           "scd_type_2":  true,
+                                           "merge_upsert_rules":  true,
+                                           "surrogate_keys":  true,
+                                           "effective_dates":  true,
+                                           "late_corrections":  true,
+                                           "duplicate_change_handling":  true,
+                                           "passed":  true
+                                       },
+    "round_2_runtime_tests_failure_behavior":  {
+                                                   "part26_tests_passed":  19,
+                                                   "full_regression_passed":  364,
+                                                   "actual_duckdb_runtime_passed":  true,
+                                                   "duplicate_update_proved":  true,
+                                                   "out_of_order_change_proved":  true,
+                                                   "overlap_detection_proved":  true,
+                                                   "deleted_source_entity_proved":  true,
+                                                   "source_to_target_reconciliation_proved":  true,
+                                                   "remote_ci_run":  34926050968,
+                                                   "remote_ci_passed":  true,
+                                                   "passed":  true
+                                               },
+    "round_3_evidence_security_cost":  {
+                                           "repository_hygiene_passed":  true,
+                                           "sensitive_findings":  0,
+                                           "terraform_root_validate_passed":  true,
+                                           "persistent_aws_resources_created":  false,
+                                           "authenticated_aws_runtime_claimed":  false,
+                                           "incremental_aws_resource_cost":  0,
+                                           "passed":  true
+                                       },
+    "all_rounds_passed":  true
+}

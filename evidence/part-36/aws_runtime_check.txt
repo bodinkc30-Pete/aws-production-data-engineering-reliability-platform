@@ -1,0 +1,6 @@
+Part 36 AWS runtime classification: NOT CLAIMED
+Execution mode: deterministic local recovery simulation + Terraform validate
+Authenticated AWS Backup execution: false
+Persistent AWS resources created: false
+AWS API mutations performed: 0
+Incremental AWS resource cost: 0

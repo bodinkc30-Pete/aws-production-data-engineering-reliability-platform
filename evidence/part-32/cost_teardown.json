@@ -1,0 +1,11 @@
+﻿{
+    "part":  32,
+    "aws_identity_exit_code":  255,
+    "aws_runtime_status":  "NOT_REQUIRED_LOCAL_METADATA_RUNTIME",
+    "persistent_resources_created":  false,
+    "lineage_backend_deployed":  false,
+    "aws_api_mutations":  0,
+    "incremental_aws_resource_cost":  0,
+    "teardown_required":  false,
+    "passed":  true
+}

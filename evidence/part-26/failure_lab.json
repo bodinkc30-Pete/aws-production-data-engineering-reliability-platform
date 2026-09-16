@@ -1,0 +1,82 @@
+{
+  "part": 26,
+  "runtime": "deterministic_failure_lab",
+  "before_late_correction": [
+    {
+      "customer_sk": 3233650339579011668,
+      "customer_id": "C001",
+      "segment": "RETAIL",
+      "kyc_status": "PENDING",
+      "effective_from": "2026-01-01 00:00:00",
+      "effective_to": "2026-03-01 00:00:00",
+      "is_current": false,
+      "is_deleted": false,
+      "source_event_id": "e1"
+    },
+    {
+      "customer_sk": 4062861486665764332,
+      "customer_id": "C001",
+      "segment": "PREMIUM",
+      "kyc_status": "VERIFIED",
+      "effective_from": "2026-03-01 00:00:00",
+      "effective_to": null,
+      "is_current": true,
+      "is_deleted": false,
+      "source_event_id": "e2"
+    }
+  ],
+  "after_late_correction": [
+    {
+      "customer_sk": 3233650339579011668,
+      "customer_id": "C001",
+      "segment": "RETAIL",
+      "kyc_status": "PENDING",
+      "effective_from": "2026-01-01 00:00:00",
+      "effective_to": "2026-02-01 00:00:00",
+      "is_current": false,
+      "is_deleted": false,
+      "source_event_id": "e1"
+    },
+    {
+      "customer_sk": 5588108131439101407,
+      "customer_id": "C001",
+      "segment": "RETAIL",
+      "kyc_status": "VERIFIED",
+      "effective_from": "2026-02-01 00:00:00",
+      "effective_to": "2026-03-01 00:00:00",
+      "is_current": false,
+      "is_deleted": false,
+      "source_event_id": "e3"
+    },
+    {
+      "customer_sk": 4062861486665764332,
+      "customer_id": "C001",
+      "segment": "PREMIUM",
+      "kyc_status": "VERIFIED",
+      "effective_from": "2026-03-01 00:00:00",
+      "effective_to": null,
+      "is_current": true,
+      "is_deleted": false,
+      "source_event_id": "e2"
+    }
+  ],
+  "duplicate_update_status": "DUPLICATE_EVENT_IGNORED",
+  "out_of_order_status": "APPLIED_LATE_CHANGE",
+  "out_of_order_history_valid": true,
+  "overlapping_validity_detected": true,
+  "deleted_source_status": "APPLIED",
+  "deleted_source_tombstone_current": true,
+  "deleted_entity_excluded_from_active_current": true,
+  "source_to_target_reconciliation": {
+    "source_events_received": 6,
+    "source_events_applied": 5,
+    "duplicate_or_noop_events": 1,
+    "rejected_events": 0,
+    "canonical_events": 5,
+    "target_history_rows": 5,
+    "current_rows": 2,
+    "active_current_rows": 1,
+    "passed": true
+  },
+  "passed": true
+}

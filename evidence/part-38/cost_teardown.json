@@ -1,0 +1,13 @@
+{
+    "part":  38,
+    "exact_bill_claimed":  false,
+    "incremental_aws_resource_cost":  0,
+    "resource_mutations":  0,
+    "teardown_required":  false,
+    "note":  "Part 38 is an acceptance/release layer and creates no AWS resources.",
+    "billing_data_verified":  false,
+    "credits_verified":  false,
+    "persistent_resources_created":  false,
+    "credit_balance_claimed":  false,
+    "teardown_verified":  true
+}

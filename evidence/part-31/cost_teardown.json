@@ -1,0 +1,13 @@
+﻿{
+    "part":  31,
+    "aws_identity_exit_code":  255,
+    "aws_runtime_status":  "NOT_RUN_SESSION_EXPIRED_COST_NOT_APPROVED",
+    "persistent_resources_created":  false,
+    "eventbridge_buses_created":  0,
+    "sns_topics_created":  0,
+    "sqs_dlqs_created":  0,
+    "auto_remediations_executed_on_aws":  0,
+    "incremental_aws_resource_cost":  0,
+    "teardown_required":  false,
+    "passed":  true
+}

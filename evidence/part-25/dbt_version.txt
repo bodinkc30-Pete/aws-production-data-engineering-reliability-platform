@@ -1,0 +1,8 @@
+Core:
+  - installed: 1.12.4
+  - latest:    1.12.4 - Up to date!
+
+Plugins:
+  - duckdb: 1.11.0 - Up to date!
+
+

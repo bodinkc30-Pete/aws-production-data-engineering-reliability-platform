@@ -1,0 +1,69 @@
+{
+  "part": 22,
+  "runtime": "deterministic_simulation",
+  "timeline": [
+    {
+      "message_id": "m-invalid",
+      "step": "permanent_invalid",
+      "status": "DLQ"
+    },
+    {
+      "message_id": "m-transient",
+      "step": "transient_first_failure",
+      "status": "RETRY"
+    },
+    {
+      "message_id": "m-transient",
+      "step": "transient_recovered",
+      "status": "PROCESSED"
+    },
+    {
+      "message_id": "m-poison",
+      "step": "retry_exhausted",
+      "status": "DLQ"
+    },
+    {
+      "message_id": "m-good",
+      "step": "valid_traffic",
+      "status": "PROCESSED"
+    },
+    {
+      "message_id": "m-invalid",
+      "step": "redrive_without_approval",
+      "status": "REDRIVE_BLOCKED"
+    },
+    {
+      "message_id": "m-invalid",
+      "step": "redrive_after_correction",
+      "status": "REDRIVE_READY"
+    },
+    {
+      "message_id": "m-invalid",
+      "step": "redrive_processed",
+      "status": "PROCESSED"
+    }
+  ],
+  "permanent_invalid_contained": true,
+  "transient_retried_then_recovered": true,
+  "poison_after_retry_boundary_contained": true,
+  "redrive_blocked_without_approval": true,
+  "corrected_redrive_succeeded": true,
+  "valid_traffic_preserved": true,
+  "before_redrive_reconciliation": {
+    "received": 4,
+    "processed": 2,
+    "retrying": 0,
+    "dlq": 2,
+    "accounted": 4,
+    "passed": true
+  },
+  "after_redrive_reconciliation": {
+    "received": 4,
+    "processed": 3,
+    "retrying": 0,
+    "dlq": 1,
+    "accounted": 4,
+    "passed": true
+  },
+  "passed": true
+}

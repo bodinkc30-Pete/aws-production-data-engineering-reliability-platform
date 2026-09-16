@@ -1,0 +1,23 @@
+{
+  "repository": "bodinkc30-Pete/project-09-aws-production-data-engineering-reliability-platform",
+  "visibility": "PRIVATE",
+  "default_branch": "main",
+  "remote_commit_count": 2,
+  "sanitized_release_history": true,
+  "canonical_history_pushed": false,
+  "canonical_local_remote_count": 0,
+  "release_tag": "v1.0.0",
+  "release_tag_commit": "8e9f66b",
+  "main_commit_at_initial_publish": "ea9f7a6",
+  "github_release_published": true,
+  "github_actions_run_id": 34790553772,
+  "github_actions_conclusion": "success",
+  "remote_regression_tests": 171,
+  "remote_regression_conclusion": "success",
+  "terraform_validate_conclusion": "success",
+  "terraform_authenticated_job": "skipped_manual_only",
+  "remote_clone_current_tree_sensitive_findings": 0,
+  "remote_clone_history_text_blobs_scanned": 395,
+  "remote_clone_history_sensitive_findings": 0,
+  "passed": true
+}

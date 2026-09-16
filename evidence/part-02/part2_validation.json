@@ -1,0 +1,21 @@
+{
+  "part": "Part 2 - AWS Infrastructure & Raw Ingestion",
+  "checks": {
+    "required_artifacts": true,
+    "ingestion_23_of_23": true,
+    "raw_landing_passed": true,
+    "security_passed": true,
+    "anonymous_access_denied": true,
+    "encryption_enabled": true,
+    "versioning_enabled": true,
+    "lifecycle_enabled": true,
+    "audit_metadata_defined": true,
+    "no_custom_domain": true,
+    "terraform_validate_passed": true,
+    "terraform_plan_clean_shape": true,
+    "no_expensive_always_on_compute": true
+  },
+  "passed": true,
+  "uploaded_objects": 23,
+  "custom_domain_required": false
+}

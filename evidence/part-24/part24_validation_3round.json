@@ -1,0 +1,35 @@
+﻿{
+    "part":  24,
+    "status":  "CLOSED",
+    "portfolio_claim":  "Deterministic Athena optimization and cost model plus validated Glue partition-projection/Athena workgroup design and remote CI proof",
+    "round_1_requirements_structure":  {
+                                           "partition_projection_present":  true,
+                                           "predicate_pushdown_present":  true,
+                                           "column_pruning_present":  true,
+                                           "file_size_strategy_present":  true,
+                                           "bytes_scanned_measurement_present":  true,
+                                           "passed":  true
+                                       },
+    "round_2_runtime_tests_failure_behavior":  {
+                                                   "part24_tests_passed":  18,
+                                                   "full_regression_passed":  330,
+                                                   "full_scan_guard_proved":  true,
+                                                   "missing_partition_proved":  true,
+                                                   "malformed_parquet_proved":  true,
+                                                   "stale_catalog_proved":  true,
+                                                   "before_after_measurement_proved":  true,
+                                                   "remote_ci_run":  34921364530,
+                                                   "remote_ci_passed":  true,
+                                                   "passed":  true
+                                               },
+    "round_3_evidence_security_cost":  {
+                                           "repository_hygiene_passed":  true,
+                                           "sensitive_findings":  0,
+                                           "terraform_fmt_validate_passed":  true,
+                                           "persistent_aws_resources_created":  false,
+                                           "authenticated_aws_runtime_claimed":  false,
+                                           "incremental_aws_resource_cost":  0,
+                                           "passed":  true
+                                       },
+    "all_rounds_passed":  true
+}

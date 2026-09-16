@@ -1,0 +1,13 @@
+state_id,semantic_state,example_value,meaning,is_synthetic
+SS001,MISSING,,value not present or not known,TRUE
+SS002,EMPTY_STRING,,present string with zero length,TRUE
+SS003,WHITESPACE_ONLY,   ,whitespace only,TRUE
+SS004,ZERO,0,observed numeric zero,TRUE
+SS005,UNKNOWN,UNKNOWN,explicitly unknown,TRUE
+SS006,NOT_APPLICABLE,NOT_APPLICABLE,field does not apply,TRUE
+SS007,NOT_COLLECTED,NOT_COLLECTED,source did not collect,TRUE
+SS008,SOURCE_DELAYED,SOURCE_DELAYED,expected but not arrived,TRUE
+SS009,INVALID,INVALID,value violates rules,TRUE
+SS010,REDACTED,REDACTED,privacy removal,TRUE
+SS011,ESTIMATED,ESTIMATED,derived not observed,TRUE
+SS012,SYNTHETIC,SYNTHETIC,generated test value,TRUE

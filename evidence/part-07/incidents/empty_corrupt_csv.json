@@ -1,0 +1,21 @@
+{
+  "incident_id": "P09-P7-EMPTY_CORRUPT_CSV",
+  "status": "DETECTED",
+  "expected_behavior": "Malformed or empty input must fail validation and avoid publish.",
+  "actual_behavior": "Strict CSV parsing rejected malformed quoting.",
+  "detection": "Parser error / zero usable rows.",
+  "incident": {
+    "slug": "empty_corrupt_csv",
+    "title": "Empty / corrupt CSV",
+    "execution_mode": "LOCAL_REAL_PARSER",
+    "severity": "HIGH",
+    "expected_behavior": "Malformed or empty input must fail validation and avoid publish.",
+    "actual_behavior": "Strict CSV parsing rejected malformed quoting.",
+    "detection": "Parser error / zero usable rows.",
+    "technical_status": "FAILED",
+    "data_status": "FAIL",
+    "publication_status": "BLOCKED",
+    "passed": true,
+    "details": {}
+  }
+}

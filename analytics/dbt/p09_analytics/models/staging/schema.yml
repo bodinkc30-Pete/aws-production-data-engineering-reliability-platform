@@ -1,0 +1,43 @@
+version: 2
+
+models:
+  - name: stg_customers
+    description: Clean customer staging model.
+    columns:
+      - name: customer_id
+        description: Customer business key.
+        data_tests:
+          - not_null
+          - unique
+      - name: customer_name
+        data_tests:
+          - not_null
+      - name: region
+        data_tests:
+          - not_null
+
+  - name: stg_orders
+    description: Typed and normalized order staging model.
+    columns:
+      - name: order_id
+        description: Order business key.
+        data_tests:
+          - not_null
+          - unique
+      - name: customer_id
+        description: Customer foreign key.
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('stg_customers')
+                field: customer_id
+      - name: order_ts
+        data_tests:
+          - not_null
+      - name: amount
+        data_tests:
+          - not_null
+      - name: status
+        data_tests:
+          - not_null

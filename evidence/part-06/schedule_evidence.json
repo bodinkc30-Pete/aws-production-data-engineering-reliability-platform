@@ -1,0 +1,9 @@
+{
+  "name": "p09-part6-daily-batch",
+  "schedule_expression": "rate(1 day)",
+  "state": "DISABLED",
+  "target_count": 1,
+  "target_state_machine": "p09-part6-orchestrator",
+  "manual_execution_used_for_deterministic_evidence": true,
+  "passed": true
+}

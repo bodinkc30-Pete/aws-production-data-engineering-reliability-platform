@@ -1,0 +1,82 @@
+﻿schema-contract-policy	Validate schema evolution behavior	2026-09-15T02:07:52.1495229Z 17 passed in 0.08s
+schema-contract-policy	Run compatibility matrix and failure lab	2026-09-15T02:07:52.2093615Z   "passed": true
+schema-contract-policy	Validate schema registry policy	2026-09-15T02:07:52.2485374Z   "passed": true
+regression	Full regression	๏ปฟ2026-09-15T02:08:00.5335550Z ##[group]Run python -m pytest tests -q --disable-warnings --junitxml=evidence/part-11/ci_full_regression.xml
+regression	Full regression	2026-09-15T02:08:00.5336021Z ^[[36;1mpython -m pytest tests -q --disable-warnings --junitxml=evidence/part-11/ci_full_regression.xml^[[0m
+regression	Full regression	2026-09-15T02:08:00.5369221Z shell: /usr/bin/bash -e {0}
+regression	Full regression	2026-09-15T02:08:00.5369365Z env:
+regression	Full regression	2026-09-15T02:08:00.5369518Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.14/x64
+regression	Full regression	2026-09-15T02:08:00.5369758Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.14/x64/lib/pkgconfig
+regression	Full regression	2026-09-15T02:08:00.5369991Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.14/x64
+regression	Full regression	2026-09-15T02:08:00.5370201Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.14/x64
+regression	Full regression	2026-09-15T02:08:00.5370414Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.14/x64
+regression	Full regression	2026-09-15T02:08:00.5370624Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.14/x64/lib
+regression	Full regression	2026-09-15T02:08:00.5370804Z ##[endgroup]
+regression	Full regression	2026-09-15T02:08:02.4056114Z ........................................................................ [ 23%]
+regression	Full regression	2026-09-15T02:08:02.4450906Z ........................................................................ [ 46%]
+regression	Full regression	2026-09-15T02:08:02.4729874Z ........................................................................ [ 69%]
+regression	Full regression	2026-09-15T02:08:02.5010206Z ........................................................................ [ 92%]
+regression	Full regression	2026-09-15T02:08:02.5260179Z ........................                                                 [100%]
+regression	Full regression	2026-09-15T02:08:02.5260752Z 312 passed in 0.53s
+regression	Production-style acceptance	๏ปฟ2026-09-15T02:08:02.5515673Z ##[group]Run python scripts/run_part11_acceptance.py
+regression	Production-style acceptance	2026-09-15T02:08:02.5515921Z ^[[36;1mpython scripts/run_part11_acceptance.py^[[0m
+regression	Production-style acceptance	2026-09-15T02:08:02.5546923Z shell: /usr/bin/bash -e {0}
+regression	Production-style acceptance	2026-09-15T02:08:02.5547066Z env:
+regression	Production-style acceptance	2026-09-15T02:08:02.5547220Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.14/x64
+regression	Production-style acceptance	2026-09-15T02:08:02.5547464Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.14/x64/lib/pkgconfig
+regression	Production-style acceptance	2026-09-15T02:08:02.5547705Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.14/x64
+regression	Production-style acceptance	2026-09-15T02:08:02.5547926Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.14/x64
+regression	Production-style acceptance	2026-09-15T02:08:02.5548293Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.14/x64
+regression	Production-style acceptance	2026-09-15T02:08:02.5548690Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.14/x64/lib
+regression	Production-style acceptance	2026-09-15T02:08:02.5548939Z   P09_REGRESSION_JUNIT: evidence/part-11/ci_full_regression.xml
+regression	Production-style acceptance	2026-09-15T02:08:02.5549130Z ##[endgroup]
+regression	Production-style acceptance	2026-09-15T02:08:02.5864863Z {
+regression	Production-style acceptance	2026-09-15T02:08:02.5870323Z   "run_type": "production-style portfolio acceptance using synthetic/local and previously authenticated AWS evidence",
+regression	Production-style acceptance	2026-09-15T02:08:02.5899089Z   "real_bank_production_claim": false,
+regression	Production-style acceptance	2026-09-15T02:08:02.5899571Z   "golden_datasets": 23,
+regression	Production-style acceptance	2026-09-15T02:08:02.5899942Z   "negative_fixtures": 15,
+regression	Production-style acceptance	2026-09-15T02:08:02.5900299Z   "full_regression": {
+regression	Production-style acceptance	2026-09-15T02:08:02.5900640Z     "tests": 312,
+regression	Production-style acceptance	2026-09-15T02:08:02.5900811Z     "failures": 0,
+regression	Production-style acceptance	2026-09-15T02:08:02.5900983Z     "errors": 0
+regression	Production-style acceptance	2026-09-15T02:08:02.5901147Z   },
+regression	Production-style acceptance	2026-09-15T02:08:02.5901300Z   "checks": {
+regression	Production-style acceptance	2026-09-15T02:08:02.5901499Z     "golden_dataset_count_23": true,
+regression	Production-style acceptance	2026-09-15T02:08:02.5901735Z     "negative_fixture_count_15": true,
+regression	Production-style acceptance	2026-09-15T02:08:02.5901970Z     "part5_quality_passed": true,
+regression	Production-style acceptance	2026-09-15T02:08:02.5902199Z     "part5_regression_passed": true,
+regression	Production-style acceptance	2026-09-15T02:08:02.5902428Z     "part5_uat_passed": true,
+regression	Production-style acceptance	2026-09-15T02:08:02.5902646Z     "silent_failure_detected": true,
+regression	Production-style acceptance	2026-09-15T02:08:02.5902890Z     "publication_blocked_on_data_fail": true,
+regression	Production-style acceptance	2026-09-15T02:08:02.5903163Z     "recovery_and_reconciliation_passed": true,
+regression	Production-style acceptance	2026-09-15T02:08:02.5903479Z     "performance_evidence_passed": true,
+regression	Production-style acceptance	2026-09-15T02:08:02.5903779Z     "security_governance_passed": true,
+regression	Production-style acceptance	2026-09-15T02:08:02.5904030Z     "full_regression_minimum_155_passed": true
+regression	Production-style acceptance	2026-09-15T02:08:02.5904260Z   },
+regression	Production-style acceptance	2026-09-15T02:08:02.5904414Z   "passed": true
+regression	Production-style acceptance	2026-09-15T02:08:02.5904585Z }
+environment-policy	Validate DEV TEST PROD separation	2026-09-15T02:07:50.6021339Z   "passed": true
+event-ingestion-policy	Validate event-driven ingestion behavior	2026-09-15T02:07:52.4805898Z 14 passed in 0.05s
+event-ingestion-policy	Validate event-ingestion policy	2026-09-15T02:07:52.5395192Z   "passed": true
+event-ingestion-policy	Run Part 17 failure lab	2026-09-15T02:07:52.5977213Z   "passed": true
+streaming-reliability-policy	Validate Kinesis reliability behavior	2026-09-15T02:07:56.3041643Z 16 passed in 0.14s
+streaming-reliability-policy	Validate Kinesis reliability policy	2026-09-15T02:07:56.3657903Z   "passed": true
+streaming-reliability-policy	Run Part 18 failure lab	2026-09-15T02:07:56.4161943Z   "passed": true
+dms-cdc-policy	Validate DMS CDC behavior	2026-09-15T02:07:51.4097367Z 13 passed in 0.06s
+dms-cdc-policy	Validate DMS CDC policy	2026-09-15T02:07:51.4837728Z   "passed": true
+dms-cdc-policy	Run Part 19 failure lab	2026-09-15T02:07:51.5823261Z   "passed": true
+replay-backfill-policy	Validate replay and backfill behavior	2026-09-15T02:07:53.4829403Z 15 passed in 0.06s
+replay-backfill-policy	Run Part 21 failure lab	2026-09-15T02:07:53.5663852Z   "passed": true
+replay-backfill-policy	Validate replay control policy	2026-09-15T02:07:53.6090605Z   "passed": true
+oidc-policy	Validate OIDC and IAM boundaries	2026-09-15T02:07:56.4653352Z 12 passed in 0.05s
+repository-hygiene	Repository hygiene gate	2026-09-15T02:07:48.9414627Z   "passed": true
+dlq-operational-policy	Validate DLQ operational routing	2026-09-15T02:07:52.1681881Z 14 passed in 0.07s
+dlq-operational-policy	Run Part 22 failure lab	2026-09-15T02:07:52.2401614Z     "passed": true
+dlq-operational-policy	Run Part 22 failure lab	2026-09-15T02:07:52.2404753Z     "passed": true
+dlq-operational-policy	Run Part 22 failure lab	2026-09-15T02:07:52.2405395Z   "passed": true
+dlq-operational-policy	Validate Part 22 policy	2026-09-15T02:07:52.2764073Z   "passed": true
+iceberg-lakehouse-policy	Validate Iceberg lakehouse behavior	2026-09-15T02:07:51.6164072Z 17 passed in 0.07s
+iceberg-lakehouse-policy	Run Part 23 failure lab	2026-09-15T02:07:51.6977503Z     "passed": true
+iceberg-lakehouse-policy	Run Part 23 failure lab	2026-09-15T02:07:51.6981135Z     "passed": true
+iceberg-lakehouse-policy	Run Part 23 failure lab	2026-09-15T02:07:51.6981745Z   "passed": true
+iceberg-lakehouse-policy	Validate Part 23 policy	2026-09-15T02:07:51.7420013Z   "passed": true

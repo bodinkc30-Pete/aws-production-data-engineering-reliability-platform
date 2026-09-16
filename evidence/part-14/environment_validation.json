@@ -1,0 +1,20 @@
+{
+  "environments": [
+    "dev",
+    "prod",
+    "test"
+  ],
+  "missing_environments": [],
+  "duplicate_resource_prefixes": false,
+  "validation_errors": {
+    "dev": [],
+    "test": [],
+    "prod": []
+  },
+  "promotion_paths": [
+    "dev->test",
+    "test->prod"
+  ],
+  "direct_dev_to_prod_allowed": false,
+  "passed": true
+}

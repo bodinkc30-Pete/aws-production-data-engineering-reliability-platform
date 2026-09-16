@@ -1,0 +1,32 @@
+[
+  {
+    "period": "p19",
+    "metric": "freshness",
+    "value": 75.0,
+    "event": "THRESHOLD_BREACH"
+  },
+  {
+    "period": "p20",
+    "metric": "freshness",
+    "value": 90.0,
+    "event": "SLO_BREACH"
+  },
+  {
+    "period": "p19",
+    "metric": "accuracy",
+    "value": 0.99,
+    "event": "THRESHOLD_BREACH"
+  },
+  {
+    "period": "p20",
+    "metric": "accuracy",
+    "value": 0.98,
+    "event": "SLO_BREACH"
+  },
+  {
+    "period": "p19",
+    "metric": "completeness",
+    "value": 0.991,
+    "event": "DEGRADING"
+  }
+]

@@ -1,0 +1,38 @@
+{
+  "part": 22,
+  "status": "CLOSED",
+  "portfolio_claim": "Local-compatible poison-event containment and controlled SQS DLQ redrive design plus remote CI proof",
+  "round_1_requirements_structure": {
+    "dlq_taxonomy_present": true,
+    "retry_boundary_present": true,
+    "payload_metadata_present": true,
+    "ownership_present": true,
+    "alert_route_present": true,
+    "redrive_criteria_present": true,
+    "passed": true
+  },
+  "round_2_runtime_tests_failure_behavior": {
+    "part22_tests_passed": 14,
+    "full_regression_passed": 295,
+    "permanent_invalid_contained": true,
+    "transient_retry_proved": true,
+    "repeated_poison_contained": true,
+    "corrected_redrive_proved": true,
+    "zero_loss_reconciliation_proved": true,
+    "remote_ci_run": 34918957544,
+    "remote_ci_passed": true,
+    "passed": true
+  },
+  "round_3_evidence_security_cost": {
+    "repository_hygiene_passed": true,
+    "sensitive_findings": 0,
+    "terraform_fmt_validate_passed": true,
+    "persistent_aws_resources_created": false,
+    "authenticated_aws_runtime_claimed": false,
+    "incremental_aws_cost": 0,
+    "redrive_allow_policy": "byQueue",
+    "redrive_rate_per_second": 25,
+    "passed": true
+  },
+  "all_rounds_passed": true
+}

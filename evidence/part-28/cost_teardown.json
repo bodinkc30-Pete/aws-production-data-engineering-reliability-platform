@@ -1,0 +1,12 @@
+﻿{
+    "part":  28,
+    "aws_runtime_status":  "NOT_RUN_SESSION_EXPIRED_COST_NOT_APPROVED",
+    "aws_identity_exit_code":  255,
+    "persistent_resources_created":  false,
+    "s3_objects_created":  0,
+    "athena_queries_executed":  0,
+    "redshift_resources_created":  0,
+    "incremental_aws_resource_cost":  0,
+    "teardown_required":  false,
+    "passed":  true
+}

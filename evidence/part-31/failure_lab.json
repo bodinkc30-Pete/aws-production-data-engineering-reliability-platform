@@ -1,0 +1,80 @@
+{
+  "part": 31,
+  "runtime": "deterministic_incident_routing",
+  "wrong_severity": {
+    "status": "SEVERITY_MISMATCH_BLOCKED",
+    "computed_severity": "SEV1",
+    "routed": false
+  },
+  "duplicate_alert": {
+    "first": "ROUTED",
+    "duplicate": "SUPPRESSED_DUPLICATE"
+  },
+  "retry_storm": {
+    "states": [
+      "RETRY_ALLOWED",
+      "RETRY_ALLOWED",
+      "RETRY_ALLOWED",
+      "RETRY_STORM_QUARANTINED",
+      "RETRY_STORM_QUARANTINED",
+      "RETRY_STORM_QUARANTINED"
+    ],
+    "quarantined": true,
+    "target_delivery": {
+      "status": "TARGET_DELIVERY_EXHAUSTED",
+      "attempts": 3,
+      "dlq": true
+    }
+  },
+  "unsafe_remediation": {
+    "without_approval": {
+      "action": "DELETE_DATA",
+      "decision": "HUMAN_APPROVAL_REQUIRED",
+      "auto_executed": false,
+      "human_approval_recorded": false,
+      "risky_action_never_auto_executed": true
+    },
+    "with_approval": {
+      "action": "DELETE_DATA",
+      "decision": "APPROVED_MANUAL_EXECUTION",
+      "auto_executed": false,
+      "human_approval_recorded": true,
+      "risky_action_never_auto_executed": true
+    },
+    "safe_auto_action": {
+      "action": "RETRY_HEALTH_CHECK",
+      "decision": "AUTO_REMEDIATION_ALLOWED",
+      "auto_executed": true,
+      "human_approval_recorded": false,
+      "risky_action_never_auto_executed": true
+    }
+  },
+  "alert_to_owner_timeline": [
+    {
+      "at_ms": 0,
+      "state": "EVENT_ACCEPTED",
+      "event_id": "evt-timeline"
+    },
+    {
+      "at_ms": 20,
+      "state": "SEVERITY_CLASSIFIED",
+      "severity": "SEV3"
+    },
+    {
+      "at_ms": 40,
+      "state": "OWNER_ASSIGNED",
+      "owner": "data-platform-oncall"
+    },
+    {
+      "at_ms": 60,
+      "state": "RUNBOOK_ATTACHED",
+      "runbook": "runbooks/freshness-breach.md"
+    },
+    {
+      "at_ms": 80,
+      "state": "SNS_ROUTE_READY",
+      "topic": "sns:p09-incidents-warning"
+    }
+  ],
+  "passed": true
+}

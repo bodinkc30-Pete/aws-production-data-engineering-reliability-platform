@@ -1,0 +1,696 @@
+{
+  "products": {
+    "format": "csv",
+    "synthetic": true,
+    "fields": {
+      "product_id": {
+        "class": "Critical Required",
+        "nullable": false
+      },
+      "sku": {
+        "class": "Optional",
+        "nullable": true
+      },
+      "product_name": {
+        "class": "Optional",
+        "nullable": true
+      },
+      "category": {
+        "class": "Optional",
+        "nullable": true
+      },
+      "unit_price": {
+        "class": "Optional",
+        "nullable": true
+      },
+      "is_synthetic": {
+        "class": "Required",
+        "nullable": false
+      }
+    }
+  },
+  "orders": {
+    "format": "csv",
+    "synthetic": true,
+    "fields": {
+      "order_id": {
+        "class": "Critical Required",
+        "nullable": false
+      },
+      "order_date": {
+        "class": "Optional",
+        "nullable": true
+      },
+      "product_id": {
+        "class": "Critical Required",
+        "nullable": false
+      },
+      "quantity": {
+        "class": "Critical Required",
+        "nullable": false
+      },
+      "gross_amount": {
+        "class": "Critical Required",
+        "nullable": false
+      },
+      "payment_status": {
+        "class": "Optional",
+        "nullable": true
+      },
+      "is_synthetic": {
+        "class": "Required",
+        "nullable": false
+      }
+    }
+  },
+  "shop_daily": {
+    "format": "csv",
+    "synthetic": true,
+    "fields": {
+      "business_date": {
+        "class": "Critical Required",
+        "nullable": false
+      },
+      "shop_id": {
+        "class": "Optional",
+        "nullable": true
+      },
+      "orders": {
+        "class": "Optional",
+        "nullable": true
+      },
+      "units": {
+        "class": "Optional",
+        "nullable": true
+      },
+      "revenue": {
+        "class": "Optional",
+        "nullable": true
+      },
+      "ad_spend": {
+        "class": "Optional",
+        "nullable": true
+      },
+      "is_synthetic": {
+        "class": "Required",
+        "nullable": false
+      }
+    }
+  },
+  "campaign_daily": {
+    "format": "csv",
+    "synthetic": true,
+    "fields": {
+      "business_date": {
+        "class": "Critical Required",
+        "nullable": false
+      },
+      "campaign_id": {
+        "class": "Optional",
+        "nullable": true
+      },
+      "impressions": {
+        "class": "Optional",
+        "nullable": true
+      },
+      "clicks": {
+        "class": "Optional",
+        "nullable": true
+      },
+      "spend": {
+        "class": "Optional",
+        "nullable": true
+      },
+      "revenue": {
+        "class": "Optional",
+        "nullable": true
+      },
+      "is_synthetic": {
+        "class": "Required",
+        "nullable": false
+      }
+    }
+  },
+  "creators": {
+    "format": "csv",
+    "synthetic": true,
+    "fields": {
+      "creator_id": {
+        "class": "Critical Required",
+        "nullable": false
+      },
+      "creator_tier": {
+        "class": "Optional",
+        "nullable": true
+      },
+      "status": {
+        "class": "Optional",
+        "nullable": true
+      },
+      "display_alias": {
+        "class": "Optional",
+        "nullable": true
+      },
+      "is_synthetic": {
+        "class": "Required",
+        "nullable": false
+      }
+    }
+  },
+  "live_sessions": {
+    "format": "csv",
+    "synthetic": true,
+    "fields": {
+      "live_id": {
+        "class": "Critical Required",
+        "nullable": false
+      },
+      "creator_id": {
+        "class": "Optional",
+        "nullable": true
+      },
+      "business_date": {
+        "class": "Optional",
+        "nullable": true
+      },
+      "minutes": {
+        "class": "Optional",
+        "nullable": true
+      },
+      "orders": {
+        "class": "Optional",
+        "nullable": true
+      },
+      "gmv": {
+        "class": "Optional",
+        "nullable": true
+      },
+      "is_synthetic": {
+        "class": "Required",
+        "nullable": false
+      }
+    }
+  },
+  "creator_payments": {
+    "format": "csv",
+    "synthetic": true,
+    "fields": {
+      "creator_payment_id": {
+        "class": "Critical Required",
+        "nullable": false
+      },
+      "creator_id": {
+        "class": "Optional",
+        "nullable": true
+      },
+      "amount": {
+        "class": "Optional",
+        "nullable": true
+      },
+      "payment_cycle": {
+        "class": "Optional",
+        "nullable": true
+      },
+      "status": {
+        "class": "Optional",
+        "nullable": true
+      },
+      "is_synthetic": {
+        "class": "Required",
+        "nullable": false
+      }
+    }
+  },
+  "vending_machines": {
+    "format": "csv",
+    "synthetic": true,
+    "fields": {
+      "machine_id": {
+        "class": "Critical Required",
+        "nullable": false
+      },
+      "location_code": {
+        "class": "Optional",
+        "nullable": true
+      },
+      "machine_model": {
+        "class": "Optional",
+        "nullable": true
+      },
+      "status": {
+        "class": "Optional",
+        "nullable": true
+      },
+      "is_synthetic": {
+        "class": "Required",
+        "nullable": false
+      }
+    }
+  },
+  "vending_sales": {
+    "format": "csv",
+    "synthetic": true,
+    "fields": {
+      "sale_id": {
+        "class": "Critical Required",
+        "nullable": false
+      },
+      "machine_id": {
+        "class": "Optional",
+        "nullable": true
+      },
+      "business_ts": {
+        "class": "Optional",
+        "nullable": true
+      },
+      "product_id": {
+        "class": "Optional",
+        "nullable": true
+      },
+      "quantity": {
+        "class": "Optional",
+        "nullable": true
+      },
+      "amount": {
+        "class": "Optional",
+        "nullable": true
+      },
+      "payment_method": {
+        "class": "Optional",
+        "nullable": true
+      },
+      "is_synthetic": {
+        "class": "Required",
+        "nullable": false
+      }
+    }
+  },
+  "machine_events": {
+    "format": "csv",
+    "synthetic": true,
+    "fields": {
+      "event_id": {
+        "class": "Critical Required",
+        "nullable": false
+      },
+      "machine_id": {
+        "class": "Optional",
+        "nullable": true
+      },
+      "event_ts": {
+        "class": "Optional",
+        "nullable": true
+      },
+      "event_type": {
+        "class": "Optional",
+        "nullable": true
+      },
+      "event_value": {
+        "class": "Optional",
+        "nullable": true
+      },
+      "is_synthetic": {
+        "class": "Required",
+        "nullable": false
+      }
+    }
+  },
+  "machine_inventory": {
+    "format": "csv",
+    "synthetic": true,
+    "fields": {
+      "machine_id": {
+        "class": "Critical Required",
+        "nullable": false
+      },
+      "product_id": {
+        "class": "Optional",
+        "nullable": true
+      },
+      "business_ts": {
+        "class": "Optional",
+        "nullable": true
+      },
+      "on_hand_qty": {
+        "class": "Optional",
+        "nullable": true
+      },
+      "capacity_qty": {
+        "class": "Optional",
+        "nullable": true
+      },
+      "is_synthetic": {
+        "class": "Required",
+        "nullable": false
+      }
+    }
+  },
+  "customers": {
+    "format": "csv",
+    "synthetic": true,
+    "fields": {
+      "customer_id": {
+        "class": "Critical Required",
+        "nullable": false
+      },
+      "customer_segment": {
+        "class": "Optional",
+        "nullable": true
+      },
+      "kyc_status": {
+        "class": "Optional",
+        "nullable": true
+      },
+      "profile_status": {
+        "class": "Optional",
+        "nullable": true
+      },
+      "is_synthetic": {
+        "class": "Required",
+        "nullable": false
+      }
+    }
+  },
+  "accounts": {
+    "format": "csv",
+    "synthetic": true,
+    "fields": {
+      "account_id": {
+        "class": "Critical Required",
+        "nullable": false
+      },
+      "customer_id": {
+        "class": "Optional",
+        "nullable": true
+      },
+      "account_type": {
+        "class": "Optional",
+        "nullable": true
+      },
+      "currency": {
+        "class": "Optional",
+        "nullable": true
+      },
+      "status": {
+        "class": "Optional",
+        "nullable": true
+      },
+      "is_synthetic": {
+        "class": "Required",
+        "nullable": false
+      }
+    }
+  },
+  "merchants": {
+    "format": "csv",
+    "synthetic": true,
+    "fields": {
+      "merchant_id": {
+        "class": "Critical Required",
+        "nullable": false
+      },
+      "merchant_category": {
+        "class": "Optional",
+        "nullable": true
+      },
+      "region_code": {
+        "class": "Optional",
+        "nullable": true
+      },
+      "status": {
+        "class": "Optional",
+        "nullable": true
+      },
+      "is_synthetic": {
+        "class": "Required",
+        "nullable": false
+      }
+    }
+  },
+  "transactions": {
+    "format": "csv",
+    "synthetic": true,
+    "fields": {
+      "transaction_id": {
+        "class": "Critical Required",
+        "nullable": false
+      },
+      "account_id": {
+        "class": "Critical Required",
+        "nullable": false
+      },
+      "merchant_id": {
+        "class": "Optional",
+        "nullable": true
+      },
+      "transaction_ts": {
+        "class": "Optional",
+        "nullable": true
+      },
+      "amount": {
+        "class": "Critical Required",
+        "nullable": false
+      },
+      "state": {
+        "class": "Critical Required",
+        "nullable": false
+      },
+      "is_synthetic": {
+        "class": "Required",
+        "nullable": false
+      }
+    }
+  },
+  "card_transactions": {
+    "format": "csv",
+    "synthetic": true,
+    "fields": {
+      "card_txn_id": {
+        "class": "Critical Required",
+        "nullable": false
+      },
+      "transaction_id": {
+        "class": "Optional",
+        "nullable": true
+      },
+      "card_token": {
+        "class": "Optional",
+        "nullable": true
+      },
+      "authorization_status": {
+        "class": "Optional",
+        "nullable": true
+      },
+      "amount": {
+        "class": "Optional",
+        "nullable": true
+      },
+      "is_synthetic": {
+        "class": "Required",
+        "nullable": false
+      }
+    }
+  },
+  "payments": {
+    "format": "csv",
+    "synthetic": true,
+    "fields": {
+      "payment_id": {
+        "class": "Critical Required",
+        "nullable": false
+      },
+      "transaction_id": {
+        "class": "Critical Required",
+        "nullable": false
+      },
+      "payment_ts": {
+        "class": "Optional",
+        "nullable": true
+      },
+      "amount": {
+        "class": "Critical Required",
+        "nullable": false
+      },
+      "payment_status": {
+        "class": "Optional",
+        "nullable": true
+      },
+      "is_synthetic": {
+        "class": "Required",
+        "nullable": false
+      }
+    }
+  },
+  "settlements": {
+    "format": "csv",
+    "synthetic": true,
+    "fields": {
+      "settlement_id": {
+        "class": "Critical Required",
+        "nullable": false
+      },
+      "payment_id": {
+        "class": "Critical Required",
+        "nullable": false
+      },
+      "settlement_date": {
+        "class": "Optional",
+        "nullable": true
+      },
+      "settlement_amount": {
+        "class": "Critical Required",
+        "nullable": false
+      },
+      "status": {
+        "class": "Optional",
+        "nullable": true
+      },
+      "is_synthetic": {
+        "class": "Required",
+        "nullable": false
+      }
+    }
+  },
+  "account_balances_daily": {
+    "format": "csv",
+    "synthetic": true,
+    "fields": {
+      "business_date": {
+        "class": "Critical Required",
+        "nullable": false
+      },
+      "account_id": {
+        "class": "Optional",
+        "nullable": true
+      },
+      "closing_balance": {
+        "class": "Optional",
+        "nullable": true
+      },
+      "currency": {
+        "class": "Optional",
+        "nullable": true
+      },
+      "is_synthetic": {
+        "class": "Required",
+        "nullable": false
+      }
+    }
+  },
+  "deposits": {
+    "format": "csv",
+    "synthetic": true,
+    "fields": {
+      "deposit_id": {
+        "class": "Critical Required",
+        "nullable": false
+      },
+      "account_id": {
+        "class": "Optional",
+        "nullable": true
+      },
+      "deposit_date": {
+        "class": "Optional",
+        "nullable": true
+      },
+      "amount": {
+        "class": "Optional",
+        "nullable": true
+      },
+      "status": {
+        "class": "Optional",
+        "nullable": true
+      },
+      "is_synthetic": {
+        "class": "Required",
+        "nullable": false
+      }
+    }
+  },
+  "loans": {
+    "format": "csv",
+    "synthetic": true,
+    "fields": {
+      "loan_id": {
+        "class": "Critical Required",
+        "nullable": false
+      },
+      "customer_id": {
+        "class": "Optional",
+        "nullable": true
+      },
+      "principal_amount": {
+        "class": "Optional",
+        "nullable": true
+      },
+      "status": {
+        "class": "Optional",
+        "nullable": true
+      },
+      "origination_date": {
+        "class": "Optional",
+        "nullable": true
+      },
+      "is_synthetic": {
+        "class": "Required",
+        "nullable": false
+      }
+    }
+  },
+  "loan_repayments": {
+    "format": "csv",
+    "synthetic": true,
+    "fields": {
+      "repayment_id": {
+        "class": "Critical Required",
+        "nullable": false
+      },
+      "loan_id": {
+        "class": "Optional",
+        "nullable": true
+      },
+      "payment_date": {
+        "class": "Optional",
+        "nullable": true
+      },
+      "amount": {
+        "class": "Optional",
+        "nullable": true
+      },
+      "status": {
+        "class": "Optional",
+        "nullable": true
+      },
+      "is_synthetic": {
+        "class": "Required",
+        "nullable": false
+      }
+    }
+  },
+  "semantic_states": {
+    "format": "csv",
+    "synthetic": true,
+    "fields": {
+      "state_id": {
+        "class": "Critical Required",
+        "nullable": false
+      },
+      "semantic_state": {
+        "class": "Optional",
+        "nullable": true
+      },
+      "example_value": {
+        "class": "Optional",
+        "nullable": true
+      },
+      "meaning": {
+        "class": "Optional",
+        "nullable": true
+      },
+      "is_synthetic": {
+        "class": "Required",
+        "nullable": false
+      }
+    }
+  }
+}

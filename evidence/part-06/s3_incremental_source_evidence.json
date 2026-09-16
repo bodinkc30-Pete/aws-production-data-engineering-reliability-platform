@@ -1,0 +1,39 @@
+{
+  "run_id": "p09-part6-20260911T040946Z",
+  "bucket": "REDACTED_PROJECT_BUCKET",
+  "objects": [
+    {
+      "key": "raw/part6_incremental/run_id=p09-part6-20260911T040946Z/batch_01.jsonl",
+      "size": 461,
+      "metadata": {
+        "part": "6",
+        "run_id": "p09-part6-20260911T040946Z"
+      }
+    },
+    {
+      "key": "raw/part6_incremental/run_id=p09-part6-20260911T040946Z/batch_02.jsonl",
+      "size": 310,
+      "metadata": {
+        "part": "6",
+        "run_id": "p09-part6-20260911T040946Z"
+      }
+    },
+    {
+      "key": "raw/part6_incremental/run_id=p09-part6-20260911T040946Z/late_batch.jsonl",
+      "size": 152,
+      "metadata": {
+        "part": "6",
+        "run_id": "p09-part6-20260911T040946Z"
+      }
+    },
+    {
+      "key": "gold/part6_control/run_id=p09-part6-20260911T040946Z/watermark_final.json",
+      "size": 142,
+      "metadata": {
+        "part": "6",
+        "run_id": "p09-part6-20260911T040946Z"
+      }
+    }
+  ],
+  "passed": true
+}

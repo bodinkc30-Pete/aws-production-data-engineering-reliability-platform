@@ -1,0 +1,18 @@
+{
+  "part": 19,
+  "source_engine": "postgresql",
+  "target_engine": "postgresql",
+  "migration_type": "cdc",
+  "target_table_prep_mode": "DO_NOTHING",
+  "checkpoint_model": "dms_recovery_checkpoint_compatible",
+  "operations": ["INSERT", "UPDATE", "DELETE"],
+  "required_key": "order_id",
+  "required_columns": {"order_id": "string", "status": "string", "amount": "number"},
+  "schema_policy": "additive_nullable_only",
+  "reconciliation": ["row_count", "key_set", "aggregate_amount", "delete_parity"],
+  "duplicate_policy": "idempotent_by_change_id",
+  "restart_policy": "resume_from_last_committed_checkpoint",
+  "aws_runtime_status": "NOT_RUN_SESSION_EXPIRED_COST_NOT_APPROVED",
+  "persistent_resources_created": false,
+  "portfolio_claim": "Local-compatible CDC behavior plus validated DMS design"
+}

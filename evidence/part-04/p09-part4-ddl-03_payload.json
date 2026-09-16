@@ -1,0 +1,22 @@
+{
+  "Sqls": [
+    "create table if not exists staging.loan_repayments(repayment_id varchar(64),loan_id varchar(64),payment_date varchar(64),amount varchar(64),status varchar(64),is_synthetic varchar(16));",
+    "create table if not exists staging.live_sessions(live_id varchar(64),creator_id varchar(64),business_date varchar(64),minutes varchar(64),orders varchar(64),gmv varchar(64),is_synthetic varchar(16));",
+    "create table if not exists staging.semantic_states(state_id varchar(64),semantic_state varchar(64),example_value varchar(128),meaning varchar(512),is_synthetic varchar(16));",
+    "create table if not exists core.dim_date(date_key integer not null, full_date date not null, year_num smallint, month_num smallint, day_num smallint, primary key(date_key));",
+    "create table if not exists core.dim_product(product_key bigint identity(1,1), product_id varchar(64) not null, product_name varchar(256), category varchar(128), unit_price decimal(18,2), is_synthetic boolean, primary key(product_key));",
+    "create table if not exists core.dim_sku(sku_key bigint identity(1,1), sku varchar(64) not null, product_id varchar(64) not null, primary key(sku_key));",
+    "create table if not exists core.dim_store(store_key bigint identity(1,1), store_id varchar(64) not null, source_status varchar(64) not null default 'DERIVED_FROM_SHOP_DAILY', primary key(store_key));",
+    "create table if not exists core.dim_machine(machine_key bigint identity(1,1), machine_id varchar(64) not null, location_code varchar(64), machine_model varchar(128), status varchar(64), is_synthetic boolean, primary key(machine_key));",
+    "create table if not exists core.dim_creator(creator_key bigint identity(1,1), creator_id varchar(64) not null, creator_tier varchar(64), status varchar(64), display_alias varchar(128), is_synthetic boolean, primary key(creator_key));",
+    "create table if not exists core.dim_customer(customer_key bigint identity(1,1), customer_id varchar(64) not null, customer_segment varchar(64), kyc_status varchar(64), profile_status varchar(64), is_synthetic boolean, primary key(customer_key));",
+    "create table if not exists core.dim_account(account_key bigint identity(1,1), account_id varchar(64) not null, customer_id varchar(64), account_type varchar(64), currency varchar(16), status varchar(64), is_synthetic boolean, primary key(account_key));",
+    "create table if not exists core.dim_merchant(merchant_key bigint identity(1,1), merchant_id varchar(64) not null, merchant_category varchar(128), region_code varchar(64), status varchar(64), is_synthetic boolean, primary key(merchant_key));"
+  ],
+  "Database": "p09db",
+  "WorkgroupName": "p09-dev-wg",
+  "StatementName": "p09-part4-ddl-03",
+  "ClientToken": "1d1c0e5d1d794ff19d1e1e78d3617df1",
+  "ExecutionMode": "TRANSACTION",
+  "ResultFormat": "JSON"
+}

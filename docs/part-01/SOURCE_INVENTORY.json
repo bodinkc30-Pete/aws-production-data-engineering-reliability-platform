@@ -1,0 +1,33 @@
+{
+  "portfolio_safe_files": [
+    "orders",
+    "shop_daily",
+    "campaign_daily",
+    "products",
+    "creators",
+    "live_sessions",
+    "creator_payments"
+  ],
+  "vending_payment": [
+    "vending_machines",
+    "vending_sales",
+    "machine_events",
+    "machine_inventory"
+  ],
+  "synthetic_financial": [
+    "customers",
+    "accounts",
+    "merchants",
+    "transactions",
+    "card_transactions",
+    "payments",
+    "settlements",
+    "account_balances_daily",
+    "deposits",
+    "loans",
+    "loan_repayments"
+  ],
+  "truth_preservation": [
+    "semantic_states"
+  ]
+}

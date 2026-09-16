@@ -1,0 +1,16 @@
+
+{
+  "part": 21,
+  "max_replay_days": 31,
+  "scope_fields": ["start_date", "end_date", "keys"],
+  "idempotency_key": "business_key",
+  "checkpoint_policy": "compare_and_swap",
+  "checkpoint_override_policy": "must_match_snapshot_then_restore_original",
+  "overlap_policy": "reject_active_overlap",
+  "partial_failure_policy": "no_success_commit",
+  "reconciliation": ["row_count", "key_set", "exact_rows", "aggregate_amount"],
+  "audit_states": ["STARTED", "FAILED", "RECONCILED", "COMMITTED"],
+  "aws_runtime_status": "NOT_RUN_SESSION_EXPIRED_COST_NOT_APPROVED",
+  "persistent_resources_created": false,
+  "portfolio_claim": "Local-compatible controlled replay/backfill behavior plus deterministic reconciliation and remote CI proof"
+}

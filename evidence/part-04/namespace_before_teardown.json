@@ -1,0 +1,22 @@
+{
+    "namespace": {
+        "adminUsername": "admin",
+        "creationDate": "2026-09-11T02:24:59.705000+00:00",
+        "dbName": "p09db",
+        "defaultIamRoleArn": "arn:aws:iam::REDACTED_AWS_ACCOUNT_ID:role/p09-dev-redshift-role",
+        "iamRoles": [
+            "IamRole(applyStatus=in-sync, iamRoleArn=arn:aws:iam::REDACTED_AWS_ACCOUNT_ID:role/p09-dev-redshift-role)"
+        ],
+        "kmsKeyId": "AWS_OWNED_KMS_KEY",
+        "lakehouseRegistrationStatus": "NOT_REGISTERED",
+        "logExports": [
+            "connectionlog",
+            "useractivitylog",
+            "userlog"
+        ],
+        "namespaceArn": "arn:aws:redshift-serverless:ap-southeast-1:REDACTED_AWS_ACCOUNT_ID:namespace/28ee5a2b-9f9c-4850-bd4e-155c6001f708",
+        "namespaceId": "28ee5a2b-9f9c-4850-bd4e-155c6001f708",
+        "namespaceName": "p09-dev-ns",
+        "status": "AVAILABLE"
+    }
+}

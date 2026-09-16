@@ -1,0 +1,22 @@
+{
+  "Sqls": [
+    "delete from staging.machine_events;",
+    "copy staging.machine_events(event_id,machine_id,event_ts,event_type,event_value,is_synthetic) from 's3://REDACTED_PROJECT_BUCKET/raw/machine_events/ingest_date=2026-09-11/run_id=20260911T005822Z-d58b0cc2/machine_events.csv' iam_role default csv ignoreheader 1 blanksasnull emptyasnull trimblanks timeformat 'auto' dateformat 'auto';",
+    "delete from staging.machine_inventory;",
+    "copy staging.machine_inventory(machine_id,product_id,business_ts,on_hand_qty,capacity_qty,is_synthetic) from 's3://REDACTED_PROJECT_BUCKET/raw/machine_inventory/ingest_date=2026-09-11/run_id=20260911T005822Z-d58b0cc2/machine_inventory.csv' iam_role default csv ignoreheader 1 blanksasnull emptyasnull trimblanks timeformat 'auto' dateformat 'auto';",
+    "delete from staging.creators;",
+    "copy staging.creators(creator_id,creator_tier,status,display_alias,is_synthetic) from 's3://REDACTED_PROJECT_BUCKET/raw/creators/ingest_date=2026-09-11/run_id=20260911T005822Z-d58b0cc2/creators.csv' iam_role default csv ignoreheader 1 blanksasnull emptyasnull trimblanks timeformat 'auto' dateformat 'auto';",
+    "delete from staging.creator_payments;",
+    "copy staging.creator_payments(creator_payment_id,creator_id,amount,payment_cycle,status,is_synthetic) from 's3://REDACTED_PROJECT_BUCKET/raw/creator_payments/ingest_date=2026-09-11/run_id=20260911T005822Z-d58b0cc2/creator_payments.csv' iam_role default csv ignoreheader 1 blanksasnull emptyasnull trimblanks timeformat 'auto' dateformat 'auto';",
+    "delete from staging.live_sessions;",
+    "copy staging.live_sessions(live_id,creator_id,business_date,minutes,orders,gmv,is_synthetic) from 's3://REDACTED_PROJECT_BUCKET/raw/live_sessions/ingest_date=2026-09-11/run_id=20260911T005822Z-d58b0cc2/live_sessions.csv' iam_role default csv ignoreheader 1 blanksasnull emptyasnull trimblanks timeformat 'auto' dateformat 'auto';",
+    "delete from staging.semantic_states;",
+    "copy staging.semantic_states(state_id,semantic_state,example_value,meaning,is_synthetic) from 's3://REDACTED_PROJECT_BUCKET/raw/semantic_states/ingest_date=2026-09-11/run_id=20260911T005822Z-d58b0cc2/semantic_states.csv' iam_role default csv ignoreheader 1 blanksasnull emptyasnull trimblanks timeformat 'auto' dateformat 'auto';"
+  ],
+  "Database": "p09db",
+  "WorkgroupName": "p09-dev-wg",
+  "StatementName": "p09-part4-copy-02",
+  "ClientToken": "692cf05b703b40c8a47d69294725c74e",
+  "ExecutionMode": "TRANSACTION",
+  "ResultFormat": "JSON"
+}

@@ -1,0 +1,321 @@
+﻿incident-routing-policy	Set up job	๏ปฟ2026-09-15T17:20:40.4067027Z Current runner version: '2.337.0'
+incident-routing-policy	Set up job	2026-09-15T17:20:40.4146740Z ##[group]Runner Image Provisioner
+incident-routing-policy	Set up job	2026-09-15T17:20:40.4148332Z Hosted Compute Agent
+incident-routing-policy	Set up job	2026-09-15T17:20:40.4149439Z Version: 20260828.587
+incident-routing-policy	Set up job	2026-09-15T17:20:40.4150531Z Commit: abac92662cab4cc7352de4f9f9d2e2419aad9c29
+incident-routing-policy	Set up job	2026-09-15T17:20:40.4152018Z Build Date: 2026-08-28T16:44:25Z
+incident-routing-policy	Set up job	2026-09-15T17:20:40.4173774Z Worker ID: {c87e158e-158e-4080-bb85-c1d7e41419fd}
+incident-routing-policy	Set up job	2026-09-15T17:20:40.4175219Z Azure Region: eastus
+incident-routing-policy	Set up job	2026-09-15T17:20:40.4176297Z ##[endgroup]
+incident-routing-policy	Set up job	2026-09-15T17:20:40.4178988Z ##[group]Operating System
+incident-routing-policy	Set up job	2026-09-15T17:20:40.4180146Z Ubuntu
+incident-routing-policy	Set up job	2026-09-15T17:20:40.4181016Z 24.04.5
+incident-routing-policy	Set up job	2026-09-15T17:20:40.4182000Z LTS
+incident-routing-policy	Set up job	2026-09-15T17:20:40.4183420Z ##[endgroup]
+incident-routing-policy	Set up job	2026-09-15T17:20:40.4184509Z ##[group]Runner Image
+incident-routing-policy	Set up job	2026-09-15T17:20:40.4185733Z Image: ubuntu-24.04
+incident-routing-policy	Set up job	2026-09-15T17:20:40.4186709Z Version: 20260907.300.1
+incident-routing-policy	Set up job	2026-09-15T17:20:40.4188790Z Included Software: https://github.com/actions/runner-images/blob/ubuntu24/20260907.300/images/ubuntu/Ubuntu2404-Readme.md
+incident-routing-policy	Set up job	2026-09-15T17:20:40.4192108Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu24%2F20260907.300
+incident-routing-policy	Set up job	2026-09-15T17:20:40.4204461Z ##[endgroup]
+incident-routing-policy	Set up job	2026-09-15T17:20:40.4206566Z ##[group]GITHUB_TOKEN Permissions
+incident-routing-policy	Set up job	2026-09-15T17:20:40.4209472Z Contents: read
+incident-routing-policy	Set up job	2026-09-15T17:20:40.4210428Z Metadata: read
+incident-routing-policy	Set up job	2026-09-15T17:20:40.4211527Z ##[endgroup]
+incident-routing-policy	Set up job	2026-09-15T17:20:40.4225268Z Secret source: Actions
+incident-routing-policy	Set up job	2026-09-15T17:20:40.4227098Z Cache mode: write
+incident-routing-policy	Set up job	2026-09-15T17:20:40.4228986Z Prepare workflow directory
+incident-routing-policy	Set up job	2026-09-15T17:20:40.5095126Z Prepare all required actions
+incident-routing-policy	Set up job	2026-09-15T17:20:40.5168303Z Getting action download info
+incident-routing-policy	Set up job	2026-09-15T17:20:40.7473593Z Download action repository 'actions/checkout@v7' (SHA:3d3c42e5aac5ba805825da76410c181273ba90b1)
+incident-routing-policy	Set up job	2026-09-15T17:20:40.8956292Z Download action repository 'actions/setup-python@v7' (SHA:5fda3b95a4ea91299a34e894583c3862153e4b97)
+incident-routing-policy	Set up job	2026-09-15T17:20:41.0900466Z Complete job name: incident-routing-policy
+incident-routing-policy	Run actions/checkout@v7	๏ปฟ2026-09-15T17:20:41.1689330Z ##[group]Run actions/checkout@v7
+incident-routing-policy	Run actions/checkout@v7	2026-09-15T17:20:41.1690277Z with:
+incident-routing-policy	Run actions/checkout@v7	2026-09-15T17:20:41.1691071Z   repository: bodinkc30-Pete/project-09-aws-production-data-engineering-reliability-platform
+incident-routing-policy	Run actions/checkout@v7	2026-09-15T17:20:41.1695672Z   token: ***
+incident-routing-policy	Run actions/checkout@v7	2026-09-15T17:20:41.1696118Z   ssh-strict: true
+incident-routing-policy	Run actions/checkout@v7	2026-09-15T17:20:41.1696579Z   ssh-user: git
+incident-routing-policy	Run actions/checkout@v7	2026-09-15T17:20:41.1697020Z   persist-credentials: true
+incident-routing-policy	Run actions/checkout@v7	2026-09-15T17:20:41.1697504Z   clean: true
+incident-routing-policy	Run actions/checkout@v7	2026-09-15T17:20:41.1697944Z   sparse-checkout-cone-mode: true
+incident-routing-policy	Run actions/checkout@v7	2026-09-15T17:20:41.1698465Z   fetch-depth: 1
+incident-routing-policy	Run actions/checkout@v7	2026-09-15T17:20:41.1698892Z   fetch-tags: false
+incident-routing-policy	Run actions/checkout@v7	2026-09-15T17:20:41.1699331Z   show-progress: true
+incident-routing-policy	Run actions/checkout@v7	2026-09-15T17:20:41.1699774Z   lfs: false
+incident-routing-policy	Run actions/checkout@v7	2026-09-15T17:20:41.1700187Z   submodules: false
+incident-routing-policy	Run actions/checkout@v7	2026-09-15T17:20:41.1700636Z   set-safe-directory: true
+incident-routing-policy	Run actions/checkout@v7	2026-09-15T17:20:41.1701155Z   allow-unsafe-pr-checkout: false
+incident-routing-policy	Run actions/checkout@v7	2026-09-15T17:20:41.1701926Z ##[endgroup]
+incident-routing-policy	Run actions/checkout@v7	2026-09-15T17:20:41.2898738Z Syncing repository: bodinkc30-Pete/project-09-aws-production-data-engineering-reliability-platform
+incident-routing-policy	Run actions/checkout@v7	2026-09-15T17:20:41.2902269Z ##[group]Getting Git version info
+incident-routing-policy	Run actions/checkout@v7	2026-09-15T17:20:41.2905797Z Working directory is '/home/runner/work/project-09-aws-production-data-engineering-reliability-platform/project-09-aws-production-data-engineering-reliability-platform'
+incident-routing-policy	Run actions/checkout@v7	2026-09-15T17:20:41.2911349Z [command]/usr/bin/git version
+incident-routing-policy	Run actions/checkout@v7	2026-09-15T17:20:41.3070664Z git version 2.55.0
+incident-routing-policy	Run actions/checkout@v7	2026-09-15T17:20:41.3076903Z ##[endgroup]
+incident-routing-policy	Run actions/checkout@v7	2026-09-15T17:20:41.3084472Z Temporarily overriding HOME='/home/runner/work/_temp/89296f5d-93f8-45e2-983d-f09398940f28' before making global git config changes
+incident-routing-policy	Run actions/checkout@v7	2026-09-15T17:20:41.3086721Z Adding repository directory to the temporary git global config as a safe directory
+incident-routing-policy	Run actions/checkout@v7	2026-09-15T17:20:41.3106458Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/project-09-aws-production-data-engineering-reliability-platform/project-09-aws-production-data-engineering-reliability-platform
+incident-routing-policy	Run actions/checkout@v7	2026-09-15T17:20:41.3204482Z Deleting the contents of '/home/runner/work/project-09-aws-production-data-engineering-reliability-platform/project-09-aws-production-data-engineering-reliability-platform'
+incident-routing-policy	Run actions/checkout@v7	2026-09-15T17:20:41.3208770Z ##[group]Determining repository object format
+incident-routing-policy	Run actions/checkout@v7	2026-09-15T17:20:41.3210835Z ##[endgroup]
+incident-routing-policy	Run actions/checkout@v7	2026-09-15T17:20:41.3212290Z ##[group]Initializing the repository
+incident-routing-policy	Run actions/checkout@v7	2026-09-15T17:20:41.3215696Z [command]/usr/bin/git init /home/runner/work/project-09-aws-production-data-engineering-reliability-platform/project-09-aws-production-data-engineering-reliability-platform
+incident-routing-policy	Run actions/checkout@v7	2026-09-15T17:20:41.3383435Z hint: Using 'master' as the name for the initial branch. This default branch name
+incident-routing-policy	Run actions/checkout@v7	2026-09-15T17:20:41.3385065Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+incident-routing-policy	Run actions/checkout@v7	2026-09-15T17:20:41.3386759Z hint: to use in all of your new repositories, which will suppress this warning,
+incident-routing-policy	Run actions/checkout@v7	2026-09-15T17:20:41.3388098Z hint: call:
+incident-routing-policy	Run actions/checkout@v7	2026-09-15T17:20:41.3388812Z hint:
+incident-routing-policy	Run actions/checkout@v7	2026-09-15T17:20:41.3389688Z hint: 	git config --global init.defaultBranch <name>
+incident-routing-policy	Run actions/checkout@v7	2026-09-15T17:20:41.3390718Z hint:
+incident-routing-policy	Run actions/checkout@v7	2026-09-15T17:20:41.3391647Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+incident-routing-policy	Run actions/checkout@v7	2026-09-15T17:20:41.3393529Z hint: 'development'. The just-created branch can be renamed via this command:
+incident-routing-policy	Run actions/checkout@v7	2026-09-15T17:20:41.3394856Z hint:
+incident-routing-policy	Run actions/checkout@v7	2026-09-15T17:20:41.3395572Z hint: 	git branch -m <name>
+incident-routing-policy	Run actions/checkout@v7	2026-09-15T17:20:41.3396341Z hint:
+incident-routing-policy	Run actions/checkout@v7	2026-09-15T17:20:41.3397352Z hint: Disable this message with "git config set advice.defaultBranchName false"
+incident-routing-policy	Run actions/checkout@v7	2026-09-15T17:20:41.3412741Z Initialized empty Git repository in /home/runner/work/project-09-aws-production-data-engineering-reliability-platform/project-09-aws-production-data-engineering-reliability-platform/.git/
+incident-routing-policy	Run actions/checkout@v7	2026-09-15T17:20:41.3417852Z [command]/usr/bin/git remote add origin https://github.com/bodinkc30-Pete/project-09-aws-production-data-engineering-reliability-platform
+incident-routing-policy	Run actions/checkout@v7	2026-09-15T17:20:41.3676714Z ##[endgroup]
+incident-routing-policy	Run actions/checkout@v7	2026-09-15T17:20:41.3678595Z ##[group]Disabling automatic garbage collection
+incident-routing-policy	Run actions/checkout@v7	2026-09-15T17:20:41.3680181Z [command]/usr/bin/git config --local gc.auto 0
+incident-routing-policy	Run actions/checkout@v7	2026-09-15T17:20:41.3683525Z ##[endgroup]
+incident-routing-policy	Run actions/checkout@v7	2026-09-15T17:20:41.3685488Z ##[group]Setting up auth
+incident-routing-policy	Run actions/checkout@v7	2026-09-15T17:20:41.3686523Z Removing SSH command configuration
+incident-routing-policy	Run actions/checkout@v7	2026-09-15T17:20:41.3687989Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+incident-routing-policy	Run actions/checkout@v7	2026-09-15T17:20:41.3696069Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+incident-routing-policy	Run actions/checkout@v7	2026-09-15T17:20:41.4903581Z Removing HTTP extra header
+incident-routing-policy	Run actions/checkout@v7	2026-09-15T17:20:41.4905967Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+incident-routing-policy	Run actions/checkout@v7	2026-09-15T17:20:41.4912584Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+incident-routing-policy	Run actions/checkout@v7	2026-09-15T17:20:41.4951383Z Removing includeIf entries pointing to credentials config files
+incident-routing-policy	Run actions/checkout@v7	2026-09-15T17:20:41.4953788Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+incident-routing-policy	Run actions/checkout@v7	2026-09-15T17:20:41.4986984Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+incident-routing-policy	Run actions/checkout@v7	2026-09-15T17:20:41.5335204Z [command]/usr/bin/git config --file /home/runner/work/_temp/git-credentials-eff937d6-da85-4a51-88a9-e2c7055a7a7e.config http.https://github.com/.extraheader AUTHORIZATION: basic ***
+incident-routing-policy	Run actions/checkout@v7	2026-09-15T17:20:41.5416395Z [command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/project-09-aws-production-data-engineering-reliability-platform/project-09-aws-production-data-engineering-reliability-platform/.git.path /home/runner/work/_temp/git-credentials-eff937d6-da85-4a51-88a9-e2c7055a7a7e.config
+incident-routing-policy	Run actions/checkout@v7	2026-09-15T17:20:41.5467059Z [command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/project-09-aws-production-data-engineering-reliability-platform/project-09-aws-production-data-engineering-reliability-platform/.git/worktrees/*.path /home/runner/work/_temp/git-credentials-eff937d6-da85-4a51-88a9-e2c7055a7a7e.config
+incident-routing-policy	Run actions/checkout@v7	2026-09-15T17:20:41.5529976Z [command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git.path /github/runner_temp/git-credentials-eff937d6-da85-4a51-88a9-e2c7055a7a7e.config
+incident-routing-policy	Run actions/checkout@v7	2026-09-15T17:20:41.5560096Z [command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git/worktrees/*.path /github/runner_temp/git-credentials-eff937d6-da85-4a51-88a9-e2c7055a7a7e.config
+incident-routing-policy	Run actions/checkout@v7	2026-09-15T17:20:41.5596627Z ##[endgroup]
+incident-routing-policy	Run actions/checkout@v7	2026-09-15T17:20:41.5598397Z ##[group]Fetching the repository
+incident-routing-policy	Run actions/checkout@v7	2026-09-15T17:20:41.5606736Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +3a152ad8ff201275fd149a23b3d498e20849dae6:refs/remotes/origin/part31-incident-proof
+incident-routing-policy	Run actions/checkout@v7	2026-09-15T17:20:42.0017496Z From https://github.com/bodinkc30-Pete/project-09-aws-production-data-engineering-reliability-platform
+incident-routing-policy	Run actions/checkout@v7	2026-09-15T17:20:42.0021720Z  * [new ref]         3a152ad8ff201275fd149a23b3d498e20849dae6 -> origin/part31-incident-proof
+incident-routing-policy	Run actions/checkout@v7	2026-09-15T17:20:42.0028500Z [command]/usr/bin/git branch --list --remote origin/part31-incident-proof
+incident-routing-policy	Run actions/checkout@v7	2026-09-15T17:20:42.0063819Z   origin/part31-incident-proof
+incident-routing-policy	Run actions/checkout@v7	2026-09-15T17:20:42.0082218Z [command]/usr/bin/git rev-parse refs/remotes/origin/part31-incident-proof
+incident-routing-policy	Run actions/checkout@v7	2026-09-15T17:20:42.0104828Z 3a152ad8ff201275fd149a23b3d498e20849dae6
+incident-routing-policy	Run actions/checkout@v7	2026-09-15T17:20:42.0118326Z ##[endgroup]
+incident-routing-policy	Run actions/checkout@v7	2026-09-15T17:20:42.0120740Z ##[group]Determining the checkout info
+incident-routing-policy	Run actions/checkout@v7	2026-09-15T17:20:42.0123957Z ##[endgroup]
+incident-routing-policy	Run actions/checkout@v7	2026-09-15T17:20:42.0126200Z [command]/usr/bin/git sparse-checkout disable
+incident-routing-policy	Run actions/checkout@v7	2026-09-15T17:20:42.0180376Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+incident-routing-policy	Run actions/checkout@v7	2026-09-15T17:20:42.0219665Z ##[group]Checking out the ref
+incident-routing-policy	Run actions/checkout@v7	2026-09-15T17:20:42.0223884Z [command]/usr/bin/git checkout --progress --force -B part31-incident-proof refs/remotes/origin/part31-incident-proof
+incident-routing-policy	Run actions/checkout@v7	2026-09-15T17:20:42.0845409Z Switched to a new branch 'part31-incident-proof'
+incident-routing-policy	Run actions/checkout@v7	2026-09-15T17:20:42.0854664Z branch 'part31-incident-proof' set up to track 'origin/part31-incident-proof'.
+incident-routing-policy	Run actions/checkout@v7	2026-09-15T17:20:42.0888184Z ##[endgroup]
+incident-routing-policy	Run actions/checkout@v7	2026-09-15T17:20:42.0927747Z [command]/usr/bin/git log -1 --format=%H
+incident-routing-policy	Run actions/checkout@v7	2026-09-15T17:20:42.0961082Z 3a152ad8ff201275fd149a23b3d498e20849dae6
+incident-routing-policy	Run actions/setup-python@v7	๏ปฟ2026-09-15T17:20:42.1359637Z ##[group]Run actions/setup-python@v7
+incident-routing-policy	Run actions/setup-python@v7	2026-09-15T17:20:42.1361073Z with:
+incident-routing-policy	Run actions/setup-python@v7	2026-09-15T17:20:42.1362042Z   python-version: 3.12
+incident-routing-policy	Run actions/setup-python@v7	2026-09-15T17:20:42.1363373Z   check-latest: false
+incident-routing-policy	Run actions/setup-python@v7	2026-09-15T17:20:42.1374319Z   token: ***
+incident-routing-policy	Run actions/setup-python@v7	2026-09-15T17:20:42.1375332Z   update-environment: true
+incident-routing-policy	Run actions/setup-python@v7	2026-09-15T17:20:42.1376496Z   allow-prereleases: false
+incident-routing-policy	Run actions/setup-python@v7	2026-09-15T17:20:42.1377956Z   freethreaded: false
+incident-routing-policy	Run actions/setup-python@v7	2026-09-15T17:20:42.1378997Z ##[endgroup]
+incident-routing-policy	Run actions/setup-python@v7	2026-09-15T17:20:42.2687872Z ##[group]Installed versions
+incident-routing-policy	Run actions/setup-python@v7	2026-09-15T17:20:42.2793599Z Successfully set up CPython (3.12.14)
+incident-routing-policy	Run actions/setup-python@v7	2026-09-15T17:20:42.2797336Z ##[endgroup]
+incident-routing-policy	Install Part 31 test dependencies	๏ปฟ2026-09-15T17:20:42.3080426Z ##[group]Run python -m pip install --upgrade pytest
+incident-routing-policy	Install Part 31 test dependencies	2026-09-15T17:20:42.3083448Z ^[[36;1mpython -m pip install --upgrade pytest^[[0m
+incident-routing-policy	Install Part 31 test dependencies	2026-09-15T17:20:42.3173203Z shell: /usr/bin/bash -e {0}
+incident-routing-policy	Install Part 31 test dependencies	2026-09-15T17:20:42.3175114Z env:
+incident-routing-policy	Install Part 31 test dependencies	2026-09-15T17:20:42.3176963Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.14/x64
+incident-routing-policy	Install Part 31 test dependencies	2026-09-15T17:20:42.3182128Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.14/x64/lib/pkgconfig
+incident-routing-policy	Install Part 31 test dependencies	2026-09-15T17:20:42.3185438Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.14/x64
+incident-routing-policy	Install Part 31 test dependencies	2026-09-15T17:20:42.3188157Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.14/x64
+incident-routing-policy	Install Part 31 test dependencies	2026-09-15T17:20:42.3190885Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.14/x64
+incident-routing-policy	Install Part 31 test dependencies	2026-09-15T17:20:42.3193863Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.14/x64/lib
+incident-routing-policy	Install Part 31 test dependencies	2026-09-15T17:20:42.3287789Z ##[endgroup]
+incident-routing-policy	Install Part 31 test dependencies	2026-09-15T17:20:43.4484742Z Collecting pytest
+incident-routing-policy	Install Part 31 test dependencies	2026-09-15T17:20:43.4998624Z   Downloading pytest-9.1.1-py3-none-any.whl.metadata (7.6 kB)
+incident-routing-policy	Install Part 31 test dependencies	2026-09-15T17:20:43.5142179Z Collecting iniconfig>=1.0.1 (from pytest)
+incident-routing-policy	Install Part 31 test dependencies	2026-09-15T17:20:43.5183010Z   Downloading iniconfig-2.3.0-py3-none-any.whl.metadata (2.5 kB)
+incident-routing-policy	Install Part 31 test dependencies	2026-09-15T17:20:43.5355375Z Collecting packaging>=22 (from pytest)
+incident-routing-policy	Install Part 31 test dependencies	2026-09-15T17:20:43.5396183Z   Downloading packaging-26.3-py3-none-any.whl.metadata (3.5 kB)
+incident-routing-policy	Install Part 31 test dependencies	2026-09-15T17:20:43.5537811Z Collecting pluggy<2,>=1.5 (from pytest)
+incident-routing-policy	Install Part 31 test dependencies	2026-09-15T17:20:43.5574639Z   Downloading pluggy-1.6.0-py3-none-any.whl.metadata (4.8 kB)
+incident-routing-policy	Install Part 31 test dependencies	2026-09-15T17:20:43.5785036Z Collecting pygments>=2.7.2 (from pytest)
+incident-routing-policy	Install Part 31 test dependencies	2026-09-15T17:20:43.5827699Z   Downloading pygments-2.21.0-py3-none-any.whl.metadata (2.5 kB)
+incident-routing-policy	Install Part 31 test dependencies	2026-09-15T17:20:43.5923227Z Downloading pytest-9.1.1-py3-none-any.whl (386 kB)
+incident-routing-policy	Install Part 31 test dependencies	2026-09-15T17:20:43.6161070Z Downloading pluggy-1.6.0-py3-none-any.whl (20 kB)
+incident-routing-policy	Install Part 31 test dependencies	2026-09-15T17:20:43.6223000Z Downloading iniconfig-2.3.0-py3-none-any.whl (7.5 kB)
+incident-routing-policy	Install Part 31 test dependencies	2026-09-15T17:20:43.6286469Z Downloading packaging-26.3-py3-none-any.whl (129 kB)
+incident-routing-policy	Install Part 31 test dependencies	2026-09-15T17:20:43.6349910Z Downloading pygments-2.21.0-py3-none-any.whl (1.3 MB)
+incident-routing-policy	Install Part 31 test dependencies	2026-09-15T17:20:43.6477789Z    โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ” 1.3/1.3 MB 125.8 MB/s  0:00:00
+incident-routing-policy	Install Part 31 test dependencies	2026-09-15T17:20:43.7361926Z Installing collected packages: pygments, pluggy, packaging, iniconfig, pytest
+incident-routing-policy	Install Part 31 test dependencies	2026-09-15T17:20:44.9339664Z 
+incident-routing-policy	Install Part 31 test dependencies	2026-09-15T17:20:44.9354118Z Successfully installed iniconfig-2.3.0 packaging-26.3 pluggy-1.6.0 pygments-2.21.0 pytest-9.1.1
+incident-routing-policy	Validate incident routing behavior	๏ปฟ2026-09-15T17:20:44.9919105Z ##[group]Run python -m pytest tests/test_part31_incident_routing.py -q
+incident-routing-policy	Validate incident routing behavior	2026-09-15T17:20:44.9919696Z ^[[36;1mpython -m pytest tests/test_part31_incident_routing.py -q^[[0m
+incident-routing-policy	Validate incident routing behavior	2026-09-15T17:20:44.9959382Z shell: /usr/bin/bash -e {0}
+incident-routing-policy	Validate incident routing behavior	2026-09-15T17:20:44.9959655Z env:
+incident-routing-policy	Validate incident routing behavior	2026-09-15T17:20:44.9959935Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.14/x64
+incident-routing-policy	Validate incident routing behavior	2026-09-15T17:20:44.9960389Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.14/x64/lib/pkgconfig
+incident-routing-policy	Validate incident routing behavior	2026-09-15T17:20:44.9960837Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.14/x64
+incident-routing-policy	Validate incident routing behavior	2026-09-15T17:20:44.9961236Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.14/x64
+incident-routing-policy	Validate incident routing behavior	2026-09-15T17:20:44.9961623Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.14/x64
+incident-routing-policy	Validate incident routing behavior	2026-09-15T17:20:44.9962006Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.14/x64/lib
+incident-routing-policy	Validate incident routing behavior	2026-09-15T17:20:44.9962650Z ##[endgroup]
+incident-routing-policy	Validate incident routing behavior	2026-09-15T17:20:45.3962877Z .......................                                                  [100%]
+incident-routing-policy	Validate incident routing behavior	2026-09-15T17:20:45.3973153Z 23 passed in 0.10s
+incident-routing-policy	Run Part 31 failure lab	๏ปฟ2026-09-15T17:20:45.4321940Z ##[group]Run python scripts/run_part31_failure_lab.py
+incident-routing-policy	Run Part 31 failure lab	2026-09-15T17:20:45.4322835Z ^[[36;1mpython scripts/run_part31_failure_lab.py^[[0m
+incident-routing-policy	Run Part 31 failure lab	2026-09-15T17:20:45.4359634Z shell: /usr/bin/bash -e {0}
+incident-routing-policy	Run Part 31 failure lab	2026-09-15T17:20:45.4359894Z env:
+incident-routing-policy	Run Part 31 failure lab	2026-09-15T17:20:45.4360162Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.14/x64
+incident-routing-policy	Run Part 31 failure lab	2026-09-15T17:20:45.4360613Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.14/x64/lib/pkgconfig
+incident-routing-policy	Run Part 31 failure lab	2026-09-15T17:20:45.4361040Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.14/x64
+incident-routing-policy	Run Part 31 failure lab	2026-09-15T17:20:45.4361418Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.14/x64
+incident-routing-policy	Run Part 31 failure lab	2026-09-15T17:20:45.4361800Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.14/x64
+incident-routing-policy	Run Part 31 failure lab	2026-09-15T17:20:45.4362194Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.14/x64/lib
+incident-routing-policy	Run Part 31 failure lab	2026-09-15T17:20:45.4362859Z ##[endgroup]
+incident-routing-policy	Run Part 31 failure lab	2026-09-15T17:20:45.5211572Z {
+incident-routing-policy	Run Part 31 failure lab	2026-09-15T17:20:45.5213211Z   "part": 31,
+incident-routing-policy	Run Part 31 failure lab	2026-09-15T17:20:45.5213976Z   "runtime": "deterministic_incident_routing",
+incident-routing-policy	Run Part 31 failure lab	2026-09-15T17:20:45.5214828Z   "wrong_severity": {
+incident-routing-policy	Run Part 31 failure lab	2026-09-15T17:20:45.5215926Z     "status": "SEVERITY_MISMATCH_BLOCKED",
+incident-routing-policy	Run Part 31 failure lab	2026-09-15T17:20:45.5216638Z     "computed_severity": "SEV1",
+incident-routing-policy	Run Part 31 failure lab	2026-09-15T17:20:45.5217587Z     "routed": false
+incident-routing-policy	Run Part 31 failure lab	2026-09-15T17:20:45.5218186Z   },
+incident-routing-policy	Run Part 31 failure lab	2026-09-15T17:20:45.5218736Z   "duplicate_alert": {
+incident-routing-policy	Run Part 31 failure lab	2026-09-15T17:20:45.5219893Z     "first": "ROUTED",
+incident-routing-policy	Run Part 31 failure lab	2026-09-15T17:20:45.5220873Z     "duplicate": "SUPPRESSED_DUPLICATE"
+incident-routing-policy	Run Part 31 failure lab	2026-09-15T17:20:45.5221519Z   },
+incident-routing-policy	Run Part 31 failure lab	2026-09-15T17:20:45.5221970Z   "retry_storm": {
+incident-routing-policy	Run Part 31 failure lab	2026-09-15T17:20:45.5222719Z     "states": [
+incident-routing-policy	Run Part 31 failure lab	2026-09-15T17:20:45.5224189Z       "RETRY_ALLOWED",
+incident-routing-policy	Run Part 31 failure lab	2026-09-15T17:20:45.5225161Z       "RETRY_ALLOWED",
+incident-routing-policy	Run Part 31 failure lab	2026-09-15T17:20:45.5226042Z       "RETRY_ALLOWED",
+incident-routing-policy	Run Part 31 failure lab	2026-09-15T17:20:45.5226658Z       "RETRY_STORM_QUARANTINED",
+incident-routing-policy	Run Part 31 failure lab	2026-09-15T17:20:45.5227599Z       "RETRY_STORM_QUARANTINED",
+incident-routing-policy	Run Part 31 failure lab	2026-09-15T17:20:45.5228187Z       "RETRY_STORM_QUARANTINED"
+incident-routing-policy	Run Part 31 failure lab	2026-09-15T17:20:45.5229107Z     ],
+incident-routing-policy	Run Part 31 failure lab	2026-09-15T17:20:45.5229574Z     "quarantined": true,
+incident-routing-policy	Run Part 31 failure lab	2026-09-15T17:20:45.5230323Z     "target_delivery": {
+incident-routing-policy	Run Part 31 failure lab	2026-09-15T17:20:45.5231216Z       "status": "TARGET_DELIVERY_EXHAUSTED",
+incident-routing-policy	Run Part 31 failure lab	2026-09-15T17:20:45.5231968Z       "attempts": 3,
+incident-routing-policy	Run Part 31 failure lab	2026-09-15T17:20:45.5232992Z       "dlq": true
+incident-routing-policy	Run Part 31 failure lab	2026-09-15T17:20:45.5233446Z     }
+incident-routing-policy	Run Part 31 failure lab	2026-09-15T17:20:45.5233852Z   },
+incident-routing-policy	Run Part 31 failure lab	2026-09-15T17:20:45.5234293Z   "unsafe_remediation": {
+incident-routing-policy	Run Part 31 failure lab	2026-09-15T17:20:45.5234881Z     "without_approval": {
+incident-routing-policy	Run Part 31 failure lab	2026-09-15T17:20:45.5235404Z       "action": "DELETE_DATA",
+incident-routing-policy	Run Part 31 failure lab	2026-09-15T17:20:45.5236188Z       "decision": "HUMAN_APPROVAL_REQUIRED",
+incident-routing-policy	Run Part 31 failure lab	2026-09-15T17:20:45.5237026Z       "auto_executed": false,
+incident-routing-policy	Run Part 31 failure lab	2026-09-15T17:20:45.5237629Z       "human_approval_recorded": false,
+incident-routing-policy	Run Part 31 failure lab	2026-09-15T17:20:45.5238395Z       "risky_action_never_auto_executed": true
+incident-routing-policy	Run Part 31 failure lab	2026-09-15T17:20:45.5239025Z     },
+incident-routing-policy	Run Part 31 failure lab	2026-09-15T17:20:45.5239659Z     "with_approval": {
+incident-routing-policy	Run Part 31 failure lab	2026-09-15T17:20:45.5240346Z       "action": "DELETE_DATA",
+incident-routing-policy	Run Part 31 failure lab	2026-09-15T17:20:45.5241089Z       "decision": "APPROVED_MANUAL_EXECUTION",
+incident-routing-policy	Run Part 31 failure lab	2026-09-15T17:20:45.5241971Z       "auto_executed": false,
+incident-routing-policy	Run Part 31 failure lab	2026-09-15T17:20:45.5242894Z       "human_approval_recorded": true,
+incident-routing-policy	Run Part 31 failure lab	2026-09-15T17:20:45.5243766Z       "risky_action_never_auto_executed": true
+incident-routing-policy	Run Part 31 failure lab	2026-09-15T17:20:45.5244671Z     },
+incident-routing-policy	Run Part 31 failure lab	2026-09-15T17:20:45.5245195Z     "safe_auto_action": {
+incident-routing-policy	Run Part 31 failure lab	2026-09-15T17:20:45.5245933Z       "action": "RETRY_HEALTH_CHECK",
+incident-routing-policy	Run Part 31 failure lab	2026-09-15T17:20:45.5246473Z       "decision": "AUTO_REMEDIATION_ALLOWED",
+incident-routing-policy	Run Part 31 failure lab	2026-09-15T17:20:45.5247070Z       "auto_executed": true,
+incident-routing-policy	Run Part 31 failure lab	2026-09-15T17:20:45.5247649Z       "human_approval_recorded": false,
+incident-routing-policy	Run Part 31 failure lab	2026-09-15T17:20:45.5248287Z       "risky_action_never_auto_executed": true
+incident-routing-policy	Run Part 31 failure lab	2026-09-15T17:20:45.5248902Z     }
+incident-routing-policy	Run Part 31 failure lab	2026-09-15T17:20:45.5249323Z   },
+incident-routing-policy	Run Part 31 failure lab	2026-09-15T17:20:45.5249753Z   "alert_to_owner_timeline": [
+incident-routing-policy	Run Part 31 failure lab	2026-09-15T17:20:45.5250228Z     {
+incident-routing-policy	Run Part 31 failure lab	2026-09-15T17:20:45.5250644Z       "at_ms": 0,
+incident-routing-policy	Run Part 31 failure lab	2026-09-15T17:20:45.5251125Z       "state": "EVENT_ACCEPTED",
+incident-routing-policy	Run Part 31 failure lab	2026-09-15T17:20:45.5251666Z       "event_id": "evt-timeline"
+incident-routing-policy	Run Part 31 failure lab	2026-09-15T17:20:45.5252190Z     },
+incident-routing-policy	Run Part 31 failure lab	2026-09-15T17:20:45.5252915Z     {
+incident-routing-policy	Run Part 31 failure lab	2026-09-15T17:20:45.5253338Z       "at_ms": 20,
+incident-routing-policy	Run Part 31 failure lab	2026-09-15T17:20:45.5253821Z       "state": "SEVERITY_CLASSIFIED",
+incident-routing-policy	Run Part 31 failure lab	2026-09-15T17:20:45.5254736Z       "severity": "SEV3"
+incident-routing-policy	Run Part 31 failure lab	2026-09-15T17:20:45.5255224Z     },
+incident-routing-policy	Run Part 31 failure lab	2026-09-15T17:20:45.5255611Z     {
+incident-routing-policy	Run Part 31 failure lab	2026-09-15T17:20:45.5256011Z       "at_ms": 40,
+incident-routing-policy	Run Part 31 failure lab	2026-09-15T17:20:45.5256491Z       "state": "OWNER_ASSIGNED",
+incident-routing-policy	Run Part 31 failure lab	2026-09-15T17:20:45.5257109Z       "owner": "data-platform-oncall"
+incident-routing-policy	Run Part 31 failure lab	2026-09-15T17:20:45.5257783Z     },
+incident-routing-policy	Run Part 31 failure lab	2026-09-15T17:20:45.5258198Z     {
+incident-routing-policy	Run Part 31 failure lab	2026-09-15T17:20:45.5258614Z       "at_ms": 60,
+incident-routing-policy	Run Part 31 failure lab	2026-09-15T17:20:45.5259094Z       "state": "RUNBOOK_ATTACHED",
+incident-routing-policy	Run Part 31 failure lab	2026-09-15T17:20:45.5259689Z       "runbook": "runbooks/freshness-breach.md"
+incident-routing-policy	Run Part 31 failure lab	2026-09-15T17:20:45.5260262Z     },
+incident-routing-policy	Run Part 31 failure lab	2026-09-15T17:20:45.5260663Z     {
+incident-routing-policy	Run Part 31 failure lab	2026-09-15T17:20:45.5261077Z       "at_ms": 80,
+incident-routing-policy	Run Part 31 failure lab	2026-09-15T17:20:45.5261550Z       "state": "SNS_ROUTE_READY",
+incident-routing-policy	Run Part 31 failure lab	2026-09-15T17:20:45.5262139Z       "topic": "sns:p09-incidents-warning"
+incident-routing-policy	Run Part 31 failure lab	2026-09-15T17:20:45.5263105Z     }
+incident-routing-policy	Run Part 31 failure lab	2026-09-15T17:20:45.5263546Z   ],
+incident-routing-policy	Run Part 31 failure lab	2026-09-15T17:20:45.5263990Z   "passed": true
+incident-routing-policy	Run Part 31 failure lab	2026-09-15T17:20:45.5264463Z }
+incident-routing-policy	Validate Part 31 policy	๏ปฟ2026-09-15T17:20:45.5363301Z ##[group]Run python scripts/validate_part31_incident_routing.py
+incident-routing-policy	Validate Part 31 policy	2026-09-15T17:20:45.5364195Z ^[[36;1mpython scripts/validate_part31_incident_routing.py^[[0m
+incident-routing-policy	Validate Part 31 policy	2026-09-15T17:20:45.5419167Z shell: /usr/bin/bash -e {0}
+incident-routing-policy	Validate Part 31 policy	2026-09-15T17:20:45.5419605Z env:
+incident-routing-policy	Validate Part 31 policy	2026-09-15T17:20:45.5420062Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.14/x64
+incident-routing-policy	Validate Part 31 policy	2026-09-15T17:20:45.5420838Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.14/x64/lib/pkgconfig
+incident-routing-policy	Validate Part 31 policy	2026-09-15T17:20:45.5421634Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.14/x64
+incident-routing-policy	Validate Part 31 policy	2026-09-15T17:20:45.5422347Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.14/x64
+incident-routing-policy	Validate Part 31 policy	2026-09-15T17:20:45.5423465Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.14/x64
+incident-routing-policy	Validate Part 31 policy	2026-09-15T17:20:45.5424273Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.14/x64/lib
+incident-routing-policy	Validate Part 31 policy	2026-09-15T17:20:45.5424928Z ##[endgroup]
+incident-routing-policy	Validate Part 31 policy	2026-09-15T17:20:45.5943612Z {
+incident-routing-policy	Validate Part 31 policy	2026-09-15T17:20:45.5944636Z   "part": 31,
+incident-routing-policy	Validate Part 31 policy	2026-09-15T17:20:45.5969413Z   "routing_contract_valid": true,
+incident-routing-policy	Validate Part 31 policy	2026-09-15T17:20:45.5992789Z   "terraform_design_valid": true,
+incident-routing-policy	Validate Part 31 policy	2026-09-15T17:20:45.5998059Z   "runbooks_present": true,
+incident-routing-policy	Validate Part 31 policy	2026-09-15T17:20:45.6003234Z   "failure_lab_valid": true,
+incident-routing-policy	Validate Part 31 policy	2026-09-15T17:20:45.6010736Z   "ci_incident_gate_present": true,
+incident-routing-policy	Validate Part 31 policy	2026-09-15T17:20:45.6011530Z   "aws_runtime_status": "NOT_RUN_SESSION_EXPIRED_COST_NOT_APPROVED",
+incident-routing-policy	Validate Part 31 policy	2026-09-15T17:20:45.6012216Z   "persistent_resources_created": false,
+incident-routing-policy	Validate Part 31 policy	2026-09-15T17:20:45.6012990Z   "errors": [],
+incident-routing-policy	Validate Part 31 policy	2026-09-15T17:20:45.6013336Z   "passed": true
+incident-routing-policy	Validate Part 31 policy	2026-09-15T17:20:45.6013679Z }
+incident-routing-policy	Post Run actions/setup-python@v7	๏ปฟ2026-09-15T17:20:45.6113431Z Post job cleanup.
+incident-routing-policy	Post Run actions/checkout@v7	๏ปฟ2026-09-15T17:20:45.7590809Z Post job cleanup.
+incident-routing-policy	Post Run actions/checkout@v7	2026-09-15T17:20:45.8713175Z [command]/usr/bin/git version
+incident-routing-policy	Post Run actions/checkout@v7	2026-09-15T17:20:45.8773721Z git version 2.55.0
+incident-routing-policy	Post Run actions/checkout@v7	2026-09-15T17:20:45.8873983Z Temporarily overriding HOME='/home/runner/work/_temp/e63c2c89-bf77-47c5-bb51-f5880610301a' before making global git config changes
+incident-routing-policy	Post Run actions/checkout@v7	2026-09-15T17:20:45.8875550Z Adding repository directory to the temporary git global config as a safe directory
+incident-routing-policy	Post Run actions/checkout@v7	2026-09-15T17:20:45.8877610Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/project-09-aws-production-data-engineering-reliability-platform/project-09-aws-production-data-engineering-reliability-platform
+incident-routing-policy	Post Run actions/checkout@v7	2026-09-15T17:20:45.8934737Z Removing SSH command configuration
+incident-routing-policy	Post Run actions/checkout@v7	2026-09-15T17:20:45.8953953Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+incident-routing-policy	Post Run actions/checkout@v7	2026-09-15T17:20:45.8993818Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+incident-routing-policy	Post Run actions/checkout@v7	2026-09-15T17:20:45.9713613Z Removing HTTP extra header
+incident-routing-policy	Post Run actions/checkout@v7	2026-09-15T17:20:45.9715503Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+incident-routing-policy	Post Run actions/checkout@v7	2026-09-15T17:20:45.9835159Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+incident-routing-policy	Post Run actions/checkout@v7	2026-09-15T17:20:46.0763368Z Removing includeIf entries pointing to credentials config files
+incident-routing-policy	Post Run actions/checkout@v7	2026-09-15T17:20:46.0783514Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+incident-routing-policy	Post Run actions/checkout@v7	2026-09-15T17:20:46.0814053Z includeif.gitdir:/home/runner/work/project-09-aws-production-data-engineering-reliability-platform/project-09-aws-production-data-engineering-reliability-platform/.git.path
+incident-routing-policy	Post Run actions/checkout@v7	2026-09-15T17:20:46.0854130Z includeif.gitdir:/home/runner/work/project-09-aws-production-data-engineering-reliability-platform/project-09-aws-production-data-engineering-reliability-platform/.git/worktrees/*.path
+incident-routing-policy	Post Run actions/checkout@v7	2026-09-15T17:20:46.0893033Z includeif.gitdir:/github/workspace/.git.path
+incident-routing-policy	Post Run actions/checkout@v7	2026-09-15T17:20:46.0913203Z includeif.gitdir:/github/workspace/.git/worktrees/*.path
+incident-routing-policy	Post Run actions/checkout@v7	2026-09-15T17:20:46.1034311Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/project-09-aws-production-data-engineering-reliability-platform/project-09-aws-production-data-engineering-reliability-platform/.git.path
+incident-routing-policy	Post Run actions/checkout@v7	2026-09-15T17:20:46.1060399Z /home/runner/work/_temp/git-credentials-eff937d6-da85-4a51-88a9-e2c7055a7a7e.config
+incident-routing-policy	Post Run actions/checkout@v7	2026-09-15T17:20:46.1145013Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/project-09-aws-production-data-engineering-reliability-platform/project-09-aws-production-data-engineering-reliability-platform/.git.path \/home\/runner\/work\/_temp\/git\-credentials\-eff937d6\-da85\-4a51\-88a9\-e2c7055a7a7e\.config
+incident-routing-policy	Post Run actions/checkout@v7	2026-09-15T17:20:46.1254556Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/project-09-aws-production-data-engineering-reliability-platform/project-09-aws-production-data-engineering-reliability-platform/.git/worktrees/*.path
+incident-routing-policy	Post Run actions/checkout@v7	2026-09-15T17:20:46.1293231Z /home/runner/work/_temp/git-credentials-eff937d6-da85-4a51-88a9-e2c7055a7a7e.config
+incident-routing-policy	Post Run actions/checkout@v7	2026-09-15T17:20:46.1383926Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/project-09-aws-production-data-engineering-reliability-platform/project-09-aws-production-data-engineering-reliability-platform/.git/worktrees/*.path \/home\/runner\/work\/_temp\/git\-credentials\-eff937d6\-da85\-4a51\-88a9\-e2c7055a7a7e\.config
+incident-routing-policy	Post Run actions/checkout@v7	2026-09-15T17:20:46.1404644Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git.path
+incident-routing-policy	Post Run actions/checkout@v7	2026-09-15T17:20:46.1455107Z /github/runner_temp/git-credentials-eff937d6-da85-4a51-88a9-e2c7055a7a7e.config
+incident-routing-policy	Post Run actions/checkout@v7	2026-09-15T17:20:46.1482992Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git.path \/github\/runner_temp\/git\-credentials\-eff937d6\-da85\-4a51\-88a9\-e2c7055a7a7e\.config
+incident-routing-policy	Post Run actions/checkout@v7	2026-09-15T17:20:46.1532122Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git/worktrees/*.path
+incident-routing-policy	Post Run actions/checkout@v7	2026-09-15T17:20:46.1567238Z /github/runner_temp/git-credentials-eff937d6-da85-4a51-88a9-e2c7055a7a7e.config
+incident-routing-policy	Post Run actions/checkout@v7	2026-09-15T17:20:46.1579653Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git/worktrees/*.path \/github\/runner_temp\/git\-credentials\-eff937d6\-da85\-4a51\-88a9\-e2c7055a7a7e\.config
+incident-routing-policy	Post Run actions/checkout@v7	2026-09-15T17:20:46.1625711Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+incident-routing-policy	Post Run actions/checkout@v7	2026-09-15T17:20:46.1879637Z Removing credentials config '/home/runner/work/_temp/git-credentials-eff937d6-da85-4a51-88a9-e2c7055a7a7e.config'
+incident-routing-policy	Complete job	๏ปฟ2026-09-15T17:20:46.2028292Z Cleaning up orphan processes

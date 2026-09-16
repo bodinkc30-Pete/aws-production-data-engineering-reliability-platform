@@ -1,0 +1,49 @@
+{
+  "round1_requirements_structure": {
+    "required_artifacts_exist": true,
+    "staging_tables_23": true,
+    "copy_statements_23": true,
+    "exact_s3_object_loading": true,
+    "all_master_core_targets_present": true,
+    "staging_core_marts_audit_schemas": true,
+    "business_marts_present": true,
+    "audit_control_publication_gate": true,
+    "erd_present": true,
+    "truth_model_limits_documented": true,
+    "try_cast_present": true,
+    "query_examples_present": true
+  },
+  "round2_runtime_data": {
+    "runtime_validation_passed": true,
+    "model_inventory_validation_passed": true,
+    "core_targets_27_nonempty": true,
+    "ddl_batches_all_finished": true,
+    "copy_batches_all_finished": true,
+    "transform_batches_all_finished": true,
+    "baseline_23_sources": true,
+    "golden_object_map_23_unique": true,
+    "staging_counts_exact": true,
+    "reconciliation_all_pass": true,
+    "publication_gate_published": true,
+    "foreign_keys_resolved": true,
+    "business_outputs_present": true,
+    "branch_truth_preserved": true
+  },
+  "round3_evidence_security_cost": {
+    "visual_evidence_three_png": true,
+    "readme_embeds_all_visuals": true,
+    "closure_report_closed": true,
+    "teardown_record_passed": true,
+    "live_project_workgroups_zero": true,
+    "live_project_namespaces_zero": true,
+    "live_temporary_role_absent": true,
+    "sensitive_scan_clean": true,
+    "cost_guardrails_documented": true,
+    "visuals_labeled_as_evidence_summaries": true
+  },
+  "secret_hits": [],
+  "round1_passed": true,
+  "round2_passed": true,
+  "round3_passed": true,
+  "passed": true
+}

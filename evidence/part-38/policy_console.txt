@@ -1,0 +1,12 @@
+{
+  "part": 38,
+  "acceptance_valid": true,
+  "failure_lab_valid": true,
+  "ci_gate_present": true,
+  "readme_phase2_coverage": true,
+  "claim_boundary_valid": true,
+  "persistent_resources_created": false,
+  "incremental_aws_resource_cost": 0,
+  "errors": [],
+  "passed": true
+}

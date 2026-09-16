@@ -1,0 +1,1006 @@
+{
+    "events": [
+        {
+            "timestamp": 1789089774863,
+            "message": "Preparing ...\n",
+            "ingestionTime": 1789089775138
+        },
+        {
+            "timestamp": 1789089775032,
+            "message": "Fri Sep 11 01:22:55 UTC 2026\n",
+            "ingestionTime": 1789089775166
+        },
+        {
+            "timestamp": 1789089775053,
+            "message": "/etc/alternatives/jre/bin/java --add-exports=jdk.compiler/com.sun.tools.javac.util=ALL-UNNAMED --add-exports=jdk.naming.dns/com.sun.jndi.dns=java.naming --add-opens=java.base/java.io=ALL-UNNAMED --add-opens=java.base/java.lang.reflect=ALL-UNNAMED --add-opens=java.base/java.lang=ALL-UNNAMED --add-opens=java.base/java.math=ALL-UNNAMED --add-opens=java.base/java.util=ALL-UNNAMED --add-opens=java.base/java.util.concurrent=ALL-UNNAMED --add-opens=java.base/java.net=ALL-UNNAMED --add-opens=java.base/java.text=ALL-UNNAMED --add-opens=java.base/java.util.concurrent.atomic=ALL-UNNAMED --add-opens=java.base/java.nio=ALL-UNNAMED --add-opens=java.base/java.time=ALL-UNNAMED --add-opens=java.base/java.util.regex=ALL-UNNAMED --add-opens=java.base/java.lang.invoke=ALL-UNNAMED --add-opens=java.base/sun.nio.ch=ALL-UNNAMED --add-opens=java.base/sun.nio.cs=ALL-UNNAMED --add-opens=java.base/sun.util.calendar=ALL-UNNAMED --add-opens=java.base/sun.security.action=ALL-UNNAMED --add-opens=java.base/jdk.internal=ALL-UNNAMED --add-opens=java.base/jdk.internal.ref=ALL-UNNAMED --add-opens=java.base/jdk.internal.reflect=ALL-UNNAMED --add-opens=java.base/jdk.internal.util=ALL-UNNAMED --add-opens=java.base/jdk.internal.util.random=ALL-UNNAMED --add-opens=java.sql/java.sql=ALL-UNNAMED --add-opens=jdk.management/com.sun.management.internal=ALL-UNNAMED -XX:+IgnoreUnrecognizedVMOptions -Djavax.net.ssl.trustStore=/opt/amazon/certs/InternalAndExternalAndAWSTrustStore.jks -Djavax.net.ssl.trustStoreType=JKS -Djavax.net.ssl.trustStorePassword=amazon -DRDS_ROOT_CERT_PATH=/opt/amazon/certs/rds-combined-ca-bundle.pem -DREDSHIFT_ROOT_CERT_PATH=/opt/amazon/certs/redshift-ssl-ca-cert.pem -DRDS_TRUSTSTORE_URL=file:/opt/amazon/certs/InternalAndExternalAndAWSTrustStore.jks -Dlog4j2.configurationFile=/etc/spark/conf.dist/log4j2.properties -cp /usr/share/aws/aws-glue-shuffle/*:/usr/share/aws/emr-glue-bootstrap/*:/usr/lib/spark/jars/*:/usr/lib/spark/conf:/usr/share/aws/aws-java-sdk-v2/*:/usr/share/aws/*:/usr/share/aws/hmclient/lib/aws-glue-datacatalog-spark-client.jar:/usr/share/aws/hmclient/lib/*:/usr/share/aws/iceberg/lib/*:/usr/share/aws/delta/lib/*:/usr/lib/hudi/*:/usr/share/aws/redshift/jdbc/*:/usr/share/aws/redshift/spark-redshift/lib/*:/usr/share/aws/glue-connectors/lib/*:/usr/share/aws/glue-pii-dependencies/lib/*:/usr/share/aws/datazone-openlineage-spark/lib/*:/usr/lib/hadoop/lib/*::/usr/lib/hadoop-lzo/lib/*:/usr/share/aws/aws-java-sdk/*:/usr/share/aws/emr/emrfs/conf:/usr/share/aws/emr/emrfs/lib/*:/usr/share/aws/emr/emrfs/auxlib/*:/usr/share/aws/emr/ddb/lib/emr-ddb-hadoop.jar:/usr/share/aws/emr/goodies/lib/emr-hadoop-goodies.jar:/usr/share/aws/emr/cloudwatch-sink/lib/*:/usr/share/aws/emr/security/conf:/usr/share/aws/emr/security/lib/*:/usr/lib/hadoop/*:/etc/hadoop/conf:/usr/share/java/Hive-JSON-Serde/* com.amazonaws.services.glue.GlueBootstrap --conf spark.dynamicAllocation.enabled=true --conf spark.shuffle.service.enabled=true --conf spark.dynamicAllocation.minExecutors=1 --conf spark.dynamicAllocation.maxExecutors=1 --conf spark.executor.memory=10g --conf spark.driver.memory=10g --conf spark.network.timeout=600    --glue-di-packages-correlation-ids 20260811-154834_,20260811-154834_,6505194923,6505194923 --S3_BUCKET REDACTED_PROJECT_BUCKET --TempDir s3://REDACTED_PROJECT_BUCKET/tmp/glue/ --internal-lib-urls https://prod-ap-southeast-1-package-distribution-artifacts-bucket.s3.ap-southeast-1.amazonaws.com/005/Glue5.0/aws-glue-dataplane-python/java17/5.0.1063/7BAiik-AWSGlueDataplanePython-5.0.1063.py.zip?[REDACTED],https://prod-ap-southeast-1-package-distribution-artifacts-bucket.s3.ap-southeast-1.amazonaws.com/005/Glue5.0/aws-glue-di-libs/java17/5.0.1063/SRvKuT-aws-glue-di-package-5.0.1063.jar?[REDACTED],https://prod-ap-southeast-1-package-distribution-artifacts-bucket.s3.ap-southeast-1.amazonaws.com/005/Glue5.0/AwsGlueMLLibsPython/java17/5.0.646/idUMtY-AwsGlueMLLibs.py.zip?[REDACTED],https://prod-ap-southeast-1-package-distribution-artifacts-bucket.s3.ap-southeast-1.amazonaws.com/005/Glue5.0/AwsGlueMLLibs/java17/5.0.646/uyvrJI-AwsGlueMLLibs.jar?[REDACTED]  --JOB_ID j_c545b072403095a0de736f93a8b7509ebb57e3baa24d8412b4d497d6c272a042 --enable-metrics true   --JOB_RUN_ID jr_685bdbdc767247756f9337064f7523dfef1bf7103d518d0bd3f7a981dcf04fb8 --enable-observability-metrics true --scriptLocation s3://REDACTED_PROJECT_BUCKET/scripts/p09_bronze_silver.py  --job-language python --tenant-internal glue --JOB_NAME p09-bronze-silver\n",
+            "ingestionTime": 1789089775166
+        },
+        {
+            "timestamp": 1789089775724,
+            "message": "openjdk version \"17.0.20\" 2026-07-21 LTS\n",
+            "ingestionTime": 1789089776028
+        },
+        {
+            "timestamp": 1789089775724,
+            "message": "OpenJDK Runtime Environment Corretto-17.0.20.8.1 (build 17.0.20+8-LTS)\n",
+            "ingestionTime": 1789089776028
+        },
+        {
+            "timestamp": 1789089775725,
+            "message": "OpenJDK 64-Bit Server VM Corretto-17.0.20.8.1 (build 17.0.20+8-LTS, mixed mode, sharing)\n",
+            "ingestionTime": 1789089776028
+        },
+        {
+            "timestamp": 1789089781263,
+            "message": "26/09/11 01:23:01 INFO GlueBootstrap: Glue Bootstrapping...\n",
+            "ingestionTime": 1789089782193
+        },
+        {
+            "timestamp": 1789089781269,
+            "message": "26/09/11 01:23:01 INFO GlueBootstrap: Glue Bootstrapping the driver...\n",
+            "ingestionTime": 1789089782193
+        },
+        {
+            "timestamp": 1789089781336,
+            "message": "26/09/11 01:23:01 INFO GlueBootstrap: Downloading Glue libs...\n",
+            "ingestionTime": 1789089782193
+        },
+        {
+            "timestamp": 1789089781500,
+            "message": "26/09/11 01:23:01 WARN VersionInfoUtils: The AWS SDK for Java 1.x entered maintenance mode starting July 31, 2024 and will reach end of support on December 31, 2025. For more information, see https://aws.amazon.com/blogs/developer/the-aws-sdk-for-java-1-x-is-in-maintenance-mode-effective-july-31-2024/\nYou can print where on the file system the AWS SDK for Java 1.x core runtime is located by setting the AWS_JAVA_V1_PRINT_LOCATION environment variable or aws.java.v1.printLocation system property to 'true'.\nThis message can be disabled by setting the AWS_JAVA_V1_DISABLE_DEPRECATION_ANNOUNCEMENT environment variable or aws.java.v1.disableDeprecationAnnouncement system property to 'true'.\nThe AWS SDK for Java 1.x is being used here:\nat java.base/java.lang.Thread.getStackTrace(Thread.java:1619)\nat glue.shaded.com.amazonaws.util.VersionInfoUtils.printDeprecationAnnouncement(VersionInfoUtils.java:81)\nat glue.shaded.com.amazonaws.util.VersionInfoUtils.<clinit>(VersionInfoUtils.java:59)\nat glue.shaded.com.amazonaws.internal.EC2ResourceFetcher.<clinit>(EC2ResourceFetcher.java:44)\nat glue.shaded.com.amazonaws.auth.InstanceMetadataServiceCredentialsFetcher.<init>(InstanceMetadataServiceCredentialsFetcher.java:38)\nat glue.shaded.com.amazonaws.auth.InstanceProfileCredentialsProvider.<init>(InstanceProfileCredentialsProvider.java:111)\nat glue.shaded.com.amazonaws.auth.InstanceProfileCredentialsProvider.<init>(InstanceProfileCredentialsProvider.java:91)\nat glue.shaded.com.amazonaws.auth.InstanceProfileCredentialsProvider.<init>(InstanceProfileCredentialsProvider.java:75)\nat glue.shaded.com.amazonaws.auth.InstanceProfileCredentialsProvider.<clinit>(InstanceProfileCredentialsProvider.java:58)\nat glue.shaded.com.amazonaws.auth.EC2ContainerCredentialsProviderWrapper.initializeProvider(EC2ContainerCredentialsProviderWrapper.java:66)\nat glue.shaded.com.amazonaws.auth.EC2ContainerCredentialsProviderWrapper.<init>(EC2ContainerCredentialsProviderWrapper.java:55)\nat glue.shaded.com.amazonaws.auth.DefaultAWSCredentialsProviderChain.<init>(DefaultAWSCredentialsProviderChain.java:60)\nat glue.shaded.com.amazonaws.auth.DefaultAWSCredentialsProviderChain.<clinit>(DefaultAWSCredentialsProviderChain.java:54)\nat glue.shaded.com.amazonaws.services.s3.AmazonS3ClientBuilder.standard(AmazonS3ClientBuilder.java:46)\nat glue.shaded.com.amazonaws.services.s3.AmazonS3Client.builder(AmazonS3Client.java:740)\nat com.amazonaws.services.glue.GlueLibsDownloader$Builder.getS3Client(GlueLibsDownloader.java:351)\nat com.amazonaws.services.glue.GlueLibsDownloader$Builder.build(GlueLibsDownloader.java:343)\nat com.amazonaws.services.glue.GlueBootstrap.downloadGlueLibs(GlueBootstrap.java:411)\nat com.amazonaws.services.glue.GlueBootstrap.lambda$setUpGlueAndUserLibs$1(GlueBootstrap.java:162)\nat java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)\nat java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)\nat java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)\nat java.base/java.lang.Thread.run(Thread.java:840)\n",
+            "ingestionTime": 1789089782193
+        },
+        {
+            "timestamp": 1789089784712,
+            "message": "26/09/11 01:23:04 INFO GlueLibsDownloader: Elapsed time: 1726 millis\n",
+            "ingestionTime": 1789089785029
+        },
+        {
+            "timestamp": 1789089785033,
+            "message": "1789089785030\n",
+            "ingestionTime": 1789089785047
+        },
+        {
+            "timestamp": 1789089786665,
+            "message": "INFO\t2026-09-11T01:23:06,664\t10739\tcom.amazonaws.services.glue.PrepareLaunch\t[main]\t184\tLaunching PythonModuleTask for --additional-python-modules\n",
+            "ingestionTime": 1789089787029
+        },
+        {
+            "timestamp": 1789089786708,
+            "message": "INFO\t2026-09-11T01:23:06,708\t10783\tcom.amazonaws.services.glue.utils.concurrent.PythonModuleTask\t[pool-4-thread-1]\t25\tSetting Up Virtual Env and Application/Customer Provided Python Modules started in async mode\n",
+            "ingestionTime": 1789089787029
+        },
+        {
+            "timestamp": 1789089786715,
+            "message": "INFO\t2026-09-11T01:23:06,715\t10790\tcom.amazonaws.services.glue.PythonModuleInstaller\t[pool-4-thread-1]\t179\tCommand to Execute python3.11 -m venv --clear /tmp/glue_venv\n",
+            "ingestionTime": 1789089787029
+        },
+        {
+            "timestamp": 1789089786721,
+            "message": "INFO\t2026-09-11T01:23:06,720\t10795\tcom.amazonaws.services.glue.launch.helpers.PrepareLaunchProperties\t[main]\t89\tGet job script: p09_bronze_silver.py.\n",
+            "ingestionTime": 1789089787029
+        },
+        {
+            "timestamp": 1789089786773,
+            "message": "INFO\t2026-09-11T01:23:06,772\t10847\tcom.amazonaws.services.glue.launch.helpers.SparkPropsManagerHelper\t[main]\t100\t\nproxy {\n  host = null\n  port = -1\n}\n",
+            "ingestionTime": 1789089787029
+        },
+        {
+            "timestamp": 1789089786784,
+            "message": "INFO\t2026-09-11T01:23:06,784\t10859\tcom.amazonaws.services.glue.utils.EndpointConfig$\t[main]\t34\t STAGE is prod\n",
+            "ingestionTime": 1789089787029
+        },
+        {
+            "timestamp": 1789089787282,
+            "message": "INFO\t2026-09-11T01:23:07,282\t11357\tcom.amazonaws.services.glue.utils.EndpointConfig$\t[main]\t88\tEndpoints: {credentials_provider=com.amazonaws.auth.DefaultAWSCredentialsProviderChain, glue.endpoint=https://glue.ap-southeast-1.amazonaws.com, lakeformation.endpoint=https://lakeformation.ap-southeast-1.amazonaws.com, jes.endpoint=https://glue-jes.ap-southeast-1.amazonaws.com, region=ap-southeast-1}\n",
+            "ingestionTime": 1789089788028
+        },
+        {
+            "timestamp": 1789089787404,
+            "message": "INFO\t2026-09-11T01:23:07,404\t11479\tcom.amazonaws.services.glue.utils.AWSClientUtils$\t[main]\t97\tAWSClientUtils: create aws sts client with conf: proxy hostnull, proxy port 0\n",
+            "ingestionTime": 1789089788028
+        },
+        {
+            "timestamp": 1789089788301,
+            "message": "INFO\t2026-09-11T01:23:08,299\t12374\tcom.amazonaws.services.gluedi.sensei.autodebugging.AutoDebuggingProxy\t[main]\t198\tinitializing AutoDebuggingProxy\n",
+            "ingestionTime": 1789089789036
+        },
+        {
+            "timestamp": 1789089788338,
+            "message": "INFO\t2026-09-11T01:23:08,338\t12413\tcom.amazonaws.services.gluedi.sensei.autodebugging.AutoDebuggingProxy\t[main]\t203\tregistering spark listeners\n",
+            "ingestionTime": 1789089789036
+        },
+        {
+            "timestamp": 1789089788370,
+            "message": "INFO\t2026-09-11T01:23:08,369\t12444\tcom.amazonaws.services.glue.launch.helpers.SparkPropsManagerHelper\t[main]\t114\toptimizeParallelismConfigs started \n",
+            "ingestionTime": 1789089789036
+        },
+        {
+            "timestamp": 1789089788376,
+            "message": "INFO\t2026-09-11T01:23:08,376\t12451\tcom.amazonaws.services.glue.launch.helpers.LoggerPropsManager\t[main]\t31\tsetupLoggerProperties...\n",
+            "ingestionTime": 1789089789036
+        },
+        {
+            "timestamp": 1789089788379,
+            "message": "WARN\t2026-09-11T01:23:08,378\t12453\tcom.amazonaws.services.glue.launch.helpers.LoggerPropsManager\t[main]\t60\tLogger setup failed for exception analysis: Cannot invoke \"java.net.URL.toURI()\" because the return value of \"java.lang.Class.getResource(String)\" is null\n",
+            "ingestionTime": 1789089789036
+        },
+        {
+            "timestamp": 1789089788383,
+            "message": "INFO\t2026-09-11T01:23:08,383\t12458\tcom.amazonaws.services.glue.FileDownloader\t[main]\t96\tdownloading /tmp/glue-18348002699958869009log4j2.properties file to destination location: /tmp/glue-job-1979744065717119854/glue-18348002699958869009log4j2.properties\n",
+            "ingestionTime": 1789089789036
+        },
+        {
+            "timestamp": 1789089789162,
+            "message": "INFO\t2026-09-11T01:23:09,162\t13237\tcom.amazonaws.services.glue.launch.helpers.LoggerPropsManager\t[main]\t78\tsetting up the log4j.configurationFile=/tmp/glue-job-1979744065717119854/glue-18348002699958869009log4j2.properties\n",
+            "ingestionTime": 1789089790029
+        },
+        {
+            "timestamp": 1789089789182,
+            "message": "INFO\t2026-09-11T01:23:09,182\t13257\tcom.amazonaws.services.glue.PrepareLaunch\t[main]\t311\tCreating directory /tmp/glue-job-1979744065717119854/aws_glue_connectors\n",
+            "ingestionTime": 1789089790029
+        },
+        {
+            "timestamp": 1789089789182,
+            "message": "INFO\t2026-09-11T01:23:09,182\t13257\tcom.amazonaws.services.glue.PrepareLaunch\t[main]\t311\tCreating directory /tmp/glue-job-1979744065717119854/aws_glue_connectors/selected\n",
+            "ingestionTime": 1789089790029
+        },
+        {
+            "timestamp": 1789089789183,
+            "message": "INFO\t2026-09-11T01:23:09,183\t13258\tcom.amazonaws.services.glue.PrepareLaunch\t[main]\t311\tCreating directory /tmp/glue-job-1979744065717119854/exception_catch\n",
+            "ingestionTime": 1789089790029
+        },
+        {
+            "timestamp": 1789089789184,
+            "message": "INFO\t2026-09-11T01:23:09,183\t13258\tcom.amazonaws.services.glue.PrepareLaunch\t[main]\t311\tCreating directory /tmp/glue-job-1979744065717119854/amazon\n",
+            "ingestionTime": 1789089790029
+        },
+        {
+            "timestamp": 1789089789184,
+            "message": "INFO\t2026-09-11T01:23:09,184\t13259\tcom.amazonaws.services.glue.PrepareLaunch\t[main]\t311\tCreating directory /tmp/glue-job-1979744065717119854/amazon/certs\n",
+            "ingestionTime": 1789089790029
+        },
+        {
+            "timestamp": 1789089789184,
+            "message": "INFO\t2026-09-11T01:23:09,184\t13259\tcom.amazonaws.services.glue.PrepareLaunch\t[main]\t311\tCreating directory /tmp/glue-job-1979744065717119854/aws_glue_connectors/selected/native\n",
+            "ingestionTime": 1789089790029
+        },
+        {
+            "timestamp": 1789089789185,
+            "message": "INFO\t2026-09-11T01:23:09,185\t13260\tcom.amazonaws.services.glue.PrepareLaunch\t[main]\t311\tCreating directory /tmp/glue-job-1979744065717119854/aws_glue_connectors/marketplace\n",
+            "ingestionTime": 1789089790029
+        },
+        {
+            "timestamp": 1789089789269,
+            "message": "INFO\t2026-09-11T01:23:09,268\t13343\tcom.amazonaws.services.glue.launch.helpers.ConnectionsManager\t[main]\t78\tGLUE_CONNECTIVITY: attached connection types: ListBuffer()\n",
+            "ingestionTime": 1789089790029
+        },
+        {
+            "timestamp": 1789089789591,
+            "message": "INFO\t2026-09-11T01:23:09,590\t13665\tcom.amazonaws.services.glue.PrepareLaunch\t[main]\t228\tlist of connectors to be added in classpath: List()\n",
+            "ingestionTime": 1789089790029
+        },
+        {
+            "timestamp": 1789089789596,
+            "message": "INFO\t2026-09-11T01:23:09,595\t13670\tcom.amazonaws.services.glue.FileDownloader\t[main]\t96\tdownloading s3://REDACTED_PROJECT_BUCKET/scripts/p09_bronze_silver.py file to destination location: /tmp/glue-job-1979744065717119854/p09_bronze_silver.py\n",
+            "ingestionTime": 1789089790029
+        },
+        {
+            "timestamp": 1789089789902,
+            "message": "INFO\t2026-09-11T01:23:09,902\t13977\tcom.amazonaws.services.glue.utils.AWSS3Utils$\t[main]\t29\tEncoding S3 URI s3://REDACTED_PROJECT_BUCKET/scripts/p09_bronze_silver.py\n",
+            "ingestionTime": 1789089790029
+        },
+        {
+            "timestamp": 1789089789903,
+            "message": "INFO\t2026-09-11T01:23:09,903\t13978\tcom.amazonaws.services.glue.utils.AWSS3Utils$\t[main]\t34\tEncoded S3 URI to s3://REDACTED_PROJECT_BUCKET/scripts/p09_bronze_silver.py\n",
+            "ingestionTime": 1789089790029
+        },
+        {
+            "timestamp": 1789089789927,
+            "message": "INFO\t2026-09-11T01:23:09,926\t14001\tcom.amazonaws.services.glue.FileDownloader\t[main]\t139\tDownload bucket: REDACTED_PROJECT_BUCKET key: scripts/p09_bronze_silver.py to /tmp/glue-job-1979744065717119854/p09_bronze_silver.py with usingProxy: false and isProxyDisabled: true\n",
+            "ingestionTime": 1789089790029
+        },
+        {
+            "timestamp": 1789089790921,
+            "message": "INFO\t2026-09-11T01:23:10,921\t14996\tcom.amazonaws.services.glue.FileDownloader\t[sdk-async-response-2-0]\t146\tObject downloaded. Details: GetObjectResponse(AcceptRanges=bytes, Expiration=expiry-date=\"Sat, 26 Sep 2026 00:00:00 GMT\", rule-id=\"portfolio-cost-control\", LastModified=2026-09-11T01:22:42Z, ContentLength=7204, ETag=\"0bbe498acb48c460e9674d4f864bbf53\", VersionId=x9vJICJ.cIfJhEM2i5uIZ4DxR.5tYdAh, ContentType=text/x-python, ServerSideEncryption=AES256, Metadata={})\n",
+            "ingestionTime": 1789089791029
+        },
+        {
+            "timestamp": 1789089790922,
+            "message": "INFO\t2026-09-11T01:23:10,921\t14996\tcom.amazonaws.services.glue.launch.helpers.FileManager\t[main]\t129\tScript should be downloaded at /tmp/glue-job-1979744065717119854/p09_bronze_silver.py \n",
+            "ingestionTime": 1789089791029
+        },
+        {
+            "timestamp": 1789089793543,
+            "message": "INFO\t2026-09-11T01:23:13,542\t17617\tcom.amazonaws.services.glue.PythonModuleInstaller\t[pool-4-thread-1]\t179\tCommand to Execute unzip /tmp/glue-job-1979744065717119854/python/7BAiik-AWSGlueDataplanePython-5.0.1063.py.zip -d /tmp/glue-job-1979744065717119854/python/7BAiik-AWSGlueDataplanePython-5.0.1063\n",
+            "ingestionTime": 1789089794029
+        },
+        {
+            "timestamp": 1789089793575,
+            "message": "INFO\t2026-09-11T01:23:13,575\t17650\tcom.amazonaws.services.glue.PythonModuleInstaller\t[pool-4-thread-1]\t179\tCommand to Execute /usr/bin/bash /tmp/glue-job-1979744065717119854/pythonmodules/pythonmoduleinstaller.sh /tmp/glue_venv --no-index --no-deps /tmp/glue-job-1979744065717119854/python/7BAiik-AWSGlueDataplanePython-5.0.1063/amzn_awsgluelibs-5.0.1063-py3-none-any.whl\n",
+            "ingestionTime": 1789089794029
+        },
+        {
+            "timestamp": 1789089794694,
+            "message": "INFO\t2026-09-11T01:23:14,694\t18769\tcom.amazonaws.services.glue.PythonModuleInstaller\t[pool-4-thread-1]\t179\tCommand to Execute unzip /tmp/glue-job-1979744065717119854/python/idUMtY-AwsGlueMLLibs.py.zip -d /tmp/glue-job-1979744065717119854/python/idUMtY-AwsGlueMLLibs\n",
+            "ingestionTime": 1789089795028
+        },
+        {
+            "timestamp": 1789089794700,
+            "message": "INFO\t2026-09-11T01:23:14,699\t18774\tcom.amazonaws.services.glue.PythonModuleInstaller\t[pool-4-thread-1]\t179\tCommand to Execute /usr/bin/bash /tmp/glue-job-1979744065717119854/pythonmodules/pythonmoduleinstaller.sh /tmp/glue_venv --no-index --no-deps /tmp/glue-job-1979744065717119854/python/idUMtY-AwsGlueMLLibs/amzn_awsgluemlpythonlibs-1.0-py3-none-any.whl\n",
+            "ingestionTime": 1789089795028
+        },
+        {
+            "timestamp": 1789089797319,
+            "message": "INFO\t2026-09-11T01:23:17,318\t21393\tcom.amazonaws.services.glue.PythonModuleInstaller\t[pool-4-thread-1]\t179\tCommand to Execute /usr/bin/bash /tmp/glue-job-1979744065717119854/pythonmodules/createvenvzip.sh /tmp/glue_venv /tmp/glue-job-1979744065717119854_glue_venv.zip\n",
+            "ingestionTime": 1789089798028
+        },
+        {
+            "timestamp": 1789089797506,
+            "message": "INFO\t2026-09-11T01:23:17,506\t21581\tcom.amazonaws.services.glue.utils.concurrent.PythonModuleTask\t[pool-4-thread-1]\t39\tSetting Up Virtual Env and Application Python Modules has been completed in async mode\n",
+            "ingestionTime": 1789089798028
+        },
+        {
+            "timestamp": 1789089797529,
+            "message": "INFO\t2026-09-11T01:23:17,529\t21604\tcom.amazonaws.services.glue.utils.concurrent.GlueConcurrentAsyncProcessingService\t[main]\t50\tshutdownAsyncProcessing has been Started\n",
+            "ingestionTime": 1789089798028
+        },
+        {
+            "timestamp": 1789089797530,
+            "message": "INFO\t2026-09-11T01:23:17,530\t21605\tcom.amazonaws.services.glue.utils.concurrent.GlueConcurrentAsyncProcessingService\t[main]\t76\tshutdownAsyncProcessing has been completed\n",
+            "ingestionTime": 1789089798028
+        },
+        {
+            "timestamp": 1789089797545,
+            "message": "Running autoDebugger shutdown hook.\n",
+            "ingestionTime": 1789089798028
+        },
+        {
+            "timestamp": 1789089797945,
+            "message": "Launching ...\n",
+            "ingestionTime": 1789089798028
+        },
+        {
+            "timestamp": 1789089797948,
+            "message": "Fri Sep 11 01:23:17 UTC 2026\n",
+            "ingestionTime": 1789089798028
+        },
+        {
+            "timestamp": 1789089801295,
+            "message": "INFO\t2026-09-11T01:23:21,292\t3231\tcom.amazonaws.services.glue.utils.EndpointConfig$\t[main]\t34\t STAGE is prod\n",
+            "ingestionTime": 1789089802028
+        },
+        {
+            "timestamp": 1789089801769,
+            "message": "INFO\t2026-09-11T01:23:21,769\t3708\tcom.amazonaws.services.glue.utils.EndpointConfig$\t[main]\t88\tEndpoints: {credentials_provider=com.amazonaws.auth.DefaultAWSCredentialsProviderChain, glue.endpoint=https://glue.ap-southeast-1.amazonaws.com, lakeformation.endpoint=https://lakeformation.ap-southeast-1.amazonaws.com, jes.endpoint=https://glue-jes.ap-southeast-1.amazonaws.com, region=ap-southeast-1}\n",
+            "ingestionTime": 1789089802028
+        },
+        {
+            "timestamp": 1789089801966,
+            "message": "INFO\t2026-09-11T01:23:21,965\t3904\tcom.amazonaws.services.gluedi.sensei.autodebugging.AutoDebuggingProxy\t[main]\t198\tinitializing AutoDebuggingProxy\n",
+            "ingestionTime": 1789089802028
+        },
+        {
+            "timestamp": 1789089801999,
+            "message": "INFO\t2026-09-11T01:23:21,998\t3937\tcom.amazonaws.services.glue.SafeLogging\t[main]\t60\tInitializing logging subsystem\n",
+            "ingestionTime": 1789089802028
+        },
+        {
+            "timestamp": 1789089803441,
+            "message": "INFO\t2026-09-11T01:23:23,440\t5379\torg.apache.spark.emr.EMRParamSideChannel\t[Thread-7]\t177\tSetting FGAC mode to false\n",
+            "ingestionTime": 1789089804028
+        },
+        {
+            "timestamp": 1789089803454,
+            "message": "INFO\t2026-09-11T01:23:23,453\t5392\torg.apache.spark.SparkContext\t[Thread-7]\t60\tRunning Spark version 3.5.4-amzn-0\n",
+            "ingestionTime": 1789089804028
+        },
+        {
+            "timestamp": 1789089803454,
+            "message": "INFO\t2026-09-11T01:23:23,454\t5393\torg.apache.spark.SparkContext\t[Thread-7]\t60\tOS info Linux, 5.10.262-262.1063.amzn2.x86_64, amd64\n",
+            "ingestionTime": 1789089804028
+        },
+        {
+            "timestamp": 1789089803455,
+            "message": "INFO\t2026-09-11T01:23:23,455\t5394\torg.apache.spark.SparkContext\t[Thread-7]\t60\tJava version 17.0.20\n",
+            "ingestionTime": 1789089804028
+        },
+        {
+            "timestamp": 1789089803654,
+            "message": "INFO\t2026-09-11T01:23:23,653\t5592\torg.apache.spark.resource.ResourceUtils\t[Thread-7]\t60\t==============================================================\n",
+            "ingestionTime": 1789089804028
+        },
+        {
+            "timestamp": 1789089803655,
+            "message": "INFO\t2026-09-11T01:23:23,654\t5593\torg.apache.spark.resource.ResourceUtils\t[Thread-7]\t60\tNo custom resources configured for spark.driver.\n",
+            "ingestionTime": 1789089804028
+        },
+        {
+            "timestamp": 1789089803655,
+            "message": "INFO\t2026-09-11T01:23:23,655\t5594\torg.apache.spark.resource.ResourceUtils\t[Thread-7]\t60\t==============================================================\n",
+            "ingestionTime": 1789089804028
+        },
+        {
+            "timestamp": 1789089803656,
+            "message": "INFO\t2026-09-11T01:23:23,655\t5594\torg.apache.spark.SparkContext\t[Thread-7]\t60\tSubmitted application: nativespark-p09-bronze-silver-jr_685bdbdc767247756f9337064f7523dfef1bf7103d518d0bd3f7a981dcf04fb8\n",
+            "ingestionTime": 1789089804028
+        },
+        {
+            "timestamp": 1789089803686,
+            "message": "INFO\t2026-09-11T01:23:23,685\t5624\torg.apache.spark.resource.ResourceProfile\t[Thread-7]\t60\tDefault ResourceProfile created, executor resources: Map(executorType -> name: executorType, amount: 1, script: , vendor: , cores -> name: cores, amount: 4, script: , vendor: , memory -> name: memory, amount: 10240, script: , vendor: , offHeap -> name: offHeap, amount: 0, script: , vendor: ), task resources: Map(cpus -> name: cpus, amount: 1.0)\n",
+            "ingestionTime": 1789089804028
+        },
+        {
+            "timestamp": 1789089803698,
+            "message": "INFO\t2026-09-11T01:23:23,698\t5637\torg.apache.spark.resource.ResourceProfile\t[Thread-7]\t60\tLimiting resource is cpus at 4 tasks per executor\n",
+            "ingestionTime": 1789089804028
+        },
+        {
+            "timestamp": 1789089803701,
+            "message": "INFO\t2026-09-11T01:23:23,701\t5640\torg.apache.spark.resource.ResourceProfileManager\t[Thread-7]\t60\tAdded ResourceProfile id: 0\n",
+            "ingestionTime": 1789089804028
+        },
+        {
+            "timestamp": 1789089803705,
+            "message": "INFO\t2026-09-11T01:23:23,705\t5644\torg.apache.spark.resource.ResourceProfile\t[Thread-7]\t60\tUser executor ResourceProfile created, executor resources: Map(executorType -> name: executorType, amount: 1, script: , vendor: , cores -> name: cores, amount: 4, script: , vendor: , memory -> name: memory, amount: 10240, script: , vendor: , offHeap -> name: offHeap, amount: 0, script: , vendor: ), task resources: Map(cpus -> name: cpus, amount: 1.0)\n",
+            "ingestionTime": 1789089804028
+        },
+        {
+            "timestamp": 1789089803706,
+            "message": "INFO\t2026-09-11T01:23:23,705\t5644\torg.apache.spark.resource.ResourceProfile\t[Thread-7]\t60\tLimiting resource is cpus at 4 tasks per executor\n",
+            "ingestionTime": 1789089804028
+        },
+        {
+            "timestamp": 1789089803706,
+            "message": "INFO\t2026-09-11T01:23:23,706\t5645\torg.apache.spark.resource.ResourceProfileManager\t[Thread-7]\t60\tAdded ResourceProfile id: 1\n",
+            "ingestionTime": 1789089804028
+        },
+        {
+            "timestamp": 1789089803811,
+            "message": "INFO\t2026-09-11T01:23:23,810\t5749\torg.apache.spark.SecurityManager\t[Thread-7]\t60\tChanging view acls to: hadoop\n",
+            "ingestionTime": 1789089804028
+        },
+        {
+            "timestamp": 1789089803811,
+            "message": "INFO\t2026-09-11T01:23:23,811\t5750\torg.apache.spark.SecurityManager\t[Thread-7]\t60\tChanging modify acls to: hadoop\n",
+            "ingestionTime": 1789089804028
+        },
+        {
+            "timestamp": 1789089803812,
+            "message": "INFO\t2026-09-11T01:23:23,811\t5750\torg.apache.spark.SecurityManager\t[Thread-7]\t60\tChanging view acls groups to: \n",
+            "ingestionTime": 1789089804028
+        },
+        {
+            "timestamp": 1789089803812,
+            "message": "INFO\t2026-09-11T01:23:23,812\t5751\torg.apache.spark.SecurityManager\t[Thread-7]\t60\tChanging modify acls groups to: \n",
+            "ingestionTime": 1789089804028
+        },
+        {
+            "timestamp": 1789089803814,
+            "message": "INFO\t2026-09-11T01:23:23,813\t5752\torg.apache.spark.SecurityManager\t[Thread-7]\t60\tSecurityManager: authentication enabled; ui acls disabled; users with view permissions: hadoop; groups with view permissions: EMPTY; users with modify permissions: hadoop; groups with modify permissions: EMPTY\n",
+            "ingestionTime": 1789089804028
+        },
+        {
+            "timestamp": 1789089804124,
+            "message": "INFO\t2026-09-11T01:23:24,124\t6063\torg.apache.spark.util.Utils\t[Thread-7]\t60\tSuccessfully started service 'sparkDriver' on port 46335.\n",
+            "ingestionTime": 1789089805028
+        },
+        {
+            "timestamp": 1789089804166,
+            "message": "INFO\t2026-09-11T01:23:24,165\t6104\torg.apache.spark.SparkEnv\t[Thread-7]\t60\tRegistering MapOutputTracker\n",
+            "ingestionTime": 1789089805028
+        },
+        {
+            "timestamp": 1789089804212,
+            "message": "INFO\t2026-09-11T01:23:24,212\t6151\torg.apache.spark.SparkEnv\t[Thread-7]\t60\tRegistering BlockManagerMaster\n",
+            "ingestionTime": 1789089805028
+        },
+        {
+            "timestamp": 1789089804249,
+            "message": "INFO\t2026-09-11T01:23:24,248\t6187\torg.apache.spark.storage.BlockManagerMasterEndpoint\t[Thread-7]\t60\tUsing org.apache.spark.storage.DefaultTopologyMapper for getting topology information\n",
+            "ingestionTime": 1789089805028
+        },
+        {
+            "timestamp": 1789089804250,
+            "message": "INFO\t2026-09-11T01:23:24,250\t6189\torg.apache.spark.storage.BlockManagerMasterEndpoint\t[Thread-7]\t60\tBlockManagerMasterEndpoint up\n",
+            "ingestionTime": 1789089805028
+        },
+        {
+            "timestamp": 1789089804256,
+            "message": "INFO\t2026-09-11T01:23:24,255\t6194\torg.apache.spark.SparkEnv\t[Thread-7]\t60\tRegistering BlockManagerMasterHeartbeat\n",
+            "ingestionTime": 1789089805028
+        },
+        {
+            "timestamp": 1789089804280,
+            "message": "INFO\t2026-09-11T01:23:24,280\t6219\torg.apache.spark.storage.DiskBlockManager\t[Thread-7]\t60\tCreated local directory at /tmp/blockmgr-5cb2bac9-1a8f-4c53-be05-db4ab511bb5c\n",
+            "ingestionTime": 1789089805028
+        },
+        {
+            "timestamp": 1789089804301,
+            "message": "INFO\t2026-09-11T01:23:24,300\t6239\torg.apache.spark.storage.memory.MemoryStore\t[Thread-7]\t60\tMemoryStore started with capacity 5.8 GiB\n",
+            "ingestionTime": 1789089805028
+        },
+        {
+            "timestamp": 1789089804320,
+            "message": "INFO\t2026-09-11T01:23:24,320\t6259\torg.apache.spark.SparkEnv\t[Thread-7]\t60\tRegistering OutputCommitCoordinator\n",
+            "ingestionTime": 1789089805028
+        },
+        {
+            "timestamp": 1789089804326,
+            "message": "INFO\t2026-09-11T01:23:24,325\t6264\torg.apache.spark.subresultcache.SubResultCacheManager\t[Thread-7]\t60\tSub-result caches are disabled.\n",
+            "ingestionTime": 1789089805028
+        },
+        {
+            "timestamp": 1789089804358,
+            "message": "INFO\t2026-09-11T01:23:24,358\t6297\torg.apache.spark.SparkContext\t[Thread-7]\t60\tAdded JAR /tmp/glue-job-1979744065717119854/jars/SRvKuT-aws-glue-di-package-5.0.1063.jar at spark://172.34.37.230:46335/jars/SRvKuT-aws-glue-di-package-5.0.1063.jar with timestamp 1789089803443\n",
+            "ingestionTime": 1789089805028
+        },
+        {
+            "timestamp": 1789089804360,
+            "message": "INFO\t2026-09-11T01:23:24,359\t6298\torg.apache.spark.SparkContext\t[Thread-7]\t60\tAdded JAR /tmp/glue-job-1979744065717119854/jars/uyvrJI-AwsGlueMLLibs.jar at spark://172.34.37.230:46335/jars/uyvrJI-AwsGlueMLLibs.jar with timestamp 1789089803443\n",
+            "ingestionTime": 1789089805028
+        },
+        {
+            "timestamp": 1789089804411,
+            "message": "INFO\t2026-09-11T01:23:24,410\t6349\torg.apache.spark.SparkContext\t[Thread-7]\t60\tAdded archive /tmp/glue-job-1979744065717119854_glue_venv.zip#python_environment at spark://172.34.37.230:46335/files/glue-job-1979744065717119854_glue_venv.zip with timestamp 1789089803443\n",
+            "ingestionTime": 1789089805028
+        },
+        {
+            "timestamp": 1789089804412,
+            "message": "INFO\t2026-09-11T01:23:24,411\t6350\torg.apache.spark.util.Utils\t[Thread-7]\t60\tCopying /tmp/glue-job-1979744065717119854_glue_venv.zip to /tmp/spark-3f8cc20e-f7f0-46b0-9868-30f6cd966cb1/glue-job-1979744065717119854_glue_venv.zip\n",
+            "ingestionTime": 1789089805028
+        },
+        {
+            "timestamp": 1789089804439,
+            "message": "INFO\t2026-09-11T01:23:24,439\t6378\torg.apache.spark.SparkContext\t[Thread-7]\t60\tUnpacking an archive /tmp/glue-job-1979744065717119854_glue_venv.zip#python_environment from /tmp/spark-3f8cc20e-f7f0-46b0-9868-30f6cd966cb1/glue-job-1979744065717119854_glue_venv.zip to /tmp/spark-c49fd630-0794-497f-8f8c-ea0c2adf3431/userFiles-b10396d5-8706-4623-a7ed-6fe10953fd93/python_environment\n",
+            "ingestionTime": 1789089805028
+        },
+        {
+            "timestamp": 1789089804887,
+            "message": "INFO\t2026-09-11T01:23:24,887\t6826\torg.apache.spark.scheduler.cluster.glue.JESClusterManager\t[Thread-7]\t121\tPython path for executors: python_environment\n",
+            "ingestionTime": 1789089805028
+        },
+        {
+            "timestamp": 1789089804890,
+            "message": "INFO\t2026-09-11T01:23:24,890\t6829\torg.apache.spark.deploy.glue.client.GlueRMClientFactory\t[Thread-7]\t60\tJESClusterManager: Initializing JES client with endpoint: https://glue-jes.ap-southeast-1.amazonaws.com\n",
+            "ingestionTime": 1789089805028
+        },
+        {
+            "timestamp": 1789089805433,
+            "message": "INFO\t2026-09-11T01:23:25,432\t7371\torg.apache.spark.scheduler.cluster.glue.JESSchedulerBackend\t[Thread-7]\t60\tJESSchedulerBackend\n",
+            "ingestionTime": 1789089806029
+        },
+        {
+            "timestamp": 1789089805472,
+            "message": "INFO\t2026-09-11T01:23:25,472\t7411\torg.apache.spark.scheduler.cluster.glue.JESSchedulerBackend\t[Thread-7]\t60\tStarting JES Scheduler Backend.\n",
+            "ingestionTime": 1789089806029
+        },
+        {
+            "timestamp": 1789089805474,
+            "message": "INFO\t2026-09-11T01:23:25,473\t7412\torg.apache.spark.scheduler.cluster.glue.JESSchedulerBackend\t[Thread-7]\t60\tSet total expected executors: rpId: 0, numExecs: 1\n",
+            "ingestionTime": 1789089806029
+        },
+        {
+            "timestamp": 1789089805474,
+            "message": "INFO\t2026-09-11T01:23:25,474\t7413\torg.apache.spark.scheduler.cluster.glue.JESSchedulerBackend\t[Thread-7]\t60\tInitial executors are 1\n",
+            "ingestionTime": 1789089806029
+        },
+        {
+            "timestamp": 1789089805481,
+            "message": "INFO\t2026-09-11T01:23:25,480\t7419\torg.apache.spark.scheduler.cluster.glue.JESSchedulerBackend\t[executorAllocator]\t60\tCreating executors task for application spark-application-1789089805427 with resource profile 0\n",
+            "ingestionTime": 1789089806029
+        },
+        {
+            "timestamp": 1789089805483,
+            "message": "INFO\t2026-09-11T01:23:25,483\t7422\torg.apache.spark.scheduler.cluster.glue.allocator.ExecutorTaskAllocator\t[executorAllocator]\t60\tCreating new task with arguments List(--driver-url, spark://CoarseGrainedScheduler@172.34.37.230:46335, --executor-id, 1, --app-id, spark-application-1789089805427, --cores, 4, --resourceProfileId, 0)\n",
+            "ingestionTime": 1789089806029
+        },
+        {
+            "timestamp": 1789089805486,
+            "message": "INFO\t2026-09-11T01:23:25,486\t7425\torg.apache.spark.deploy.glue.client.GlueTaskGroupRMClient\t[executorAllocator]\t60\tcreating executor task for executor 1; clientToken gr_tg-40742ec93865cae3a11174d9649c19ff3a351cdf_e_1_a_spark-application-1789089805427_p_1\n",
+            "ingestionTime": 1789089806029
+        },
+        {
+            "timestamp": 1789089805501,
+            "message": "INFO\t2026-09-11T01:23:25,501\t7440\torg.apache.spark.deploy.glue.client.GlueTaskGroupRMClient\t[executorAllocator]\t60\tSending request to JES\n",
+            "ingestionTime": 1789089806029
+        },
+        {
+            "timestamp": 1789089805511,
+            "message": "INFO\t2026-09-11T01:23:25,510\t7449\torg.apache.spark.util.Utils\t[Thread-7]\t60\tSuccessfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port 37599.\n",
+            "ingestionTime": 1789089806029
+        },
+        {
+            "timestamp": 1789089805511,
+            "message": "INFO\t2026-09-11T01:23:25,511\t7450\torg.apache.spark.network.netty.NettyBlockTransferService\t[Thread-7]\t88\tServer created on 172.34.37.230:37599\n",
+            "ingestionTime": 1789089806029
+        },
+        {
+            "timestamp": 1789089805515,
+            "message": "INFO\t2026-09-11T01:23:25,515\t7454\torg.apache.spark.storage.BlockManager\t[Thread-7]\t60\tUsing org.apache.spark.storage.RandomBlockReplicationPolicy for block replication policy\n",
+            "ingestionTime": 1789089806029
+        },
+        {
+            "timestamp": 1789089805525,
+            "message": "INFO\t2026-09-11T01:23:25,525\t7464\torg.apache.spark.storage.BlockManagerMaster\t[Thread-7]\t60\tRegistering BlockManager BlockManagerId(driver, 172.34.37.230, 37599, None)\n",
+            "ingestionTime": 1789089806029
+        },
+        {
+            "timestamp": 1789089805531,
+            "message": "INFO\t2026-09-11T01:23:25,530\t7469\torg.apache.spark.storage.BlockManagerMasterEndpoint\t[dispatcher-BlockManagerMaster]\t60\tRegistering block manager 172.34.37.230:37599 with 5.8 GiB RAM, BlockManagerId(driver, 172.34.37.230, 37599, None)\n",
+            "ingestionTime": 1789089806029
+        },
+        {
+            "timestamp": 1789089805535,
+            "message": "INFO\t2026-09-11T01:23:25,535\t7474\torg.apache.spark.storage.BlockManagerMaster\t[Thread-7]\t60\tRegistered BlockManager BlockManagerId(driver, 172.34.37.230, 37599, None)\n",
+            "ingestionTime": 1789089806029
+        },
+        {
+            "timestamp": 1789089805536,
+            "message": "INFO\t2026-09-11T01:23:25,536\t7475\torg.apache.spark.storage.BlockManager\t[Thread-7]\t60\tInitialized BlockManager: BlockManagerId(driver, 172.34.37.230, 37599, None)\n",
+            "ingestionTime": 1789089806029
+        },
+        {
+            "timestamp": 1789089805861,
+            "message": "INFO\t2026-09-11T01:23:25,860\t7799\torg.apache.spark.metrics.sink.GlueCloudwatchSink\t[Thread-7]\t16\tCloudwatchSink: jobName: p09-bronze-silver jobRunId: jr_685bdbdc767247756f9337064f7523dfef1bf7103d518d0bd3f7a981dcf04fb8\n",
+            "ingestionTime": 1789089806029
+        },
+        {
+            "timestamp": 1789089806302,
+            "message": "INFO\t2026-09-11T01:23:26,301\t8240\torg.apache.spark.deploy.glue.client.GlueTaskGroupRMClient\t[executorAllocator]\t60\tcreateChildTask API response code 200\n",
+            "ingestionTime": 1789089806972
+        },
+        {
+            "timestamp": 1789089806303,
+            "message": "INFO\t2026-09-11T01:23:26,302\t8241\torg.apache.spark.scheduler.cluster.glue.allocator.ExecutorTaskAllocator\t[executorAllocator]\t60\texecutor task g-848fdbc79d9dcfd276af7be70a29080bef0e77f4 created for executor 1 in resource profile 0\n",
+            "ingestionTime": 1789089806972
+        },
+        {
+            "timestamp": 1789089806316,
+            "message": "INFO\t2026-09-11T01:23:26,316\t8255\torg.apache.spark.deploy.history.SingleEventLogFileWriter\t[Thread-7]\t60\tLogging events to file:/var/log/spark/apps/spark-application-1789089805427.inprogress\n",
+            "ingestionTime": 1789089806972
+        },
+        {
+            "timestamp": 1789089806455,
+            "message": "INFO\t2026-09-11T01:23:26,454\t8393\tcom.amazonaws.services.glueexceptionanalysis.EventLogFileWriter\t[Thread-7]\t51\tStarted file writer for com.amazonaws.services.glueexceptionanalysis.EventLogFileWriter\n",
+            "ingestionTime": 1789089806972
+        },
+        {
+            "timestamp": 1789089806477,
+            "message": "INFO\t2026-09-11T01:23:26,477\t8416\tcom.amazonaws.services.gluedi.sensei.autodebugging.writers.AutoDebuggingEventLogFileWriter\t[Thread-7]\t62\tStarted file writer.\n",
+            "ingestionTime": 1789089806972
+        },
+        {
+            "timestamp": 1789089806482,
+            "message": "INFO\t2026-09-11T01:23:26,482\t8421\tglue.ch.cern.sparkmeasure.FlightRecorderStageMetrics\t[Thread-7]\t173\tUsing json as serialization format.\n",
+            "ingestionTime": 1789089806972
+        },
+        {
+            "timestamp": 1789089806483,
+            "message": "INFO\t2026-09-11T01:23:26,482\t8421\tglue.ch.cern.sparkmeasure.FlightRecorderStageMetrics\t[Thread-7]\t195\tWriting output to /tmp/stageMetrics_flightRecorder\n",
+            "ingestionTime": 1789089806972
+        },
+        {
+            "timestamp": 1789089806484,
+            "message": "INFO\t2026-09-11T01:23:26,484\t8423\tglue.ch.cern.sparkmeasure.FlightRecorderTaskMetrics\t[Thread-7]\t173\tUsing json as serialization format.\n",
+            "ingestionTime": 1789089806972
+        },
+        {
+            "timestamp": 1789089806484,
+            "message": "INFO\t2026-09-11T01:23:26,484\t8423\tglue.ch.cern.sparkmeasure.FlightRecorderTaskMetrics\t[Thread-7]\t195\tWriting output to /tmp/taskMetrics_flightRecorder\n",
+            "ingestionTime": 1789089806972
+        },
+        {
+            "timestamp": 1789089806485,
+            "message": "INFO\t2026-09-11T01:23:26,485\t8424\torg.apache.spark.SparkContext\t[Thread-7]\t60\tRegistered listener com.amazonaws.services.glueexceptionanalysis.GlueExceptionAnalysisListener\n",
+            "ingestionTime": 1789089806972
+        },
+        {
+            "timestamp": 1789089806486,
+            "message": "INFO\t2026-09-11T01:23:26,485\t8424\torg.apache.spark.SparkContext\t[Thread-7]\t60\tRegistered listener com.amazonaws.services.gluedi.sensei.autodebugging.listeners.AutoDebuggingListener\n",
+            "ingestionTime": 1789089806972
+        },
+        {
+            "timestamp": 1789089806486,
+            "message": "INFO\t2026-09-11T01:23:26,486\t8425\torg.apache.spark.SparkContext\t[Thread-7]\t60\tRegistered listener glue.ch.cern.sparkmeasure.FlightRecorderStageMetrics\n",
+            "ingestionTime": 1789089806972
+        },
+        {
+            "timestamp": 1789089806486,
+            "message": "INFO\t2026-09-11T01:23:26,486\t8425\torg.apache.spark.SparkContext\t[Thread-7]\t60\tRegistered listener glue.ch.cern.sparkmeasure.FlightRecorderTaskMetrics\n",
+            "ingestionTime": 1789089806972
+        },
+        {
+            "timestamp": 1789089806518,
+            "message": "INFO\t2026-09-11T01:23:26,517\t8456\torg.apache.spark.scheduler.cluster.glue.JESSchedulerBackend\t[Thread-7]\t60\tgetDriverLogUrls Map()\n",
+            "ingestionTime": 1789089806972
+        },
+        {
+            "timestamp": 1789089806535,
+            "message": "INFO\t2026-09-11T01:23:26,534\t8473\torg.apache.spark.executor.ExecutorLogUrlHandler\t[Thread-7]\t60\tFail to renew executor log urls: some of required attributes are missing in app's event log.. Required: Set(CONTAINER_ID) / available: Set(). Falling back to show app's original log urls.\n",
+            "ingestionTime": 1789089806972
+        },
+        {
+            "timestamp": 1789089806547,
+            "message": "INFO\t2026-09-11T01:23:26,547\t8486\torg.apache.spark.scheduler.cluster.glue.JESSchedulerBackend\t[Thread-7]\t60\tSchedulerBackend is ready for scheduling beginning after reached minRegisteredResourcesRatio: 0.0\n",
+            "ingestionTime": 1789089806972
+        },
+        {
+            "timestamp": 1789089806960,
+            "message": "INFO\t2026-09-11T01:23:26,960\t8899\tcom.amazonaws.services.glue.GlueContext\t[Thread-7]\t122\tGlueMetrics configured and enabled\n",
+            "ingestionTime": 1789089806972
+        },
+        {
+            "timestamp": 1789089806962,
+            "message": "INFO\t2026-09-11T01:23:26,962\t8901\torg.apache.spark.metrics.source.ObservabilityTaskInfoRecorderListener\t[Thread-7]\t28\tThroughputMetricsSource is initiated\n",
+            "ingestionTime": 1789089806972
+        },
+        {
+            "timestamp": 1789089806964,
+            "message": "INFO\t2026-09-11T01:23:26,963\t8902\torg.apache.spark.metrics.source.ObservabilityTaskInfoRecorderListener\t[Thread-7]\t53\tResourceUtilizationMetricsSource is initiated\n",
+            "ingestionTime": 1789089806972
+        },
+        {
+            "timestamp": 1789089806965,
+            "message": "INFO\t2026-09-11T01:23:26,965\t8904\torg.apache.spark.metrics.source.StageSkewness\t[Thread-7]\t29\t[Observability] Skewness metric using Skewness Factor = 5\n",
+            "ingestionTime": 1789089806972
+        },
+        {
+            "timestamp": 1789089806966,
+            "message": "INFO\t2026-09-11T01:23:26,965\t8904\torg.apache.spark.metrics.source.ObservabilityTaskInfoRecorderListener\t[Thread-7]\t68\tPerformanceMetricsSource is initiated\n",
+            "ingestionTime": 1789089807027
+        },
+        {
+            "timestamp": 1789089806986,
+            "message": "INFO\t2026-09-11T01:23:26,966\t8905\tcom.amazonaws.services.glue.GlueContext\t[Thread-7]\t130\tObservabilityMetrics configured and enabled\n",
+            "ingestionTime": 1789089807027
+        },
+        {
+            "timestamp": 1789089806986,
+            "message": "INFO\t2026-09-11T01:23:26,985\t8924\tcom.amazonaws.services.glue.util.Job$\t[Thread-7]\t94\trunId Method is Invoked \n",
+            "ingestionTime": 1789089807027
+        },
+        {
+            "timestamp": 1789089806986,
+            "message": "INFO\t2026-09-11T01:23:26,985\t8924\tcom.amazonaws.services.glue.util.Job$\t[Thread-7]\t103\tJob run ID under runId method is jr_685bdbdc767247756f9337064f7523dfef1bf7103d518d0bd3f7a981dcf04fb8 \n",
+            "ingestionTime": 1789089807027
+        },
+        {
+            "timestamp": 1789089807266,
+            "message": "INFO\t2026-09-11T01:23:27,266\t9205\tcom.amazon.ws.emr.hadoop.fs.util.PlatformInfo\t[Thread-7]\t56\tUnable to read clusterId from http://localhost:8321/configuration, trying extra instance data file: /var/lib/instance-controller/extraInstanceData.json\n",
+            "ingestionTime": 1789089808029
+        },
+        {
+            "timestamp": 1789089807267,
+            "message": "INFO\t2026-09-11T01:23:27,266\t9205\tcom.amazon.ws.emr.hadoop.fs.util.PlatformInfo\t[Thread-7]\t63\tUnable to read clusterId from /var/lib/instance-controller/extraInstanceData.json, trying EMR job-flow data file: /var/lib/info/job-flow.json\n",
+            "ingestionTime": 1789089808029
+        },
+        {
+            "timestamp": 1789089807267,
+            "message": "INFO\t2026-09-11T01:23:27,267\t9206\tcom.amazon.ws.emr.hadoop.fs.util.PlatformInfo\t[Thread-7]\t71\tUnable to read clusterId from /var/lib/info/job-flow.json, out of places to look\n",
+            "ingestionTime": 1789089808029
+        },
+        {
+            "timestamp": 1789089807563,
+            "message": "WARN\t2026-09-11T01:23:27,562\t9501\tcom.amazonaws.util.VersionInfoUtils\t[Thread-7]\t85\tThe AWS SDK for Java 1.x entered maintenance mode starting July 31, 2024 and will reach end of support on December 31, 2025. For more information, see https://aws.amazon.com/blogs/developer/the-aws-sdk-for-java-1-x-is-in-maintenance-mode-effective-july-31-2024/\nYou can print where on the file system the AWS SDK for Java 1.x core runtime is located by setting the AWS_JAVA_V1_PRINT_LOCATION environment variable or aws.java.v1.printLocation system property to 'true'.\nThis message can be disabled by setting the AWS_JAVA_V1_DISABLE_DEPRECATION_ANNOUNCEMENT environment variable or aws.java.v1.disableDeprecationAnnouncement system property to 'true'.\nThe AWS SDK for Java 1.x is being used here:\nat java.base/java.lang.Thread.getStackTrace(Thread.java:1619)\nat com.amazonaws.util.VersionInfoUtils.printDeprecationAnnouncement(VersionInfoUtils.java:81)\nat com.amazonaws.util.VersionInfoUtils.<clinit>(VersionInfoUtils.java:59)\nat com.amazonaws.internal.EC2ResourceFetcher.<clinit>(EC2ResourceFetcher.java:44)\nat com.amazonaws.auth.InstanceMetadataServiceCredentialsFetcher.<init>(InstanceMetadataServiceCredentialsFetcher.java:38)\nat com.amazonaws.auth.InstanceProfileCredentialsProvider.<init>(InstanceProfileCredentialsProvider.java:111)\nat com.amazonaws.auth.InstanceProfileCredentialsProvider.<init>(InstanceProfileCredentialsProvider.java:91)\nat com.amazonaws.auth.InstanceProfileCredentialsProvider.<init>(InstanceProfileCredentialsProvider.java:75)\nat com.amazonaws.auth.InstanceProfileCredentialsProvider.<clinit>(InstanceProfileCredentialsProvider.java:58)\nat com.amazonaws.auth.EC2ContainerCredentialsProviderWrapper.initializeProvider(EC2ContainerCredentialsProviderWrapper.java:66)\nat com.amazonaws.auth.EC2ContainerCredentialsProviderWrapper.<init>(EC2ContainerCredentialsProviderWrapper.java:55)\nat com.amazonaws.auth.DefaultAWSCredentialsProviderChain.<init>(DefaultAWSCredentialsProviderChain.java:60)\nat com.amazonaws.auth.DefaultAWSCredentialsProviderChain.<clinit>(DefaultAWSCredentialsProviderChain.java:54)\nat java.base/java.lang.Class.forName0(Native Method)\nat java.base/java.lang.Class.forName(Class.java:377)\nat com.amazon.ws.emr.hadoop.fs.guice.DefaultAWSCredentialsProviderFactory.getCustomAwsCredentialsProvider(DefaultAWSCredentialsProviderFactory.java:61)\nat com.amazon.ws.emr.hadoop.fs.guice.DefaultAWSCredentialsProviderFactory.getAwsCredentialsProviderChain(DefaultAWSCredentialsProviderFactory.java:32)\nat com.amazon.ws.emr.hadoop.fs.guice.DefaultAWSCredentialsProviderFactory.getAwsCredentialsProvider(DefaultAWSCredentialsProviderFactory.java:26)\nat com.amazon.ws.emr.hadoop.fs.guice.EmrFSProdModule.getAwsCredentialsProvider(EmrFSProdModule.java:81)\nat com.amazon.ws.emr.hadoop.fs.guice.EmrFSProdModule.createAmazonS3LiteClient(EmrFSProdModule.java:93)\nat com.amazon.ws.emr.hadoop.fs.guice.EmrFSProdModule.createAmazonS3Lite(EmrFSProdModule.java:266)\nat com.amazon.ws.emr.hadoop.fs.guice.EmrFSBaseModule.provideAmazonS3Lite(EmrFSBaseModule.java:112)\nat com.amazon.ws.emr.hadoop.fs.guice.EmrFSBaseModule$$FastClassByGuice$$1431594.GUICE$TRAMPOLINE(<generated>)\nat com.amazon.ws.emr.hadoop.fs.guice.EmrFSBaseModule$$FastClassByGuice$$1431594.apply(<generated>)\nat com.amazon.ws.emr.hadoop.fs.shaded.com.google.inject.internal.ProviderMethod$FastClassProviderMethod.doProvision(ProviderMethod.java:260)\nat com.amazon.ws.emr.hadoop.fs.shaded.com.google.inject.internal.ProviderMethod.doProvision(ProviderMethod.java:171)\nat com.amazon.ws.emr.hadoop.fs.shaded.com.google.inject.internal.InternalProviderInstanceBindingImpl$CyclicFactory.provision(InternalProviderInstanceBindingImpl.java:185)\nat com.amazon.ws.emr.hadoop.fs.shaded.com.google.inject.internal.InternalProviderInstanceBindingImpl$CyclicFactory.get(InternalProviderInstanceBindingImpl.java:162)\nat com.amazon.ws.emr.hadoop.fs.shaded.com.google.inject.internal.ProviderToInternalFactoryAdapter.get(ProviderToInternalFactoryAdapter.java:40)\nat com.amazon.ws.emr.hadoop.fs.shaded.com.google.inject.internal.SingletonScope$1.get(SingletonScope.java:169)\nat com.amazon.ws.emr.hadoop.fs.shaded.com.google.inject.internal.InternalFactoryToProviderAdapter.get(InternalFactoryToProviderAdapter.java:45)\nat com.amazon.ws.emr.hadoop.fs.shaded.com.google.inject.internal.SingleParameterInjector.inject(SingleParameterInjector.java:40)\nat com.amazon.ws.emr.hadoop.fs.shaded.com.google.inject.internal.SingleParameterInjector.getAll(SingleParameterInjector.java:60)\nat com.amazon.ws.emr.hadoop.fs.shaded.com.google.inject.internal.ProviderMethod.doProvision(ProviderMethod.java:171)\nat com.amazon.ws.emr.hadoop.fs.shaded.com.google.inject.internal.InternalProviderInstanceBindingImpl$CyclicFactory.provision(InternalProviderInstanceBindingImpl.java:185)\nat com.amazon.ws.emr.hadoop.fs.shaded.com.google.inject.internal.InternalProviderInstanceBindingImpl$CyclicFactory.get(InternalProviderInstanceBindingImpl.java:162)\nat com.amazon.ws.emr.hadoop.fs.shaded.com.google.inject.internal.ProviderToInternalFactoryAdapter.get(ProviderToInternalFactoryAdapter.java:40)\nat com.amazon.ws.emr.hadoop.fs.shaded.com.google.inject.internal.SingletonScope$1.get(SingletonScope.java:169)\nat com.amazon.ws.emr.hadoop.fs.shaded.com.google.inject.internal.InternalFactoryToProviderAdapter.get(InternalFactoryToProviderAdapter.java:45)\nat com.amazon.ws.emr.hadoop.fs.shaded.com.google.inject.internal.SingleFieldInjector.inject(SingleFieldInjector.java:50)\nat com.amazon.ws.emr.hadoop.fs.shaded.com.google.inject.internal.MembersInjectorImpl.injectMembers(MembersInjectorImpl.java:146)\nat com.amazon.ws.emr.hadoop.fs.shaded.com.google.inject.internal.ConstructorInjector.provision(ConstructorInjector.java:124)\nat com.amazon.ws.emr.hadoop.fs.shaded.com.google.inject.internal.ConstructorInjector.construct(ConstructorInjector.java:91)\nat com.amazon.ws.emr.hadoop.fs.shaded.com.google.inject.internal.ConstructorBindingImpl$Factory.get(ConstructorBindingImpl.java:300)\nat com.amazon.ws.emr.hadoop.fs.shaded.com.google.inject.internal.FactoryProxy.get(FactoryProxy.java:60)\nat com.amazon.ws.emr.hadoop.fs.shaded.com.google.inject.internal.InjectorImpl$1.get(InjectorImpl.java:1101)\nat com.amazon.ws.emr.hadoop.fs.shaded.com.google.inject.internal.InjectorImpl.getInstance(InjectorImpl.java:1134)\nat com.amazon.ws.emr.hadoop.fs.EmrFileSystem.initialize(EmrFileSystem.java:95)\nat org.apache.hadoop.fs.FileSystem.createFileSystem(FileSystem.java:3670)\nat org.apache.hadoop.fs.FileSystem.access$300(FileSystem.java:171)\nat org.apache.hadoop.fs.FileSystem$Cache.getInternal(FileSystem.java:3771)\nat org.apache.hadoop.fs.FileSystem$Cache.getUnique(FileSystem.java:3728)\nat org.apache.hadoop.fs.FileSystem.newInstance(FileSystem.java:617)\nat com.amazonaws.services.glue.util.FileListPersistence.<init>(FileListPersistence.scala:35)\nat com.amazonaws.services.glue.util.FileListPersistence$.apply(FileListPersistence.scala:16)\nat com.amazonaws.services.glue.util.Job$.init(Job.scala:83)\nat com.amazonaws.services.glue.util.Job.init(Job.scala)\nat java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)\nat java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)\nat java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)\nat java.base/java.lang.reflect.Method.invoke(Method.java:569)\nat py4j.reflection.MethodInvoker.invoke(MethodInvoker.java:244)\nat py4j.reflection.ReflectionEngine.invoke(ReflectionEngine.java:374)\nat py4j.Gateway.invoke(Gateway.java:282)\nat py4j.commands.AbstractCommand.invokeMethod(AbstractCommand.java:132)\nat py4j.commands.CallCommand.execute(CallCommand.java:79)\nat py4j.ClientServerConnection.waitForCommands(ClientServerConnection.java:182)\nat py4j.ClientServerConnection.run(ClientServerConnection.java:106)\nat java.base/java.lang.Thread.run(Thread.java:840)\n",
+            "ingestionTime": 1789089808029
+        },
+        {
+            "timestamp": 1789089807766,
+            "message": "INFO\t2026-09-11T01:23:27,766\t9705\tcom.amazon.ws.emr.hadoop.fs.guice.DefaultAWSCredentialsProviderFactory\t[Thread-7]\t72\tUnable to create provider using constructor: DefaultAWSCredentialsProviderChain(java.net.URI, org.apache.hadoop.conf.Configuration)\n",
+            "ingestionTime": 1789089808029
+        },
+        {
+            "timestamp": 1789089807862,
+            "message": "INFO\t2026-09-11T01:23:27,862\t9801\tcom.amazon.ws.emr.hadoop.fs.util.ClientConfigurationFactory\t[Thread-7]\t85\tSet initial getObject socket timeout to 2000 ms.\n",
+            "ingestionTime": 1789089808029
+        },
+        {
+            "timestamp": 1789089808042,
+            "message": "INFO\t2026-09-11T01:23:28,041\t9980\tcom.amazonaws.services.glue.util.FileListPersistence\t[Thread-7]\t37\tcreate FileListPersistence with conf: fs.s3.serverSideEncryption.kms.keyId: None\n",
+            "ingestionTime": 1789089808049
+        },
+        {
+            "timestamp": 1789089808046,
+            "message": "INFO\t2026-09-11T01:23:28,043\t9982\tcom.amazonaws.services.glue.utils.EndpointConfig$\t[Thread-7]\t34\t STAGE is prod\n",
+            "ingestionTime": 1789089809027
+        },
+        {
+            "timestamp": 1789089808046,
+            "message": "INFO\t2026-09-11T01:23:28,044\t9983\tcom.amazonaws.services.glue.utils.EndpointConfig$\t[Thread-7]\t88\tEndpoints: {credentials_provider=com.amazonaws.auth.DefaultAWSCredentialsProviderChain, glue.endpoint=https://glue.ap-southeast-1.amazonaws.com, lakeformation.endpoint=https://lakeformation.ap-southeast-1.amazonaws.com, jes.endpoint=https://glue-jes.ap-southeast-1.amazonaws.com, region=ap-southeast-1}\n",
+            "ingestionTime": 1789089809027
+        },
+        {
+            "timestamp": 1789089808072,
+            "message": "INFO\t2026-09-11T01:23:28,071\t10010\tcom.amazonaws.services.glue.util.AvroReaderUtil$\t[Thread-7]\t245\tCreating default Avro field parser for version 1.7.\n",
+            "ingestionTime": 1789089809027
+        },
+        {
+            "timestamp": 1789089808227,
+            "message": "INFO\t2026-09-11T01:23:28,226\t10165\torg.apache.spark.storage.memory.MemoryStore\t[Thread-7]\t60\tBlock broadcast_0 stored as values in memory (estimated size 242.8 KiB, free 5.8 GiB)\n",
+            "ingestionTime": 1789089809027
+        },
+        {
+            "timestamp": 1789089808294,
+            "message": "INFO\t2026-09-11T01:23:28,294\t10233\torg.apache.spark.storage.memory.MemoryStore\t[Thread-7]\t60\tBlock broadcast_0_piece0 stored as bytes in memory (estimated size 40.7 KiB, actual size: 40.7 KiB, free 5.8 GiB)\n",
+            "ingestionTime": 1789089809027
+        },
+        {
+            "timestamp": 1789089808297,
+            "message": "INFO\t2026-09-11T01:23:28,296\t10235\torg.apache.spark.storage.BlockManagerInfo\t[dispatcher-BlockManagerMaster]\t60\tAdded broadcast_0_piece0 in memory on 172.34.37.230:37599 (size: 40.7 KiB, free: 5.8 GiB)\n",
+            "ingestionTime": 1789089809027
+        },
+        {
+            "timestamp": 1789089808303,
+            "message": "INFO\t2026-09-11T01:23:28,302\t10241\torg.apache.spark.SparkContext\t[Thread-7]\t60\tCreated broadcast 0 from broadcast at DynamoConnection.scala:55\n",
+            "ingestionTime": 1789089809027
+        },
+        {
+            "timestamp": 1789089808314,
+            "message": "INFO\t2026-09-11T01:23:28,314\t10253\torg.apache.spark.storage.memory.MemoryStore\t[Thread-7]\t60\tBlock broadcast_1 stored as values in memory (estimated size 242.8 KiB, free 5.8 GiB)\n",
+            "ingestionTime": 1789089809027
+        },
+        {
+            "timestamp": 1789089808332,
+            "message": "INFO\t2026-09-11T01:23:28,331\t10270\torg.apache.spark.storage.memory.MemoryStore\t[Thread-7]\t60\tBlock broadcast_1_piece0 stored as bytes in memory (estimated size 40.7 KiB, actual size: 40.7 KiB, free 5.8 GiB)\n",
+            "ingestionTime": 1789089809027
+        },
+        {
+            "timestamp": 1789089808332,
+            "message": "INFO\t2026-09-11T01:23:28,332\t10271\torg.apache.spark.storage.BlockManagerInfo\t[dispatcher-BlockManagerMaster]\t60\tAdded broadcast_1_piece0 in memory on 172.34.37.230:37599 (size: 40.7 KiB, free: 5.8 GiB)\n",
+            "ingestionTime": 1789089809027
+        },
+        {
+            "timestamp": 1789089808334,
+            "message": "INFO\t2026-09-11T01:23:28,333\t10272\torg.apache.spark.SparkContext\t[Thread-7]\t60\tCreated broadcast 1 from broadcast at DynamoConnection.scala:55\n",
+            "ingestionTime": 1789089809027
+        },
+        {
+            "timestamp": 1789089808335,
+            "message": "INFO\t2026-09-11T01:23:28,335\t10274\tcom.amazonaws.services.glue.util.JobBookmark$\t[Thread-7]\t71\tjobbookmark is not enabled, do not init AWSGlueJobBookMarkService\n",
+            "ingestionTime": 1789089809027
+        },
+        {
+            "timestamp": 1789089808346,
+            "message": "INFO\t2026-09-11T01:23:28,346\t10285\torg.apache.spark.sql.internal.SharedState\t[Thread-7]\t60\tspark.sql.warehouse.dir is not set, but hive.metastore.warehouse.dir is set. Setting spark.sql.warehouse.dir to the value of hive.metastore.warehouse.dir.\n",
+            "ingestionTime": 1789089809027
+        },
+        {
+            "timestamp": 1789089808349,
+            "message": "INFO\t2026-09-11T01:23:28,348\t10287\torg.apache.spark.sql.internal.SharedState\t[Thread-7]\t60\tWarehouse path is 'file:/tmp/spark-warehouse'.\n",
+            "ingestionTime": 1789089809027
+        },
+        {
+            "timestamp": 1789089809328,
+            "message": "INFO\t2026-09-11T01:23:29,328\t11267\torg.apache.spark.storage.BlockManagerInfo\t[dispatcher-BlockManagerMaster]\t60\tRemoved broadcast_0_piece0 on 172.34.37.230:37599 in memory (size: 40.7 KiB, free: 5.8 GiB)\n",
+            "ingestionTime": 1789089810028
+        },
+        {
+            "timestamp": 1789089809344,
+            "message": "INFO\t2026-09-11T01:23:29,344\t11283\torg.apache.spark.storage.BlockManagerInfo\t[dispatcher-BlockManagerMaster]\t60\tRemoved broadcast_1_piece0 on 172.34.37.230:37599 in memory (size: 40.7 KiB, free: 5.8 GiB)\n",
+            "ingestionTime": 1789089810028
+        },
+        {
+            "timestamp": 1789089809851,
+            "message": "INFO\t2026-09-11T01:23:29,851\t11790\torg.opensearch.hadoop.util.Version\t[Thread-7]\t143\tOpenSearch Hadoop v1.2.0 [2a4148055f]\n",
+            "ingestionTime": 1789089810028
+        },
+        {
+            "timestamp": 1789089810187,
+            "message": "INFO\t2026-09-11T01:23:30,187\t12126\tcom.amazon.ws.emr.hadoop.fs.guice.DefaultAWSCredentialsProviderFactory\t[Thread-7]\t72\tUnable to create provider using constructor: DefaultAWSCredentialsProviderChain(java.net.URI, org.apache.hadoop.conf.Configuration)\n",
+            "ingestionTime": 1789089811028
+        },
+        {
+            "timestamp": 1789089810188,
+            "message": "INFO\t2026-09-11T01:23:30,187\t12126\tcom.amazon.ws.emr.hadoop.fs.util.ClientConfigurationFactory\t[Thread-7]\t85\tSet initial getObject socket timeout to 2000 ms.\n",
+            "ingestionTime": 1789089811028
+        },
+        {
+            "timestamp": 1789089810908,
+            "message": "INFO\t2026-09-11T01:23:30,907\t12846\torg.apache.spark.sql.execution.datasources.InMemoryFileIndex\t[Thread-7]\t60\tIt took 103 ms to list leaf files for 1 paths.\n",
+            "ingestionTime": 1789089811028
+        },
+        {
+            "timestamp": 1789089811054,
+            "message": "INFO\t2026-09-11T01:23:31,054\t12993\torg.apache.spark.sql.execution.datasources.InMemoryFileIndex\t[Thread-7]\t60\tIt took 16 ms to list leaf files for 1 paths.\n",
+            "ingestionTime": 1789089812027
+        },
+        {
+            "timestamp": 1789089813541,
+            "message": "INFO\t2026-09-11T01:23:33,540\t15479\torg.apache.spark.sql.execution.datasources.FileSourceStrategy\t[Thread-7]\t60\tPushed Filters: \n",
+            "ingestionTime": 1789089814027
+        },
+        {
+            "timestamp": 1789089813542,
+            "message": "INFO\t2026-09-11T01:23:33,541\t15480\torg.apache.spark.sql.execution.datasources.FileSourceStrategy\t[Thread-7]\t60\tPost-Scan Filters: (length(trim(value#0, None)) > 0)\n",
+            "ingestionTime": 1789089814027
+        },
+        {
+            "timestamp": 1789089813798,
+            "message": "INFO\t2026-09-11T01:23:33,797\t15736\torg.apache.spark.storage.memory.MemoryStore\t[Thread-7]\t60\tBlock broadcast_2 stored as values in memory (estimated size 300.3 KiB, free 5.8 GiB)\n",
+            "ingestionTime": 1789089814027
+        },
+        {
+            "timestamp": 1789089813833,
+            "message": "INFO\t2026-09-11T01:23:33,832\t15771\torg.apache.spark.storage.memory.MemoryStore\t[Thread-7]\t60\tBlock broadcast_2_piece0 stored as bytes in memory (estimated size 58.3 KiB, actual size: 58.3 KiB, free 5.8 GiB)\n",
+            "ingestionTime": 1789089814027
+        },
+        {
+            "timestamp": 1789089813834,
+            "message": "INFO\t2026-09-11T01:23:33,833\t15772\torg.apache.spark.storage.BlockManagerInfo\t[dispatcher-BlockManagerMaster]\t60\tAdded broadcast_2_piece0 in memory on 172.34.37.230:37599 (size: 58.3 KiB, free: 5.8 GiB)\n",
+            "ingestionTime": 1789089814027
+        },
+        {
+            "timestamp": 1789089813838,
+            "message": "INFO\t2026-09-11T01:23:33,837\t15776\torg.apache.spark.SparkContext\t[Thread-7]\t60\tCreated broadcast 2 from csv at NativeMethodAccessorImpl.java:0\n",
+            "ingestionTime": 1789089814027
+        },
+        {
+            "timestamp": 1789089813878,
+            "message": "INFO\t2026-09-11T01:23:33,878\t15817\tcom.hadoop.compression.lzo.GPLNativeCodeLoader\t[Thread-7]\t34\tLoaded native gpl library\n",
+            "ingestionTime": 1789089814027
+        },
+        {
+            "timestamp": 1789089813882,
+            "message": "INFO\t2026-09-11T01:23:33,882\t15821\tcom.hadoop.compression.lzo.LzoCodec\t[Thread-7]\t76\tSuccessfully loaded & initialized native-lzo library [hadoop-lzo rev 93db7723053b956cec07c1f2d557da1c568c70a2]\n",
+            "ingestionTime": 1789089814027
+        },
+        {
+            "timestamp": 1789089813902,
+            "message": "INFO\t2026-09-11T01:23:33,902\t15841\torg.apache.spark.sql.execution.FileSourceScanExec\t[Thread-7]\t60\tPlanning scan with bin packing, max size: 4194304 bytes, open cost is considered as scanning 4194304 bytes, number of split files: 1, prefetch: false\n",
+            "ingestionTime": 1789089814027
+        },
+        {
+            "timestamp": 1789089813907,
+            "message": "INFO\t2026-09-11T01:23:33,906\t15845\torg.apache.spark.sql.execution.FileSourceScanExec\t[Thread-7]\t60\trelation: None, fileSplitsInPartitionHistogram: Vector((1 fileSplits,1))\n",
+            "ingestionTime": 1789089814027
+        },
+        {
+            "timestamp": 1789089814147,
+            "message": "INFO\t2026-09-11T01:23:34,147\t16086\torg.apache.spark.sql.catalyst.expressions.codegen.CodeGenerator\t[Thread-7]\t60\tCode generated in 188.350766 ms\n",
+            "ingestionTime": 1789089815027
+        },
+        {
+            "timestamp": 1789089814234,
+            "message": "INFO\t2026-09-11T01:23:34,234\t16173\torg.apache.spark.SparkContext\t[Thread-7]\t60\tStarting job: csv at NativeMethodAccessorImpl.java:0\n",
+            "ingestionTime": 1789089815027
+        },
+        {
+            "timestamp": 1789089814253,
+            "message": "INFO\t2026-09-11T01:23:34,253\t16192\torg.apache.spark.scheduler.DAGScheduler\t[dag-scheduler-event-loop]\t60\tGot job 0 (csv at NativeMethodAccessorImpl.java:0) with 1 output partitions\n",
+            "ingestionTime": 1789089815027
+        },
+        {
+            "timestamp": 1789089814254,
+            "message": "INFO\t2026-09-11T01:23:34,254\t16193\torg.apache.spark.scheduler.DAGScheduler\t[dag-scheduler-event-loop]\t60\tFinal stage: ResultStage 0 (csv at NativeMethodAccessorImpl.java:0)\n",
+            "ingestionTime": 1789089815027
+        },
+        {
+            "timestamp": 1789089814254,
+            "message": "INFO\t2026-09-11T01:23:34,254\t16193\torg.apache.spark.scheduler.DAGScheduler\t[dag-scheduler-event-loop]\t60\tParents of final stage: List()\n",
+            "ingestionTime": 1789089815027
+        },
+        {
+            "timestamp": 1789089814256,
+            "message": "INFO\t2026-09-11T01:23:34,255\t16194\torg.apache.spark.scheduler.DAGScheduler\t[dag-scheduler-event-loop]\t60\tMissing parents: List()\n",
+            "ingestionTime": 1789089815027
+        },
+        {
+            "timestamp": 1789089814270,
+            "message": "INFO\t2026-09-11T01:23:34,270\t16209\torg.apache.spark.scheduler.DAGScheduler\t[dag-scheduler-event-loop]\t60\tSubmitting ResultStage 0 (MapPartitionsRDD[3] at csv at NativeMethodAccessorImpl.java:0), which has no missing parents\n",
+            "ingestionTime": 1789089815027
+        },
+        {
+            "timestamp": 1789089814398,
+            "message": "INFO\t2026-09-11T01:23:34,398\t16337\torg.apache.spark.storage.memory.MemoryStore\t[dag-scheduler-event-loop]\t60\tBlock broadcast_3 stored as values in memory (estimated size 17.3 KiB, free 5.8 GiB)\n",
+            "ingestionTime": 1789089815027
+        },
+        {
+            "timestamp": 1789089814400,
+            "message": "INFO\t2026-09-11T01:23:34,400\t16339\torg.apache.spark.storage.memory.MemoryStore\t[dag-scheduler-event-loop]\t60\tBlock broadcast_3_piece0 stored as bytes in memory (estimated size 8.5 KiB, actual size: 8.5 KiB, free 5.8 GiB)\n",
+            "ingestionTime": 1789089815027
+        },
+        {
+            "timestamp": 1789089814401,
+            "message": "INFO\t2026-09-11T01:23:34,401\t16340\torg.apache.spark.storage.BlockManagerInfo\t[dispatcher-BlockManagerMaster]\t60\tAdded broadcast_3_piece0 in memory on 172.34.37.230:37599 (size: 8.5 KiB, free: 5.8 GiB)\n",
+            "ingestionTime": 1789089815027
+        },
+        {
+            "timestamp": 1789089814402,
+            "message": "INFO\t2026-09-11T01:23:34,402\t16341\torg.apache.spark.SparkContext\t[dag-scheduler-event-loop]\t60\tCreated broadcast 3 from broadcast at DAGScheduler.scala:1664\n",
+            "ingestionTime": 1789089815027
+        },
+        {
+            "timestamp": 1789089814421,
+            "message": "INFO\t2026-09-11T01:23:34,421\t16360\torg.apache.spark.scheduler.DAGScheduler\t[dag-scheduler-event-loop]\t60\tSubmitting 1 missing tasks from ResultStage 0 (MapPartitionsRDD[3] at csv at NativeMethodAccessorImpl.java:0) (first 15 tasks are for partitions Vector(0))\n",
+            "ingestionTime": 1789089815027
+        },
+        {
+            "timestamp": 1789089814423,
+            "message": "INFO\t2026-09-11T01:23:34,422\t16361\torg.apache.spark.scheduler.TaskSchedulerImpl\t[dag-scheduler-event-loop]\t60\tAdding task set 0.0 with 1 tasks resource profile 0\n",
+            "ingestionTime": 1789089815027
+        },
+        {
+            "timestamp": 1789089823293,
+            "message": "INFO\t2026-09-11T01:23:43,293\t25232\torg.apache.spark.scheduler.cluster.glue.JESSchedulerBackend$JESAsSchedulerBackendEndpoint\t[dispatcher-CoarseGrainedScheduler]\t60\tRegistered executor NettyRpcEndpointRef(spark-client://Executor) (172.35.46.30:56848) with ID 1,  ResourceProfileId 0\n",
+            "ingestionTime": 1789089824048
+        },
+        {
+            "timestamp": 1789089823295,
+            "message": "INFO\t2026-09-11T01:23:43,294\t25233\torg.apache.spark.executor.ExecutorLogUrlHandler\t[dispatcher-CoarseGrainedScheduler]\t60\tFail to renew executor log urls: some of required attributes are missing in app's event log.. Required: Set(CONTAINER_ID) / available: Set(). Falling back to show app's original log urls.\n",
+            "ingestionTime": 1789089824048
+        },
+        {
+            "timestamp": 1789089823297,
+            "message": "INFO\t2026-09-11T01:23:43,296\t25235\torg.apache.spark.scheduler.cluster.glue.ExecutorEventListener\t[spark-listener-group-shared]\t60\tGot executor added event for 1 @ 1789089823295\n",
+            "ingestionTime": 1789089824048
+        },
+        {
+            "timestamp": 1789089823297,
+            "message": "INFO\t2026-09-11T01:23:43,297\t25236\torg.apache.spark.scheduler.cluster.glue.allocator.ExecutorTaskAllocator\t[spark-listener-group-shared]\t60\tconnected executor 1\n",
+            "ingestionTime": 1789089824048
+        },
+        {
+            "timestamp": 1789089823385,
+            "message": "INFO\t2026-09-11T01:23:43,385\t25324\torg.apache.spark.storage.BlockManagerMasterEndpoint\t[dispatcher-BlockManagerMaster]\t60\tRegistering block manager 172.35.46.30:40205 with 5.8 GiB RAM, BlockManagerId(1, 172.35.46.30, 40205, None)\n",
+            "ingestionTime": 1789089824048
+        },
+        {
+            "timestamp": 1789089825231,
+            "message": "INFO\t2026-09-11T01:23:45,231\t27170\torg.apache.spark.scheduler.TaskSetManager\t[dispatcher-CoarseGrainedScheduler]\t60\tStarting task 0.0 in stage 0.0 (TID 0) (172.35.46.30, executor 1, partition 0, ANY, 10473 bytes) \n",
+            "ingestionTime": 1789089826027
+        },
+        {
+            "timestamp": 1789089825777,
+            "message": "INFO\t2026-09-11T01:23:45,777\t27716\torg.apache.spark.storage.BlockManagerInfo\t[dispatcher-BlockManagerMaster]\t60\tAdded broadcast_3_piece0 in memory on 172.35.46.30:40205 (size: 8.5 KiB, free: 5.8 GiB)\n",
+            "ingestionTime": 1789089826027
+        },
+        {
+            "timestamp": 1789089827500,
+            "message": "INFO\t2026-09-11T01:23:47,500\t29439\torg.apache.spark.storage.BlockManagerInfo\t[dispatcher-BlockManagerMaster]\t60\tAdded broadcast_2_piece0 in memory on 172.35.46.30:40205 (size: 58.3 KiB, free: 5.8 GiB)\n",
+            "ingestionTime": 1789089828027
+        },
+        {
+            "timestamp": 1789089828846,
+            "message": "INFO\t2026-09-11T01:23:48,846\t30785\torg.apache.spark.scheduler.TaskSetManager\t[task-result-getter-0]\t60\tFinished task 0.0 in stage 0.0 (TID 0) in 3628 ms on 172.35.46.30 (executor 1) (1/1)\n",
+            "ingestionTime": 1789089829027
+        },
+        {
+            "timestamp": 1789089828849,
+            "message": "INFO\t2026-09-11T01:23:48,848\t30787\torg.apache.spark.scheduler.TaskSchedulerImpl\t[task-result-getter-0]\t60\tRemoved TaskSet 0.0, whose tasks have all completed, from pool \n",
+            "ingestionTime": 1789089829027
+        },
+        {
+            "timestamp": 1789089828853,
+            "message": "INFO\t2026-09-11T01:23:48,852\t30791\torg.apache.spark.scheduler.DAGScheduler\t[dag-scheduler-event-loop]\t60\tResultStage 0 (csv at NativeMethodAccessorImpl.java:0) finished in 14.553 s\n",
+            "ingestionTime": 1789089829027
+        },
+        {
+            "timestamp": 1789089828862,
+            "message": "INFO\t2026-09-11T01:23:48,862\t30801\torg.apache.spark.scheduler.DAGScheduler\t[dag-scheduler-event-loop]\t60\tJob 0 is finished. Cancelling potential speculative or zombie tasks for this job\n",
+            "ingestionTime": 1789089829027
+        },
+        {
+            "timestamp": 1789089828866,
+            "message": "INFO\t2026-09-11T01:23:48,865\t30804\torg.apache.spark.scheduler.TaskSchedulerImpl\t[dag-scheduler-event-loop]\t60\tKilling all running tasks in stage 0: Stage finished\n",
+            "ingestionTime": 1789089829027
+        },
+        {
+            "timestamp": 1789089828874,
+            "message": "INFO\t2026-09-11T01:23:48,874\t30813\torg.apache.spark.scheduler.DAGScheduler\t[Thread-7]\t60\tJob 0 finished: csv at NativeMethodAccessorImpl.java:0, took 14.639523 s\n",
+            "ingestionTime": 1789089829027
+        },
+        {
+            "timestamp": 1789089828901,
+            "message": "INFO\t2026-09-11T01:23:48,901\t30840\torg.apache.spark.sql.catalyst.expressions.codegen.CodeGenerator\t[Thread-7]\t60\tCode generated in 13.795755 ms\n",
+            "ingestionTime": 1789089829027
+        },
+        {
+            "timestamp": 1789089828914,
+            "message": "INFO\t2026-09-11T01:23:48,914\t30853\torg.apache.spark.sql.execution.SQLExecution\t[Thread-7]\t60\tGenerating and posting SparkListenerSQLExecutionObfuscatedInfo...\n",
+            "ingestionTime": 1789089829027
+        }
+    ],
+    "nextForwardToken": "f/39898036411893859522642824299553682333726713913508626439/s",
+    "nextBackwardToken": "b/39898035206516280796864112811258482590540414924657983488/s"
+}

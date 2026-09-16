@@ -1,0 +1,27 @@
+{
+  "part": 35,
+  "denied_secret_read": {
+    "detected": true,
+    "reason": "SECRET_READ_DENIED"
+  },
+  "missing_key_grant": {
+    "detected": true,
+    "reason": "KMS_DECRYPT_MISSING_GRANT"
+  },
+  "wrong_environment_secret": {
+    "detected": true,
+    "reason": "WRONG_ENVIRONMENT_SECRET"
+  },
+  "rotated_secret": {
+    "detected": true,
+    "statuses": [
+      "RETRY",
+      "ALLOW"
+    ],
+    "reasons": [
+      "ROTATION_REFRESH_REQUIRED",
+      "CURRENT_SECRET_VERSION_AUTHORIZED"
+    ]
+  },
+  "passed": true
+}

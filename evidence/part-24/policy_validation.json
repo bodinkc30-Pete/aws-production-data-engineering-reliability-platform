@@ -1,0 +1,10 @@
+{
+  "part": 24,
+  "contract_valid": true,
+  "terraform_design_valid": true,
+  "ci_athena_gate_present": true,
+  "aws_runtime_status": "NOT_RUN_SESSION_EXPIRED_COST_NOT_APPROVED",
+  "persistent_resources_created": false,
+  "errors": [],
+  "passed": true
+}

@@ -1,0 +1,15 @@
+{
+  "pytest_tests": 11,
+  "pytest_failures": 0,
+  "pytest_errors": 0,
+  "incident_count": 17,
+  "incidents_detected": 17,
+  "missingness_fixture_count": 15,
+  "missingness_coverage_passed": true,
+  "signature_silent_failure_passed": true,
+  "service_simulation_count": 6,
+  "cloud_runtime_service_proof": true,
+  "authenticated_cloud_probes": 3,
+  "cloud_compute_resources_created": 0,
+  "acceptance_passed": true
+}

@@ -1,0 +1,9 @@
+{
+  "technical_success_but_data_fail": true,
+  "publication_blocked": true,
+  "missing_rate_anomaly_detected": true,
+  "no_retry_for_data_defect": true,
+  "recovery_published": true,
+  "post_recovery_reconciliation_passed": true,
+  "passed": true
+}

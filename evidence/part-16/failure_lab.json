@@ -1,0 +1,10 @@
+{
+  "part": 16,
+  "runtime": "deterministic_simulation",
+  "unauthorized_dev_to_prod_blocked": true,
+  "missing_trust_condition_detected": true,
+  "excessive_action_scope_detected": true,
+  "excessive_resource_scope_detected": true,
+  "long_lived_aws_keys_allowed": false,
+  "passed": true
+}

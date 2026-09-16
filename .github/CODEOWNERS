@@ -1,0 +1,9 @@
+# Project 09 ownership
+* @bodinkc30-Pete
+
+# High-risk change areas
+/.github/ @bodinkc30-Pete
+/infra/ @bodinkc30-Pete
+/src/ @bodinkc30-Pete
+/tests/ @bodinkc30-Pete
+/data_contracts/ @bodinkc30-Pete

@@ -1,0 +1,24 @@
+{
+  "incident_id": "P09-P7-GLUE_JOB_FAILURE",
+  "status": "DETECTED",
+  "expected_behavior": "External service failure must be classified, contained, and not silently published.",
+  "actual_behavior": "Simulated Glue FAILED terminal state.",
+  "detection": "Adapter returned controlled failure signal.",
+  "incident": {
+    "slug": "glue_job_failure",
+    "title": "Glue job failure",
+    "execution_mode": "DETERMINISTIC_SERVICE_SIMULATION",
+    "severity": "HIGH",
+    "expected_behavior": "External service failure must be classified, contained, and not silently published.",
+    "actual_behavior": "Simulated Glue FAILED terminal state.",
+    "detection": "Adapter returned controlled failure signal.",
+    "technical_status": "FAILED",
+    "data_status": "FAIL",
+    "publication_status": "BLOCKED",
+    "passed": true,
+    "details": {
+      "simulation_disclosure": true,
+      "cloud_runtime_required_for_final_service_proof": true
+    }
+  }
+}

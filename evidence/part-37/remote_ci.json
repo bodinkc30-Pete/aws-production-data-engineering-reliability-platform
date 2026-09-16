@@ -1,0 +1,23 @@
+{
+    "databaseId":  35061386903,
+    "workflowName":  "project-09-ci-cd",
+    "event":  "push",
+    "status":  "completed",
+    "conclusion":  "success",
+    "headSha":  "7f1ce8deafb6381647fc18b8ad094987269c21af",
+    "url":  "https://github.com/bodinkc30-Pete/project-09-aws-production-data-engineering-reliability-platform/actions/runs/35061386903",
+    "jobs":  {
+                 "repository-hygiene":  {
+                                            "conclusion":  "success",
+                                            "databaseId":  104682253077
+                                        },
+                 "regression":  {
+                                    "conclusion":  "success",
+                                    "databaseId":  104682253199
+                                },
+                 "finops-cost-control-policy":  {
+                                                    "conclusion":  "success",
+                                                    "databaseId":  104682253201
+                                                }
+             }
+}

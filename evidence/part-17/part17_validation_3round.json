@@ -1,0 +1,37 @@
+{
+  "part": 17,
+  "status": "CLOSED",
+  "round_1_requirements_structure": {
+    "s3_event_path_present": true,
+    "eventbridge_sqs_buffer_present": true,
+    "separate_delivery_and_consumer_dlqs": true,
+    "stable_deduplication_key_present": true,
+    "idempotent_consumer_present": true,
+    "passed": true
+  },
+  "round_2_runtime_tests": {
+    "part17_tests_passed": 14,
+    "full_regression_passed": 220,
+    "duplicate_event_handled": true,
+    "out_of_order_event_handled": true,
+    "poison_event_to_dlq": true,
+    "temporary_failure_recovered": true,
+    "terraform_module_validate_passed": true,
+    "remote_ci_run": 34833958360,
+    "remote_ci_conclusion": "success",
+    "passed": true
+  },
+  "round_3_evidence_security_cost": {
+    "repository_hygiene_passed": true,
+    "files_scanned": 548,
+    "sensitive_findings": 0,
+    "authenticated_aws_runtime": false,
+    "aws_runtime_status": "NOT_RUN_SESSION_EXPIRED",
+    "persistent_resources_created": false,
+    "incremental_aws_resource_cost": 0,
+    "teardown_required": false,
+    "claim_boundary_preserved": true,
+    "passed": true
+  },
+  "all_rounds_passed": true
+}

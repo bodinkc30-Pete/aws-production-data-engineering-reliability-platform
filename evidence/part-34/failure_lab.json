@@ -1,0 +1,58 @@
+{
+  "part": 34,
+  "unauthorized_column_access": {
+    "detected": true,
+    "decision": {
+      "status": "DENY",
+      "reason": "COLUMN_NOT_GRANTED",
+      "principal": "role:retail-analyst",
+      "resource": "retail.orders",
+      "action": "SELECT",
+      "column": "customer_id",
+      "grant_type": null,
+      "allowed": false
+    }
+  },
+  "unauthorized_table_access": {
+    "detected": true,
+    "decision": {
+      "status": "DENY",
+      "reason": "NO_MATCHING_GRANT",
+      "principal": "role:retail-analyst",
+      "resource": "finance.payments",
+      "action": "SELECT",
+      "column": "amount",
+      "grant_type": null,
+      "allowed": false
+    }
+  },
+  "wrong_lf_tag_grant": {
+    "detected": true,
+    "decision": {
+      "status": "DENY",
+      "reason": "NO_MATCHING_GRANT",
+      "principal": "role:finance-analyst",
+      "resource": "retail.orders",
+      "action": "SELECT",
+      "column": "amount",
+      "grant_type": null,
+      "allowed": false
+    }
+  },
+  "stale_grant_after_schema_change": {
+    "detected": true,
+    "decision": {
+      "status": "DENY",
+      "reason": "STALE_GRANT_AFTER_SCHEMA_CHANGE",
+      "principal": "role:retail-analyst",
+      "resource": "retail.orders",
+      "action": "SELECT",
+      "column": "amount",
+      "grant_type": null,
+      "allowed": false
+    },
+    "resource_schema_version": 2,
+    "grant_schema_version": 1
+  },
+  "passed": true
+}

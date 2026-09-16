@@ -1,0 +1,93 @@
+{
+  "authenticated": true,
+  "compute_resources_created": 0,
+  "incident_alarm": {
+    "expected": "ALARM",
+    "observed": true,
+    "history": [
+      {
+        "state": "INSUFFICIENT_DATA",
+        "observed_at_epoch": 1789204271
+      },
+      {
+        "state": "INSUFFICIENT_DATA",
+        "observed_at_epoch": 1789204277
+      },
+      {
+        "state": "INSUFFICIENT_DATA",
+        "observed_at_epoch": 1789204283
+      },
+      {
+        "state": "INSUFFICIENT_DATA",
+        "observed_at_epoch": 1789204289
+      },
+      {
+        "state": "INSUFFICIENT_DATA",
+        "observed_at_epoch": 1789204295
+      },
+      {
+        "state": "INSUFFICIENT_DATA",
+        "observed_at_epoch": 1789204301
+      },
+      {
+        "state": "INSUFFICIENT_DATA",
+        "observed_at_epoch": 1789204308
+      },
+      {
+        "state": "ALARM",
+        "observed_at_epoch": 1789204314
+      }
+    ]
+  },
+  "recovery_alarm": {
+    "expected": "OK",
+    "observed": true,
+    "history": [
+      {
+        "state": "ALARM",
+        "observed_at_epoch": 1789204317
+      },
+      {
+        "state": "ALARM",
+        "observed_at_epoch": 1789204323
+      },
+      {
+        "state": "ALARM",
+        "observed_at_epoch": 1789204329
+      },
+      {
+        "state": "ALARM",
+        "observed_at_epoch": 1789204336
+      },
+      {
+        "state": "OK",
+        "observed_at_epoch": 1789204342
+      }
+    ]
+  },
+  "log_events": [
+    {
+      "event": "INCIDENT_DETECTED",
+      "technical_status": "SUCCEEDED",
+      "data_status": "FAIL",
+      "publication_status": "BLOCKED",
+      "failure_step": "DATA_QUALITY_GATE",
+      "error_type": "REQUIRED_FIELD_MISSING"
+    },
+    {
+      "event": "RECOVERY_VERIFIED",
+      "technical_status": "SUCCEEDED",
+      "data_status": "PASS",
+      "publication_status": "PUBLISHED",
+      "reconciliation": "PASS",
+      "prevention_control": "REQUIRED_FIELD_DQ_GATE"
+    }
+  ],
+  "cloudwatch_metric": {
+    "namespace": "Project09/Part8",
+    "metric": "DataSuccess",
+    "high_resolution": true
+  },
+  "alarm_name": "p09-part8-data-success",
+  "passed": true
+}

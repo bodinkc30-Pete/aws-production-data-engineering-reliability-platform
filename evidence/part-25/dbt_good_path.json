@@ -1,0 +1,16 @@
+﻿{
+    "part":  25,
+    "dbt_debug":  "PASS",
+    "dbt_seed":  "PASS",
+    "dbt_run":  "PASS_4_MODELS",
+    "dbt_test":  "PASS_24_OF_24",
+    "dbt_docs_generate":  "PASS",
+    "dbt_build":  "PASS_AFTER_SEED_EXCLUDING_SEED_RESOURCE",
+    "models":  4,
+    "sources":  2,
+    "tests":  24,
+    "seeds":  2,
+    "exposures":  1,
+    "passed":  true,
+    "dbt_build_after_seed":  "PASS_28_ERROR_0_NOOP_1_TOTAL_29"
+}

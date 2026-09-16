@@ -1,0 +1,28 @@
+{
+  "part": 27,
+  "runtime": "deterministic_failure_lab",
+  "stale_mv": "STALE",
+  "refresh_failure": "FAILED",
+  "refresh_failure_kept_prior_version": true,
+  "expensive_query": "ABORT_MAX_SCAN_ROWS",
+  "concurrency_spike": {
+    "primary_only": {
+      "queries": 16,
+      "slots": 4,
+      "median_queue_ms": 750.0,
+      "p95_queue_ms": 1500.0,
+      "max_queue_ms": 1500.0,
+      "makespan_ms": 2000.0
+    },
+    "with_concurrency_scaling_capacity": {
+      "queries": 16,
+      "slots": 8,
+      "median_queue_ms": 250.0,
+      "p95_queue_ms": 500.0,
+      "max_queue_ms": 500.0,
+      "makespan_ms": 1000.0
+    },
+    "queue_reduction_ms": 1000.0
+  },
+  "passed": true
+}

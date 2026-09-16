@@ -1,0 +1,22 @@
+{
+  "Sqls": [
+    "create table if not exists core.dim_financial_product(financial_product_key bigint identity(1,1), product_code varchar(128) not null, product_type varchar(64) not null, source_status varchar(64) not null, primary key(financial_product_key));",
+    "create table if not exists core.dim_channel(channel_key bigint identity(1,1), channel_code varchar(64) not null, source_status varchar(64) not null, primary key(channel_key));",
+    "create table if not exists core.dim_branch(branch_key bigint identity(1,1), branch_code varchar(64) not null, value_status varchar(64) not null, source_status varchar(128) not null, primary key(branch_key));",
+    "create table if not exists core.fact_order_item(order_id varchar(64) not null, date_key integer, product_key bigint, quantity integer, gross_amount decimal(18,2), payment_status varchar(64), is_synthetic boolean);",
+    "create table if not exists core.fact_shop_daily(date_key integer, store_key bigint, orders integer, units integer, revenue decimal(18,2), ad_spend decimal(18,2), is_synthetic boolean);",
+    "create table if not exists core.fact_campaign_daily(date_key integer, campaign_id varchar(64), impressions bigint, clicks bigint, spend decimal(18,2), revenue decimal(18,2), is_synthetic boolean);",
+    "create table if not exists core.fact_vending_sale(sale_id varchar(64) not null, event_ts timestamp, date_key integer, machine_key bigint, product_key bigint, quantity integer, amount decimal(18,2), payment_method varchar(64), channel_key bigint, is_synthetic boolean);",
+    "create table if not exists core.fact_vending_event(event_id varchar(64) not null, event_ts timestamp, date_key integer, machine_key bigint, event_type varchar(128), event_value varchar(256), is_synthetic boolean);",
+    "create table if not exists core.fact_inventory_movement(machine_key bigint, product_key bigint, event_ts timestamp, date_key integer, on_hand_qty integer, capacity_qty integer, movement_type varchar(64) not null default 'SNAPSHOT', source_status varchar(128) not null default 'SNAPSHOT_DERIVED', is_synthetic boolean);",
+    "create table if not exists core.fact_creator_payment(creator_payment_id varchar(64) not null, creator_key bigint, amount decimal(18,2), payment_cycle varchar(64), status varchar(64), is_synthetic boolean);",
+    "create table if not exists core.fact_transaction(transaction_id varchar(64) not null, transaction_ts timestamp, date_key integer, account_key bigint, merchant_key bigint, amount decimal(18,2), state varchar(64), is_synthetic boolean);",
+    "create table if not exists core.fact_card_transaction(card_txn_id varchar(64) not null, transaction_id varchar(64), card_token varchar(128), authorization_status varchar(64), amount decimal(18,2), is_synthetic boolean);"
+  ],
+  "Database": "p09db",
+  "WorkgroupName": "p09-dev-wg",
+  "StatementName": "p09-part4-ddl-04",
+  "ClientToken": "b674034efc6e467eb8b0396608927a37",
+  "ExecutionMode": "TRANSACTION",
+  "ResultFormat": "JSON"
+}

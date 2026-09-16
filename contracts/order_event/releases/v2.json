@@ -1,0 +1,15 @@
+{
+  "contract_name": "order_event",
+  "contract_version": 2,
+  "schema_path": "contracts/order_event/v2.json",
+  "effective_date": "2026-08-01",
+  "producer": {"name": "order-ingestion", "owner": "commerce-platform"},
+  "consumers": [
+    {"name": "order-mart", "owner": "analytics-engineering"},
+    {"name": "finance-reconciliation", "owner": "data-reliability"}
+  ],
+  "semantic_states": ["PRESENT", "ZERO", "MISSING", "UNKNOWN", "REDACTED", "NOT_APPLICABLE"],
+  "semantic_state_aliases": {},
+  "supersedes": 1,
+  "change_note": "Add optional currency field"
+}

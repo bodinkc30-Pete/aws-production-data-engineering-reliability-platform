@@ -1,0 +1,24 @@
+{
+  "incident_id": "P09-P7-SLOW_QUERY",
+  "status": "DETECTED",
+  "expected_behavior": "Query exceeding threshold must be flagged for diagnosis.",
+  "actual_behavior": "Observed duration exceeded threshold.",
+  "detection": "Duration threshold breach.",
+  "incident": {
+    "slug": "slow_query",
+    "title": "Slow query",
+    "execution_mode": "LOCAL_DETERMINISTIC_PERFORMANCE_SIGNAL",
+    "severity": "MEDIUM",
+    "expected_behavior": "Query exceeding threshold must be flagged for diagnosis.",
+    "actual_behavior": "Observed duration exceeded threshold.",
+    "detection": "Duration threshold breach.",
+    "technical_status": "SUCCEEDED",
+    "data_status": "PASS",
+    "publication_status": "PUBLISHED",
+    "passed": true,
+    "details": {
+      "threshold_ms": 1000,
+      "observed_ms": 2500
+    }
+  }
+}

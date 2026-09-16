@@ -1,0 +1,7 @@
+p09_analytics:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: "{{ env_var('P09_DBT_DUCKDB_PATH') }}"
+      threads: 4

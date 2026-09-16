@@ -1,0 +1,12 @@
+{
+  "part": 29,
+  "contract_valid": true,
+  "airflow_runtime_valid": true,
+  "failure_lab_valid": true,
+  "mwaa_operator_compatibility_valid": true,
+  "ci_orchestration_gate_present": true,
+  "mwaa_runtime_status": "NOT_RUN_SESSION_EXPIRED_COST_NOT_APPROVED",
+  "persistent_resources_created": false,
+  "errors": [],
+  "passed": true
+}

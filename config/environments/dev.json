@@ -1,0 +1,13 @@
+{
+  "environment": "dev",
+  "resource_prefix": "p09-dev",
+  "data_policy": "synthetic_only",
+  "allows_real_pii": false,
+  "approval_required": false,
+  "promotion_from": [],
+  "cross_environment_references": [],
+  "required_variables": [
+    "P09_DEV_BUCKET",
+    "P09_DEV_DEPLOY_ROLE_ARN"
+  ]
+}

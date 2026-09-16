@@ -1,0 +1,19 @@
+{
+  "part": 32,
+  "runtime": "actual_openlineage_python_1_53_0_over_real_dbt_artifacts",
+  "models_emitted": 4,
+  "run_events_serialized": 4,
+  "dataset_events_serialized": 4,
+  "graph_nodes": 7,
+  "graph_edges": 6,
+  "field_edges": 27,
+  "metadata_validation": {
+    "missing_owners": [],
+    "orphan_models": [],
+    "metadata_age_hours": 0.0008,
+    "metadata_stale": false,
+    "passed": true
+  },
+  "change_impact_approval": "BLOCK_UNTIL_CONTRACT_AND_CONSUMERS_UPDATED",
+  "passed": true
+}

@@ -1,0 +1,10 @@
+{
+  "part": 16,
+  "contract_valid": true,
+  "workflow_valid": true,
+  "terraform_module_static_valid": true,
+  "github_oidc_runtime_status": "AUTHENTICATED_GITHUB_CLAIMS_PROVED",
+  "aws_exchange_status": "BLOCKED_SESSION_EXPIRED",
+  "errors": [],
+  "passed": true
+}

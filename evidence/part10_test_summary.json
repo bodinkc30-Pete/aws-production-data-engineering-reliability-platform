@@ -1,0 +1,19 @@
+{
+  "pytest_tests": 12,
+  "pytest_failures": 0,
+  "pytest_errors": 0,
+  "runtime_evidence_passed": true,
+  "s3_encryption": "AES256",
+  "s3_public_access_block_all": true,
+  "s3_versioning_enabled": true,
+  "portfolio_retention_days": 14,
+  "noncurrent_retention_days": 3,
+  "glue_catalog_present": true,
+  "glue_crawler_lineage_enabled": true,
+  "lake_formation_enforced": false,
+  "positive_authenticated_read_passed": true,
+  "negative_role_transition_access_denied": true,
+  "temporary_resources_zero": true,
+  "sensitive_values_captured": false,
+  "passed": true
+}

@@ -1,0 +1,48 @@
+{
+  "round1_requirements_structure": {
+    "required_artifacts_exist": true,
+    "bronze_source_fidelity_markers": true,
+    "truth_status_columns": true,
+    "parse_to_null_detection": true,
+    "deduplication_and_quarantine": true,
+    "quarantine_standard_fields": true,
+    "crawler_no_sampling": true,
+    "crawler_exclusions_present": true,
+    "catalog_cleanup_in_main_flow": true,
+    "transient_retry_only": true,
+    "bronze_dq_semantics": true,
+    "silver_dq_completeness_uniqueness": true
+  },
+  "round2_runtime_data": {
+    "glue_job_succeeded": true,
+    "component_metrics_reconcile": true,
+    "expected_quarantine_count": true,
+    "duplicate_detected": true,
+    "parse_to_null_detected": true,
+    "bronze_dq_expected_failure": true,
+    "silver_dq_all_pass": true,
+    "catalog_record_counts_fixed": true,
+    "final_catalog_exact_12_tables": true,
+    "legitimate_zero_preserved": true,
+    "bronze_amount_source_type_string": true,
+    "silver_amount_normalized_double": true,
+    "silver_provenance_columns": true,
+    "no_python_fatal_traceback_in_cloudwatch": true
+  },
+  "round3_evidence_security_cost": {
+    "glue_cost_bounded": true,
+    "no_glue_job_currently_running": true,
+    "crawlers_ready": true,
+    "dq_runs_completed": true,
+    "sensitive_scan_clean": true,
+    "closure_report_present": true,
+    "nonfatal_warning_documented": true,
+    "readme_part3_updated": true,
+    "machine_readable_evidence_present": true
+  },
+  "secret_hits": [],
+  "round1_passed": true,
+  "round2_passed": true,
+  "round3_passed": true,
+  "passed": true
+}

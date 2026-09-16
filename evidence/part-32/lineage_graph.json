@@ -1,0 +1,264 @@
+{
+  "generated_at": "2026-09-15T18:41:41.482220Z",
+  "nodes": {
+    "source.p09_analytics.raw.raw_customers": {
+      "unique_id": "source.p09_analytics.raw.raw_customers",
+      "kind": "SOURCE",
+      "dataset_name": "raw.raw_customers",
+      "owner": "source-system-owner"
+    },
+    "source.p09_analytics.raw.raw_orders": {
+      "unique_id": "source.p09_analytics.raw.raw_orders",
+      "kind": "SOURCE",
+      "dataset_name": "raw.raw_orders",
+      "owner": "source-system-owner"
+    },
+    "model.p09_analytics.int_order_enriched": {
+      "unique_id": "model.p09_analytics.int_order_enriched",
+      "kind": "MODEL",
+      "dataset_name": "intermediate.int_order_enriched",
+      "owner": "data-engineering"
+    },
+    "model.p09_analytics.fct_orders": {
+      "unique_id": "model.p09_analytics.fct_orders",
+      "kind": "MODEL",
+      "dataset_name": "marts.fct_orders",
+      "owner": "analytics-engineering"
+    },
+    "model.p09_analytics.stg_customers": {
+      "unique_id": "model.p09_analytics.stg_customers",
+      "kind": "MODEL",
+      "dataset_name": "staging.stg_customers",
+      "owner": "data-engineering"
+    },
+    "model.p09_analytics.stg_orders": {
+      "unique_id": "model.p09_analytics.stg_orders",
+      "kind": "MODEL",
+      "dataset_name": "staging.stg_orders",
+      "owner": "data-engineering"
+    },
+    "exposure.p09_analytics.retail_order_reporting": {
+      "unique_id": "exposure.p09_analytics.retail_order_reporting",
+      "kind": "EXPOSURE",
+      "dataset_name": "retail_order_reporting",
+      "owner": "analytics-consumer"
+    }
+  },
+  "edges": [
+    {
+      "upstream": "model.p09_analytics.fct_orders",
+      "downstream": "exposure.p09_analytics.retail_order_reporting"
+    },
+    {
+      "upstream": "model.p09_analytics.int_order_enriched",
+      "downstream": "model.p09_analytics.fct_orders"
+    },
+    {
+      "upstream": "model.p09_analytics.stg_customers",
+      "downstream": "model.p09_analytics.int_order_enriched"
+    },
+    {
+      "upstream": "model.p09_analytics.stg_orders",
+      "downstream": "model.p09_analytics.int_order_enriched"
+    },
+    {
+      "upstream": "source.p09_analytics.raw.raw_customers",
+      "downstream": "model.p09_analytics.stg_customers"
+    },
+    {
+      "upstream": "source.p09_analytics.raw.raw_orders",
+      "downstream": "model.p09_analytics.stg_orders"
+    }
+  ],
+  "field_edges": [
+    {
+      "upstream": "source.p09_analytics.raw.raw_orders",
+      "upstream_field": "order_id",
+      "downstream": "model.p09_analytics.stg_orders",
+      "downstream_field": "order_id",
+      "transformation": "IDENTITY"
+    },
+    {
+      "upstream": "source.p09_analytics.raw.raw_orders",
+      "upstream_field": "customer_id",
+      "downstream": "model.p09_analytics.stg_orders",
+      "downstream_field": "customer_id",
+      "transformation": "IDENTITY"
+    },
+    {
+      "upstream": "source.p09_analytics.raw.raw_orders",
+      "upstream_field": "order_ts",
+      "downstream": "model.p09_analytics.stg_orders",
+      "downstream_field": "order_ts",
+      "transformation": "CAST"
+    },
+    {
+      "upstream": "source.p09_analytics.raw.raw_orders",
+      "upstream_field": "amount",
+      "downstream": "model.p09_analytics.stg_orders",
+      "downstream_field": "amount",
+      "transformation": "CAST"
+    },
+    {
+      "upstream": "source.p09_analytics.raw.raw_orders",
+      "upstream_field": "status",
+      "downstream": "model.p09_analytics.stg_orders",
+      "downstream_field": "status",
+      "transformation": "NORMALIZE"
+    },
+    {
+      "upstream": "source.p09_analytics.raw.raw_customers",
+      "upstream_field": "customer_id",
+      "downstream": "model.p09_analytics.stg_customers",
+      "downstream_field": "customer_id",
+      "transformation": "IDENTITY"
+    },
+    {
+      "upstream": "source.p09_analytics.raw.raw_customers",
+      "upstream_field": "customer_name",
+      "downstream": "model.p09_analytics.stg_customers",
+      "downstream_field": "customer_name",
+      "transformation": "NORMALIZE"
+    },
+    {
+      "upstream": "source.p09_analytics.raw.raw_customers",
+      "upstream_field": "region",
+      "downstream": "model.p09_analytics.stg_customers",
+      "downstream_field": "region",
+      "transformation": "NORMALIZE"
+    },
+    {
+      "upstream": "model.p09_analytics.stg_orders",
+      "upstream_field": "order_id",
+      "downstream": "model.p09_analytics.int_order_enriched",
+      "downstream_field": "order_id",
+      "transformation": "IDENTITY"
+    },
+    {
+      "upstream": "model.p09_analytics.stg_orders",
+      "upstream_field": "customer_id",
+      "downstream": "model.p09_analytics.int_order_enriched",
+      "downstream_field": "customer_id",
+      "transformation": "IDENTITY"
+    },
+    {
+      "upstream": "model.p09_analytics.stg_orders",
+      "upstream_field": "order_ts",
+      "downstream": "model.p09_analytics.int_order_enriched",
+      "downstream_field": "order_ts",
+      "transformation": "IDENTITY"
+    },
+    {
+      "upstream": "model.p09_analytics.stg_orders",
+      "upstream_field": "order_ts",
+      "downstream": "model.p09_analytics.int_order_enriched",
+      "downstream_field": "order_date",
+      "transformation": "CAST"
+    },
+    {
+      "upstream": "model.p09_analytics.stg_orders",
+      "upstream_field": "amount",
+      "downstream": "model.p09_analytics.int_order_enriched",
+      "downstream_field": "amount",
+      "transformation": "IDENTITY"
+    },
+    {
+      "upstream": "model.p09_analytics.stg_orders",
+      "upstream_field": "amount",
+      "downstream": "model.p09_analytics.int_order_enriched",
+      "downstream_field": "paid_amount",
+      "transformation": "CONDITIONAL"
+    },
+    {
+      "upstream": "model.p09_analytics.stg_orders",
+      "upstream_field": "status",
+      "downstream": "model.p09_analytics.int_order_enriched",
+      "downstream_field": "status",
+      "transformation": "IDENTITY"
+    },
+    {
+      "upstream": "model.p09_analytics.stg_orders",
+      "upstream_field": "status",
+      "downstream": "model.p09_analytics.int_order_enriched",
+      "downstream_field": "paid_amount",
+      "transformation": "CONDITIONAL"
+    },
+    {
+      "upstream": "model.p09_analytics.stg_customers",
+      "upstream_field": "customer_id",
+      "downstream": "model.p09_analytics.int_order_enriched",
+      "downstream_field": "customer_id",
+      "transformation": "JOIN"
+    },
+    {
+      "upstream": "model.p09_analytics.stg_customers",
+      "upstream_field": "customer_name",
+      "downstream": "model.p09_analytics.int_order_enriched",
+      "downstream_field": "customer_name",
+      "transformation": "IDENTITY"
+    },
+    {
+      "upstream": "model.p09_analytics.stg_customers",
+      "upstream_field": "region",
+      "downstream": "model.p09_analytics.int_order_enriched",
+      "downstream_field": "region",
+      "transformation": "IDENTITY"
+    },
+    {
+      "upstream": "model.p09_analytics.int_order_enriched",
+      "upstream_field": "order_id",
+      "downstream": "model.p09_analytics.fct_orders",
+      "downstream_field": "order_id",
+      "transformation": "IDENTITY"
+    },
+    {
+      "upstream": "model.p09_analytics.int_order_enriched",
+      "upstream_field": "customer_id",
+      "downstream": "model.p09_analytics.fct_orders",
+      "downstream_field": "customer_id",
+      "transformation": "IDENTITY"
+    },
+    {
+      "upstream": "model.p09_analytics.int_order_enriched",
+      "upstream_field": "customer_name",
+      "downstream": "model.p09_analytics.fct_orders",
+      "downstream_field": "customer_name",
+      "transformation": "IDENTITY"
+    },
+    {
+      "upstream": "model.p09_analytics.int_order_enriched",
+      "upstream_field": "region",
+      "downstream": "model.p09_analytics.fct_orders",
+      "downstream_field": "region",
+      "transformation": "IDENTITY"
+    },
+    {
+      "upstream": "model.p09_analytics.int_order_enriched",
+      "upstream_field": "order_date",
+      "downstream": "model.p09_analytics.fct_orders",
+      "downstream_field": "order_date",
+      "transformation": "IDENTITY"
+    },
+    {
+      "upstream": "model.p09_analytics.int_order_enriched",
+      "upstream_field": "amount",
+      "downstream": "model.p09_analytics.fct_orders",
+      "downstream_field": "amount",
+      "transformation": "IDENTITY"
+    },
+    {
+      "upstream": "model.p09_analytics.int_order_enriched",
+      "upstream_field": "status",
+      "downstream": "model.p09_analytics.fct_orders",
+      "downstream_field": "status",
+      "transformation": "IDENTITY"
+    },
+    {
+      "upstream": "model.p09_analytics.int_order_enriched",
+      "upstream_field": "paid_amount",
+      "downstream": "model.p09_analytics.fct_orders",
+      "downstream_field": "paid_amount",
+      "transformation": "IDENTITY"
+    }
+  ]
+}

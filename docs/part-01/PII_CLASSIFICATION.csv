@@ -1,0 +1,7 @@
+data_element,classification,public_repo,rule
+customer_id,TOKENIZED_SYNTHETIC_ID,ALLOWED,No real customer identity
+creator_id,TOKENIZED_SYNTHETIC_ID,ALLOWED,No real creator identity
+card_token,SYNTHETIC_TOKEN,ALLOWED,Never store PAN/card number
+location_code,GENERALIZED_LOCATION,ALLOWED,No personal address
+account_id,SYNTHETIC_ID,ALLOWED,Never store real bank account
+credentials,SECRET,FORBIDDEN,Never commit or screenshot

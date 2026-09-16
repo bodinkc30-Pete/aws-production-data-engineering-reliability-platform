@@ -1,0 +1,10 @@
+{
+  "part": 17,
+  "authenticated_aws_runtime": false,
+  "aws_runtime_status": "NOT_RUN_SESSION_EXPIRED",
+  "persistent_resources_created": false,
+  "resources_requiring_teardown": [],
+  "incremental_aws_resource_cost": 0,
+  "terraform_module_applied": false,
+  "reason": "AWS CLI session expired; Part 17 remained local-compatible design and deterministic runtime evidence only."
+}

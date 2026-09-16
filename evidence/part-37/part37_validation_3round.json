@@ -1,0 +1,38 @@
+{
+    "part":  37,
+    "status":  "CLOSED",
+    "round_1_requirements_structure":  {
+                                           "tagging":  true,
+                                           "cost_ownership":  true,
+                                           "budgets_usage_limits":  true,
+                                           "anomaly_concepts":  true,
+                                           "per_workload_cost_notes":  true,
+                                           "teardown_enforcement":  true,
+                                           "passed":  true
+                                       },
+    "round_2_runtime_tests_failure_behavior":  {
+                                                   "targeted_tests_passed":  23,
+                                                   "full_regression_passed":  581,
+                                                   "untagged_resource_blocked":  true,
+                                                   "unexpected_always_on_blocked":  true,
+                                                   "budget_threshold_breach_blocked":  true,
+                                                   "teardown_failure_blocked":  true,
+                                                   "cost_anomaly_detected":  true,
+                                                   "remote_ci_run":  35061386903,
+                                                   "remote_ci_passed":  true,
+                                                   "passed":  true
+                                               },
+    "round_3_evidence_security_cost":  {
+                                           "repository_hygiene_passed":  true,
+                                           "files_scanned":  1156,
+                                           "sensitive_findings":  0,
+                                           "terraform_module_validate_passed":  true,
+                                           "billing_data_verified":  false,
+                                           "credits_verified":  false,
+                                           "authenticated_aws_runtime":  false,
+                                           "persistent_aws_resources_created":  false,
+                                           "incremental_aws_resource_cost":  0,
+                                           "passed":  true
+                                       },
+    "all_rounds_passed":  true
+}

@@ -1,0 +1,140 @@
+dataset,field,class,description
+products,product_id,Critical Required,Product Id
+products,sku,Optional,Sku
+products,product_name,Optional,Product Name
+products,category,Optional,Category
+products,unit_price,Optional,Unit Price
+products,is_synthetic,Required,Is Synthetic
+orders,order_id,Critical Required,Order Id
+orders,order_date,Optional,Order Date
+orders,product_id,Critical Required,Product Id
+orders,quantity,Critical Required,Quantity
+orders,gross_amount,Critical Required,Gross Amount
+orders,payment_status,Optional,Payment Status
+orders,is_synthetic,Required,Is Synthetic
+shop_daily,business_date,Critical Required,Business Date
+shop_daily,shop_id,Optional,Shop Id
+shop_daily,orders,Optional,Orders
+shop_daily,units,Optional,Units
+shop_daily,revenue,Optional,Revenue
+shop_daily,ad_spend,Optional,Ad Spend
+shop_daily,is_synthetic,Required,Is Synthetic
+campaign_daily,business_date,Critical Required,Business Date
+campaign_daily,campaign_id,Optional,Campaign Id
+campaign_daily,impressions,Optional,Impressions
+campaign_daily,clicks,Optional,Clicks
+campaign_daily,spend,Optional,Spend
+campaign_daily,revenue,Optional,Revenue
+campaign_daily,is_synthetic,Required,Is Synthetic
+creators,creator_id,Critical Required,Creator Id
+creators,creator_tier,Optional,Creator Tier
+creators,status,Optional,Status
+creators,display_alias,Optional,Display Alias
+creators,is_synthetic,Required,Is Synthetic
+live_sessions,live_id,Critical Required,Live Id
+live_sessions,creator_id,Optional,Creator Id
+live_sessions,business_date,Optional,Business Date
+live_sessions,minutes,Optional,Minutes
+live_sessions,orders,Optional,Orders
+live_sessions,gmv,Optional,Gmv
+live_sessions,is_synthetic,Required,Is Synthetic
+creator_payments,creator_payment_id,Critical Required,Creator Payment Id
+creator_payments,creator_id,Optional,Creator Id
+creator_payments,amount,Optional,Amount
+creator_payments,payment_cycle,Optional,Payment Cycle
+creator_payments,status,Optional,Status
+creator_payments,is_synthetic,Required,Is Synthetic
+vending_machines,machine_id,Critical Required,Machine Id
+vending_machines,location_code,Optional,Location Code
+vending_machines,machine_model,Optional,Machine Model
+vending_machines,status,Optional,Status
+vending_machines,is_synthetic,Required,Is Synthetic
+vending_sales,sale_id,Critical Required,Sale Id
+vending_sales,machine_id,Optional,Machine Id
+vending_sales,business_ts,Optional,Business Ts
+vending_sales,product_id,Optional,Product Id
+vending_sales,quantity,Optional,Quantity
+vending_sales,amount,Optional,Amount
+vending_sales,payment_method,Optional,Payment Method
+vending_sales,is_synthetic,Required,Is Synthetic
+machine_events,event_id,Critical Required,Event Id
+machine_events,machine_id,Optional,Machine Id
+machine_events,event_ts,Optional,Event Ts
+machine_events,event_type,Optional,Event Type
+machine_events,event_value,Optional,Event Value
+machine_events,is_synthetic,Required,Is Synthetic
+machine_inventory,machine_id,Critical Required,Machine Id
+machine_inventory,product_id,Optional,Product Id
+machine_inventory,business_ts,Optional,Business Ts
+machine_inventory,on_hand_qty,Optional,On Hand Qty
+machine_inventory,capacity_qty,Optional,Capacity Qty
+machine_inventory,is_synthetic,Required,Is Synthetic
+customers,customer_id,Critical Required,Customer Id
+customers,customer_segment,Optional,Customer Segment
+customers,kyc_status,Optional,Kyc Status
+customers,profile_status,Optional,Profile Status
+customers,is_synthetic,Required,Is Synthetic
+accounts,account_id,Critical Required,Account Id
+accounts,customer_id,Optional,Customer Id
+accounts,account_type,Optional,Account Type
+accounts,currency,Optional,Currency
+accounts,status,Optional,Status
+accounts,is_synthetic,Required,Is Synthetic
+merchants,merchant_id,Critical Required,Merchant Id
+merchants,merchant_category,Optional,Merchant Category
+merchants,region_code,Optional,Region Code
+merchants,status,Optional,Status
+merchants,is_synthetic,Required,Is Synthetic
+transactions,transaction_id,Critical Required,Transaction Id
+transactions,account_id,Critical Required,Account Id
+transactions,merchant_id,Optional,Merchant Id
+transactions,transaction_ts,Optional,Transaction Ts
+transactions,amount,Critical Required,Amount
+transactions,state,Critical Required,State
+transactions,is_synthetic,Required,Is Synthetic
+card_transactions,card_txn_id,Critical Required,Card Txn Id
+card_transactions,transaction_id,Optional,Transaction Id
+card_transactions,card_token,Optional,Card Token
+card_transactions,authorization_status,Optional,Authorization Status
+card_transactions,amount,Optional,Amount
+card_transactions,is_synthetic,Required,Is Synthetic
+payments,payment_id,Critical Required,Payment Id
+payments,transaction_id,Critical Required,Transaction Id
+payments,payment_ts,Optional,Payment Ts
+payments,amount,Critical Required,Amount
+payments,payment_status,Optional,Payment Status
+payments,is_synthetic,Required,Is Synthetic
+settlements,settlement_id,Critical Required,Settlement Id
+settlements,payment_id,Critical Required,Payment Id
+settlements,settlement_date,Optional,Settlement Date
+settlements,settlement_amount,Critical Required,Settlement Amount
+settlements,status,Optional,Status
+settlements,is_synthetic,Required,Is Synthetic
+account_balances_daily,business_date,Critical Required,Business Date
+account_balances_daily,account_id,Optional,Account Id
+account_balances_daily,closing_balance,Optional,Closing Balance
+account_balances_daily,currency,Optional,Currency
+account_balances_daily,is_synthetic,Required,Is Synthetic
+deposits,deposit_id,Critical Required,Deposit Id
+deposits,account_id,Optional,Account Id
+deposits,deposit_date,Optional,Deposit Date
+deposits,amount,Optional,Amount
+deposits,status,Optional,Status
+deposits,is_synthetic,Required,Is Synthetic
+loans,loan_id,Critical Required,Loan Id
+loans,customer_id,Optional,Customer Id
+loans,principal_amount,Optional,Principal Amount
+loans,status,Optional,Status
+loans,origination_date,Optional,Origination Date
+loans,is_synthetic,Required,Is Synthetic
+loan_repayments,repayment_id,Critical Required,Repayment Id
+loan_repayments,loan_id,Optional,Loan Id
+loan_repayments,payment_date,Optional,Payment Date
+loan_repayments,amount,Optional,Amount
+loan_repayments,status,Optional,Status
+loan_repayments,is_synthetic,Required,Is Synthetic
+semantic_states,state_id,Critical Required,State Id
+semantic_states,semantic_state,Optional,Semantic State
+semantic_states,example_value,Optional,Example Value
+semantic_states,meaning,Optional,Meaning
+semantic_states,is_synthetic,Required,Is Synthetic

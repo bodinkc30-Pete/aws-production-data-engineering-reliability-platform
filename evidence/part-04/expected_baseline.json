@@ -1,0 +1,47 @@
+{
+  "source_row_counts": {
+    "account_balances_daily": 2,
+    "accounts": 2,
+    "campaign_daily": 2,
+    "card_transactions": 2,
+    "creator_payments": 2,
+    "creators": 2,
+    "customers": 2,
+    "deposits": 2,
+    "live_sessions": 2,
+    "loan_repayments": 2,
+    "loans": 2,
+    "machine_events": 2,
+    "machine_inventory": 2,
+    "merchants": 2,
+    "orders": 2,
+    "payments": 2,
+    "products": 2,
+    "semantic_states": 12,
+    "settlements": 2,
+    "shop_daily": 2,
+    "transactions": 2,
+    "vending_machines": 2,
+    "vending_sales": 2
+  },
+  "numeric_totals": {
+    "orders": {
+      "gross_amount": "300.00",
+      "quantity": "3"
+    },
+    "payments": {
+      "amount": "300.00"
+    },
+    "settlements": {
+      "settlement_amount": "300.00"
+    },
+    "transactions": {
+      "amount": "300.00"
+    },
+    "vending_sales": {
+      "amount": "300.00",
+      "quantity": "3"
+    }
+  },
+  "source_count": 23
+}

@@ -1,0 +1,63 @@
+{
+  "part": 35,
+  "events": [
+    {
+      "status": "ALLOW",
+      "reason": "CURRENT_SECRET_VERSION_AUTHORIZED",
+      "principal": "role:app-runtime",
+      "environment": "dev",
+      "secret_name": "p09/dev/app/runtime",
+      "version_stage": "AWSCURRENT",
+      "version_id": "v2"
+    },
+    {
+      "status": "RETRY",
+      "reason": "ROTATION_REFRESH_REQUIRED",
+      "principal": "role:app-runtime",
+      "environment": "dev",
+      "secret_name": "p09/dev/app/runtime",
+      "version_stage": "AWSCURRENT",
+      "version_id": "v2"
+    },
+    {
+      "status": "ALLOW",
+      "reason": "CURRENT_SECRET_VERSION_AUTHORIZED",
+      "principal": "role:app-runtime",
+      "environment": "dev",
+      "secret_name": "p09/dev/app/runtime",
+      "version_stage": "AWSCURRENT",
+      "version_id": "v2"
+    },
+    {
+      "status": "DENY",
+      "reason": "SECRET_READ_DENIED",
+      "principal": "role:app-runtime",
+      "environment": "dev",
+      "secret_name": "p09/dev/app/runtime",
+      "version_stage": "AWSCURRENT",
+      "version_id": null
+    }
+  ],
+  "allow_count": 2,
+  "deny_count": 1,
+  "retry_count": 1,
+  "secret_values_recorded": false,
+  "long_lived_credentials_recorded": false,
+  "passed": true,
+  "retrieval_pattern": {
+    "environment": "dev",
+    "secret_name": "p09/dev/app/runtime",
+    "version_stage": "AWSCURRENT",
+    "cache_ttl_seconds": 300,
+    "required_permissions": [
+      "secretsmanager:GetSecretValue",
+      "kms:Decrypt"
+    ],
+    "rotation_behavior": "REFRESH_AWSCURRENT_AND_RETRY_ONCE",
+    "secret_value_in_logs": false
+  },
+  "current_read_allowed": true,
+  "rotation_refresh_then_allow": true,
+  "denied_read_proven": true,
+  "authenticated_aws_runtime": false
+}

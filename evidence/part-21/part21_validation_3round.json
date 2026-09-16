@@ -1,0 +1,36 @@
+{
+    "part":  21,
+    "status":  "CLOSED",
+    "portfolio_claim":  "Local-compatible controlled replay/backfill behavior plus deterministic exact reconciliation and remote CI proof",
+    "round_1_requirements_structure":  {
+                                           "replay_scope_present":  true,
+                                           "date_key_filters_present":  true,
+                                           "idempotency_present":  true,
+                                           "checkpoint_override_guarded":  true,
+                                           "audit_ledger_present":  true,
+                                           "post_backfill_reconciliation_present":  true,
+                                           "passed":  true
+                                       },
+    "round_2_runtime_tests_failure_behavior":  {
+                                                   "part21_tests_passed":  15,
+                                                   "full_regression_passed":  281,
+                                                   "overlapping_replay_blocked":  true,
+                                                   "duplicate_output_prevented":  true,
+                                                   "partial_backfill_not_committed":  true,
+                                                   "wrong_date_range_blocked":  true,
+                                                   "stale_checkpoint_blocked":  true,
+                                                   "remote_ci_run":  34918085554,
+                                                   "remote_ci_passed":  true,
+                                                   "passed":  true
+                                               },
+    "round_3_evidence_security_cost":  {
+                                           "repository_hygiene_passed":  true,
+                                           "sensitive_findings":  0,
+                                           "terraform_fmt_validate_passed":  true,
+                                           "persistent_aws_resources_created":  false,
+                                           "authenticated_aws_runtime_claimed":  false,
+                                           "incremental_aws_cost":  0,
+                                           "passed":  true
+                                       },
+    "all_rounds_passed":  true
+}

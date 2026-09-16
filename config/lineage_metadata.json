@@ -1,0 +1,15 @@
+﻿{
+  "part": 32,
+  "openlineage_spec_version": "1.53.0",
+  "producer": "https://github.com/bodinkc30-Pete/aws-production-data-engineering-reliability-platform",
+  "job_namespace": "p09://dbt/jobs",
+  "dataset_namespace": "p09://analytics",
+  "max_metadata_age_hours": 24,
+  "required_owners": true,
+  "orphan_policy": "BLOCK_NON_SOURCE_NON_EXPOSURE_ORPHANS",
+  "missing_edge_policy": "BLOCK",
+  "renamed_field_policy": "REPORT_DOWNSTREAM_AND_BLOCK_UNTIL_CONTRACT_UPDATED",
+  "stale_metadata_policy": "BLOCK_IMPACT_APPROVAL",
+  "aws_runtime_status": "NOT_REQUIRED_LOCAL_METADATA_RUNTIME",
+  "persistent_resources_created": false
+}

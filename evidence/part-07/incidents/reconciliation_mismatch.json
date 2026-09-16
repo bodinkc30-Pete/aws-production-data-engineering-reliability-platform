@@ -1,0 +1,25 @@
+{
+  "incident_id": "P09-P7-RECONCILIATION_MISMATCH",
+  "status": "DETECTED",
+  "expected_behavior": "Business totals must match before publish.",
+  "actual_behavior": "Target amount differs from source by 1.00.",
+  "detection": "Amount reconciliation difference != 0.",
+  "incident": {
+    "slug": "reconciliation_mismatch",
+    "title": "Reconciliation mismatch",
+    "execution_mode": "LOCAL_DETERMINISTIC_RECONCILIATION",
+    "severity": "CRITICAL",
+    "expected_behavior": "Business totals must match before publish.",
+    "actual_behavior": "Target amount differs from source by 1.00.",
+    "detection": "Amount reconciliation difference != 0.",
+    "technical_status": "FAILED",
+    "data_status": "FAIL",
+    "publication_status": "BLOCKED",
+    "passed": true,
+    "details": {
+      "source_amount": 300.0,
+      "target_amount": 299.0,
+      "difference": 1.0
+    }
+  }
+}

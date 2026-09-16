@@ -1,0 +1,21 @@
+{
+  "part": 18,
+  "runtime": "deterministic_simulation",
+  "duplicate_proved": true,
+  "late_event_proved": true,
+  "consumer_crash_proved": true,
+  "crash_recovery_proved": true,
+  "hot_partition_proved": true,
+  "checkpoint_loss_replay_proved": true,
+  "lag_risk_proved": true,
+  "metrics": {
+    "records_processed_initial": 2,
+    "duplicate_replays": 2,
+    "late_events": 1,
+    "replay_duplicates_after_checkpoint_loss": 2,
+    "hot_shards": 1,
+    "iterator_age_ms": 43200000,
+    "retention_ratio": 0.5
+  },
+  "passed": true
+}

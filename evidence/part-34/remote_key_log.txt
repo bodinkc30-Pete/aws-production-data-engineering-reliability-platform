@@ -1,0 +1,836 @@
+﻿cross-engine-reconciliation-policy	Validate cross-engine reconciliation behavior	2026-09-16T02:43:06.8004811Z 20 passed in 0.08s
+terraform-validate	Set up job	๏ปฟ2026-09-16T02:42:58.2713091Z Current runner version: '2.337.0'
+terraform-validate	Set up job	2026-09-16T02:42:58.2754551Z ##[group]Runner Image Provisioner
+terraform-validate	Set up job	2026-09-16T02:42:58.2755823Z Hosted Compute Agent
+terraform-validate	Set up job	2026-09-16T02:42:58.2756902Z Version: 20260828.587
+terraform-validate	Set up job	2026-09-16T02:42:58.2757869Z Commit: abac92662cab4cc7352de4f9f9d2e2419aad9c29
+terraform-validate	Set up job	2026-09-16T02:42:58.2759180Z Build Date: 2026-08-28T16:44:25Z
+terraform-validate	Set up job	2026-09-16T02:42:58.2760250Z Worker ID: {bbd04bf4-00e3-41bd-af9b-6093cecc2b23}
+terraform-validate	Set up job	2026-09-16T02:42:58.2762015Z Azure Region: northcentralus
+terraform-validate	Set up job	2026-09-16T02:42:58.2763253Z ##[endgroup]
+terraform-validate	Set up job	2026-09-16T02:42:58.2765533Z ##[group]Operating System
+terraform-validate	Set up job	2026-09-16T02:42:58.2766632Z Ubuntu
+terraform-validate	Set up job	2026-09-16T02:42:58.2767466Z 24.04.5
+terraform-validate	Set up job	2026-09-16T02:42:58.2768258Z LTS
+terraform-validate	Set up job	2026-09-16T02:42:58.2769148Z ##[endgroup]
+terraform-validate	Set up job	2026-09-16T02:42:58.2770023Z ##[group]Runner Image
+terraform-validate	Set up job	2026-09-16T02:42:58.2771322Z Image: ubuntu-24.04
+terraform-validate	Set up job	2026-09-16T02:42:58.2772266Z Version: 20260907.300.1
+terraform-validate	Set up job	2026-09-16T02:42:58.2774030Z Included Software: https://github.com/actions/runner-images/blob/ubuntu24/20260907.300/images/ubuntu/Ubuntu2404-Readme.md
+terraform-validate	Set up job	2026-09-16T02:42:58.2776927Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu24%2F20260907.300
+terraform-validate	Set up job	2026-09-16T02:42:58.2778553Z ##[endgroup]
+terraform-validate	Set up job	2026-09-16T02:42:58.2780237Z ##[group]GITHUB_TOKEN Permissions
+terraform-validate	Set up job	2026-09-16T02:42:58.2783832Z Contents: read
+terraform-validate	Set up job	2026-09-16T02:42:58.2784762Z Metadata: read
+terraform-validate	Set up job	2026-09-16T02:42:58.2785642Z ##[endgroup]
+terraform-validate	Set up job	2026-09-16T02:42:58.2788823Z Secret source: Actions
+terraform-validate	Set up job	2026-09-16T02:42:58.2790331Z Cache mode: write
+terraform-validate	Set up job	2026-09-16T02:42:58.2792172Z Prepare workflow directory
+terraform-validate	Set up job	2026-09-16T02:42:58.3288871Z Prepare all required actions
+terraform-validate	Set up job	2026-09-16T02:42:58.3359678Z Getting action download info
+terraform-validate	Set up job	2026-09-16T02:42:58.6625444Z Download action repository 'actions/checkout@v7' (SHA:3d3c42e5aac5ba805825da76410c181273ba90b1)
+terraform-validate	Set up job	2026-09-16T02:42:58.7895394Z Download action repository 'hashicorp/setup-terraform@v4' (SHA:dfe3c3f87815947d99a8997f908cb6525fc44e9e)
+terraform-validate	Set up job	2026-09-16T02:42:59.1902569Z Complete job name: terraform-validate
+terraform-validate	Run actions/checkout@v7	๏ปฟ2026-09-16T02:42:59.2652926Z ##[group]Run actions/checkout@v7
+terraform-validate	Run actions/checkout@v7	2026-09-16T02:42:59.2653832Z with:
+terraform-validate	Run actions/checkout@v7	2026-09-16T02:42:59.2654633Z   repository: bodinkc30-Pete/project-09-aws-production-data-engineering-reliability-platform
+terraform-validate	Run actions/checkout@v7	2026-09-16T02:42:59.2659192Z   token: ***
+terraform-validate	Run actions/checkout@v7	2026-09-16T02:42:59.2659635Z   ssh-strict: true
+terraform-validate	Run actions/checkout@v7	2026-09-16T02:42:59.2660082Z   ssh-user: git
+terraform-validate	Run actions/checkout@v7	2026-09-16T02:42:59.2660536Z   persist-credentials: true
+terraform-validate	Run actions/checkout@v7	2026-09-16T02:42:59.2661032Z   clean: true
+terraform-validate	Run actions/checkout@v7	2026-09-16T02:42:59.2661872Z   sparse-checkout-cone-mode: true
+terraform-validate	Run actions/checkout@v7	2026-09-16T02:42:59.2662396Z   fetch-depth: 1
+terraform-validate	Run actions/checkout@v7	2026-09-16T02:42:59.2662825Z   fetch-tags: false
+terraform-validate	Run actions/checkout@v7	2026-09-16T02:42:59.2663265Z   show-progress: true
+terraform-validate	Run actions/checkout@v7	2026-09-16T02:42:59.2663703Z   lfs: false
+terraform-validate	Run actions/checkout@v7	2026-09-16T02:42:59.2664122Z   submodules: false
+terraform-validate	Run actions/checkout@v7	2026-09-16T02:42:59.2664569Z   set-safe-directory: true
+terraform-validate	Run actions/checkout@v7	2026-09-16T02:42:59.2665069Z   allow-unsafe-pr-checkout: false
+terraform-validate	Run actions/checkout@v7	2026-09-16T02:42:59.2665854Z ##[endgroup]
+terraform-validate	Run actions/checkout@v7	2026-09-16T02:42:59.3923807Z Syncing repository: bodinkc30-Pete/project-09-aws-production-data-engineering-reliability-platform
+terraform-validate	Run actions/checkout@v7	2026-09-16T02:42:59.3937681Z ##[group]Getting Git version info
+terraform-validate	Run actions/checkout@v7	2026-09-16T02:42:59.3961406Z Working directory is '/home/runner/work/project-09-aws-production-data-engineering-reliability-platform/project-09-aws-production-data-engineering-reliability-platform'
+terraform-validate	Run actions/checkout@v7	2026-09-16T02:42:59.3988825Z [command]/usr/bin/git version
+terraform-validate	Run actions/checkout@v7	2026-09-16T02:42:59.3990164Z git version 2.55.0
+terraform-validate	Run actions/checkout@v7	2026-09-16T02:42:59.3993631Z ##[endgroup]
+terraform-validate	Run actions/checkout@v7	2026-09-16T02:42:59.4043423Z Temporarily overriding HOME='/home/runner/work/_temp/92b6a232-44d5-4605-b3a7-0215fee25b02' before making global git config changes
+terraform-validate	Run actions/checkout@v7	2026-09-16T02:42:59.4058363Z Adding repository directory to the temporary git global config as a safe directory
+terraform-validate	Run actions/checkout@v7	2026-09-16T02:42:59.4062082Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/project-09-aws-production-data-engineering-reliability-platform/project-09-aws-production-data-engineering-reliability-platform
+terraform-validate	Run actions/checkout@v7	2026-09-16T02:42:59.4149244Z Deleting the contents of '/home/runner/work/project-09-aws-production-data-engineering-reliability-platform/project-09-aws-production-data-engineering-reliability-platform'
+terraform-validate	Run actions/checkout@v7	2026-09-16T02:42:59.4153731Z ##[group]Determining repository object format
+terraform-validate	Run actions/checkout@v7	2026-09-16T02:42:59.4155249Z ##[endgroup]
+terraform-validate	Run actions/checkout@v7	2026-09-16T02:42:59.4156482Z ##[group]Initializing the repository
+terraform-validate	Run actions/checkout@v7	2026-09-16T02:42:59.4159067Z [command]/usr/bin/git init /home/runner/work/project-09-aws-production-data-engineering-reliability-platform/project-09-aws-production-data-engineering-reliability-platform
+terraform-validate	Run actions/checkout@v7	2026-09-16T02:42:59.4286035Z hint: Using 'master' as the name for the initial branch. This default branch name
+terraform-validate	Run actions/checkout@v7	2026-09-16T02:42:59.4307111Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+terraform-validate	Run actions/checkout@v7	2026-09-16T02:42:59.4321027Z hint: to use in all of your new repositories, which will suppress this warning,
+terraform-validate	Run actions/checkout@v7	2026-09-16T02:42:59.4331934Z hint: call:
+terraform-validate	Run actions/checkout@v7	2026-09-16T02:42:59.4341963Z hint:
+terraform-validate	Run actions/checkout@v7	2026-09-16T02:42:59.4353049Z hint: 	git config --global init.defaultBranch <name>
+terraform-validate	Run actions/checkout@v7	2026-09-16T02:42:59.4354273Z hint:
+terraform-validate	Run actions/checkout@v7	2026-09-16T02:42:59.4355888Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+terraform-validate	Run actions/checkout@v7	2026-09-16T02:42:59.4359265Z hint: 'development'. The just-created branch can be renamed via this command:
+terraform-validate	Run actions/checkout@v7	2026-09-16T02:42:59.4364735Z hint:
+terraform-validate	Run actions/checkout@v7	2026-09-16T02:42:59.4365774Z hint: 	git branch -m <name>
+terraform-validate	Run actions/checkout@v7	2026-09-16T02:42:59.4393528Z hint:
+terraform-validate	Run actions/checkout@v7	2026-09-16T02:42:59.4410916Z hint: Disable this message with "git config set advice.defaultBranchName false"
+terraform-validate	Run actions/checkout@v7	2026-09-16T02:42:59.4414075Z Initialized empty Git repository in /home/runner/work/project-09-aws-production-data-engineering-reliability-platform/project-09-aws-production-data-engineering-reliability-platform/.git/
+terraform-validate	Run actions/checkout@v7	2026-09-16T02:42:59.4487834Z [command]/usr/bin/git remote add origin https://github.com/bodinkc30-Pete/project-09-aws-production-data-engineering-reliability-platform
+terraform-validate	Run actions/checkout@v7	2026-09-16T02:42:59.4540204Z ##[endgroup]
+terraform-validate	Run actions/checkout@v7	2026-09-16T02:42:59.4562591Z ##[group]Disabling automatic garbage collection
+terraform-validate	Run actions/checkout@v7	2026-09-16T02:42:59.4563734Z [command]/usr/bin/git config --local gc.auto 0
+terraform-validate	Run actions/checkout@v7	2026-09-16T02:42:59.4581461Z ##[endgroup]
+terraform-validate	Run actions/checkout@v7	2026-09-16T02:42:59.4584006Z ##[group]Setting up auth
+terraform-validate	Run actions/checkout@v7	2026-09-16T02:42:59.4588165Z Removing SSH command configuration
+terraform-validate	Run actions/checkout@v7	2026-09-16T02:42:59.4589573Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+terraform-validate	Run actions/checkout@v7	2026-09-16T02:42:59.4593761Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+terraform-validate	Run actions/checkout@v7	2026-09-16T02:42:59.5161979Z Removing HTTP extra header
+terraform-validate	Run actions/checkout@v7	2026-09-16T02:42:59.5164723Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+terraform-validate	Run actions/checkout@v7	2026-09-16T02:42:59.5173418Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+terraform-validate	Run actions/checkout@v7	2026-09-16T02:42:59.5395794Z Removing includeIf entries pointing to credentials config files
+terraform-validate	Run actions/checkout@v7	2026-09-16T02:42:59.5401722Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+terraform-validate	Run actions/checkout@v7	2026-09-16T02:42:59.5443044Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+terraform-validate	Run actions/checkout@v7	2026-09-16T02:42:59.5718546Z [command]/usr/bin/git config --file /home/runner/work/_temp/git-credentials-9befeef1-2de1-4065-aea0-f5c0324b45e6.config http.https://github.com/.extraheader AUTHORIZATION: basic ***
+terraform-validate	Run actions/checkout@v7	2026-09-16T02:42:59.5772588Z [command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/project-09-aws-production-data-engineering-reliability-platform/project-09-aws-production-data-engineering-reliability-platform/.git.path /home/runner/work/_temp/git-credentials-9befeef1-2de1-4065-aea0-f5c0324b45e6.config
+terraform-validate	Run actions/checkout@v7	2026-09-16T02:42:59.5814269Z [command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/project-09-aws-production-data-engineering-reliability-platform/project-09-aws-production-data-engineering-reliability-platform/.git/worktrees/*.path /home/runner/work/_temp/git-credentials-9befeef1-2de1-4065-aea0-f5c0324b45e6.config
+terraform-validate	Run actions/checkout@v7	2026-09-16T02:42:59.5858588Z [command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git.path /github/runner_temp/git-credentials-9befeef1-2de1-4065-aea0-f5c0324b45e6.config
+terraform-validate	Run actions/checkout@v7	2026-09-16T02:42:59.5906883Z [command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git/worktrees/*.path /github/runner_temp/git-credentials-9befeef1-2de1-4065-aea0-f5c0324b45e6.config
+terraform-validate	Run actions/checkout@v7	2026-09-16T02:42:59.5944552Z ##[endgroup]
+terraform-validate	Run actions/checkout@v7	2026-09-16T02:42:59.5946212Z ##[group]Fetching the repository
+terraform-validate	Run actions/checkout@v7	2026-09-16T02:42:59.5954017Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +27aa81be9ff069289ecaa2c939eb68a25bb5282b:refs/remotes/origin/part34-lake-formation-proof
+terraform-validate	Run actions/checkout@v7	2026-09-16T02:43:00.2546500Z From https://github.com/bodinkc30-Pete/project-09-aws-production-data-engineering-reliability-platform
+terraform-validate	Run actions/checkout@v7	2026-09-16T02:43:00.2554842Z  * [new ref]         27aa81be9ff069289ecaa2c939eb68a25bb5282b -> origin/part34-lake-formation-proof
+terraform-validate	Run actions/checkout@v7	2026-09-16T02:43:00.2560479Z [command]/usr/bin/git branch --list --remote origin/part34-lake-formation-proof
+terraform-validate	Run actions/checkout@v7	2026-09-16T02:43:00.2629360Z   origin/part34-lake-formation-proof
+terraform-validate	Run actions/checkout@v7	2026-09-16T02:43:00.2657752Z [command]/usr/bin/git rev-parse refs/remotes/origin/part34-lake-formation-proof
+terraform-validate	Run actions/checkout@v7	2026-09-16T02:43:00.2692333Z 27aa81be9ff069289ecaa2c939eb68a25bb5282b
+terraform-validate	Run actions/checkout@v7	2026-09-16T02:43:00.2734671Z ##[endgroup]
+terraform-validate	Run actions/checkout@v7	2026-09-16T02:43:00.2748935Z ##[group]Determining the checkout info
+terraform-validate	Run actions/checkout@v7	2026-09-16T02:43:00.2769552Z ##[endgroup]
+terraform-validate	Run actions/checkout@v7	2026-09-16T02:43:00.2773351Z [command]/usr/bin/git sparse-checkout disable
+terraform-validate	Run actions/checkout@v7	2026-09-16T02:43:00.2842556Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+terraform-validate	Run actions/checkout@v7	2026-09-16T02:43:00.2866043Z ##[group]Checking out the ref
+terraform-validate	Run actions/checkout@v7	2026-09-16T02:43:00.2868691Z [command]/usr/bin/git checkout --progress --force -B part34-lake-formation-proof refs/remotes/origin/part34-lake-formation-proof
+terraform-validate	Run actions/checkout@v7	2026-09-16T02:43:00.3768043Z Switched to a new branch 'part34-lake-formation-proof'
+terraform-validate	Run actions/checkout@v7	2026-09-16T02:43:00.3775691Z branch 'part34-lake-formation-proof' set up to track 'origin/part34-lake-formation-proof'.
+terraform-validate	Run actions/checkout@v7	2026-09-16T02:43:00.3796805Z ##[endgroup]
+terraform-validate	Run actions/checkout@v7	2026-09-16T02:43:00.3852165Z [command]/usr/bin/git log -1 --format=%H
+terraform-validate	Run actions/checkout@v7	2026-09-16T02:43:00.3887485Z 27aa81be9ff069289ecaa2c939eb68a25bb5282b
+terraform-validate	Run hashicorp/setup-terraform@v4	๏ปฟ2026-09-16T02:43:00.4152406Z ##[group]Run hashicorp/setup-terraform@v4
+terraform-validate	Run hashicorp/setup-terraform@v4	2026-09-16T02:43:00.4153097Z with:
+terraform-validate	Run hashicorp/setup-terraform@v4	2026-09-16T02:43:00.4153632Z   cli_config_credentials_hostname: app.terraform.io
+terraform-validate	Run hashicorp/setup-terraform@v4	2026-09-16T02:43:00.4154335Z   terraform_version: latest
+terraform-validate	Run hashicorp/setup-terraform@v4	2026-09-16T02:43:00.4154883Z   terraform_wrapper: true
+terraform-validate	Run hashicorp/setup-terraform@v4	2026-09-16T02:43:00.4155411Z ##[endgroup]
+terraform-validate	Run hashicorp/setup-terraform@v4	2026-09-16T02:43:00.9747614Z [command]/usr/bin/unzip -o -q /home/runner/work/_temp/753dd85e-9577-498f-aae3-f6fa9cc402b8
+terraform-validate	Terraform format check	๏ปฟ2026-09-16T02:43:01.9148220Z ##[group]Run terraform -chdir=infra/terraform fmt -check -recursive
+terraform-validate	Terraform format check	2026-09-16T02:43:01.9148896Z ^[[36;1mterraform -chdir=infra/terraform fmt -check -recursive^[[0m
+terraform-validate	Terraform format check	2026-09-16T02:43:01.9197176Z shell: /usr/bin/bash -e {0}
+terraform-validate	Terraform format check	2026-09-16T02:43:01.9197677Z env:
+terraform-validate	Terraform format check	2026-09-16T02:43:01.9198488Z   TERRAFORM_CLI_PATH: /home/runner/work/_temp/42d5b68c-8be7-4b5f-bc40-fb6d2ba1a7ef
+terraform-validate	Terraform format check	2026-09-16T02:43:01.9199273Z ##[endgroup]
+terraform-validate	Terraform init without backend	๏ปฟ2026-09-16T02:43:02.3986413Z ##[group]Run terraform -chdir=infra/terraform init -backend=false -input=false
+terraform-validate	Terraform init without backend	2026-09-16T02:43:02.3987422Z ^[[36;1mterraform -chdir=infra/terraform init -backend=false -input=false^[[0m
+terraform-validate	Terraform init without backend	2026-09-16T02:43:02.4074779Z shell: /usr/bin/bash -e {0}
+terraform-validate	Terraform init without backend	2026-09-16T02:43:02.4075253Z env:
+terraform-validate	Terraform init without backend	2026-09-16T02:43:02.4075803Z   TERRAFORM_CLI_PATH: /home/runner/work/_temp/42d5b68c-8be7-4b5f-bc40-fb6d2ba1a7ef
+terraform-validate	Terraform init without backend	2026-09-16T02:43:02.4076466Z ##[endgroup]
+terraform-validate	Terraform init without backend	2026-09-16T02:43:02.5440541Z ^[[0m^[[1mInitializing modules...^[[0m
+terraform-validate	Terraform init without backend	2026-09-16T02:43:02.5446202Z - data_lake in modules/data_lake
+terraform-validate	Terraform init without backend	2026-09-16T02:43:02.5481785Z - glue_access in modules/glue_access
+terraform-validate	Terraform init without backend	2026-09-16T02:43:02.5511534Z 
+terraform-validate	Terraform init without backend	2026-09-16T02:43:02.5512516Z ^[[0m^[[1mInitializing provider plugins...^[[0m
+terraform-validate	Terraform init without backend	2026-09-16T02:43:02.5527077Z - Reusing previous version of hashicorp/aws from the dependency lock file
+terraform-validate	Terraform init without backend	2026-09-16T02:43:02.7403542Z - Installing hashicorp/aws v6.64.0...
+terraform-validate	Terraform init without backend	2026-09-16T02:43:13.4722555Z - Installed hashicorp/aws v6.64.0 (signed by HashiCorp)
+terraform-validate	Terraform init without backend	2026-09-16T02:43:13.4728744Z 
+terraform-validate	Terraform init without backend	2026-09-16T02:43:13.4729660Z Terraform has made some changes to the provider dependency selections recorded
+terraform-validate	Terraform init without backend	2026-09-16T02:43:13.4730296Z in the .terraform.lock.hcl file. Review those changes and commit them to your
+terraform-validate	Terraform init without backend	2026-09-16T02:43:13.4730818Z version control system if they represent changes you intended to make.
+terraform-validate	Terraform init without backend	2026-09-16T02:43:13.4731523Z 
+terraform-validate	Terraform init without backend	2026-09-16T02:43:13.4744569Z ^[[0m^[[1m^[[32mTerraform has been successfully initialized!^[[0m^[[32m^[[0m
+terraform-validate	Terraform init without backend	2026-09-16T02:43:13.4745555Z ^[[0m^[[32m
+terraform-validate	Terraform init without backend	2026-09-16T02:43:13.4746339Z You may now begin working with Terraform. Try running "terraform plan" to see
+terraform-validate	Terraform init without backend	2026-09-16T02:43:13.4747474Z any changes that are required for your infrastructure. All Terraform commands
+terraform-validate	Terraform init without backend	2026-09-16T02:43:13.4748332Z should now work.
+terraform-validate	Terraform init without backend	2026-09-16T02:43:13.4748666Z 
+terraform-validate	Terraform init without backend	2026-09-16T02:43:13.4749178Z If you ever set or change modules or backend configuration for Terraform,
+terraform-validate	Terraform init without backend	2026-09-16T02:43:13.4750215Z rerun this command to reinitialize your working directory. If you forget, other
+terraform-validate	Terraform init without backend	2026-09-16T02:43:13.4751805Z commands will detect it and remind you to do so if necessary.^[[0m
+terraform-validate	Terraform validate	๏ปฟ2026-09-16T02:43:13.4872569Z ##[group]Run terraform -chdir=infra/terraform validate
+terraform-validate	Terraform validate	2026-09-16T02:43:13.4873057Z ^[[36;1mterraform -chdir=infra/terraform validate^[[0m
+terraform-validate	Terraform validate	2026-09-16T02:43:13.4913028Z shell: /usr/bin/bash -e {0}
+terraform-validate	Terraform validate	2026-09-16T02:43:13.4913306Z env:
+terraform-validate	Terraform validate	2026-09-16T02:43:13.4913669Z   TERRAFORM_CLI_PATH: /home/runner/work/_temp/42d5b68c-8be7-4b5f-bc40-fb6d2ba1a7ef
+terraform-validate	Terraform validate	2026-09-16T02:43:13.4914097Z ##[endgroup]
+terraform-validate	Terraform validate	2026-09-16T02:43:16.8211786Z ^[[32m^[[1mSuccess!^[[0m The configuration is valid.
+terraform-validate	Terraform validate	2026-09-16T02:43:16.8212837Z ^[[0m
+terraform-validate	Post Run actions/checkout@v7	๏ปฟ2026-09-16T02:43:16.8515656Z Post job cleanup.
+terraform-validate	Post Run actions/checkout@v7	2026-09-16T02:43:16.9444225Z [command]/usr/bin/git version
+terraform-validate	Post Run actions/checkout@v7	2026-09-16T02:43:16.9515729Z git version 2.55.0
+terraform-validate	Post Run actions/checkout@v7	2026-09-16T02:43:16.9604950Z Temporarily overriding HOME='/home/runner/work/_temp/630207ec-3bb2-4941-b915-e169201bc518' before making global git config changes
+terraform-validate	Post Run actions/checkout@v7	2026-09-16T02:43:16.9621905Z Adding repository directory to the temporary git global config as a safe directory
+terraform-validate	Post Run actions/checkout@v7	2026-09-16T02:43:16.9642687Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/project-09-aws-production-data-engineering-reliability-platform/project-09-aws-production-data-engineering-reliability-platform
+terraform-validate	Post Run actions/checkout@v7	2026-09-16T02:43:16.9652796Z Removing SSH command configuration
+terraform-validate	Post Run actions/checkout@v7	2026-09-16T02:43:16.9663665Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+terraform-validate	Post Run actions/checkout@v7	2026-09-16T02:43:16.9754001Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+terraform-validate	Post Run actions/checkout@v7	2026-09-16T02:43:17.0142724Z Removing HTTP extra header
+terraform-validate	Post Run actions/checkout@v7	2026-09-16T02:43:17.0143675Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+terraform-validate	Post Run actions/checkout@v7	2026-09-16T02:43:17.0207609Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+terraform-validate	Post Run actions/checkout@v7	2026-09-16T02:43:17.0602674Z Removing includeIf entries pointing to credentials config files
+terraform-validate	Post Run actions/checkout@v7	2026-09-16T02:43:17.0624753Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+terraform-validate	Post Run actions/checkout@v7	2026-09-16T02:43:17.0657046Z includeif.gitdir:/home/runner/work/project-09-aws-production-data-engineering-reliability-platform/project-09-aws-production-data-engineering-reliability-platform/.git.path
+terraform-validate	Post Run actions/checkout@v7	2026-09-16T02:43:17.0659019Z includeif.gitdir:/home/runner/work/project-09-aws-production-data-engineering-reliability-platform/project-09-aws-production-data-engineering-reliability-platform/.git/worktrees/*.path
+terraform-validate	Post Run actions/checkout@v7	2026-09-16T02:43:17.0660078Z includeif.gitdir:/github/workspace/.git.path
+terraform-validate	Post Run actions/checkout@v7	2026-09-16T02:43:17.0660705Z includeif.gitdir:/github/workspace/.git/worktrees/*.path
+terraform-validate	Post Run actions/checkout@v7	2026-09-16T02:43:17.0702924Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/project-09-aws-production-data-engineering-reliability-platform/project-09-aws-production-data-engineering-reliability-platform/.git.path
+terraform-validate	Post Run actions/checkout@v7	2026-09-16T02:43:17.0705435Z /home/runner/work/_temp/git-credentials-9befeef1-2de1-4065-aea0-f5c0324b45e6.config
+terraform-validate	Post Run actions/checkout@v7	2026-09-16T02:43:17.0773559Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/project-09-aws-production-data-engineering-reliability-platform/project-09-aws-production-data-engineering-reliability-platform/.git.path \/home\/runner\/work\/_temp\/git\-credentials\-9befeef1\-2de1\-4065\-aea0\-f5c0324b45e6\.config
+terraform-validate	Post Run actions/checkout@v7	2026-09-16T02:43:17.0802992Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/project-09-aws-production-data-engineering-reliability-platform/project-09-aws-production-data-engineering-reliability-platform/.git/worktrees/*.path
+terraform-validate	Post Run actions/checkout@v7	2026-09-16T02:43:17.0835102Z /home/runner/work/_temp/git-credentials-9befeef1-2de1-4065-aea0-f5c0324b45e6.config
+terraform-validate	Post Run actions/checkout@v7	2026-09-16T02:43:17.0863429Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/project-09-aws-production-data-engineering-reliability-platform/project-09-aws-production-data-engineering-reliability-platform/.git/worktrees/*.path \/home\/runner\/work\/_temp\/git\-credentials\-9befeef1\-2de1\-4065\-aea0\-f5c0324b45e6\.config
+terraform-validate	Post Run actions/checkout@v7	2026-09-16T02:43:17.0932299Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git.path
+terraform-validate	Post Run actions/checkout@v7	2026-09-16T02:43:17.0972023Z /github/runner_temp/git-credentials-9befeef1-2de1-4065-aea0-f5c0324b45e6.config
+terraform-validate	Post Run actions/checkout@v7	2026-09-16T02:43:17.0981877Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git.path \/github\/runner_temp\/git\-credentials\-9befeef1\-2de1\-4065\-aea0\-f5c0324b45e6\.config
+terraform-validate	Post Run actions/checkout@v7	2026-09-16T02:43:17.1050566Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git/worktrees/*.path
+terraform-validate	Post Run actions/checkout@v7	2026-09-16T02:43:17.1073139Z /github/runner_temp/git-credentials-9befeef1-2de1-4065-aea0-f5c0324b45e6.config
+terraform-validate	Post Run actions/checkout@v7	2026-09-16T02:43:17.1085544Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git/worktrees/*.path \/github\/runner_temp\/git\-credentials\-9befeef1\-2de1\-4065\-aea0\-f5c0324b45e6\.config
+terraform-validate	Post Run actions/checkout@v7	2026-09-16T02:43:17.1126785Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+terraform-validate	Post Run actions/checkout@v7	2026-09-16T02:43:17.1387067Z Removing credentials config '/home/runner/work/_temp/git-credentials-9befeef1-2de1-4065-aea0-f5c0324b45e6.config'
+terraform-validate	Complete job	๏ปฟ2026-09-16T02:43:17.1589709Z Cleaning up orphan processes
+lake-formation-governance-policy	Set up job	๏ปฟ2026-09-16T02:42:58.3731255Z Current runner version: '2.337.0'
+lake-formation-governance-policy	Set up job	2026-09-16T02:42:58.3810835Z ##[group]Runner Image Provisioner
+lake-formation-governance-policy	Set up job	2026-09-16T02:42:58.3812363Z Hosted Compute Agent
+lake-formation-governance-policy	Set up job	2026-09-16T02:42:58.3813455Z Version: 20260828.587
+lake-formation-governance-policy	Set up job	2026-09-16T02:42:58.3814775Z Commit: abac92662cab4cc7352de4f9f9d2e2419aad9c29
+lake-formation-governance-policy	Set up job	2026-09-16T02:42:58.3816086Z Build Date: 2026-08-28T16:44:25Z
+lake-formation-governance-policy	Set up job	2026-09-16T02:42:58.3817347Z Worker ID: {ec5b350e-c8df-4b68-b5c9-b5d599d01b76}
+lake-formation-governance-policy	Set up job	2026-09-16T02:42:58.3818855Z Azure Region: centralus
+lake-formation-governance-policy	Set up job	2026-09-16T02:42:58.3820322Z ##[endgroup]
+lake-formation-governance-policy	Set up job	2026-09-16T02:42:58.3822958Z ##[group]Operating System
+lake-formation-governance-policy	Set up job	2026-09-16T02:42:58.3824079Z Ubuntu
+lake-formation-governance-policy	Set up job	2026-09-16T02:42:58.3824972Z 24.04.5
+lake-formation-governance-policy	Set up job	2026-09-16T02:42:58.3825962Z LTS
+lake-formation-governance-policy	Set up job	2026-09-16T02:42:58.3826829Z ##[endgroup]
+lake-formation-governance-policy	Set up job	2026-09-16T02:42:58.3827888Z ##[group]Runner Image
+lake-formation-governance-policy	Set up job	2026-09-16T02:42:58.3828948Z Image: ubuntu-24.04
+lake-formation-governance-policy	Set up job	2026-09-16T02:42:58.3830344Z Version: 20260907.300.1
+lake-formation-governance-policy	Set up job	2026-09-16T02:42:58.3832474Z Included Software: https://github.com/actions/runner-images/blob/ubuntu24/20260907.300/images/ubuntu/Ubuntu2404-Readme.md
+lake-formation-governance-policy	Set up job	2026-09-16T02:42:58.3835749Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu24%2F20260907.300
+lake-formation-governance-policy	Set up job	2026-09-16T02:42:58.3837577Z ##[endgroup]
+lake-formation-governance-policy	Set up job	2026-09-16T02:42:58.3839836Z ##[group]GITHUB_TOKEN Permissions
+lake-formation-governance-policy	Set up job	2026-09-16T02:42:58.3842553Z Contents: read
+lake-formation-governance-policy	Set up job	2026-09-16T02:42:58.3843593Z Metadata: read
+lake-formation-governance-policy	Set up job	2026-09-16T02:42:58.3844624Z ##[endgroup]
+lake-formation-governance-policy	Set up job	2026-09-16T02:42:58.3847642Z Secret source: Actions
+lake-formation-governance-policy	Set up job	2026-09-16T02:42:58.3849844Z Cache mode: write
+lake-formation-governance-policy	Set up job	2026-09-16T02:42:58.3851130Z Prepare workflow directory
+lake-formation-governance-policy	Set up job	2026-09-16T02:42:58.4723293Z Prepare all required actions
+lake-formation-governance-policy	Set up job	2026-09-16T02:42:58.4867265Z Getting action download info
+lake-formation-governance-policy	Set up job	2026-09-16T02:42:58.8304506Z Download action repository 'actions/checkout@v7' (SHA:3d3c42e5aac5ba805825da76410c181273ba90b1)
+lake-formation-governance-policy	Set up job	2026-09-16T02:42:58.9559939Z Download action repository 'actions/setup-python@v7' (SHA:5fda3b95a4ea91299a34e894583c3862153e4b97)
+lake-formation-governance-policy	Set up job	2026-09-16T02:42:59.0390458Z Download action repository 'hashicorp/setup-terraform@v4' (SHA:dfe3c3f87815947d99a8997f908cb6525fc44e9e)
+lake-formation-governance-policy	Set up job	2026-09-16T02:42:59.5388637Z Complete job name: lake-formation-governance-policy
+lake-formation-governance-policy	Run actions/checkout@v7	๏ปฟ2026-09-16T02:42:59.6200212Z ##[group]Run actions/checkout@v7
+lake-formation-governance-policy	Run actions/checkout@v7	2026-09-16T02:42:59.6201121Z with:
+lake-formation-governance-policy	Run actions/checkout@v7	2026-09-16T02:42:59.6201907Z   repository: bodinkc30-Pete/project-09-aws-production-data-engineering-reliability-platform
+lake-formation-governance-policy	Run actions/checkout@v7	2026-09-16T02:42:59.6205901Z   token: ***
+lake-formation-governance-policy	Run actions/checkout@v7	2026-09-16T02:42:59.6206330Z   ssh-strict: true
+lake-formation-governance-policy	Run actions/checkout@v7	2026-09-16T02:42:59.6206758Z   ssh-user: git
+lake-formation-governance-policy	Run actions/checkout@v7	2026-09-16T02:42:59.6207193Z   persist-credentials: true
+lake-formation-governance-policy	Run actions/checkout@v7	2026-09-16T02:42:59.6207666Z   clean: true
+lake-formation-governance-policy	Run actions/checkout@v7	2026-09-16T02:42:59.6208102Z   sparse-checkout-cone-mode: true
+lake-formation-governance-policy	Run actions/checkout@v7	2026-09-16T02:42:59.6208606Z   fetch-depth: 1
+lake-formation-governance-policy	Run actions/checkout@v7	2026-09-16T02:42:59.6209020Z   fetch-tags: false
+lake-formation-governance-policy	Run actions/checkout@v7	2026-09-16T02:42:59.6209651Z   show-progress: true
+lake-formation-governance-policy	Run actions/checkout@v7	2026-09-16T02:42:59.6210089Z   lfs: false
+lake-formation-governance-policy	Run actions/checkout@v7	2026-09-16T02:42:59.6210491Z   submodules: false
+lake-formation-governance-policy	Run actions/checkout@v7	2026-09-16T02:42:59.6210929Z   set-safe-directory: true
+lake-formation-governance-policy	Run actions/checkout@v7	2026-09-16T02:42:59.6211431Z   allow-unsafe-pr-checkout: false
+lake-formation-governance-policy	Run actions/checkout@v7	2026-09-16T02:42:59.6212181Z ##[endgroup]
+lake-formation-governance-policy	Run actions/checkout@v7	2026-09-16T02:42:59.7417631Z Syncing repository: bodinkc30-Pete/project-09-aws-production-data-engineering-reliability-platform
+lake-formation-governance-policy	Run actions/checkout@v7	2026-09-16T02:42:59.7421683Z ##[group]Getting Git version info
+lake-formation-governance-policy	Run actions/checkout@v7	2026-09-16T02:42:59.7424865Z Working directory is '/home/runner/work/project-09-aws-production-data-engineering-reliability-platform/project-09-aws-production-data-engineering-reliability-platform'
+lake-formation-governance-policy	Run actions/checkout@v7	2026-09-16T02:42:59.7428772Z [command]/usr/bin/git version
+lake-formation-governance-policy	Run actions/checkout@v7	2026-09-16T02:42:59.8433892Z git version 2.55.0
+lake-formation-governance-policy	Run actions/checkout@v7	2026-09-16T02:42:59.8438851Z ##[endgroup]
+lake-formation-governance-policy	Run actions/checkout@v7	2026-09-16T02:42:59.8455083Z Temporarily overriding HOME='/home/runner/work/_temp/0d729960-0b72-447a-a751-9034f4e158a1' before making global git config changes
+lake-formation-governance-policy	Run actions/checkout@v7	2026-09-16T02:42:59.8480728Z Adding repository directory to the temporary git global config as a safe directory
+lake-formation-governance-policy	Run actions/checkout@v7	2026-09-16T02:42:59.8484176Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/project-09-aws-production-data-engineering-reliability-platform/project-09-aws-production-data-engineering-reliability-platform
+lake-formation-governance-policy	Run actions/checkout@v7	2026-09-16T02:42:59.8827164Z Deleting the contents of '/home/runner/work/project-09-aws-production-data-engineering-reliability-platform/project-09-aws-production-data-engineering-reliability-platform'
+lake-formation-governance-policy	Run actions/checkout@v7	2026-09-16T02:42:59.8831095Z ##[group]Determining repository object format
+lake-formation-governance-policy	Run actions/checkout@v7	2026-09-16T02:42:59.8832757Z ##[endgroup]
+lake-formation-governance-policy	Run actions/checkout@v7	2026-09-16T02:42:59.8834041Z ##[group]Initializing the repository
+lake-formation-governance-policy	Run actions/checkout@v7	2026-09-16T02:42:59.8836549Z [command]/usr/bin/git init /home/runner/work/project-09-aws-production-data-engineering-reliability-platform/project-09-aws-production-data-engineering-reliability-platform
+lake-formation-governance-policy	Run actions/checkout@v7	2026-09-16T02:43:00.1793926Z hint: Using 'master' as the name for the initial branch. This default branch name
+lake-formation-governance-policy	Run actions/checkout@v7	2026-09-16T02:43:00.1796219Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+lake-formation-governance-policy	Run actions/checkout@v7	2026-09-16T02:43:00.1812300Z hint: to use in all of your new repositories, which will suppress this warning,
+lake-formation-governance-policy	Run actions/checkout@v7	2026-09-16T02:43:00.1814339Z hint: call:
+lake-formation-governance-policy	Run actions/checkout@v7	2026-09-16T02:43:00.1815249Z hint:
+lake-formation-governance-policy	Run actions/checkout@v7	2026-09-16T02:43:00.1816259Z hint: 	git config --global init.defaultBranch <name>
+lake-formation-governance-policy	Run actions/checkout@v7	2026-09-16T02:43:00.1817790Z hint:
+lake-formation-governance-policy	Run actions/checkout@v7	2026-09-16T02:43:00.1818938Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+lake-formation-governance-policy	Run actions/checkout@v7	2026-09-16T02:43:00.1838693Z hint: 'development'. The just-created branch can be renamed via this command:
+lake-formation-governance-policy	Run actions/checkout@v7	2026-09-16T02:43:00.1840663Z hint:
+lake-formation-governance-policy	Run actions/checkout@v7	2026-09-16T02:43:00.1841563Z hint: 	git branch -m <name>
+lake-formation-governance-policy	Run actions/checkout@v7	2026-09-16T02:43:00.1844047Z hint:
+lake-formation-governance-policy	Run actions/checkout@v7	2026-09-16T02:43:00.1845335Z hint: Disable this message with "git config set advice.defaultBranchName false"
+lake-formation-governance-policy	Run actions/checkout@v7	2026-09-16T02:43:00.1849421Z Initialized empty Git repository in /home/runner/work/project-09-aws-production-data-engineering-reliability-platform/project-09-aws-production-data-engineering-reliability-platform/.git/
+lake-formation-governance-policy	Run actions/checkout@v7	2026-09-16T02:43:00.1881931Z [command]/usr/bin/git remote add origin https://github.com/bodinkc30-Pete/project-09-aws-production-data-engineering-reliability-platform
+lake-formation-governance-policy	Run actions/checkout@v7	2026-09-16T02:43:00.2300714Z ##[endgroup]
+lake-formation-governance-policy	Run actions/checkout@v7	2026-09-16T02:43:00.2316539Z ##[group]Disabling automatic garbage collection
+lake-formation-governance-policy	Run actions/checkout@v7	2026-09-16T02:43:00.2319047Z [command]/usr/bin/git config --local gc.auto 0
+lake-formation-governance-policy	Run actions/checkout@v7	2026-09-16T02:43:00.2381170Z ##[endgroup]
+lake-formation-governance-policy	Run actions/checkout@v7	2026-09-16T02:43:00.2383765Z ##[group]Setting up auth
+lake-formation-governance-policy	Run actions/checkout@v7	2026-09-16T02:43:00.2385375Z Removing SSH command configuration
+lake-formation-governance-policy	Run actions/checkout@v7	2026-09-16T02:43:00.2387479Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+lake-formation-governance-policy	Run actions/checkout@v7	2026-09-16T02:43:00.2425845Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+lake-formation-governance-policy	Run actions/checkout@v7	2026-09-16T02:43:01.2373682Z Removing HTTP extra header
+lake-formation-governance-policy	Run actions/checkout@v7	2026-09-16T02:43:01.2380635Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+lake-formation-governance-policy	Run actions/checkout@v7	2026-09-16T02:43:01.2421787Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+lake-formation-governance-policy	Run actions/checkout@v7	2026-09-16T02:43:01.2664839Z Removing includeIf entries pointing to credentials config files
+lake-formation-governance-policy	Run actions/checkout@v7	2026-09-16T02:43:01.2666653Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+lake-formation-governance-policy	Run actions/checkout@v7	2026-09-16T02:43:01.2704838Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+lake-formation-governance-policy	Run actions/checkout@v7	2026-09-16T02:43:01.2957245Z [command]/usr/bin/git config --file /home/runner/work/_temp/git-credentials-5888b168-7df4-4c93-aff7-f481b5dfcfdf.config http.https://github.com/.extraheader AUTHORIZATION: basic ***
+lake-formation-governance-policy	Run actions/checkout@v7	2026-09-16T02:43:01.3003088Z [command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/project-09-aws-production-data-engineering-reliability-platform/project-09-aws-production-data-engineering-reliability-platform/.git.path /home/runner/work/_temp/git-credentials-5888b168-7df4-4c93-aff7-f481b5dfcfdf.config
+lake-formation-governance-policy	Run actions/checkout@v7	2026-09-16T02:43:01.3041067Z [command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/project-09-aws-production-data-engineering-reliability-platform/project-09-aws-production-data-engineering-reliability-platform/.git/worktrees/*.path /home/runner/work/_temp/git-credentials-5888b168-7df4-4c93-aff7-f481b5dfcfdf.config
+lake-formation-governance-policy	Run actions/checkout@v7	2026-09-16T02:43:01.3085739Z [command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git.path /github/runner_temp/git-credentials-5888b168-7df4-4c93-aff7-f481b5dfcfdf.config
+lake-formation-governance-policy	Run actions/checkout@v7	2026-09-16T02:43:01.3124184Z [command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git/worktrees/*.path /github/runner_temp/git-credentials-5888b168-7df4-4c93-aff7-f481b5dfcfdf.config
+lake-formation-governance-policy	Run actions/checkout@v7	2026-09-16T02:43:01.3158560Z ##[endgroup]
+lake-formation-governance-policy	Run actions/checkout@v7	2026-09-16T02:43:01.3162822Z ##[group]Fetching the repository
+lake-formation-governance-policy	Run actions/checkout@v7	2026-09-16T02:43:01.3168047Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +27aa81be9ff069289ecaa2c939eb68a25bb5282b:refs/remotes/origin/part34-lake-formation-proof
+lake-formation-governance-policy	Run actions/checkout@v7	2026-09-16T02:43:01.9612766Z From https://github.com/bodinkc30-Pete/project-09-aws-production-data-engineering-reliability-platform
+lake-formation-governance-policy	Run actions/checkout@v7	2026-09-16T02:43:01.9622177Z  * [new ref]         27aa81be9ff069289ecaa2c939eb68a25bb5282b -> origin/part34-lake-formation-proof
+lake-formation-governance-policy	Run actions/checkout@v7	2026-09-16T02:43:01.9625777Z [command]/usr/bin/git branch --list --remote origin/part34-lake-formation-proof
+lake-formation-governance-policy	Run actions/checkout@v7	2026-09-16T02:43:01.9645405Z   origin/part34-lake-formation-proof
+lake-formation-governance-policy	Run actions/checkout@v7	2026-09-16T02:43:01.9654886Z [command]/usr/bin/git rev-parse refs/remotes/origin/part34-lake-formation-proof
+lake-formation-governance-policy	Run actions/checkout@v7	2026-09-16T02:43:01.9684560Z 27aa81be9ff069289ecaa2c939eb68a25bb5282b
+lake-formation-governance-policy	Run actions/checkout@v7	2026-09-16T02:43:01.9689965Z ##[endgroup]
+lake-formation-governance-policy	Run actions/checkout@v7	2026-09-16T02:43:01.9690666Z ##[group]Determining the checkout info
+lake-formation-governance-policy	Run actions/checkout@v7	2026-09-16T02:43:01.9691372Z ##[endgroup]
+lake-formation-governance-policy	Run actions/checkout@v7	2026-09-16T02:43:01.9694387Z [command]/usr/bin/git sparse-checkout disable
+lake-formation-governance-policy	Run actions/checkout@v7	2026-09-16T02:43:01.9750447Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+lake-formation-governance-policy	Run actions/checkout@v7	2026-09-16T02:43:01.9787811Z ##[group]Checking out the ref
+lake-formation-governance-policy	Run actions/checkout@v7	2026-09-16T02:43:01.9792846Z [command]/usr/bin/git checkout --progress --force -B part34-lake-formation-proof refs/remotes/origin/part34-lake-formation-proof
+lake-formation-governance-policy	Run actions/checkout@v7	2026-09-16T02:43:02.0483570Z Switched to a new branch 'part34-lake-formation-proof'
+lake-formation-governance-policy	Run actions/checkout@v7	2026-09-16T02:43:02.0490802Z branch 'part34-lake-formation-proof' set up to track 'origin/part34-lake-formation-proof'.
+lake-formation-governance-policy	Run actions/checkout@v7	2026-09-16T02:43:02.0505821Z ##[endgroup]
+lake-formation-governance-policy	Run actions/checkout@v7	2026-09-16T02:43:02.0555527Z [command]/usr/bin/git log -1 --format=%H
+lake-formation-governance-policy	Run actions/checkout@v7	2026-09-16T02:43:02.0588157Z 27aa81be9ff069289ecaa2c939eb68a25bb5282b
+lake-formation-governance-policy	Run actions/setup-python@v7	๏ปฟ2026-09-16T02:43:02.0859937Z ##[group]Run actions/setup-python@v7
+lake-formation-governance-policy	Run actions/setup-python@v7	2026-09-16T02:43:02.0860278Z with:
+lake-formation-governance-policy	Run actions/setup-python@v7	2026-09-16T02:43:02.0860488Z   python-version: 3.12
+lake-formation-governance-policy	Run actions/setup-python@v7	2026-09-16T02:43:02.0860717Z   check-latest: false
+lake-formation-governance-policy	Run actions/setup-python@v7	2026-09-16T02:43:02.0862972Z   token: ***
+lake-formation-governance-policy	Run actions/setup-python@v7	2026-09-16T02:43:02.0863190Z   update-environment: true
+lake-formation-governance-policy	Run actions/setup-python@v7	2026-09-16T02:43:02.0863438Z   allow-prereleases: false
+lake-formation-governance-policy	Run actions/setup-python@v7	2026-09-16T02:43:02.0863676Z   freethreaded: false
+lake-formation-governance-policy	Run actions/setup-python@v7	2026-09-16T02:43:02.0863894Z ##[endgroup]
+lake-formation-governance-policy	Run actions/setup-python@v7	2026-09-16T02:43:02.2197963Z ##[group]Installed versions
+lake-formation-governance-policy	Run actions/setup-python@v7	2026-09-16T02:43:02.2282457Z Successfully set up CPython (3.12.14)
+lake-formation-governance-policy	Run actions/setup-python@v7	2026-09-16T02:43:02.2283653Z ##[endgroup]
+lake-formation-governance-policy	Run hashicorp/setup-terraform@v4	๏ปฟ2026-09-16T02:43:02.2494386Z ##[group]Run hashicorp/setup-terraform@v4
+lake-formation-governance-policy	Run hashicorp/setup-terraform@v4	2026-09-16T02:43:02.2494891Z with:
+lake-formation-governance-policy	Run hashicorp/setup-terraform@v4	2026-09-16T02:43:02.2495278Z   cli_config_credentials_hostname: app.terraform.io
+lake-formation-governance-policy	Run hashicorp/setup-terraform@v4	2026-09-16T02:43:02.2495820Z   terraform_version: latest
+lake-formation-governance-policy	Run hashicorp/setup-terraform@v4	2026-09-16T02:43:02.2496223Z   terraform_wrapper: true
+lake-formation-governance-policy	Run hashicorp/setup-terraform@v4	2026-09-16T02:43:02.2496582Z env:
+lake-formation-governance-policy	Run hashicorp/setup-terraform@v4	2026-09-16T02:43:02.2496989Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.14/x64
+lake-formation-governance-policy	Run hashicorp/setup-terraform@v4	2026-09-16T02:43:02.2497748Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.14/x64/lib/pkgconfig
+lake-formation-governance-policy	Run hashicorp/setup-terraform@v4	2026-09-16T02:43:02.2498472Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.14/x64
+lake-formation-governance-policy	Run hashicorp/setup-terraform@v4	2026-09-16T02:43:02.2499461Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.14/x64
+lake-formation-governance-policy	Run hashicorp/setup-terraform@v4	2026-09-16T02:43:02.2500129Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.14/x64
+lake-formation-governance-policy	Run hashicorp/setup-terraform@v4	2026-09-16T02:43:02.2500783Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.14/x64/lib
+lake-formation-governance-policy	Run hashicorp/setup-terraform@v4	2026-09-16T02:43:02.2501329Z ##[endgroup]
+lake-formation-governance-policy	Run hashicorp/setup-terraform@v4	2026-09-16T02:43:03.0779943Z [command]/usr/bin/unzip -o -q /home/runner/work/_temp/c326fd59-af21-459c-ba6d-01ef5ced4c7e
+lake-formation-governance-policy	Install Part 34 test dependencies	๏ปฟ2026-09-16T02:43:03.8732399Z ##[group]Run python -m pip install --upgrade pytest
+lake-formation-governance-policy	Install Part 34 test dependencies	2026-09-16T02:43:03.8732899Z ^[[36;1mpython -m pip install --upgrade pytest^[[0m
+lake-formation-governance-policy	Install Part 34 test dependencies	2026-09-16T02:43:03.8778785Z shell: /usr/bin/bash -e {0}
+lake-formation-governance-policy	Install Part 34 test dependencies	2026-09-16T02:43:03.8779053Z env:
+lake-formation-governance-policy	Install Part 34 test dependencies	2026-09-16T02:43:03.8779540Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.14/x64
+lake-formation-governance-policy	Install Part 34 test dependencies	2026-09-16T02:43:03.8779983Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.14/x64/lib/pkgconfig
+lake-formation-governance-policy	Install Part 34 test dependencies	2026-09-16T02:43:03.8780417Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.14/x64
+lake-formation-governance-policy	Install Part 34 test dependencies	2026-09-16T02:43:03.8780817Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.14/x64
+lake-formation-governance-policy	Install Part 34 test dependencies	2026-09-16T02:43:03.8781202Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.14/x64
+lake-formation-governance-policy	Install Part 34 test dependencies	2026-09-16T02:43:03.8781579Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.14/x64/lib
+lake-formation-governance-policy	Install Part 34 test dependencies	2026-09-16T02:43:03.8782036Z   TERRAFORM_CLI_PATH: /home/runner/work/_temp/11d4d42f-0f44-475b-abb9-15e7c8407c54
+lake-formation-governance-policy	Install Part 34 test dependencies	2026-09-16T02:43:03.8782423Z ##[endgroup]
+lake-formation-governance-policy	Install Part 34 test dependencies	2026-09-16T02:43:04.8485492Z Collecting pytest
+lake-formation-governance-policy	Install Part 34 test dependencies	2026-09-16T02:43:04.9167802Z   Downloading pytest-9.1.1-py3-none-any.whl.metadata (7.6 kB)
+lake-formation-governance-policy	Install Part 34 test dependencies	2026-09-16T02:43:04.9424111Z Collecting iniconfig>=1.0.1 (from pytest)
+lake-formation-governance-policy	Install Part 34 test dependencies	2026-09-16T02:43:04.9534602Z   Downloading iniconfig-2.3.0-py3-none-any.whl.metadata (2.5 kB)
+lake-formation-governance-policy	Install Part 34 test dependencies	2026-09-16T02:43:04.9872143Z Collecting packaging>=22 (from pytest)
+lake-formation-governance-policy	Install Part 34 test dependencies	2026-09-16T02:43:04.9983877Z   Downloading packaging-26.3-py3-none-any.whl.metadata (3.5 kB)
+lake-formation-governance-policy	Install Part 34 test dependencies	2026-09-16T02:43:05.0224147Z Collecting pluggy<2,>=1.5 (from pytest)
+lake-formation-governance-policy	Install Part 34 test dependencies	2026-09-16T02:43:05.0332743Z   Downloading pluggy-1.6.0-py3-none-any.whl.metadata (4.8 kB)
+lake-formation-governance-policy	Install Part 34 test dependencies	2026-09-16T02:43:05.0657469Z Collecting pygments>=2.7.2 (from pytest)
+lake-formation-governance-policy	Install Part 34 test dependencies	2026-09-16T02:43:05.0767438Z   Downloading pygments-2.21.0-py3-none-any.whl.metadata (2.5 kB)
+lake-formation-governance-policy	Install Part 34 test dependencies	2026-09-16T02:43:05.0920846Z Downloading pytest-9.1.1-py3-none-any.whl (386 kB)
+lake-formation-governance-policy	Install Part 34 test dependencies	2026-09-16T02:43:05.1418672Z Downloading pluggy-1.6.0-py3-none-any.whl (20 kB)
+lake-formation-governance-policy	Install Part 34 test dependencies	2026-09-16T02:43:05.1548758Z Downloading iniconfig-2.3.0-py3-none-any.whl (7.5 kB)
+lake-formation-governance-policy	Install Part 34 test dependencies	2026-09-16T02:43:05.1675209Z Downloading packaging-26.3-py3-none-any.whl (129 kB)
+lake-formation-governance-policy	Install Part 34 test dependencies	2026-09-16T02:43:05.1817435Z Downloading pygments-2.21.0-py3-none-any.whl (1.3 MB)
+lake-formation-governance-policy	Install Part 34 test dependencies	2026-09-16T02:43:05.2164634Z    โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ”โ” 1.3/1.3 MB 43.0 MB/s  0:00:00
+lake-formation-governance-policy	Install Part 34 test dependencies	2026-09-16T02:43:05.2715813Z Installing collected packages: pygments, pluggy, packaging, iniconfig, pytest
+lake-formation-governance-policy	Install Part 34 test dependencies	2026-09-16T02:43:06.3728342Z 
+lake-formation-governance-policy	Install Part 34 test dependencies	2026-09-16T02:43:06.3741572Z Successfully installed iniconfig-2.3.0 packaging-26.3 pluggy-1.6.0 pygments-2.21.0 pytest-9.1.1
+lake-formation-governance-policy	Validate Part 34 governance behavior	๏ปฟ2026-09-16T02:43:06.4225930Z ##[group]Run python -m pytest tests/test_part34_lake_formation_governance.py -q
+lake-formation-governance-policy	Validate Part 34 governance behavior	2026-09-16T02:43:06.4226568Z ^[[36;1mpython -m pytest tests/test_part34_lake_formation_governance.py -q^[[0m
+lake-formation-governance-policy	Validate Part 34 governance behavior	2026-09-16T02:43:06.4264417Z shell: /usr/bin/bash -e {0}
+lake-formation-governance-policy	Validate Part 34 governance behavior	2026-09-16T02:43:06.4264669Z env:
+lake-formation-governance-policy	Validate Part 34 governance behavior	2026-09-16T02:43:06.4264933Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.14/x64
+lake-formation-governance-policy	Validate Part 34 governance behavior	2026-09-16T02:43:06.4265404Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.14/x64/lib/pkgconfig
+lake-formation-governance-policy	Validate Part 34 governance behavior	2026-09-16T02:43:06.4265868Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.14/x64
+lake-formation-governance-policy	Validate Part 34 governance behavior	2026-09-16T02:43:06.4266272Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.14/x64
+lake-formation-governance-policy	Validate Part 34 governance behavior	2026-09-16T02:43:06.4266656Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.14/x64
+lake-formation-governance-policy	Validate Part 34 governance behavior	2026-09-16T02:43:06.4267040Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.14/x64/lib
+lake-formation-governance-policy	Validate Part 34 governance behavior	2026-09-16T02:43:06.4267491Z   TERRAFORM_CLI_PATH: /home/runner/work/_temp/11d4d42f-0f44-475b-abb9-15e7c8407c54
+lake-formation-governance-policy	Validate Part 34 governance behavior	2026-09-16T02:43:06.4267918Z ##[endgroup]
+lake-formation-governance-policy	Validate Part 34 governance behavior	2026-09-16T02:43:06.9497025Z ....................                                                     [100%]
+lake-formation-governance-policy	Validate Part 34 governance behavior	2026-09-16T02:43:06.9497996Z 20 passed in 0.05s
+lake-formation-governance-policy	Run Part 34 sanitized access proof	๏ปฟ2026-09-16T02:43:06.9727436Z ##[group]Run python scripts/run_part34_access_proof.py
+lake-formation-governance-policy	Run Part 34 sanitized access proof	2026-09-16T02:43:06.9727876Z ^[[36;1mpython scripts/run_part34_access_proof.py^[[0m
+lake-formation-governance-policy	Run Part 34 sanitized access proof	2026-09-16T02:43:06.9764788Z shell: /usr/bin/bash -e {0}
+lake-formation-governance-policy	Run Part 34 sanitized access proof	2026-09-16T02:43:06.9765048Z env:
+lake-formation-governance-policy	Run Part 34 sanitized access proof	2026-09-16T02:43:06.9765311Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.14/x64
+lake-formation-governance-policy	Run Part 34 sanitized access proof	2026-09-16T02:43:06.9765768Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.14/x64/lib/pkgconfig
+lake-formation-governance-policy	Run Part 34 sanitized access proof	2026-09-16T02:43:06.9766379Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.14/x64
+lake-formation-governance-policy	Run Part 34 sanitized access proof	2026-09-16T02:43:06.9766755Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.14/x64
+lake-formation-governance-policy	Run Part 34 sanitized access proof	2026-09-16T02:43:06.9767150Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.14/x64
+lake-formation-governance-policy	Run Part 34 sanitized access proof	2026-09-16T02:43:06.9767553Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.14/x64/lib
+lake-formation-governance-policy	Run Part 34 sanitized access proof	2026-09-16T02:43:06.9768020Z   TERRAFORM_CLI_PATH: /home/runner/work/_temp/11d4d42f-0f44-475b-abb9-15e7c8407c54
+lake-formation-governance-policy	Run Part 34 sanitized access proof	2026-09-16T02:43:06.9768414Z ##[endgroup]
+lake-formation-governance-policy	Run Part 34 sanitized access proof	2026-09-16T02:43:07.0213216Z {
+lake-formation-governance-policy	Run Part 34 sanitized access proof	2026-09-16T02:43:07.0213779Z   "results": [
+lake-formation-governance-policy	Run Part 34 sanitized access proof	2026-09-16T02:43:07.0214426Z     {
+lake-formation-governance-policy	Run Part 34 sanitized access proof	2026-09-16T02:43:07.0214989Z       "status": "ALLOW",
+lake-formation-governance-policy	Run Part 34 sanitized access proof	2026-09-16T02:43:07.0215617Z       "reason": "MATCHING_GOVERNANCE_GRANT",
+lake-formation-governance-policy	Run Part 34 sanitized access proof	2026-09-16T02:43:07.0216358Z       "principal": "role:retail-analyst",
+lake-formation-governance-policy	Run Part 34 sanitized access proof	2026-09-16T02:43:07.0217056Z       "resource": "retail.orders",
+lake-formation-governance-policy	Run Part 34 sanitized access proof	2026-09-16T02:43:07.0217697Z       "action": "SELECT",
+lake-formation-governance-policy	Run Part 34 sanitized access proof	2026-09-16T02:43:07.0218272Z       "column": "amount",
+lake-formation-governance-policy	Run Part 34 sanitized access proof	2026-09-16T02:43:07.0218891Z       "grant_type": "NAMED_COLUMN",
+lake-formation-governance-policy	Run Part 34 sanitized access proof	2026-09-16T02:43:07.0219850Z       "allowed": true
+lake-formation-governance-policy	Run Part 34 sanitized access proof	2026-09-16T02:43:07.0220397Z     },
+lake-formation-governance-policy	Run Part 34 sanitized access proof	2026-09-16T02:43:07.0220882Z     {
+lake-formation-governance-policy	Run Part 34 sanitized access proof	2026-09-16T02:43:07.0221390Z       "status": "DENY",
+lake-formation-governance-policy	Run Part 34 sanitized access proof	2026-09-16T02:43:07.0221988Z       "reason": "COLUMN_NOT_GRANTED",
+lake-formation-governance-policy	Run Part 34 sanitized access proof	2026-09-16T02:43:07.0222669Z       "principal": "role:retail-analyst",
+lake-formation-governance-policy	Run Part 34 sanitized access proof	2026-09-16T02:43:07.0223342Z       "resource": "retail.orders",
+lake-formation-governance-policy	Run Part 34 sanitized access proof	2026-09-16T02:43:07.0223965Z       "action": "SELECT",
+lake-formation-governance-policy	Run Part 34 sanitized access proof	2026-09-16T02:43:07.0224539Z       "column": "customer_id",
+lake-formation-governance-policy	Run Part 34 sanitized access proof	2026-09-16T02:43:07.0225284Z       "grant_type": null,
+lake-formation-governance-policy	Run Part 34 sanitized access proof	2026-09-16T02:43:07.0225884Z       "allowed": false
+lake-formation-governance-policy	Run Part 34 sanitized access proof	2026-09-16T02:43:07.0226409Z     },
+lake-formation-governance-policy	Run Part 34 sanitized access proof	2026-09-16T02:43:07.0226914Z     {
+lake-formation-governance-policy	Run Part 34 sanitized access proof	2026-09-16T02:43:07.0227414Z       "status": "DENY",
+lake-formation-governance-policy	Run Part 34 sanitized access proof	2026-09-16T02:43:07.0227981Z       "reason": "NO_MATCHING_GRANT",
+lake-formation-governance-policy	Run Part 34 sanitized access proof	2026-09-16T02:43:07.0228657Z       "principal": "role:retail-analyst",
+lake-formation-governance-policy	Run Part 34 sanitized access proof	2026-09-16T02:43:07.0229572Z       "resource": "finance.payments",
+lake-formation-governance-policy	Run Part 34 sanitized access proof	2026-09-16T02:43:07.0230229Z       "action": "SELECT",
+lake-formation-governance-policy	Run Part 34 sanitized access proof	2026-09-16T02:43:07.0230818Z       "column": "amount",
+lake-formation-governance-policy	Run Part 34 sanitized access proof	2026-09-16T02:43:07.0231401Z       "grant_type": null,
+lake-formation-governance-policy	Run Part 34 sanitized access proof	2026-09-16T02:43:07.0231987Z       "allowed": false
+lake-formation-governance-policy	Run Part 34 sanitized access proof	2026-09-16T02:43:07.0232529Z     },
+lake-formation-governance-policy	Run Part 34 sanitized access proof	2026-09-16T02:43:07.0233006Z     {
+lake-formation-governance-policy	Run Part 34 sanitized access proof	2026-09-16T02:43:07.0233513Z       "status": "ALLOW",
+lake-formation-governance-policy	Run Part 34 sanitized access proof	2026-09-16T02:43:07.0234114Z       "reason": "MATCHING_GOVERNANCE_GRANT",
+lake-formation-governance-policy	Run Part 34 sanitized access proof	2026-09-16T02:43:07.0234817Z       "principal": "role:finance-analyst",
+lake-formation-governance-policy	Run Part 34 sanitized access proof	2026-09-16T02:43:07.0235517Z       "resource": "finance.payments",
+lake-formation-governance-policy	Run Part 34 sanitized access proof	2026-09-16T02:43:07.0236182Z       "action": "SELECT",
+lake-formation-governance-policy	Run Part 34 sanitized access proof	2026-09-16T02:43:07.0236758Z       "column": "settlement_account",
+lake-formation-governance-policy	Run Part 34 sanitized access proof	2026-09-16T02:43:07.0237402Z       "grant_type": "LF_TAG_POLICY",
+lake-formation-governance-policy	Run Part 34 sanitized access proof	2026-09-16T02:43:07.0237995Z       "allowed": true
+lake-formation-governance-policy	Run Part 34 sanitized access proof	2026-09-16T02:43:07.0238463Z     },
+lake-formation-governance-policy	Run Part 34 sanitized access proof	2026-09-16T02:43:07.0238916Z     {
+lake-formation-governance-policy	Run Part 34 sanitized access proof	2026-09-16T02:43:07.0239720Z       "status": "DENY",
+lake-formation-governance-policy	Run Part 34 sanitized access proof	2026-09-16T02:43:07.0240286Z       "reason": "NO_MATCHING_GRANT",
+lake-formation-governance-policy	Run Part 34 sanitized access proof	2026-09-16T02:43:07.0240963Z       "principal": "role:finance-analyst",
+lake-formation-governance-policy	Run Part 34 sanitized access proof	2026-09-16T02:43:07.0241643Z       "resource": "retail.orders",
+lake-formation-governance-policy	Run Part 34 sanitized access proof	2026-09-16T02:43:07.0242227Z       "action": "SELECT",
+lake-formation-governance-policy	Run Part 34 sanitized access proof	2026-09-16T02:43:07.0242810Z       "column": "amount",
+lake-formation-governance-policy	Run Part 34 sanitized access proof	2026-09-16T02:43:07.0243413Z       "grant_type": null,
+lake-formation-governance-policy	Run Part 34 sanitized access proof	2026-09-16T02:43:07.0243985Z       "allowed": false
+lake-formation-governance-policy	Run Part 34 sanitized access proof	2026-09-16T02:43:07.0244527Z     },
+lake-formation-governance-policy	Run Part 34 sanitized access proof	2026-09-16T02:43:07.0245007Z     {
+lake-formation-governance-policy	Run Part 34 sanitized access proof	2026-09-16T02:43:07.0245508Z       "status": "ALLOW",
+lake-formation-governance-policy	Run Part 34 sanitized access proof	2026-09-16T02:43:07.0246141Z       "reason": "MATCHING_GOVERNANCE_GRANT",
+lake-formation-governance-policy	Run Part 34 sanitized access proof	2026-09-16T02:43:07.0246871Z       "principal": "account:external-consumer",
+lake-formation-governance-policy	Run Part 34 sanitized access proof	2026-09-16T02:43:07.0247586Z       "resource": "retail.orders",
+lake-formation-governance-policy	Run Part 34 sanitized access proof	2026-09-16T02:43:07.0248527Z       "action": "SELECT",
+lake-formation-governance-policy	Run Part 34 sanitized access proof	2026-09-16T02:43:07.0249308Z       "column": "amount",
+lake-formation-governance-policy	Run Part 34 sanitized access proof	2026-09-16T02:43:07.0249939Z       "grant_type": "GOVERNED_SHARE",
+lake-formation-governance-policy	Run Part 34 sanitized access proof	2026-09-16T02:43:07.0250567Z       "allowed": true
+lake-formation-governance-policy	Run Part 34 sanitized access proof	2026-09-16T02:43:07.0251109Z     },
+lake-formation-governance-policy	Run Part 34 sanitized access proof	2026-09-16T02:43:07.0251603Z     {
+lake-formation-governance-policy	Run Part 34 sanitized access proof	2026-09-16T02:43:07.0252082Z       "status": "DENY",
+lake-formation-governance-policy	Run Part 34 sanitized access proof	2026-09-16T02:43:07.0252658Z       "reason": "COLUMN_NOT_GRANTED",
+lake-formation-governance-policy	Run Part 34 sanitized access proof	2026-09-16T02:43:07.0253567Z       "principal": "account:external-consumer",
+lake-formation-governance-policy	Run Part 34 sanitized access proof	2026-09-16T02:43:07.0254282Z       "resource": "retail.orders",
+lake-formation-governance-policy	Run Part 34 sanitized access proof	2026-09-16T02:43:07.0255043Z       "action": "SELECT",
+lake-formation-governance-policy	Run Part 34 sanitized access proof	2026-09-16T02:43:07.0255669Z       "column": "customer_id",
+lake-formation-governance-policy	Run Part 34 sanitized access proof	2026-09-16T02:43:07.0256253Z       "grant_type": null,
+lake-formation-governance-policy	Run Part 34 sanitized access proof	2026-09-16T02:43:07.0256822Z       "allowed": false
+lake-formation-governance-policy	Run Part 34 sanitized access proof	2026-09-16T02:43:07.0257321Z     }
+lake-formation-governance-policy	Run Part 34 sanitized access proof	2026-09-16T02:43:07.0257818Z   ],
+lake-formation-governance-policy	Run Part 34 sanitized access proof	2026-09-16T02:43:07.0258303Z   "allow_count": 3,
+lake-formation-governance-policy	Run Part 34 sanitized access proof	2026-09-16T02:43:07.0258830Z   "deny_count": 4,
+lake-formation-governance-policy	Run Part 34 sanitized access proof	2026-09-16T02:43:07.0259586Z   "part": 34,
+lake-formation-governance-policy	Run Part 34 sanitized access proof	2026-09-16T02:43:07.0260118Z   "policy_errors": [],
+lake-formation-governance-policy	Run Part 34 sanitized access proof	2026-09-16T02:43:07.0261089Z   "truth_classification": "DETERMINISTIC_LOCAL_ENFORCEMENT_PLUS_VALIDATED_TERRAFORM_DESIGN",
+lake-formation-governance-policy	Run Part 34 sanitized access proof	2026-09-16T02:43:07.0262223Z   "authenticated_aws_enforcement": false,
+lake-formation-governance-policy	Run Part 34 sanitized access proof	2026-09-16T02:43:07.0262933Z   "persistent_resources_created": false,
+lake-formation-governance-policy	Run Part 34 sanitized access proof	2026-09-16T02:43:07.0263625Z   "sanitized_identifiers": true,
+lake-formation-governance-policy	Run Part 34 sanitized access proof	2026-09-16T02:43:07.0264260Z   "passed": true
+lake-formation-governance-policy	Run Part 34 sanitized access proof	2026-09-16T02:43:07.0264798Z }
+lake-formation-governance-policy	Run Part 34 failure lab	๏ปฟ2026-09-16T02:43:07.0313304Z ##[group]Run python scripts/run_part34_failure_lab.py
+lake-formation-governance-policy	Run Part 34 failure lab	2026-09-16T02:43:07.0313727Z ^[[36;1mpython scripts/run_part34_failure_lab.py^[[0m
+lake-formation-governance-policy	Run Part 34 failure lab	2026-09-16T02:43:07.0348509Z shell: /usr/bin/bash -e {0}
+lake-formation-governance-policy	Run Part 34 failure lab	2026-09-16T02:43:07.0348770Z env:
+lake-formation-governance-policy	Run Part 34 failure lab	2026-09-16T02:43:07.0349036Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.14/x64
+lake-formation-governance-policy	Run Part 34 failure lab	2026-09-16T02:43:07.0349809Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.14/x64/lib/pkgconfig
+lake-formation-governance-policy	Run Part 34 failure lab	2026-09-16T02:43:07.0350258Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.14/x64
+lake-formation-governance-policy	Run Part 34 failure lab	2026-09-16T02:43:07.0350655Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.14/x64
+lake-formation-governance-policy	Run Part 34 failure lab	2026-09-16T02:43:07.0351040Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.14/x64
+lake-formation-governance-policy	Run Part 34 failure lab	2026-09-16T02:43:07.0351420Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.14/x64/lib
+lake-formation-governance-policy	Run Part 34 failure lab	2026-09-16T02:43:07.0351871Z   TERRAFORM_CLI_PATH: /home/runner/work/_temp/11d4d42f-0f44-475b-abb9-15e7c8407c54
+lake-formation-governance-policy	Run Part 34 failure lab	2026-09-16T02:43:07.0352265Z ##[endgroup]
+lake-formation-governance-policy	Run Part 34 failure lab	2026-09-16T02:43:07.0795079Z {
+lake-formation-governance-policy	Run Part 34 failure lab	2026-09-16T02:43:07.0795514Z   "part": 34,
+lake-formation-governance-policy	Run Part 34 failure lab	2026-09-16T02:43:07.0796250Z   "unauthorized_column_access": {
+lake-formation-governance-policy	Run Part 34 failure lab	2026-09-16T02:43:07.0796964Z     "detected": true,
+lake-formation-governance-policy	Run Part 34 failure lab	2026-09-16T02:43:07.0797524Z     "decision": {
+lake-formation-governance-policy	Run Part 34 failure lab	2026-09-16T02:43:07.0798080Z       "status": "DENY",
+lake-formation-governance-policy	Run Part 34 failure lab	2026-09-16T02:43:07.0798672Z       "reason": "COLUMN_NOT_GRANTED",
+lake-formation-governance-policy	Run Part 34 failure lab	2026-09-16T02:43:07.0799800Z       "principal": "role:retail-analyst",
+lake-formation-governance-policy	Run Part 34 failure lab	2026-09-16T02:43:07.0800527Z       "resource": "retail.orders",
+lake-formation-governance-policy	Run Part 34 failure lab	2026-09-16T02:43:07.0801172Z       "action": "SELECT",
+lake-formation-governance-policy	Run Part 34 failure lab	2026-09-16T02:43:07.0801767Z       "column": "customer_id",
+lake-formation-governance-policy	Run Part 34 failure lab	2026-09-16T02:43:07.0802376Z       "grant_type": null,
+lake-formation-governance-policy	Run Part 34 failure lab	2026-09-16T02:43:07.0802965Z       "allowed": false
+lake-formation-governance-policy	Run Part 34 failure lab	2026-09-16T02:43:07.0803511Z     }
+lake-formation-governance-policy	Run Part 34 failure lab	2026-09-16T02:43:07.0804003Z   },
+lake-formation-governance-policy	Run Part 34 failure lab	2026-09-16T02:43:07.0804537Z   "unauthorized_table_access": {
+lake-formation-governance-policy	Run Part 34 failure lab	2026-09-16T02:43:07.0805166Z     "detected": true,
+lake-formation-governance-policy	Run Part 34 failure lab	2026-09-16T02:43:07.0805706Z     "decision": {
+lake-formation-governance-policy	Run Part 34 failure lab	2026-09-16T02:43:07.0806235Z       "status": "DENY",
+lake-formation-governance-policy	Run Part 34 failure lab	2026-09-16T02:43:07.0806799Z       "reason": "NO_MATCHING_GRANT",
+lake-formation-governance-policy	Run Part 34 failure lab	2026-09-16T02:43:07.0807430Z       "principal": "role:retail-analyst",
+lake-formation-governance-policy	Run Part 34 failure lab	2026-09-16T02:43:07.0808052Z       "resource": "finance.payments",
+lake-formation-governance-policy	Run Part 34 failure lab	2026-09-16T02:43:07.0808700Z       "action": "SELECT",
+lake-formation-governance-policy	Run Part 34 failure lab	2026-09-16T02:43:07.0809498Z       "column": "amount",
+lake-formation-governance-policy	Run Part 34 failure lab	2026-09-16T02:43:07.0810064Z       "grant_type": null,
+lake-formation-governance-policy	Run Part 34 failure lab	2026-09-16T02:43:07.0810632Z       "allowed": false
+lake-formation-governance-policy	Run Part 34 failure lab	2026-09-16T02:43:07.0811172Z     }
+lake-formation-governance-policy	Run Part 34 failure lab	2026-09-16T02:43:07.0811649Z   },
+lake-formation-governance-policy	Run Part 34 failure lab	2026-09-16T02:43:07.0812147Z   "wrong_lf_tag_grant": {
+lake-formation-governance-policy	Run Part 34 failure lab	2026-09-16T02:43:07.0812732Z     "detected": true,
+lake-formation-governance-policy	Run Part 34 failure lab	2026-09-16T02:43:07.0813287Z     "decision": {
+lake-formation-governance-policy	Run Part 34 failure lab	2026-09-16T02:43:07.0813834Z       "status": "DENY",
+lake-formation-governance-policy	Run Part 34 failure lab	2026-09-16T02:43:07.0814412Z       "reason": "NO_MATCHING_GRANT",
+lake-formation-governance-policy	Run Part 34 failure lab	2026-09-16T02:43:07.0815101Z       "principal": "role:finance-analyst",
+lake-formation-governance-policy	Run Part 34 failure lab	2026-09-16T02:43:07.0815767Z       "resource": "retail.orders",
+lake-formation-governance-policy	Run Part 34 failure lab	2026-09-16T02:43:07.0816389Z       "action": "SELECT",
+lake-formation-governance-policy	Run Part 34 failure lab	2026-09-16T02:43:07.0816965Z       "column": "amount",
+lake-formation-governance-policy	Run Part 34 failure lab	2026-09-16T02:43:07.0817546Z       "grant_type": null,
+lake-formation-governance-policy	Run Part 34 failure lab	2026-09-16T02:43:07.0818118Z       "allowed": false
+lake-formation-governance-policy	Run Part 34 failure lab	2026-09-16T02:43:07.0818914Z     }
+lake-formation-governance-policy	Run Part 34 failure lab	2026-09-16T02:43:07.0819672Z   },
+lake-formation-governance-policy	Run Part 34 failure lab	2026-09-16T02:43:07.0820168Z   "stale_grant_after_schema_change": {
+lake-formation-governance-policy	Run Part 34 failure lab	2026-09-16T02:43:07.0820751Z     "detected": true,
+lake-formation-governance-policy	Run Part 34 failure lab	2026-09-16T02:43:07.0821310Z     "decision": {
+lake-formation-governance-policy	Run Part 34 failure lab	2026-09-16T02:43:07.0821821Z       "status": "DENY",
+lake-formation-governance-policy	Run Part 34 failure lab	2026-09-16T02:43:07.0822440Z       "reason": "STALE_GRANT_AFTER_SCHEMA_CHANGE",
+lake-formation-governance-policy	Run Part 34 failure lab	2026-09-16T02:43:07.0823181Z       "principal": "role:retail-analyst",
+lake-formation-governance-policy	Run Part 34 failure lab	2026-09-16T02:43:07.0823805Z       "resource": "retail.orders",
+lake-formation-governance-policy	Run Part 34 failure lab	2026-09-16T02:43:07.0824442Z       "action": "SELECT",
+lake-formation-governance-policy	Run Part 34 failure lab	2026-09-16T02:43:07.0825029Z       "column": "amount",
+lake-formation-governance-policy	Run Part 34 failure lab	2026-09-16T02:43:07.0825607Z       "grant_type": null,
+lake-formation-governance-policy	Run Part 34 failure lab	2026-09-16T02:43:07.0826180Z       "allowed": false
+lake-formation-governance-policy	Run Part 34 failure lab	2026-09-16T02:43:07.0826721Z     },
+lake-formation-governance-policy	Run Part 34 failure lab	2026-09-16T02:43:07.0827244Z     "resource_schema_version": 2,
+lake-formation-governance-policy	Run Part 34 failure lab	2026-09-16T02:43:07.0855039Z     "grant_schema_version": 1
+lake-formation-governance-policy	Run Part 34 failure lab	2026-09-16T02:43:07.0855799Z   },
+lake-formation-governance-policy	Run Part 34 failure lab	2026-09-16T02:43:07.0856293Z   "passed": true
+lake-formation-governance-policy	Run Part 34 failure lab	2026-09-16T02:43:07.0856942Z }
+lake-formation-governance-policy	Validate Part 34 Terraform module	๏ปฟ2026-09-16T02:43:07.0897782Z ##[group]Run terraform -chdir=infra/terraform/modules/lake_formation_governance fmt -check
+lake-formation-governance-policy	Validate Part 34 Terraform module	2026-09-16T02:43:07.0898447Z ^[[36;1mterraform -chdir=infra/terraform/modules/lake_formation_governance fmt -check^[[0m
+lake-formation-governance-policy	Validate Part 34 Terraform module	2026-09-16T02:43:07.0899393Z ^[[36;1mterraform -chdir=infra/terraform/modules/lake_formation_governance init -backend=false -input=false^[[0m
+lake-formation-governance-policy	Validate Part 34 Terraform module	2026-09-16T02:43:07.0900107Z ^[[36;1mterraform -chdir=infra/terraform/modules/lake_formation_governance validate^[[0m
+lake-formation-governance-policy	Validate Part 34 Terraform module	2026-09-16T02:43:07.0935234Z shell: /usr/bin/bash -e {0}
+lake-formation-governance-policy	Validate Part 34 Terraform module	2026-09-16T02:43:07.0935482Z env:
+lake-formation-governance-policy	Validate Part 34 Terraform module	2026-09-16T02:43:07.0935743Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.14/x64
+lake-formation-governance-policy	Validate Part 34 Terraform module	2026-09-16T02:43:07.0936184Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.14/x64/lib/pkgconfig
+lake-formation-governance-policy	Validate Part 34 Terraform module	2026-09-16T02:43:07.0936618Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.14/x64
+lake-formation-governance-policy	Validate Part 34 Terraform module	2026-09-16T02:43:07.0937024Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.14/x64
+lake-formation-governance-policy	Validate Part 34 Terraform module	2026-09-16T02:43:07.0937417Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.14/x64
+lake-formation-governance-policy	Validate Part 34 Terraform module	2026-09-16T02:43:07.0937842Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.14/x64/lib
+lake-formation-governance-policy	Validate Part 34 Terraform module	2026-09-16T02:43:07.0938291Z   TERRAFORM_CLI_PATH: /home/runner/work/_temp/11d4d42f-0f44-475b-abb9-15e7c8407c54
+lake-formation-governance-policy	Validate Part 34 Terraform module	2026-09-16T02:43:07.0938678Z ##[endgroup]
+lake-formation-governance-policy	Validate Part 34 Terraform module	2026-09-16T02:43:07.6384526Z ^[[0m^[[1mInitializing provider plugins...^[[0m
+lake-formation-governance-policy	Validate Part 34 Terraform module	2026-09-16T02:43:07.6385636Z - Finding hashicorp/aws versions matching "~> 6.0"...
+lake-formation-governance-policy	Validate Part 34 Terraform module	2026-09-16T02:43:07.9414295Z - Installing hashicorp/aws v6.64.0...
+lake-formation-governance-policy	Validate Part 34 Terraform module	2026-09-16T02:43:12.7029585Z - Installed hashicorp/aws v6.64.0 (signed by HashiCorp)
+lake-formation-governance-policy	Validate Part 34 Terraform module	2026-09-16T02:43:12.7030929Z 
+lake-formation-governance-policy	Validate Part 34 Terraform module	2026-09-16T02:43:12.7032053Z Terraform has created a lock file ^[[1m.terraform.lock.hcl^[[0m to record the provider
+lake-formation-governance-policy	Validate Part 34 Terraform module	2026-09-16T02:43:12.7033405Z selections it made above. Include this file in your version control repository
+lake-formation-governance-policy	Validate Part 34 Terraform module	2026-09-16T02:43:12.7034622Z so that Terraform can guarantee to make the same selections by default when
+lake-formation-governance-policy	Validate Part 34 Terraform module	2026-09-16T02:43:12.7035735Z you run "terraform init" in the future.^[[0m
+lake-formation-governance-policy	Validate Part 34 Terraform module	2026-09-16T02:43:12.7036370Z 
+lake-formation-governance-policy	Validate Part 34 Terraform module	2026-09-16T02:43:12.7037043Z ^[[0m^[[1m^[[32mTerraform has been successfully initialized!^[[0m^[[32m^[[0m
+lake-formation-governance-policy	Validate Part 34 Terraform module	2026-09-16T02:43:12.7037829Z ^[[0m^[[32m
+lake-formation-governance-policy	Validate Part 34 Terraform module	2026-09-16T02:43:12.7038500Z You may now begin working with Terraform. Try running "terraform plan" to see
+lake-formation-governance-policy	Validate Part 34 Terraform module	2026-09-16T02:43:12.7040083Z any changes that are required for your infrastructure. All Terraform commands
+lake-formation-governance-policy	Validate Part 34 Terraform module	2026-09-16T02:43:12.7041478Z should now work.
+lake-formation-governance-policy	Validate Part 34 Terraform module	2026-09-16T02:43:12.7041865Z 
+lake-formation-governance-policy	Validate Part 34 Terraform module	2026-09-16T02:43:12.7042362Z If you ever set or change modules or backend configuration for Terraform,
+lake-formation-governance-policy	Validate Part 34 Terraform module	2026-09-16T02:43:12.7043355Z rerun this command to reinitialize your working directory. If you forget, other
+lake-formation-governance-policy	Validate Part 34 Terraform module	2026-09-16T02:43:12.7044557Z commands will detect it and remind you to do so if necessary.^[[0m
+lake-formation-governance-policy	Validate Part 34 Terraform module	2026-09-16T02:43:15.8965419Z ^[[32m^[[1mSuccess!^[[0m The configuration is valid.
+lake-formation-governance-policy	Validate Part 34 Terraform module	2026-09-16T02:43:15.8980531Z ^[[0m
+lake-formation-governance-policy	Validate Part 34 policy	๏ปฟ2026-09-16T02:43:15.9111791Z ##[group]Run python scripts/validate_part34_lake_formation.py
+lake-formation-governance-policy	Validate Part 34 policy	2026-09-16T02:43:15.9112286Z ^[[36;1mpython scripts/validate_part34_lake_formation.py^[[0m
+lake-formation-governance-policy	Validate Part 34 policy	2026-09-16T02:43:15.9148807Z shell: /usr/bin/bash -e {0}
+lake-formation-governance-policy	Validate Part 34 policy	2026-09-16T02:43:15.9149058Z env:
+lake-formation-governance-policy	Validate Part 34 policy	2026-09-16T02:43:15.9149594Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.14/x64
+lake-formation-governance-policy	Validate Part 34 policy	2026-09-16T02:43:15.9150064Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.14/x64/lib/pkgconfig
+lake-formation-governance-policy	Validate Part 34 policy	2026-09-16T02:43:15.9150510Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.14/x64
+lake-formation-governance-policy	Validate Part 34 policy	2026-09-16T02:43:15.9150887Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.14/x64
+lake-formation-governance-policy	Validate Part 34 policy	2026-09-16T02:43:15.9151290Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.14/x64
+lake-formation-governance-policy	Validate Part 34 policy	2026-09-16T02:43:15.9151676Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.14/x64/lib
+lake-formation-governance-policy	Validate Part 34 policy	2026-09-16T02:43:15.9152125Z   TERRAFORM_CLI_PATH: /home/runner/work/_temp/11d4d42f-0f44-475b-abb9-15e7c8407c54
+lake-formation-governance-policy	Validate Part 34 policy	2026-09-16T02:43:15.9152507Z ##[endgroup]
+lake-formation-governance-policy	Validate Part 34 policy	2026-09-16T02:43:15.9611531Z {
+lake-formation-governance-policy	Validate Part 34 policy	2026-09-16T02:43:15.9612233Z   "part": 34,
+lake-formation-governance-policy	Validate Part 34 policy	2026-09-16T02:43:15.9612950Z   "policy_valid": true,
+lake-formation-governance-policy	Validate Part 34 policy	2026-09-16T02:43:15.9613665Z   "positive_negative_access_proof": true,
+lake-formation-governance-policy	Validate Part 34 policy	2026-09-16T02:43:15.9614369Z   "failure_lab_valid": true,
+lake-formation-governance-policy	Validate Part 34 policy	2026-09-16T02:43:15.9615026Z   "terraform_design_present": true,
+lake-formation-governance-policy	Validate Part 34 policy	2026-09-16T02:43:15.9615676Z   "ci_gate_present": true,
+lake-formation-governance-policy	Validate Part 34 policy	2026-09-16T02:43:15.9616286Z   "sanitized_identifiers": true,
+lake-formation-governance-policy	Validate Part 34 policy	2026-09-16T02:43:15.9616943Z   "authenticated_aws_enforcement": false,
+lake-formation-governance-policy	Validate Part 34 policy	2026-09-16T02:43:15.9617649Z   "persistent_resources_created": false,
+lake-formation-governance-policy	Validate Part 34 policy	2026-09-16T02:43:15.9618299Z   "errors": [],
+lake-formation-governance-policy	Validate Part 34 policy	2026-09-16T02:43:15.9618826Z   "passed": true
+lake-formation-governance-policy	Validate Part 34 policy	2026-09-16T02:43:15.9619686Z }
+lake-formation-governance-policy	Post Run actions/setup-python@v7	๏ปฟ2026-09-16T02:43:15.9771305Z Post job cleanup.
+lake-formation-governance-policy	Post Run actions/checkout@v7	๏ปฟ2026-09-16T02:43:16.1228252Z Post job cleanup.
+lake-formation-governance-policy	Post Run actions/checkout@v7	2026-09-16T02:43:16.2219930Z [command]/usr/bin/git version
+lake-formation-governance-policy	Post Run actions/checkout@v7	2026-09-16T02:43:16.2308429Z git version 2.55.0
+lake-formation-governance-policy	Post Run actions/checkout@v7	2026-09-16T02:43:16.2346611Z Temporarily overriding HOME='/home/runner/work/_temp/e4e7e1e3-b120-4930-babf-851b6c27a7e0' before making global git config changes
+lake-formation-governance-policy	Post Run actions/checkout@v7	2026-09-16T02:43:16.2358721Z Adding repository directory to the temporary git global config as a safe directory
+lake-formation-governance-policy	Post Run actions/checkout@v7	2026-09-16T02:43:16.2373524Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/project-09-aws-production-data-engineering-reliability-platform/project-09-aws-production-data-engineering-reliability-platform
+lake-formation-governance-policy	Post Run actions/checkout@v7	2026-09-16T02:43:16.2443172Z Removing SSH command configuration
+lake-formation-governance-policy	Post Run actions/checkout@v7	2026-09-16T02:43:16.2461619Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+lake-formation-governance-policy	Post Run actions/checkout@v7	2026-09-16T02:43:16.2502371Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+lake-formation-governance-policy	Post Run actions/checkout@v7	2026-09-16T02:43:16.2859791Z Removing HTTP extra header
+lake-formation-governance-policy	Post Run actions/checkout@v7	2026-09-16T02:43:16.2860828Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+lake-formation-governance-policy	Post Run actions/checkout@v7	2026-09-16T02:43:16.2940885Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+lake-formation-governance-policy	Post Run actions/checkout@v7	2026-09-16T02:43:16.3400054Z Removing includeIf entries pointing to credentials config files
+lake-formation-governance-policy	Post Run actions/checkout@v7	2026-09-16T02:43:16.3419906Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+lake-formation-governance-policy	Post Run actions/checkout@v7	2026-09-16T02:43:16.3440664Z includeif.gitdir:/home/runner/work/project-09-aws-production-data-engineering-reliability-platform/project-09-aws-production-data-engineering-reliability-platform/.git.path
+lake-formation-governance-policy	Post Run actions/checkout@v7	2026-09-16T02:43:16.3480876Z includeif.gitdir:/home/runner/work/project-09-aws-production-data-engineering-reliability-platform/project-09-aws-production-data-engineering-reliability-platform/.git/worktrees/*.path
+lake-formation-governance-policy	Post Run actions/checkout@v7	2026-09-16T02:43:16.3498902Z includeif.gitdir:/github/workspace/.git.path
+lake-formation-governance-policy	Post Run actions/checkout@v7	2026-09-16T02:43:16.3559770Z includeif.gitdir:/github/workspace/.git/worktrees/*.path
+lake-formation-governance-policy	Post Run actions/checkout@v7	2026-09-16T02:43:16.3631000Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/project-09-aws-production-data-engineering-reliability-platform/project-09-aws-production-data-engineering-reliability-platform/.git.path
+lake-formation-governance-policy	Post Run actions/checkout@v7	2026-09-16T02:43:16.3679503Z /home/runner/work/_temp/git-credentials-5888b168-7df4-4c93-aff7-f481b5dfcfdf.config
+lake-formation-governance-policy	Post Run actions/checkout@v7	2026-09-16T02:43:16.3754417Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/project-09-aws-production-data-engineering-reliability-platform/project-09-aws-production-data-engineering-reliability-platform/.git.path \/home\/runner\/work\/_temp\/git\-credentials\-5888b168\-7df4\-4c93\-aff7\-f481b5dfcfdf\.config
+lake-formation-governance-policy	Post Run actions/checkout@v7	2026-09-16T02:43:16.3831070Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/project-09-aws-production-data-engineering-reliability-platform/project-09-aws-production-data-engineering-reliability-platform/.git/worktrees/*.path
+lake-formation-governance-policy	Post Run actions/checkout@v7	2026-09-16T02:43:16.3869957Z /home/runner/work/_temp/git-credentials-5888b168-7df4-4c93-aff7-f481b5dfcfdf.config
+lake-formation-governance-policy	Post Run actions/checkout@v7	2026-09-16T02:43:16.3915470Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/project-09-aws-production-data-engineering-reliability-platform/project-09-aws-production-data-engineering-reliability-platform/.git/worktrees/*.path \/home\/runner\/work\/_temp\/git\-credentials\-5888b168\-7df4\-4c93\-aff7\-f481b5dfcfdf\.config
+lake-formation-governance-policy	Post Run actions/checkout@v7	2026-09-16T02:43:16.3919744Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git.path
+lake-formation-governance-policy	Post Run actions/checkout@v7	2026-09-16T02:43:16.3921034Z /github/runner_temp/git-credentials-5888b168-7df4-4c93-aff7-f481b5dfcfdf.config
+lake-formation-governance-policy	Post Run actions/checkout@v7	2026-09-16T02:43:16.3923725Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git.path \/github\/runner_temp\/git\-credentials\-5888b168\-7df4\-4c93\-aff7\-f481b5dfcfdf\.config
+lake-formation-governance-policy	Post Run actions/checkout@v7	2026-09-16T02:43:16.3958337Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git/worktrees/*.path
+lake-formation-governance-policy	Post Run actions/checkout@v7	2026-09-16T02:43:16.3980098Z /github/runner_temp/git-credentials-5888b168-7df4-4c93-aff7-f481b5dfcfdf.config
+lake-formation-governance-policy	Post Run actions/checkout@v7	2026-09-16T02:43:16.4006670Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git/worktrees/*.path \/github\/runner_temp\/git\-credentials\-5888b168\-7df4\-4c93\-aff7\-f481b5dfcfdf\.config
+lake-formation-governance-policy	Post Run actions/checkout@v7	2026-09-16T02:43:16.4090863Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+lake-formation-governance-policy	Post Run actions/checkout@v7	2026-09-16T02:43:16.4440173Z Removing credentials config '/home/runner/work/_temp/git-credentials-5888b168-7df4-4c93-aff7-f481b5dfcfdf.config'
+lake-formation-governance-policy	Complete job	๏ปฟ2026-09-16T02:43:16.4561721Z Cleaning up orphan processes
+repository-hygiene	Set up job	๏ปฟ2026-09-16T02:42:58.9008552Z Current runner version: '2.337.0'
+repository-hygiene	Set up job	2026-09-16T02:42:58.9045978Z ##[group]Runner Image Provisioner
+repository-hygiene	Set up job	2026-09-16T02:42:58.9047532Z Hosted Compute Agent
+repository-hygiene	Set up job	2026-09-16T02:42:58.9048904Z Version: 20260828.587
+repository-hygiene	Set up job	2026-09-16T02:42:58.9050065Z Commit: abac92662cab4cc7352de4f9f9d2e2419aad9c29
+repository-hygiene	Set up job	2026-09-16T02:42:58.9051271Z Build Date: 2026-08-28T16:44:25Z
+repository-hygiene	Set up job	2026-09-16T02:42:58.9052435Z Worker ID: {4c0fcbce-6f9d-440d-b578-0aa24b5281fb}
+repository-hygiene	Set up job	2026-09-16T02:42:58.9053850Z Azure Region: westus3
+repository-hygiene	Set up job	2026-09-16T02:42:58.9054890Z ##[endgroup]
+repository-hygiene	Set up job	2026-09-16T02:42:58.9057315Z ##[group]Operating System
+repository-hygiene	Set up job	2026-09-16T02:42:58.9058846Z Ubuntu
+repository-hygiene	Set up job	2026-09-16T02:42:58.9059748Z 24.04.5
+repository-hygiene	Set up job	2026-09-16T02:42:58.9060740Z LTS
+repository-hygiene	Set up job	2026-09-16T02:42:58.9061579Z ##[endgroup]
+repository-hygiene	Set up job	2026-09-16T02:42:58.9062450Z ##[group]Runner Image
+repository-hygiene	Set up job	2026-09-16T02:42:58.9063617Z Image: ubuntu-24.04
+repository-hygiene	Set up job	2026-09-16T02:42:58.9064552Z Version: 20260907.300.1
+repository-hygiene	Set up job	2026-09-16T02:42:58.9066538Z Included Software: https://github.com/actions/runner-images/blob/ubuntu24/20260907.300/images/ubuntu/Ubuntu2404-Readme.md
+repository-hygiene	Set up job	2026-09-16T02:42:58.9069850Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu24%2F20260907.300
+repository-hygiene	Set up job	2026-09-16T02:42:58.9071874Z ##[endgroup]
+repository-hygiene	Set up job	2026-09-16T02:42:58.9073812Z ##[group]GITHUB_TOKEN Permissions
+repository-hygiene	Set up job	2026-09-16T02:42:58.9076721Z Contents: read
+repository-hygiene	Set up job	2026-09-16T02:42:58.9077697Z Metadata: read
+repository-hygiene	Set up job	2026-09-16T02:42:58.9079054Z ##[endgroup]
+repository-hygiene	Set up job	2026-09-16T02:42:58.9082043Z Secret source: Actions
+repository-hygiene	Set up job	2026-09-16T02:42:58.9083878Z Cache mode: write
+repository-hygiene	Set up job	2026-09-16T02:42:58.9085360Z Prepare workflow directory
+repository-hygiene	Set up job	2026-09-16T02:42:58.9629722Z Prepare all required actions
+repository-hygiene	Set up job	2026-09-16T02:42:58.9701371Z Getting action download info
+repository-hygiene	Set up job	2026-09-16T02:42:59.3230514Z Download action repository 'actions/checkout@v7' (SHA:3d3c42e5aac5ba805825da76410c181273ba90b1)
+repository-hygiene	Set up job	2026-09-16T02:42:59.4339688Z Download action repository 'actions/setup-python@v7' (SHA:5fda3b95a4ea91299a34e894583c3862153e4b97)
+repository-hygiene	Set up job	2026-09-16T02:42:59.6663870Z Complete job name: repository-hygiene
+repository-hygiene	Run actions/checkout@v7	๏ปฟ2026-09-16T02:42:59.7435803Z ##[group]Run actions/checkout@v7
+repository-hygiene	Run actions/checkout@v7	2026-09-16T02:42:59.7436743Z with:
+repository-hygiene	Run actions/checkout@v7	2026-09-16T02:42:59.7437552Z   repository: bodinkc30-Pete/project-09-aws-production-data-engineering-reliability-platform
+repository-hygiene	Run actions/checkout@v7	2026-09-16T02:42:59.7441809Z   token: ***
+repository-hygiene	Run actions/checkout@v7	2026-09-16T02:42:59.7442250Z   ssh-strict: true
+repository-hygiene	Run actions/checkout@v7	2026-09-16T02:42:59.7442687Z   ssh-user: git
+repository-hygiene	Run actions/checkout@v7	2026-09-16T02:42:59.7443139Z   persist-credentials: true
+repository-hygiene	Run actions/checkout@v7	2026-09-16T02:42:59.7443618Z   clean: true
+repository-hygiene	Run actions/checkout@v7	2026-09-16T02:42:59.7444059Z   sparse-checkout-cone-mode: true
+repository-hygiene	Run actions/checkout@v7	2026-09-16T02:42:59.7444576Z   fetch-depth: 1
+repository-hygiene	Run actions/checkout@v7	2026-09-16T02:42:59.7445007Z   fetch-tags: false
+repository-hygiene	Run actions/checkout@v7	2026-09-16T02:42:59.7445457Z   show-progress: true
+repository-hygiene	Run actions/checkout@v7	2026-09-16T02:42:59.7445904Z   lfs: false
+repository-hygiene	Run actions/checkout@v7	2026-09-16T02:42:59.7446318Z   submodules: false
+repository-hygiene	Run actions/checkout@v7	2026-09-16T02:42:59.7446766Z   set-safe-directory: true
+repository-hygiene	Run actions/checkout@v7	2026-09-16T02:42:59.7447272Z   allow-unsafe-pr-checkout: false
+repository-hygiene	Run actions/checkout@v7	2026-09-16T02:42:59.7448266Z ##[endgroup]
+repository-hygiene	Run actions/checkout@v7	2026-09-16T02:42:59.8647744Z Syncing repository: bodinkc30-Pete/project-09-aws-production-data-engineering-reliability-platform
+repository-hygiene	Run actions/checkout@v7	2026-09-16T02:42:59.8817436Z ##[group]Getting Git version info
+repository-hygiene	Run actions/checkout@v7	2026-09-16T02:42:59.8820740Z Working directory is '/home/runner/work/project-09-aws-production-data-engineering-reliability-platform/project-09-aws-production-data-engineering-reliability-platform'
+repository-hygiene	Run actions/checkout@v7	2026-09-16T02:42:59.8824344Z [command]/usr/bin/git version
+repository-hygiene	Run actions/checkout@v7	2026-09-16T02:42:59.8825342Z git version 2.55.0
+repository-hygiene	Run actions/checkout@v7	2026-09-16T02:42:59.8892229Z ##[endgroup]
+repository-hygiene	Run actions/checkout@v7	2026-09-16T02:42:59.8902900Z Temporarily overriding HOME='/home/runner/work/_temp/e665b55c-cd49-4944-8b77-84a2c1a58a7c' before making global git config changes
+repository-hygiene	Run actions/checkout@v7	2026-09-16T02:42:59.8905371Z Adding repository directory to the temporary git global config as a safe directory
+repository-hygiene	Run actions/checkout@v7	2026-09-16T02:42:59.8915624Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/project-09-aws-production-data-engineering-reliability-platform/project-09-aws-production-data-engineering-reliability-platform
+repository-hygiene	Run actions/checkout@v7	2026-09-16T02:42:59.8996659Z Deleting the contents of '/home/runner/work/project-09-aws-production-data-engineering-reliability-platform/project-09-aws-production-data-engineering-reliability-platform'
+repository-hygiene	Run actions/checkout@v7	2026-09-16T02:42:59.9001018Z ##[group]Determining repository object format
+repository-hygiene	Run actions/checkout@v7	2026-09-16T02:42:59.9002725Z ##[endgroup]
+repository-hygiene	Run actions/checkout@v7	2026-09-16T02:42:59.9004063Z ##[group]Initializing the repository
+repository-hygiene	Run actions/checkout@v7	2026-09-16T02:42:59.9006852Z [command]/usr/bin/git init /home/runner/work/project-09-aws-production-data-engineering-reliability-platform/project-09-aws-production-data-engineering-reliability-platform
+repository-hygiene	Run actions/checkout@v7	2026-09-16T02:42:59.9174674Z hint: Using 'master' as the name for the initial branch. This default branch name
+repository-hygiene	Run actions/checkout@v7	2026-09-16T02:42:59.9182169Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+repository-hygiene	Run actions/checkout@v7	2026-09-16T02:42:59.9193137Z hint: to use in all of your new repositories, which will suppress this warning,
+repository-hygiene	Run actions/checkout@v7	2026-09-16T02:42:59.9210816Z hint: call:
+repository-hygiene	Run actions/checkout@v7	2026-09-16T02:42:59.9224618Z hint:
+repository-hygiene	Run actions/checkout@v7	2026-09-16T02:42:59.9227301Z hint: 	git config --global init.defaultBranch <name>
+repository-hygiene	Run actions/checkout@v7	2026-09-16T02:42:59.9229505Z hint:
+repository-hygiene	Run actions/checkout@v7	2026-09-16T02:42:59.9230765Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+repository-hygiene	Run actions/checkout@v7	2026-09-16T02:42:59.9234512Z hint: 'development'. The just-created branch can be renamed via this command:
+repository-hygiene	Run actions/checkout@v7	2026-09-16T02:42:59.9239505Z hint:
+repository-hygiene	Run actions/checkout@v7	2026-09-16T02:42:59.9240402Z hint: 	git branch -m <name>
+repository-hygiene	Run actions/checkout@v7	2026-09-16T02:42:59.9260917Z hint:
+repository-hygiene	Run actions/checkout@v7	2026-09-16T02:42:59.9279277Z hint: Disable this message with "git config set advice.defaultBranchName false"
+repository-hygiene	Run actions/checkout@v7	2026-09-16T02:42:59.9283157Z Initialized empty Git repository in /home/runner/work/project-09-aws-production-data-engineering-reliability-platform/project-09-aws-production-data-engineering-reliability-platform/.git/
+repository-hygiene	Run actions/checkout@v7	2026-09-16T02:42:59.9329546Z [command]/usr/bin/git remote add origin https://github.com/bodinkc30-Pete/project-09-aws-production-data-engineering-reliability-platform
+repository-hygiene	Run actions/checkout@v7	2026-09-16T02:42:59.9389115Z ##[endgroup]
+repository-hygiene	Run actions/checkout@v7	2026-09-16T02:42:59.9390812Z ##[group]Disabling automatic garbage collection
+repository-hygiene	Run actions/checkout@v7	2026-09-16T02:42:59.9408788Z [command]/usr/bin/git config --local gc.auto 0
+repository-hygiene	Run actions/checkout@v7	2026-09-16T02:43:00.0590315Z ##[endgroup]
+repository-hygiene	Run actions/checkout@v7	2026-09-16T02:43:00.0593140Z ##[group]Setting up auth
+repository-hygiene	Run actions/checkout@v7	2026-09-16T02:43:00.0595169Z Removing SSH command configuration
+repository-hygiene	Run actions/checkout@v7	2026-09-16T02:43:00.0597070Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+repository-hygiene	Run actions/checkout@v7	2026-09-16T02:43:00.0602611Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+repository-hygiene	Run actions/checkout@v7	2026-09-16T02:43:00.0607235Z Removing HTTP extra header
+repository-hygiene	Run actions/checkout@v7	2026-09-16T02:43:00.0609193Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+repository-hygiene	Run actions/checkout@v7	2026-09-16T02:43:00.0614575Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+repository-hygiene	Run actions/checkout@v7	2026-09-16T02:43:00.0651556Z Removing includeIf entries pointing to credentials config files
+repository-hygiene	Run actions/checkout@v7	2026-09-16T02:43:00.0653636Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+repository-hygiene	Run actions/checkout@v7	2026-09-16T02:43:00.0695429Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+repository-hygiene	Run actions/checkout@v7	2026-09-16T02:43:00.0972191Z [command]/usr/bin/git config --file /home/runner/work/_temp/git-credentials-df954955-d879-492b-b76f-dd722f6bb077.config http.https://github.com/.extraheader AUTHORIZATION: basic ***
+repository-hygiene	Run actions/checkout@v7	2026-09-16T02:43:00.1010149Z [command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/project-09-aws-production-data-engineering-reliability-platform/project-09-aws-production-data-engineering-reliability-platform/.git.path /home/runner/work/_temp/git-credentials-df954955-d879-492b-b76f-dd722f6bb077.config
+repository-hygiene	Run actions/checkout@v7	2026-09-16T02:43:00.1049058Z [command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/project-09-aws-production-data-engineering-reliability-platform/project-09-aws-production-data-engineering-reliability-platform/.git/worktrees/*.path /home/runner/work/_temp/git-credentials-df954955-d879-492b-b76f-dd722f6bb077.config
+repository-hygiene	Run actions/checkout@v7	2026-09-16T02:43:00.1113655Z [command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git.path /github/runner_temp/git-credentials-df954955-d879-492b-b76f-dd722f6bb077.config
+repository-hygiene	Run actions/checkout@v7	2026-09-16T02:43:00.1153026Z [command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git/worktrees/*.path /github/runner_temp/git-credentials-df954955-d879-492b-b76f-dd722f6bb077.config
+repository-hygiene	Run actions/checkout@v7	2026-09-16T02:43:00.1188640Z ##[endgroup]
+repository-hygiene	Run actions/checkout@v7	2026-09-16T02:43:00.1190359Z ##[group]Fetching the repository
+repository-hygiene	Run actions/checkout@v7	2026-09-16T02:43:00.1198614Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +27aa81be9ff069289ecaa2c939eb68a25bb5282b:refs/remotes/origin/part34-lake-formation-proof
+repository-hygiene	Run actions/checkout@v7	2026-09-16T02:43:01.1464285Z From https://github.com/bodinkc30-Pete/project-09-aws-production-data-engineering-reliability-platform
+repository-hygiene	Run actions/checkout@v7	2026-09-16T02:43:01.1484025Z  * [new ref]         27aa81be9ff069289ecaa2c939eb68a25bb5282b -> origin/part34-lake-formation-proof
+repository-hygiene	Run actions/checkout@v7	2026-09-16T02:43:01.1489938Z [command]/usr/bin/git branch --list --remote origin/part34-lake-formation-proof
+repository-hygiene	Run actions/checkout@v7	2026-09-16T02:43:01.1543135Z   origin/part34-lake-formation-proof
+repository-hygiene	Run actions/checkout@v7	2026-09-16T02:43:01.1598128Z [command]/usr/bin/git rev-parse refs/remotes/origin/part34-lake-formation-proof
+repository-hygiene	Run actions/checkout@v7	2026-09-16T02:43:01.1608848Z 27aa81be9ff069289ecaa2c939eb68a25bb5282b
+repository-hygiene	Run actions/checkout@v7	2026-09-16T02:43:01.1649728Z ##[endgroup]
+repository-hygiene	Run actions/checkout@v7	2026-09-16T02:43:01.1652349Z ##[group]Determining the checkout info
+repository-hygiene	Run actions/checkout@v7	2026-09-16T02:43:01.1654739Z ##[endgroup]
+repository-hygiene	Run actions/checkout@v7	2026-09-16T02:43:01.1679003Z [command]/usr/bin/git sparse-checkout disable
+repository-hygiene	Run actions/checkout@v7	2026-09-16T02:43:01.1719187Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+repository-hygiene	Run actions/checkout@v7	2026-09-16T02:43:01.1770149Z ##[group]Checking out the ref
+repository-hygiene	Run actions/checkout@v7	2026-09-16T02:43:01.1784862Z [command]/usr/bin/git checkout --progress --force -B part34-lake-formation-proof refs/remotes/origin/part34-lake-formation-proof
+repository-hygiene	Run actions/checkout@v7	2026-09-16T02:43:01.2449067Z Switched to a new branch 'part34-lake-formation-proof'
+repository-hygiene	Run actions/checkout@v7	2026-09-16T02:43:01.2456036Z branch 'part34-lake-formation-proof' set up to track 'origin/part34-lake-formation-proof'.
+repository-hygiene	Run actions/checkout@v7	2026-09-16T02:43:01.2470858Z ##[endgroup]
+repository-hygiene	Run actions/checkout@v7	2026-09-16T02:43:01.2526240Z [command]/usr/bin/git log -1 --format=%H
+repository-hygiene	Run actions/checkout@v7	2026-09-16T02:43:01.2559827Z 27aa81be9ff069289ecaa2c939eb68a25bb5282b
+repository-hygiene	Run actions/setup-python@v7	๏ปฟ2026-09-16T02:43:01.2915257Z ##[group]Run actions/setup-python@v7
+repository-hygiene	Run actions/setup-python@v7	2026-09-16T02:43:01.2916181Z with:
+repository-hygiene	Run actions/setup-python@v7	2026-09-16T02:43:01.2916732Z   python-version: 3.12
+repository-hygiene	Run actions/setup-python@v7	2026-09-16T02:43:01.2917405Z   check-latest: false
+repository-hygiene	Run actions/setup-python@v7	2026-09-16T02:43:01.2926357Z   token: ***
+repository-hygiene	Run actions/setup-python@v7	2026-09-16T02:43:01.2926940Z   update-environment: true
+repository-hygiene	Run actions/setup-python@v7	2026-09-16T02:43:01.2927628Z   allow-prereleases: false
+repository-hygiene	Run actions/setup-python@v7	2026-09-16T02:43:01.2928423Z   freethreaded: false
+repository-hygiene	Run actions/setup-python@v7	2026-09-16T02:43:01.2928990Z ##[endgroup]
+repository-hygiene	Run actions/setup-python@v7	2026-09-16T02:43:01.4203405Z ##[group]Installed versions
+repository-hygiene	Run actions/setup-python@v7	2026-09-16T02:43:01.4303053Z Successfully set up CPython (3.12.14)
+repository-hygiene	Run actions/setup-python@v7	2026-09-16T02:43:01.4305746Z ##[endgroup]
+repository-hygiene	Repository hygiene gate	๏ปฟ2026-09-16T02:43:01.4543912Z ##[group]Run python scripts/validate_part12_release.py
+repository-hygiene	Repository hygiene gate	2026-09-16T02:43:01.4545882Z ^[[36;1mpython scripts/validate_part12_release.py^[[0m
+repository-hygiene	Repository hygiene gate	2026-09-16T02:43:01.4652370Z shell: /usr/bin/bash -e {0}
+repository-hygiene	Repository hygiene gate	2026-09-16T02:43:01.4653532Z env:
+repository-hygiene	Repository hygiene gate	2026-09-16T02:43:01.4654659Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.14/x64
+repository-hygiene	Repository hygiene gate	2026-09-16T02:43:01.4656900Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.14/x64/lib/pkgconfig
+repository-hygiene	Repository hygiene gate	2026-09-16T02:43:01.4659426Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.14/x64
+repository-hygiene	Repository hygiene gate	2026-09-16T02:43:01.4666461Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.14/x64
+repository-hygiene	Repository hygiene gate	2026-09-16T02:43:01.4668867Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.14/x64
+repository-hygiene	Repository hygiene gate	2026-09-16T02:43:01.4670995Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.14/x64/lib
+repository-hygiene	Repository hygiene gate	2026-09-16T02:43:01.4672722Z ##[endgroup]
+repository-hygiene	Repository hygiene gate	2026-09-16T02:43:02.4049742Z {
+repository-hygiene	Repository hygiene gate	2026-09-16T02:43:02.4051982Z   "files_scanned": 1057,
+repository-hygiene	Repository hygiene gate	2026-09-16T02:43:02.4053213Z   "checks": {
+repository-hygiene	Repository hygiene gate	2026-09-16T02:43:02.4054393Z     "sensitive_scan_passed": true,
+repository-hygiene	Repository hygiene gate	2026-09-16T02:43:02.4055770Z     "oversized_artifact_check_passed": true,
+repository-hygiene	Repository hygiene gate	2026-09-16T02:43:02.4057052Z     "generated_file_check_passed": true,
+repository-hygiene	Repository hygiene gate	2026-09-16T02:43:02.4058980Z     "readme_link_check_passed": true
+repository-hygiene	Repository hygiene gate	2026-09-16T02:43:02.4060129Z   },
+repository-hygiene	Repository hygiene gate	2026-09-16T02:43:02.4061152Z   "passed": true
+repository-hygiene	Repository hygiene gate	2026-09-16T02:43:02.4062203Z }
+repository-hygiene	Post Run actions/setup-python@v7	๏ปฟ2026-09-16T02:43:02.4306267Z Post job cleanup.
+repository-hygiene	Post Run actions/checkout@v7	๏ปฟ2026-09-16T02:43:02.5922092Z Post job cleanup.
+repository-hygiene	Post Run actions/checkout@v7	2026-09-16T02:43:02.6919455Z [command]/usr/bin/git version
+repository-hygiene	Post Run actions/checkout@v7	2026-09-16T02:43:02.6988705Z git version 2.55.0
+repository-hygiene	Post Run actions/checkout@v7	2026-09-16T02:43:02.7089177Z Temporarily overriding HOME='/home/runner/work/_temp/ca292864-210c-4776-af6a-1967387ed61f' before making global git config changes
+repository-hygiene	Post Run actions/checkout@v7	2026-09-16T02:43:02.7099595Z Adding repository directory to the temporary git global config as a safe directory
+repository-hygiene	Post Run actions/checkout@v7	2026-09-16T02:43:02.7112607Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/project-09-aws-production-data-engineering-reliability-platform/project-09-aws-production-data-engineering-reliability-platform
+repository-hygiene	Post Run actions/checkout@v7	2026-09-16T02:43:02.7219542Z Removing SSH command configuration
+repository-hygiene	Post Run actions/checkout@v7	2026-09-16T02:43:02.7221790Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+repository-hygiene	Post Run actions/checkout@v7	2026-09-16T02:43:02.7266098Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+repository-hygiene	Post Run actions/checkout@v7	2026-09-16T02:43:02.7669265Z Removing HTTP extra header
+repository-hygiene	Post Run actions/checkout@v7	2026-09-16T02:43:02.7671619Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+repository-hygiene	Post Run actions/checkout@v7	2026-09-16T02:43:02.7750858Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+repository-hygiene	Post Run actions/checkout@v7	2026-09-16T02:43:02.8171411Z Removing includeIf entries pointing to credentials config files
+repository-hygiene	Post Run actions/checkout@v7	2026-09-16T02:43:02.8173593Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+repository-hygiene	Post Run actions/checkout@v7	2026-09-16T02:43:02.8256136Z includeif.gitdir:/home/runner/work/project-09-aws-production-data-engineering-reliability-platform/project-09-aws-production-data-engineering-reliability-platform/.git.path
+repository-hygiene	Post Run actions/checkout@v7	2026-09-16T02:43:02.8280075Z includeif.gitdir:/home/runner/work/project-09-aws-production-data-engineering-reliability-platform/project-09-aws-production-data-engineering-reliability-platform/.git/worktrees/*.path
+repository-hygiene	Post Run actions/checkout@v7	2026-09-16T02:43:02.8333289Z includeif.gitdir:/github/workspace/.git.path
+repository-hygiene	Post Run actions/checkout@v7	2026-09-16T02:43:02.8348783Z includeif.gitdir:/github/workspace/.git/worktrees/*.path
+repository-hygiene	Post Run actions/checkout@v7	2026-09-16T02:43:02.8430318Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/project-09-aws-production-data-engineering-reliability-platform/project-09-aws-production-data-engineering-reliability-platform/.git.path
+repository-hygiene	Post Run actions/checkout@v7	2026-09-16T02:43:02.8469037Z /home/runner/work/_temp/git-credentials-df954955-d879-492b-b76f-dd722f6bb077.config
+repository-hygiene	Post Run actions/checkout@v7	2026-09-16T02:43:02.8558167Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/project-09-aws-production-data-engineering-reliability-platform/project-09-aws-production-data-engineering-reliability-platform/.git.path \/home\/runner\/work\/_temp\/git\-credentials\-df954955\-d879\-492b\-b76f\-dd722f6bb077\.config
+repository-hygiene	Post Run actions/checkout@v7	2026-09-16T02:43:02.8639961Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/project-09-aws-production-data-engineering-reliability-platform/project-09-aws-production-data-engineering-reliability-platform/.git/worktrees/*.path
+repository-hygiene	Post Run actions/checkout@v7	2026-09-16T02:43:02.8644531Z /home/runner/work/_temp/git-credentials-df954955-d879-492b-b76f-dd722f6bb077.config
+repository-hygiene	Post Run actions/checkout@v7	2026-09-16T02:43:02.8731028Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/project-09-aws-production-data-engineering-reliability-platform/project-09-aws-production-data-engineering-reliability-platform/.git/worktrees/*.path \/home\/runner\/work\/_temp\/git\-credentials\-df954955\-d879\-492b\-b76f\-dd722f6bb077\.config
+repository-hygiene	Post Run actions/checkout@v7	2026-09-16T02:43:02.8759532Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git.path
+repository-hygiene	Post Run actions/checkout@v7	2026-09-16T02:43:02.8796794Z /github/runner_temp/git-credentials-df954955-d879-492b-b76f-dd722f6bb077.config
+repository-hygiene	Post Run actions/checkout@v7	2026-09-16T02:43:02.8808466Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git.path \/github\/runner_temp\/git\-credentials\-df954955\-d879\-492b\-b76f\-dd722f6bb077\.config
+repository-hygiene	Post Run actions/checkout@v7	2026-09-16T02:43:02.8847647Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git/worktrees/*.path
+repository-hygiene	Post Run actions/checkout@v7	2026-09-16T02:43:02.8877006Z /github/runner_temp/git-credentials-df954955-d879-492b-b76f-dd722f6bb077.config
+repository-hygiene	Post Run actions/checkout@v7	2026-09-16T02:43:02.8886179Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git/worktrees/*.path \/github\/runner_temp\/git\-credentials\-df954955\-d879\-492b\-b76f\-dd722f6bb077\.config
+repository-hygiene	Post Run actions/checkout@v7	2026-09-16T02:43:02.8929114Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+repository-hygiene	Post Run actions/checkout@v7	2026-09-16T02:43:02.9188795Z Removing credentials config '/home/runner/work/_temp/git-credentials-df954955-d879-492b-b76f-dd722f6bb077.config'
+repository-hygiene	Complete job	๏ปฟ2026-09-16T02:43:02.9339324Z Cleaning up orphan processes
+regression	Full regression	2026-09-16T02:43:40.6720703Z 520 passed in 1.17s

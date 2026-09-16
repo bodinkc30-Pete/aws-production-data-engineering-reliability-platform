@@ -1,0 +1,38 @@
+﻿{
+    "part":  31,
+    "status":  "CLOSED",
+    "portfolio_claim":  "Deterministic incident severity, ownership, runbook routing, retry-storm suppression and controlled remediation boundaries with EventBridge/SNS-compatible IaC and remote CI proof",
+    "round_1_requirements_structure":  {
+                                           "eventbridge_sns_style_routing":  true,
+                                           "severity_model":  true,
+                                           "ownership":  true,
+                                           "runbook_links":  true,
+                                           "safe_auto_remediation_boundaries":  true,
+                                           "passed":  true
+                                       },
+    "round_2_runtime_tests_failure_behavior":  {
+                                                   "part31_tests_passed":  23,
+                                                   "full_regression_passed":  459,
+                                                   "wrong_severity_proved":  true,
+                                                   "duplicate_alert_proved":  true,
+                                                   "retry_storm_proved":  true,
+                                                   "unsafe_remediation_request_proved":  true,
+                                                   "alert_to_owner_timeline_proved":  true,
+                                                   "remote_ci_run":  35000661953,
+                                                   "remote_ci_passed":  true,
+                                                   "passed":  true
+                                               },
+    "round_3_evidence_security_cost":  {
+                                           "repository_hygiene_passed":  true,
+                                           "files_scanned":  955,
+                                           "sensitive_findings":  0,
+                                           "terraform_root_validate_passed":  true,
+                                           "terraform_module_validate_passed":  true,
+                                           "persistent_aws_resources_created":  false,
+                                           "authenticated_aws_runtime_claimed":  false,
+                                           "incremental_aws_resource_cost":  0,
+                                           "risky_actions_auto_executed_on_aws":  0,
+                                           "passed":  true
+                                       },
+    "all_rounds_passed":  true
+}

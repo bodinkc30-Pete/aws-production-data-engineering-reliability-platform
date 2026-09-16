@@ -1,0 +1,12 @@
+{
+  "part": 37,
+  "persistent_resources_created": false,
+  "aws_api_mutations": 0,
+  "live_budget_created": false,
+  "live_cost_anomaly_monitor_created": false,
+  "billing_data_verified": false,
+  "credits_verified": false,
+  "incremental_aws_resource_cost": 0,
+  "teardown_required": true,
+  "teardown_status": "NO_PART37_AWS_RESOURCES_CREATED"
+}

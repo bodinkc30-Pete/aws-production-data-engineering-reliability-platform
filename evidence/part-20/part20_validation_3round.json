@@ -1,0 +1,34 @@
+{
+    "part":  20,
+    "status":  "CLOSED",
+    "portfolio_claim":  "Local-compatible schema contract evolution plus deterministic compatibility matrix and remote CI proof",
+    "round_1_requirements_structure":  {
+                                           "compatibility_modes_present":  true,
+                                           "versioned_contracts_present":  true,
+                                           "additive_vs_breaking_classification_present":  true,
+                                           "consumer_validation_present":  true,
+                                           "rollback_rule_present":  true,
+                                           "passed":  true
+                                       },
+    "round_2_runtime_tests_failure_behavior":  {
+                                                   "part20_tests_passed":  17,
+                                                   "full_regression_passed":  266,
+                                                   "removed_required_rejected":  true,
+                                                   "incompatible_type_rejected":  true,
+                                                   "reordered_optional_accepted":  true,
+                                                   "unknown_new_field_tolerated":  true,
+                                                   "remote_ci_run":  34874170722,
+                                                   "remote_ci_passed":  true,
+                                                   "passed":  true
+                                               },
+    "round_3_evidence_security_cost":  {
+                                           "repository_hygiene_passed":  true,
+                                           "sensitive_findings":  0,
+                                           "terraform_fmt_validate_passed":  true,
+                                           "persistent_aws_resources_created":  false,
+                                           "authenticated_aws_runtime_claimed":  false,
+                                           "incremental_aws_cost":  0,
+                                           "passed":  true
+                                       },
+    "all_rounds_passed":  true
+}

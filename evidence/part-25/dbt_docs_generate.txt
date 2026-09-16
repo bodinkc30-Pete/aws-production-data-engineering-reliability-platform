@@ -1,0 +1,8 @@
+[0m02:41:51  Running with dbt=1.12.4
+[0m02:41:51  Registered adapter: duckdb=1.11.0
+[0m02:41:51  Found 4 models, 24 data tests, 2 seeds, 2 sources, 1 exposure, 501 macros
+[0m02:41:51  
+[0m02:41:51  Concurrency: 4 threads (target='dev')
+[0m02:41:51  
+[0m02:41:52  Building catalog
+[0m02:41:52  Catalog written to D:\Neo-Workspace\01-Active-Projects\PROJECT-09-AWS-PRODUCTION-DATA-ENGINEERING-RELIABILITY-PLATFORM\analytics\dbt\p09_analytics\target\catalog.json

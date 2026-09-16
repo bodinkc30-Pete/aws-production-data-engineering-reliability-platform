@@ -1,0 +1,27 @@
+{
+  "project": "Project 09 — AWS Production Data Engineering & Reliability Platform",
+  "part": "Part 0 — Requirements, JD Mapping & Project Architecture",
+  "checks": {
+    "required_files": true,
+    "canonical_name_master": true,
+    "canonical_name_readme": true,
+    "canonical_name_architecture": true,
+    "part0_required_headings": true,
+    "sun_vending_anchor_preserved": true,
+    "banking_is_expansion": true,
+    "roadmap_12_parts": true,
+    "closure_gate_preserved": true,
+    "drive_d_repo_expected": true,
+    "addendum_present": true,
+    "addendum_roadmap_preserved": true,
+    "truth_preservation_canonical_rule": true,
+    "truth_invariants": true,
+    "field_criticality": true,
+    "dq_publication_gate": true,
+    "signature_evidence_plan": true,
+    "acceptance_addendum_rows": true
+  },
+  "passed": true,
+  "required_file_count": 13,
+  "manifest_file_count": 13
+}

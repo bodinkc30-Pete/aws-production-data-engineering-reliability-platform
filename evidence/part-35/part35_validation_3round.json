@@ -1,0 +1,36 @@
+{
+  "part": 35,
+  "status": "CLOSED",
+  "round_1_requirements_structure": {
+    "key_secret_ownership": true,
+    "rotation_concept": true,
+    "usage_boundaries": true,
+    "audit_trail": true,
+    "application_retrieval_pattern": true,
+    "passed": true
+  },
+  "round_2_runtime_tests_failure_behavior": {
+    "targeted_tests_passed": 19,
+    "full_regression_passed": 539,
+    "denied_secret_read_blocked": true,
+    "missing_key_grant_blocked": true,
+    "wrong_environment_secret_blocked": true,
+    "rotated_secret_refresh_proven": true,
+    "remote_ci_run": 35052891343,
+    "remote_ci_passed": true,
+    "passed": true
+  },
+  "round_3_evidence_security_cost": {
+    "repository_hygiene_passed": true,
+    "files_scanned": 1093,
+    "sensitive_findings": 0,
+    "terraform_root_validate_passed": true,
+    "terraform_module_validate_passed": true,
+    "authenticated_aws_runtime": false,
+    "persistent_aws_resources_created": false,
+    "secret_values_created_or_read": 0,
+    "incremental_aws_resource_cost": 0,
+    "passed": true
+  },
+  "all_rounds_passed": true
+}

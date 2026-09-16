@@ -1,0 +1,525 @@
+﻿{
+    "table_info":  {
+                       "Records":  [
+                                       [
+                                           {
+                                               "stringValue":  "p09perf"
+                                           },
+                                           {
+                                               "stringValue":  "public"
+                                           },
+                                           {
+                                               "longValue":  107808
+                                           },
+                                           {
+                                               "stringValue":  "p9_baseline"
+                                           },
+                                           {
+                                               "stringValue":  "Y, AUTO(ENCODE)"
+                                           },
+                                           {
+                                               "stringValue":  "EVEN"
+                                           },
+                                           {
+                                               "stringValue":  "AUTO(SORTKEY)"
+                                           },
+                                           {
+                                               "longValue":  10
+                                           },
+                                           {
+                                               "isNull":  true
+                                           },
+                                           {
+                                               "longValue":  0
+                                           },
+                                           {
+                                               "longValue":  1152
+                                           },
+                                           {
+                                               "stringValue":  "0.0018"
+                                           },
+                                           {
+                                               "longValue":  0
+                                           },
+                                           {
+                                               "isNull":  true
+                                           },
+                                           {
+                                               "stringValue":  "0.00"
+                                           },
+                                           {
+                                               "stringValue":  "1000000"
+                                           },
+                                           {
+                                               "isNull":  true
+                                           },
+                                           {
+                                               "isNull":  true
+                                           },
+                                           {
+                                               "stringValue":  "1000000"
+                                           },
+                                           {
+                                               "isNull":  true
+                                           },
+                                           {
+                                               "isNull":  true
+                                           },
+                                           {
+                                               "stringValue":  "2026-09-12 23:25:06.289734"
+                                           }
+                                       ],
+                                       [
+                                           {
+                                               "stringValue":  "p09perf"
+                                           },
+                                           {
+                                               "stringValue":  "public"
+                                           },
+                                           {
+                                               "longValue":  107810
+                                           },
+                                           {
+                                               "stringValue":  "p9_tuned"
+                                           },
+                                           {
+                                               "stringValue":  "Y, AUTO(ENCODE)"
+                                           },
+                                           {
+                                               "stringValue":  "EVEN"
+                                           },
+                                           {
+                                               "stringValue":  "event_date"
+                                           },
+                                           {
+                                               "longValue":  10
+                                           },
+                                           {
+                                               "stringValue":  "none                            "
+                                           },
+                                           {
+                                               "longValue":  2
+                                           },
+                                           {
+                                               "longValue":  2304
+                                           },
+                                           {
+                                               "stringValue":  "0.0036"
+                                           },
+                                           {
+                                               "longValue":  0
+                                           },
+                                           {
+                                               "stringValue":  "0.00"
+                                           },
+                                           {
+                                               "stringValue":  "0.00"
+                                           },
+                                           {
+                                               "stringValue":  "1000000"
+                                           },
+                                           {
+                                               "stringValue":  "1.00"
+                                           },
+                                           {
+                                               "isNull":  true
+                                           },
+                                           {
+                                               "stringValue":  "1000000"
+                                           },
+                                           {
+                                               "isNull":  true
+                                           },
+                                           {
+                                               "stringValue":  "0.00"
+                                           },
+                                           {
+                                               "stringValue":  "2026-09-12 23:25:08.742374"
+                                           }
+                                       ]
+                                   ],
+                       "ColumnMetadata":  [
+                                              {
+                                                  "isCaseSensitive":  true,
+                                                  "isCurrency":  false,
+                                                  "isSigned":  false,
+                                                  "label":  "database",
+                                                  "name":  "database",
+                                                  "nullable":  1,
+                                                  "precision":  128,
+                                                  "scale":  0,
+                                                  "schemaName":  "",
+                                                  "tableName":  "",
+                                                  "typeName":  "varchar",
+                                                  "length":  0
+                                              },
+                                              {
+                                                  "isCaseSensitive":  true,
+                                                  "isCurrency":  false,
+                                                  "isSigned":  false,
+                                                  "label":  "schema",
+                                                  "name":  "schema",
+                                                  "nullable":  1,
+                                                  "precision":  128,
+                                                  "scale":  0,
+                                                  "schemaName":  "",
+                                                  "tableName":  "",
+                                                  "typeName":  "varchar",
+                                                  "length":  0
+                                              },
+                                              {
+                                                  "isCaseSensitive":  false,
+                                                  "isCurrency":  false,
+                                                  "isSigned":  false,
+                                                  "label":  "table_id",
+                                                  "name":  "table_id",
+                                                  "nullable":  1,
+                                                  "precision":  10,
+                                                  "scale":  0,
+                                                  "schemaName":  "",
+                                                  "tableName":  "",
+                                                  "typeName":  "oid",
+                                                  "length":  0
+                                              },
+                                              {
+                                                  "isCaseSensitive":  true,
+                                                  "isCurrency":  false,
+                                                  "isSigned":  false,
+                                                  "label":  "table",
+                                                  "name":  "table",
+                                                  "nullable":  1,
+                                                  "precision":  128,
+                                                  "scale":  0,
+                                                  "schemaName":  "",
+                                                  "tableName":  "",
+                                                  "typeName":  "varchar",
+                                                  "length":  0
+                                              },
+                                              {
+                                                  "isCaseSensitive":  true,
+                                                  "isCurrency":  false,
+                                                  "isSigned":  false,
+                                                  "label":  "encoded",
+                                                  "name":  "encoded",
+                                                  "nullable":  1,
+                                                  "precision":  15,
+                                                  "scale":  0,
+                                                  "schemaName":  "",
+                                                  "tableName":  "",
+                                                  "typeName":  "varchar",
+                                                  "length":  0
+                                              },
+                                              {
+                                                  "isCaseSensitive":  true,
+                                                  "isCurrency":  false,
+                                                  "isSigned":  false,
+                                                  "label":  "diststyle",
+                                                  "name":  "diststyle",
+                                                  "nullable":  1,
+                                                  "precision":  139,
+                                                  "scale":  0,
+                                                  "schemaName":  "",
+                                                  "tableName":  "",
+                                                  "typeName":  "varchar",
+                                                  "length":  0
+                                              },
+                                              {
+                                                  "isCaseSensitive":  true,
+                                                  "isCurrency":  false,
+                                                  "isSigned":  false,
+                                                  "label":  "sortkey1",
+                                                  "name":  "sortkey1",
+                                                  "nullable":  1,
+                                                  "precision":  143,
+                                                  "scale":  0,
+                                                  "schemaName":  "",
+                                                  "tableName":  "",
+                                                  "typeName":  "varchar",
+                                                  "length":  0
+                                              },
+                                              {
+                                                  "isCaseSensitive":  false,
+                                                  "isCurrency":  false,
+                                                  "isSigned":  true,
+                                                  "label":  "max_varchar",
+                                                  "name":  "max_varchar",
+                                                  "nullable":  1,
+                                                  "precision":  10,
+                                                  "scale":  0,
+                                                  "schemaName":  "",
+                                                  "tableName":  "",
+                                                  "typeName":  "int4",
+                                                  "length":  0
+                                              },
+                                              {
+                                                  "isCaseSensitive":  true,
+                                                  "isCurrency":  false,
+                                                  "isSigned":  false,
+                                                  "label":  "sortkey1_enc",
+                                                  "name":  "sortkey1_enc",
+                                                  "nullable":  1,
+                                                  "precision":  32,
+                                                  "scale":  0,
+                                                  "schemaName":  "",
+                                                  "tableName":  "",
+                                                  "typeName":  "bpchar",
+                                                  "length":  0
+                                              },
+                                              {
+                                                  "isCaseSensitive":  false,
+                                                  "isCurrency":  false,
+                                                  "isSigned":  true,
+                                                  "label":  "sortkey_num",
+                                                  "name":  "sortkey_num",
+                                                  "nullable":  1,
+                                                  "precision":  10,
+                                                  "scale":  0,
+                                                  "schemaName":  "",
+                                                  "tableName":  "",
+                                                  "typeName":  "int4",
+                                                  "length":  0
+                                              },
+                                              {
+                                                  "isCaseSensitive":  false,
+                                                  "isCurrency":  false,
+                                                  "isSigned":  true,
+                                                  "label":  "size",
+                                                  "name":  "size",
+                                                  "nullable":  1,
+                                                  "precision":  19,
+                                                  "scale":  0,
+                                                  "schemaName":  "",
+                                                  "tableName":  "",
+                                                  "typeName":  "int8",
+                                                  "length":  0
+                                              },
+                                              {
+                                                  "isCaseSensitive":  false,
+                                                  "isCurrency":  false,
+                                                  "isSigned":  true,
+                                                  "label":  "pct_used",
+                                                  "name":  "pct_used",
+                                                  "nullable":  1,
+                                                  "precision":  10,
+                                                  "scale":  4,
+                                                  "schemaName":  "",
+                                                  "tableName":  "",
+                                                  "typeName":  "numeric",
+                                                  "length":  0
+                                              },
+                                              {
+                                                  "isCaseSensitive":  false,
+                                                  "isCurrency":  false,
+                                                  "isSigned":  true,
+                                                  "label":  "empty",
+                                                  "name":  "empty",
+                                                  "nullable":  1,
+                                                  "precision":  19,
+                                                  "scale":  0,
+                                                  "schemaName":  "",
+                                                  "tableName":  "",
+                                                  "typeName":  "int8",
+                                                  "length":  0
+                                              },
+                                              {
+                                                  "isCaseSensitive":  false,
+                                                  "isCurrency":  false,
+                                                  "isSigned":  true,
+                                                  "label":  "unsorted",
+                                                  "name":  "unsorted",
+                                                  "nullable":  1,
+                                                  "precision":  5,
+                                                  "scale":  2,
+                                                  "schemaName":  "",
+                                                  "tableName":  "",
+                                                  "typeName":  "numeric",
+                                                  "length":  0
+                                              },
+                                              {
+                                                  "isCaseSensitive":  false,
+                                                  "isCurrency":  false,
+                                                  "isSigned":  true,
+                                                  "label":  "stats_off",
+                                                  "name":  "stats_off",
+                                                  "nullable":  1,
+                                                  "precision":  5,
+                                                  "scale":  2,
+                                                  "schemaName":  "",
+                                                  "tableName":  "",
+                                                  "typeName":  "numeric",
+                                                  "length":  0
+                                              },
+                                              {
+                                                  "isCaseSensitive":  false,
+                                                  "isCurrency":  false,
+                                                  "isSigned":  true,
+                                                  "label":  "tbl_rows",
+                                                  "name":  "tbl_rows",
+                                                  "nullable":  1,
+                                                  "precision":  38,
+                                                  "scale":  0,
+                                                  "schemaName":  "",
+                                                  "tableName":  "",
+                                                  "typeName":  "numeric",
+                                                  "length":  0
+                                              },
+                                              {
+                                                  "isCaseSensitive":  false,
+                                                  "isCurrency":  false,
+                                                  "isSigned":  true,
+                                                  "label":  "skew_sortkey1",
+                                                  "name":  "skew_sortkey1",
+                                                  "nullable":  1,
+                                                  "precision":  19,
+                                                  "scale":  2,
+                                                  "schemaName":  "",
+                                                  "tableName":  "",
+                                                  "typeName":  "numeric",
+                                                  "length":  0
+                                              },
+                                              {
+                                                  "isCaseSensitive":  false,
+                                                  "isCurrency":  false,
+                                                  "isSigned":  true,
+                                                  "label":  "skew_rows",
+                                                  "name":  "skew_rows",
+                                                  "nullable":  1,
+                                                  "precision":  19,
+                                                  "scale":  2,
+                                                  "schemaName":  "",
+                                                  "tableName":  "",
+                                                  "typeName":  "numeric",
+                                                  "length":  0
+                                              },
+                                              {
+                                                  "isCaseSensitive":  false,
+                                                  "isCurrency":  false,
+                                                  "isSigned":  true,
+                                                  "label":  "estimated_visible_rows",
+                                                  "name":  "estimated_visible_rows",
+                                                  "nullable":  1,
+                                                  "precision":  38,
+                                                  "scale":  0,
+                                                  "schemaName":  "",
+                                                  "tableName":  "",
+                                                  "typeName":  "numeric",
+                                                  "length":  0
+                                              },
+                                              {
+                                                  "isCaseSensitive":  true,
+                                                  "isCurrency":  false,
+                                                  "isSigned":  false,
+                                                  "label":  "risk_event",
+                                                  "name":  "risk_event",
+                                                  "nullable":  1,
+                                                  "precision":  65535,
+                                                  "scale":  0,
+                                                  "schemaName":  "",
+                                                  "tableName":  "",
+                                                  "typeName":  "varchar",
+                                                  "length":  0
+                                              },
+                                              {
+                                                  "isCaseSensitive":  false,
+                                                  "isCurrency":  false,
+                                                  "isSigned":  true,
+                                                  "label":  "vacuum_sort_benefit",
+                                                  "name":  "vacuum_sort_benefit",
+                                                  "nullable":  1,
+                                                  "precision":  12,
+                                                  "scale":  2,
+                                                  "schemaName":  "",
+                                                  "tableName":  "",
+                                                  "typeName":  "numeric",
+                                                  "length":  0
+                                              },
+                                              {
+                                                  "isCaseSensitive":  false,
+                                                  "isCurrency":  false,
+                                                  "isSigned":  false,
+                                                  "label":  "create_time",
+                                                  "name":  "create_time",
+                                                  "nullable":  1,
+                                                  "precision":  29,
+                                                  "scale":  6,
+                                                  "schemaName":  "",
+                                                  "tableName":  "",
+                                                  "typeName":  "timestamp",
+                                                  "length":  0
+                                              }
+                                          ],
+                       "TotalNumRows":  2
+                   },
+    "baseline_explain":  {
+                             "Records":  [
+                                             [
+                                                 {
+                                                     "stringValue":  "XN Aggregate  (cost=15195.01..15195.01 rows=1 width=8)"
+                                                 }
+                                             ],
+                                             [
+                                                 {
+                                                     "stringValue":  "  -\u003e  XN Seq Scan on p9_baseline  (cost=0.00..15000.00 rows=78005 width=8)"
+                                                 }
+                                             ],
+                                             [
+                                                 {
+                                                     "stringValue":  "        Filter: (((event_date)::text = \u00272026-09-01\u0027::text) AND (shop_id = 0))"
+                                                 }
+                                             ]
+                                         ],
+                             "ColumnMetadata":  [
+                                                    {
+                                                        "isCaseSensitive":  true,
+                                                        "isCurrency":  false,
+                                                        "isSigned":  false,
+                                                        "label":  "QUERY PLAN",
+                                                        "name":  "QUERY PLAN",
+                                                        "nullable":  1,
+                                                        "precision":  65535,
+                                                        "scale":  0,
+                                                        "schemaName":  "",
+                                                        "tableName":  "",
+                                                        "typeName":  "varchar",
+                                                        "length":  0
+                                                    }
+                                                ],
+                             "TotalNumRows":  3
+                         },
+    "tuned_explain":  {
+                          "Records":  [
+                                          [
+                                              {
+                                                  "stringValue":  "XN Aggregate  (cost=15158.86..15158.86 rows=1 width=8)"
+                                              }
+                                          ],
+                                          [
+                                              {
+                                                  "stringValue":  "  -\u003e  XN Seq Scan on p9_tuned  (cost=0.00..15000.00 rows=63543 width=8)"
+                                              }
+                                          ],
+                                          [
+                                              {
+                                                  "stringValue":  "        Filter: (((event_date)::text = \u00272026-09-01\u0027::text) AND (shop_id = 0))"
+                                              }
+                                          ]
+                                      ],
+                          "ColumnMetadata":  [
+                                                 {
+                                                     "isCaseSensitive":  true,
+                                                     "isCurrency":  false,
+                                                     "isSigned":  false,
+                                                     "label":  "QUERY PLAN",
+                                                     "name":  "QUERY PLAN",
+                                                     "nullable":  1,
+                                                     "precision":  65535,
+                                                     "scale":  0,
+                                                     "schemaName":  "",
+                                                     "tableName":  "",
+                                                     "typeName":  "varchar",
+                                                     "length":  0
+                                                 }
+                                             ],
+                          "TotalNumRows":  3
+                      }
+}

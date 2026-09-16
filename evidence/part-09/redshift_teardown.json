@@ -1,0 +1,10 @@
+{
+    "workgroup_absent":  true,
+    "namespace_absent":  true,
+    "role_absent":  true,
+    "objects_remaining":  0,
+    "cleanup_errors":  [
+
+                       ],
+    "passed":  true
+}

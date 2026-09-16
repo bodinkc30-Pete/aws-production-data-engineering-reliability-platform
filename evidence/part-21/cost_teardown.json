@@ -1,0 +1,10 @@
+{
+    "teardown_required":  false,
+    "passed":  true,
+    "dynamodb_tables_created":  0,
+    "persistent_resources_created":  false,
+    "aws_runtime_status":  "NOT_RUN_SESSION_EXPIRED_COST_NOT_APPROVED",
+    "aws_identity_exit_code":  255,
+    "part":  21,
+    "incremental_aws_cost":  0
+}

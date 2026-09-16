@@ -1,0 +1,9 @@
+{
+  "part": 25,
+  "dbt_project_valid": true,
+  "manifest_lineage_valid": true,
+  "failure_lab_valid": true,
+  "ci_gate_present": true,
+  "errors": [],
+  "passed": true
+}

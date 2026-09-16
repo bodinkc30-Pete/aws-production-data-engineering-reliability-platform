@@ -1,0 +1,13 @@
+{
+  "project": "P09",
+  "sources": [
+    {"name":"ecommerce","datasets":["orders","products","shop_daily","campaign_daily","creators","live_sessions","creator_payments"],"classification":"portfolio-safe-synthetic"},
+    {"name":"vending","datasets":["vending_machines","vending_sales","machine_events","machine_inventory"],"classification":"synthetic"},
+    {"name":"financial","datasets":["customers","accounts","merchants","transactions","card_transactions","payments","settlements","account_balances_daily","deposits","loans","loan_repayments"],"classification":"synthetic"},
+    {"name":"truth-preservation","datasets":["semantic_states"],"classification":"synthetic-test"}
+  ],
+  "raw_fidelity": "Preserve source values and missingness; no destructive imputation in raw/bronze.",
+  "audit_metadata": ["source","run_id","ingested_at","object_key"],
+  "custom_domain_required": false,
+  "route53_required": false
+}

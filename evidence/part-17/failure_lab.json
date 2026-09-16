@@ -1,0 +1,63 @@
+{
+  "part": 17,
+  "runtime": "deterministic_simulation",
+  "trace": [
+    {
+      "event_id": "first",
+      "receive_count": 1,
+      "status": "PROCESSED",
+      "reason": null
+    },
+    {
+      "event_id": "duplicate-envelope",
+      "receive_count": 1,
+      "status": "DUPLICATE_IGNORED",
+      "reason": null
+    },
+    {
+      "event_id": "out-of-order",
+      "receive_count": 1,
+      "status": "STALE_IGNORED",
+      "reason": null
+    },
+    {
+      "event_id": "transient",
+      "receive_count": 1,
+      "status": "RETRY",
+      "reason": "temporary_downstream_failure"
+    },
+    {
+      "event_id": "transient-redelivery",
+      "receive_count": 2,
+      "status": "PROCESSED",
+      "reason": null
+    },
+    {
+      "event_id": "poison",
+      "receive_count": 5,
+      "status": "DLQ",
+      "reason": "bucket_key_sequencer_required"
+    }
+  ],
+  "queue_metrics": {
+    "received": 6,
+    "processed": 2,
+    "duplicate": 1,
+    "stale": 1,
+    "retry": 1,
+    "dlq": 1
+  },
+  "expected_metrics": {
+    "received": 6,
+    "processed": 2,
+    "duplicate": 1,
+    "stale": 1,
+    "retry": 1,
+    "dlq": 1
+  },
+  "idempotency_proved": true,
+  "out_of_order_proved": true,
+  "transient_retry_proved": true,
+  "poison_to_dlq_proved": true,
+  "passed": true
+}

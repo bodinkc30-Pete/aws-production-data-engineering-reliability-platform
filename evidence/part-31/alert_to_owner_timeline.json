@@ -1,0 +1,27 @@
+[
+  {
+    "at_ms": 0,
+    "state": "EVENT_ACCEPTED",
+    "event_id": "evt-timeline"
+  },
+  {
+    "at_ms": 20,
+    "state": "SEVERITY_CLASSIFIED",
+    "severity": "SEV3"
+  },
+  {
+    "at_ms": 40,
+    "state": "OWNER_ASSIGNED",
+    "owner": "data-platform-oncall"
+  },
+  {
+    "at_ms": 60,
+    "state": "RUNBOOK_ATTACHED",
+    "runbook": "runbooks/freshness-breach.md"
+  },
+  {
+    "at_ms": 80,
+    "state": "SNS_ROUTE_READY",
+    "topic": "sns:p09-incidents-warning"
+  }
+]

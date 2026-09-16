@@ -1,0 +1,38 @@
+{
+  "part": 18,
+  "status": "CLOSED",
+  "portfolio_claim": "Local-compatible Kinesis reliability engineering plus deterministic failure simulation and remote CI proof",
+  "round_1_requirements_structure": {
+    "partition_key_strategy_present": true,
+    "checkpointing_present": true,
+    "replay_window_bounded": true,
+    "late_event_handling_present": true,
+    "hot_shard_detection_present": true,
+    "consumer_recovery_present": true,
+    "passed": true
+  },
+  "round_2_runtime_tests_failure_behavior": {
+    "part18_tests_passed": 16,
+    "full_regression_passed": 236,
+    "duplicate_event_proved": true,
+    "late_event_proved": true,
+    "consumer_crash_recovery_proved": true,
+    "hot_partition_proved": true,
+    "checkpoint_loss_replay_proved": true,
+    "remote_ci_run": 34858353712,
+    "remote_ci_passed": true,
+    "passed": true
+  },
+  "round_3_evidence_security_cost": {
+    "repository_hygiene_passed": true,
+    "sensitive_findings": 0,
+    "terraform_fmt_validate_passed": true,
+    "persistent_aws_resources_created": false,
+    "authenticated_aws_runtime_claimed": false,
+    "bounded_retention_hours": 24,
+    "incremental_aws_cost": 0,
+    "terraform_setup_action": "hashicorp/setup-terraform@v4",
+    "passed": true
+  },
+  "all_rounds_passed": true
+}

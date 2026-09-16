@@ -1,0 +1,37 @@
+{
+  "part": 19,
+  "status": "CLOSED",
+  "portfolio_claim": "Local-compatible CDC behavior plus validated AWS DMS design",
+  "round_1_requirements_structure": {
+    "source_target_contract_present": true,
+    "insert_update_delete_supported": true,
+    "checkpoint_restart_present": true,
+    "schema_change_policy_present": true,
+    "reconciliation_present": true,
+    "passed": true
+  },
+  "round_2_runtime_tests_failure_behavior": {
+    "part19_tests_passed": 13,
+    "full_regression_passed": 249,
+    "connection_loss_tested": true,
+    "duplicate_change_tested": true,
+    "missed_delete_tested": true,
+    "restart_from_checkpoint_tested": true,
+    "schema_evolution_tested": true,
+    "remote_ci_run": 34867388809,
+    "remote_ci_passed": true,
+    "passed": true
+  },
+  "round_3_evidence_security_cost": {
+    "repository_hygiene_passed": true,
+    "sensitive_findings": 0,
+    "terraform_root_valid": true,
+    "terraform_dms_module_valid": true,
+    "secrets_reference_only": true,
+    "persistent_aws_resources_created": false,
+    "authenticated_dms_runtime_claimed": false,
+    "incremental_aws_cost": 0,
+    "passed": true
+  },
+  "all_rounds_passed": true
+}

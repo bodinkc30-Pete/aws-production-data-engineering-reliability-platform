@@ -1,0 +1,54 @@
+{
+    "Crawler": {
+        "Name": "p09-bronze-crawler",
+        "Role": "p09-dev-glue-role",
+        "Targets": {
+            "S3Targets": [
+                {
+                    "Path": "s3://REDACTED_PROJECT_BUCKET/bronze/",
+                    "Exclusions": [
+                        "**/.keep",
+                        "**/_metrics/**"
+                    ],
+                    "SampleSize": 1
+                }
+            ],
+            "JdbcTargets": [],
+            "MongoDBTargets": [],
+            "DynamoDBTargets": [],
+            "CatalogTargets": [],
+            "DeltaTargets": [],
+            "IcebergTargets": [],
+            "HudiTargets": []
+        },
+        "DatabaseName": "p09_de_reliability",
+        "Classifiers": [],
+        "RecrawlPolicy": {
+            "RecrawlBehavior": "CRAWL_EVERYTHING"
+        },
+        "SchemaChangePolicy": {
+            "UpdateBehavior": "UPDATE_IN_DATABASE",
+            "DeleteBehavior": "LOG"
+        },
+        "LineageConfiguration": {
+            "CrawlerLineageSettings": "ENABLE"
+        },
+        "State": "READY",
+        "TablePrefix": "bronze_",
+        "CrawlElapsedTime": 0,
+        "CreationTime": "2026-09-11T08:25:02+07:00",
+        "LastUpdated": "2026-09-11T08:34:29+07:00",
+        "LastCrawl": {
+            "Status": "SUCCEEDED",
+            "LogGroup": "/aws-glue/crawlers",
+            "LogStream": "p09-bronze-crawler",
+            "MessagePrefix": "5e023ed6-ffad-47ea-a0d1-0662149f8006",
+            "StartTime": "2026-09-11T08:25:03+07:00"
+        },
+        "Version": 2,
+        "LakeFormationConfiguration": {
+            "UseLakeFormationCredentials": false,
+            "AccountId": ""
+        }
+    }
+}

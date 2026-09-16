@@ -1,0 +1,22 @@
+{
+  "Sqls": [
+    "delete from core.fact_loan_repayment;",
+    "delete from core.fact_loan;",
+    "delete from core.fact_deposit_balance;",
+    "delete from core.fact_account_balance_daily;",
+    "delete from core.fact_settlement;",
+    "delete from core.fact_payment;",
+    "delete from core.fact_card_transaction;",
+    "delete from core.fact_transaction;",
+    "delete from core.fact_creator_payment;",
+    "delete from core.fact_inventory_movement;",
+    "delete from core.fact_vending_event;",
+    "delete from core.fact_vending_sale;"
+  ],
+  "Database": "p09db",
+  "WorkgroupName": "p09-dev-wg",
+  "StatementName": "p09-part4-transform-01",
+  "ClientToken": "ed56c9c0cc0f464297ce6d93b8698c63",
+  "ExecutionMode": "TRANSACTION",
+  "ResultFormat": "JSON"
+}

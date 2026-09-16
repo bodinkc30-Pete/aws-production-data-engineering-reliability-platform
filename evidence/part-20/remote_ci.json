@@ -1,0 +1,17 @@
+{
+    "part":  20,
+    "run_id":  34874170722,
+    "branch":  "part20-schema-proof",
+    "head_sha":  "f8a44acae33859e981e1116334b43b6063acc73f",
+    "overall_conclusion":  "success",
+    "schema_contract_policy":  "success",
+    "regression":  "success",
+    "terraform_validate":  "success",
+    "repository_hygiene":  "success",
+    "dms_cdc_policy":  "success",
+    "streaming_reliability_policy":  "success",
+    "oidc_claim_proof":  "success",
+    "terraform_authenticated":  "skipped",
+    "authenticated_aws_runtime":  false,
+    "aws_runtime_status":  "NOT_RUN_SESSION_EXPIRED_COST_NOT_APPROVED"
+}

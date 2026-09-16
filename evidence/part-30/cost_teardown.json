@@ -1,0 +1,10 @@
+﻿{
+    "part":  30,
+    "aws_identity_exit_code":  255,
+    "authenticated_aws_runtime":  false,
+    "persistent_resources_created":  false,
+    "observability_resources_created":  0,
+    "incremental_aws_resource_cost":  0,
+    "teardown_required":  false,
+    "passed":  true
+}

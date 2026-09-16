@@ -1,0 +1,17 @@
+{
+  "pytest_tests": 67,
+  "pytest_failures": 0,
+  "pytest_errors": 0,
+  "pytest_skipped": 0,
+  "golden_contracts_passed": 23,
+  "golden_contracts_total": 23,
+  "negative_fixtures_total": 15,
+  "expected_failures_detected": 14,
+  "valid_optional_cases_passed": 1,
+  "missed_failures": 0,
+  "regression_passed": true,
+  "uat_passed": true,
+  "sql_validation_evidence_backed": true,
+  "initial_collection_failure_preserved": true,
+  "passed": true
+}

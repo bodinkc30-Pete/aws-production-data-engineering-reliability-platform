@@ -1,0 +1,1416 @@
+{
+  "run_events": [
+    {
+      "eventTime": "2026-09-15T18:41:44.315205Z",
+      "producer": "https://github.com/bodinkc30-Pete/project-09-aws-production-data-engineering-reliability-platform",
+      "schemaURL": "https://openlineage.io/spec/2-0-2/OpenLineage.json#/$defs/RunEvent",
+      "run": {
+        "runId": "ad3ef1b3-d21d-5517-bbd5-bda0222ee1ef",
+        "facets": {}
+      },
+      "job": {
+        "namespace": "p09://dbt/jobs",
+        "name": "model.p09_analytics.fct_orders",
+        "facets": {
+          "lineage": {
+            "_producer": "https://github.com/bodinkc30-Pete/project-09-aws-production-data-engineering-reliability-platform",
+            "_schemaURL": "https://openlineage.io/spec/facets/1-0-0/LineageFacet.json#/$defs/LineageJobFacet",
+            "entries": [
+              {
+                "namespace": "p09://analytics",
+                "name": "marts.fct_orders",
+                "type": "DATASET",
+                "inputs": [
+                  {
+                    "namespace": "p09://analytics",
+                    "name": "intermediate.int_order_enriched",
+                    "type": "DATASET"
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "eventType": "COMPLETE",
+      "inputs": [
+        {
+          "namespace": "p09://analytics",
+          "name": "intermediate.int_order_enriched",
+          "facets": {
+            "ownership": {
+              "_producer": "https://github.com/bodinkc30-Pete/project-09-aws-production-data-engineering-reliability-platform",
+              "_schemaURL": "https://openlineage.io/spec/facets/1-0-0/OwnershipDatasetFacet.json",
+              "owners": [
+                {
+                  "name": "data-engineering",
+                  "type": "MAINTAINER"
+                }
+              ]
+            }
+          },
+          "inputFacets": {}
+        }
+      ],
+      "outputs": [
+        {
+          "namespace": "p09://analytics",
+          "name": "marts.fct_orders",
+          "facets": {
+            "ownership": {
+              "_producer": "https://github.com/bodinkc30-Pete/project-09-aws-production-data-engineering-reliability-platform",
+              "_schemaURL": "https://openlineage.io/spec/facets/1-0-0/OwnershipDatasetFacet.json",
+              "owners": [
+                {
+                  "name": "analytics-engineering",
+                  "type": "MAINTAINER"
+                }
+              ]
+            },
+            "lineage": {
+              "_producer": "https://github.com/bodinkc30-Pete/project-09-aws-production-data-engineering-reliability-platform",
+              "_schemaURL": "https://openlineage.io/spec/facets/1-0-0/LineageFacet.json#/$defs/LineageDatasetFacet",
+              "inputs": [
+                {
+                  "namespace": "p09://analytics",
+                  "name": "intermediate.int_order_enriched",
+                  "type": "DATASET"
+                }
+              ],
+              "fields": {
+                "order_id": {
+                  "inputs": [
+                    {
+                      "namespace": "p09://analytics",
+                      "name": "intermediate.int_order_enriched",
+                      "type": "DATASET",
+                      "field": "order_id",
+                      "transformations": [
+                        {
+                          "type": "DIRECT",
+                          "subtype": "IDENTITY",
+                          "masking": false
+                        }
+                      ]
+                    }
+                  ]
+                },
+                "customer_id": {
+                  "inputs": [
+                    {
+                      "namespace": "p09://analytics",
+                      "name": "intermediate.int_order_enriched",
+                      "type": "DATASET",
+                      "field": "customer_id",
+                      "transformations": [
+                        {
+                          "type": "DIRECT",
+                          "subtype": "IDENTITY",
+                          "masking": false
+                        }
+                      ]
+                    }
+                  ]
+                },
+                "customer_name": {
+                  "inputs": [
+                    {
+                      "namespace": "p09://analytics",
+                      "name": "intermediate.int_order_enriched",
+                      "type": "DATASET",
+                      "field": "customer_name",
+                      "transformations": [
+                        {
+                          "type": "DIRECT",
+                          "subtype": "IDENTITY",
+                          "masking": false
+                        }
+                      ]
+                    }
+                  ]
+                },
+                "region": {
+                  "inputs": [
+                    {
+                      "namespace": "p09://analytics",
+                      "name": "intermediate.int_order_enriched",
+                      "type": "DATASET",
+                      "field": "region",
+                      "transformations": [
+                        {
+                          "type": "DIRECT",
+                          "subtype": "IDENTITY",
+                          "masking": false
+                        }
+                      ]
+                    }
+                  ]
+                },
+                "order_date": {
+                  "inputs": [
+                    {
+                      "namespace": "p09://analytics",
+                      "name": "intermediate.int_order_enriched",
+                      "type": "DATASET",
+                      "field": "order_date",
+                      "transformations": [
+                        {
+                          "type": "DIRECT",
+                          "subtype": "IDENTITY",
+                          "masking": false
+                        }
+                      ]
+                    }
+                  ]
+                },
+                "amount": {
+                  "inputs": [
+                    {
+                      "namespace": "p09://analytics",
+                      "name": "intermediate.int_order_enriched",
+                      "type": "DATASET",
+                      "field": "amount",
+                      "transformations": [
+                        {
+                          "type": "DIRECT",
+                          "subtype": "IDENTITY",
+                          "masking": false
+                        }
+                      ]
+                    }
+                  ]
+                },
+                "status": {
+                  "inputs": [
+                    {
+                      "namespace": "p09://analytics",
+                      "name": "intermediate.int_order_enriched",
+                      "type": "DATASET",
+                      "field": "status",
+                      "transformations": [
+                        {
+                          "type": "DIRECT",
+                          "subtype": "IDENTITY",
+                          "masking": false
+                        }
+                      ]
+                    }
+                  ]
+                },
+                "paid_amount": {
+                  "inputs": [
+                    {
+                      "namespace": "p09://analytics",
+                      "name": "intermediate.int_order_enriched",
+                      "type": "DATASET",
+                      "field": "paid_amount",
+                      "transformations": [
+                        {
+                          "type": "DIRECT",
+                          "subtype": "IDENTITY",
+                          "masking": false
+                        }
+                      ]
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          "outputFacets": {}
+        }
+      ]
+    },
+    {
+      "eventTime": "2026-09-15T18:41:44.315205Z",
+      "producer": "https://github.com/bodinkc30-Pete/project-09-aws-production-data-engineering-reliability-platform",
+      "schemaURL": "https://openlineage.io/spec/2-0-2/OpenLineage.json#/$defs/RunEvent",
+      "run": {
+        "runId": "983c5379-ba8b-5af0-b9c4-43f39e403bf7",
+        "facets": {}
+      },
+      "job": {
+        "namespace": "p09://dbt/jobs",
+        "name": "model.p09_analytics.int_order_enriched",
+        "facets": {
+          "lineage": {
+            "_producer": "https://github.com/bodinkc30-Pete/project-09-aws-production-data-engineering-reliability-platform",
+            "_schemaURL": "https://openlineage.io/spec/facets/1-0-0/LineageFacet.json#/$defs/LineageJobFacet",
+            "entries": [
+              {
+                "namespace": "p09://analytics",
+                "name": "intermediate.int_order_enriched",
+                "type": "DATASET",
+                "inputs": [
+                  {
+                    "namespace": "p09://analytics",
+                    "name": "staging.stg_customers",
+                    "type": "DATASET"
+                  },
+                  {
+                    "namespace": "p09://analytics",
+                    "name": "staging.stg_orders",
+                    "type": "DATASET"
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "eventType": "COMPLETE",
+      "inputs": [
+        {
+          "namespace": "p09://analytics",
+          "name": "staging.stg_customers",
+          "facets": {
+            "ownership": {
+              "_producer": "https://github.com/bodinkc30-Pete/project-09-aws-production-data-engineering-reliability-platform",
+              "_schemaURL": "https://openlineage.io/spec/facets/1-0-0/OwnershipDatasetFacet.json",
+              "owners": [
+                {
+                  "name": "data-engineering",
+                  "type": "MAINTAINER"
+                }
+              ]
+            }
+          },
+          "inputFacets": {}
+        },
+        {
+          "namespace": "p09://analytics",
+          "name": "staging.stg_orders",
+          "facets": {
+            "ownership": {
+              "_producer": "https://github.com/bodinkc30-Pete/project-09-aws-production-data-engineering-reliability-platform",
+              "_schemaURL": "https://openlineage.io/spec/facets/1-0-0/OwnershipDatasetFacet.json",
+              "owners": [
+                {
+                  "name": "data-engineering",
+                  "type": "MAINTAINER"
+                }
+              ]
+            }
+          },
+          "inputFacets": {}
+        }
+      ],
+      "outputs": [
+        {
+          "namespace": "p09://analytics",
+          "name": "intermediate.int_order_enriched",
+          "facets": {
+            "ownership": {
+              "_producer": "https://github.com/bodinkc30-Pete/project-09-aws-production-data-engineering-reliability-platform",
+              "_schemaURL": "https://openlineage.io/spec/facets/1-0-0/OwnershipDatasetFacet.json",
+              "owners": [
+                {
+                  "name": "data-engineering",
+                  "type": "MAINTAINER"
+                }
+              ]
+            },
+            "lineage": {
+              "_producer": "https://github.com/bodinkc30-Pete/project-09-aws-production-data-engineering-reliability-platform",
+              "_schemaURL": "https://openlineage.io/spec/facets/1-0-0/LineageFacet.json#/$defs/LineageDatasetFacet",
+              "inputs": [
+                {
+                  "namespace": "p09://analytics",
+                  "name": "staging.stg_customers",
+                  "type": "DATASET"
+                },
+                {
+                  "namespace": "p09://analytics",
+                  "name": "staging.stg_orders",
+                  "type": "DATASET"
+                }
+              ],
+              "fields": {
+                "order_id": {
+                  "inputs": [
+                    {
+                      "namespace": "p09://analytics",
+                      "name": "staging.stg_orders",
+                      "type": "DATASET",
+                      "field": "order_id",
+                      "transformations": [
+                        {
+                          "type": "DIRECT",
+                          "subtype": "IDENTITY",
+                          "masking": false
+                        }
+                      ]
+                    }
+                  ]
+                },
+                "customer_id": {
+                  "inputs": [
+                    {
+                      "namespace": "p09://analytics",
+                      "name": "staging.stg_orders",
+                      "type": "DATASET",
+                      "field": "customer_id",
+                      "transformations": [
+                        {
+                          "type": "DIRECT",
+                          "subtype": "IDENTITY",
+                          "masking": false
+                        }
+                      ]
+                    },
+                    {
+                      "namespace": "p09://analytics",
+                      "name": "staging.stg_customers",
+                      "type": "DATASET",
+                      "field": "customer_id",
+                      "transformations": [
+                        {
+                          "type": "INDIRECT",
+                          "subtype": "JOIN",
+                          "masking": false
+                        }
+                      ]
+                    }
+                  ]
+                },
+                "order_ts": {
+                  "inputs": [
+                    {
+                      "namespace": "p09://analytics",
+                      "name": "staging.stg_orders",
+                      "type": "DATASET",
+                      "field": "order_ts",
+                      "transformations": [
+                        {
+                          "type": "DIRECT",
+                          "subtype": "IDENTITY",
+                          "masking": false
+                        }
+                      ]
+                    }
+                  ]
+                },
+                "order_date": {
+                  "inputs": [
+                    {
+                      "namespace": "p09://analytics",
+                      "name": "staging.stg_orders",
+                      "type": "DATASET",
+                      "field": "order_ts",
+                      "transformations": [
+                        {
+                          "type": "DIRECT",
+                          "subtype": "CAST",
+                          "masking": false
+                        }
+                      ]
+                    }
+                  ]
+                },
+                "amount": {
+                  "inputs": [
+                    {
+                      "namespace": "p09://analytics",
+                      "name": "staging.stg_orders",
+                      "type": "DATASET",
+                      "field": "amount",
+                      "transformations": [
+                        {
+                          "type": "DIRECT",
+                          "subtype": "IDENTITY",
+                          "masking": false
+                        }
+                      ]
+                    }
+                  ]
+                },
+                "paid_amount": {
+                  "inputs": [
+                    {
+                      "namespace": "p09://analytics",
+                      "name": "staging.stg_orders",
+                      "type": "DATASET",
+                      "field": "amount",
+                      "transformations": [
+                        {
+                          "type": "INDIRECT",
+                          "subtype": "CONDITIONAL",
+                          "masking": false
+                        }
+                      ]
+                    },
+                    {
+                      "namespace": "p09://analytics",
+                      "name": "staging.stg_orders",
+                      "type": "DATASET",
+                      "field": "status",
+                      "transformations": [
+                        {
+                          "type": "INDIRECT",
+                          "subtype": "CONDITIONAL",
+                          "masking": false
+                        }
+                      ]
+                    }
+                  ]
+                },
+                "status": {
+                  "inputs": [
+                    {
+                      "namespace": "p09://analytics",
+                      "name": "staging.stg_orders",
+                      "type": "DATASET",
+                      "field": "status",
+                      "transformations": [
+                        {
+                          "type": "DIRECT",
+                          "subtype": "IDENTITY",
+                          "masking": false
+                        }
+                      ]
+                    }
+                  ]
+                },
+                "customer_name": {
+                  "inputs": [
+                    {
+                      "namespace": "p09://analytics",
+                      "name": "staging.stg_customers",
+                      "type": "DATASET",
+                      "field": "customer_name",
+                      "transformations": [
+                        {
+                          "type": "DIRECT",
+                          "subtype": "IDENTITY",
+                          "masking": false
+                        }
+                      ]
+                    }
+                  ]
+                },
+                "region": {
+                  "inputs": [
+                    {
+                      "namespace": "p09://analytics",
+                      "name": "staging.stg_customers",
+                      "type": "DATASET",
+                      "field": "region",
+                      "transformations": [
+                        {
+                          "type": "DIRECT",
+                          "subtype": "IDENTITY",
+                          "masking": false
+                        }
+                      ]
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          "outputFacets": {}
+        }
+      ]
+    },
+    {
+      "eventTime": "2026-09-15T18:41:44.315205Z",
+      "producer": "https://github.com/bodinkc30-Pete/project-09-aws-production-data-engineering-reliability-platform",
+      "schemaURL": "https://openlineage.io/spec/2-0-2/OpenLineage.json#/$defs/RunEvent",
+      "run": {
+        "runId": "2a14d51b-7633-585c-bbf1-3ed79a4d7dfa",
+        "facets": {}
+      },
+      "job": {
+        "namespace": "p09://dbt/jobs",
+        "name": "model.p09_analytics.stg_customers",
+        "facets": {
+          "lineage": {
+            "_producer": "https://github.com/bodinkc30-Pete/project-09-aws-production-data-engineering-reliability-platform",
+            "_schemaURL": "https://openlineage.io/spec/facets/1-0-0/LineageFacet.json#/$defs/LineageJobFacet",
+            "entries": [
+              {
+                "namespace": "p09://analytics",
+                "name": "staging.stg_customers",
+                "type": "DATASET",
+                "inputs": [
+                  {
+                    "namespace": "p09://analytics",
+                    "name": "raw.raw_customers",
+                    "type": "DATASET"
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "eventType": "COMPLETE",
+      "inputs": [
+        {
+          "namespace": "p09://analytics",
+          "name": "raw.raw_customers",
+          "facets": {
+            "ownership": {
+              "_producer": "https://github.com/bodinkc30-Pete/project-09-aws-production-data-engineering-reliability-platform",
+              "_schemaURL": "https://openlineage.io/spec/facets/1-0-0/OwnershipDatasetFacet.json",
+              "owners": [
+                {
+                  "name": "source-system-owner",
+                  "type": "MAINTAINER"
+                }
+              ]
+            }
+          },
+          "inputFacets": {}
+        }
+      ],
+      "outputs": [
+        {
+          "namespace": "p09://analytics",
+          "name": "staging.stg_customers",
+          "facets": {
+            "ownership": {
+              "_producer": "https://github.com/bodinkc30-Pete/project-09-aws-production-data-engineering-reliability-platform",
+              "_schemaURL": "https://openlineage.io/spec/facets/1-0-0/OwnershipDatasetFacet.json",
+              "owners": [
+                {
+                  "name": "data-engineering",
+                  "type": "MAINTAINER"
+                }
+              ]
+            },
+            "lineage": {
+              "_producer": "https://github.com/bodinkc30-Pete/project-09-aws-production-data-engineering-reliability-platform",
+              "_schemaURL": "https://openlineage.io/spec/facets/1-0-0/LineageFacet.json#/$defs/LineageDatasetFacet",
+              "inputs": [
+                {
+                  "namespace": "p09://analytics",
+                  "name": "raw.raw_customers",
+                  "type": "DATASET"
+                }
+              ],
+              "fields": {
+                "customer_id": {
+                  "inputs": [
+                    {
+                      "namespace": "p09://analytics",
+                      "name": "raw.raw_customers",
+                      "type": "DATASET",
+                      "field": "customer_id",
+                      "transformations": [
+                        {
+                          "type": "DIRECT",
+                          "subtype": "IDENTITY",
+                          "masking": false
+                        }
+                      ]
+                    }
+                  ]
+                },
+                "customer_name": {
+                  "inputs": [
+                    {
+                      "namespace": "p09://analytics",
+                      "name": "raw.raw_customers",
+                      "type": "DATASET",
+                      "field": "customer_name",
+                      "transformations": [
+                        {
+                          "type": "DIRECT",
+                          "subtype": "NORMALIZE",
+                          "masking": false
+                        }
+                      ]
+                    }
+                  ]
+                },
+                "region": {
+                  "inputs": [
+                    {
+                      "namespace": "p09://analytics",
+                      "name": "raw.raw_customers",
+                      "type": "DATASET",
+                      "field": "region",
+                      "transformations": [
+                        {
+                          "type": "DIRECT",
+                          "subtype": "NORMALIZE",
+                          "masking": false
+                        }
+                      ]
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          "outputFacets": {}
+        }
+      ]
+    },
+    {
+      "eventTime": "2026-09-15T18:41:44.315205Z",
+      "producer": "https://github.com/bodinkc30-Pete/project-09-aws-production-data-engineering-reliability-platform",
+      "schemaURL": "https://openlineage.io/spec/2-0-2/OpenLineage.json#/$defs/RunEvent",
+      "run": {
+        "runId": "394e7143-4999-53bf-a48d-b62e40c44563",
+        "facets": {}
+      },
+      "job": {
+        "namespace": "p09://dbt/jobs",
+        "name": "model.p09_analytics.stg_orders",
+        "facets": {
+          "lineage": {
+            "_producer": "https://github.com/bodinkc30-Pete/project-09-aws-production-data-engineering-reliability-platform",
+            "_schemaURL": "https://openlineage.io/spec/facets/1-0-0/LineageFacet.json#/$defs/LineageJobFacet",
+            "entries": [
+              {
+                "namespace": "p09://analytics",
+                "name": "staging.stg_orders",
+                "type": "DATASET",
+                "inputs": [
+                  {
+                    "namespace": "p09://analytics",
+                    "name": "raw.raw_orders",
+                    "type": "DATASET"
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "eventType": "COMPLETE",
+      "inputs": [
+        {
+          "namespace": "p09://analytics",
+          "name": "raw.raw_orders",
+          "facets": {
+            "ownership": {
+              "_producer": "https://github.com/bodinkc30-Pete/project-09-aws-production-data-engineering-reliability-platform",
+              "_schemaURL": "https://openlineage.io/spec/facets/1-0-0/OwnershipDatasetFacet.json",
+              "owners": [
+                {
+                  "name": "source-system-owner",
+                  "type": "MAINTAINER"
+                }
+              ]
+            }
+          },
+          "inputFacets": {}
+        }
+      ],
+      "outputs": [
+        {
+          "namespace": "p09://analytics",
+          "name": "staging.stg_orders",
+          "facets": {
+            "ownership": {
+              "_producer": "https://github.com/bodinkc30-Pete/project-09-aws-production-data-engineering-reliability-platform",
+              "_schemaURL": "https://openlineage.io/spec/facets/1-0-0/OwnershipDatasetFacet.json",
+              "owners": [
+                {
+                  "name": "data-engineering",
+                  "type": "MAINTAINER"
+                }
+              ]
+            },
+            "lineage": {
+              "_producer": "https://github.com/bodinkc30-Pete/project-09-aws-production-data-engineering-reliability-platform",
+              "_schemaURL": "https://openlineage.io/spec/facets/1-0-0/LineageFacet.json#/$defs/LineageDatasetFacet",
+              "inputs": [
+                {
+                  "namespace": "p09://analytics",
+                  "name": "raw.raw_orders",
+                  "type": "DATASET"
+                }
+              ],
+              "fields": {
+                "order_id": {
+                  "inputs": [
+                    {
+                      "namespace": "p09://analytics",
+                      "name": "raw.raw_orders",
+                      "type": "DATASET",
+                      "field": "order_id",
+                      "transformations": [
+                        {
+                          "type": "DIRECT",
+                          "subtype": "IDENTITY",
+                          "masking": false
+                        }
+                      ]
+                    }
+                  ]
+                },
+                "customer_id": {
+                  "inputs": [
+                    {
+                      "namespace": "p09://analytics",
+                      "name": "raw.raw_orders",
+                      "type": "DATASET",
+                      "field": "customer_id",
+                      "transformations": [
+                        {
+                          "type": "DIRECT",
+                          "subtype": "IDENTITY",
+                          "masking": false
+                        }
+                      ]
+                    }
+                  ]
+                },
+                "order_ts": {
+                  "inputs": [
+                    {
+                      "namespace": "p09://analytics",
+                      "name": "raw.raw_orders",
+                      "type": "DATASET",
+                      "field": "order_ts",
+                      "transformations": [
+                        {
+                          "type": "DIRECT",
+                          "subtype": "CAST",
+                          "masking": false
+                        }
+                      ]
+                    }
+                  ]
+                },
+                "amount": {
+                  "inputs": [
+                    {
+                      "namespace": "p09://analytics",
+                      "name": "raw.raw_orders",
+                      "type": "DATASET",
+                      "field": "amount",
+                      "transformations": [
+                        {
+                          "type": "DIRECT",
+                          "subtype": "CAST",
+                          "masking": false
+                        }
+                      ]
+                    }
+                  ]
+                },
+                "status": {
+                  "inputs": [
+                    {
+                      "namespace": "p09://analytics",
+                      "name": "raw.raw_orders",
+                      "type": "DATASET",
+                      "field": "status",
+                      "transformations": [
+                        {
+                          "type": "DIRECT",
+                          "subtype": "NORMALIZE",
+                          "masking": false
+                        }
+                      ]
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          "outputFacets": {}
+        }
+      ]
+    }
+  ],
+  "dataset_events": [
+    {
+      "eventTime": "2026-09-15T18:41:44.315205Z",
+      "producer": "https://github.com/bodinkc30-Pete/project-09-aws-production-data-engineering-reliability-platform",
+      "schemaURL": "https://openlineage.io/spec/2-0-2/OpenLineage.json#/$defs/DatasetEvent",
+      "dataset": {
+        "namespace": "p09://analytics",
+        "name": "marts.fct_orders",
+        "facets": {
+          "ownership": {
+            "_producer": "https://github.com/bodinkc30-Pete/project-09-aws-production-data-engineering-reliability-platform",
+            "_schemaURL": "https://openlineage.io/spec/facets/1-0-0/OwnershipDatasetFacet.json",
+            "owners": [
+              {
+                "name": "analytics-engineering",
+                "type": "MAINTAINER"
+              }
+            ]
+          },
+          "lineage": {
+            "_producer": "https://github.com/bodinkc30-Pete/project-09-aws-production-data-engineering-reliability-platform",
+            "_schemaURL": "https://openlineage.io/spec/facets/1-0-0/LineageFacet.json#/$defs/LineageDatasetFacet",
+            "inputs": [
+              {
+                "namespace": "p09://analytics",
+                "name": "intermediate.int_order_enriched",
+                "type": "DATASET"
+              }
+            ],
+            "fields": {
+              "order_id": {
+                "inputs": [
+                  {
+                    "namespace": "p09://analytics",
+                    "name": "intermediate.int_order_enriched",
+                    "type": "DATASET",
+                    "field": "order_id",
+                    "transformations": [
+                      {
+                        "type": "DIRECT",
+                        "subtype": "IDENTITY",
+                        "masking": false
+                      }
+                    ]
+                  }
+                ]
+              },
+              "customer_id": {
+                "inputs": [
+                  {
+                    "namespace": "p09://analytics",
+                    "name": "intermediate.int_order_enriched",
+                    "type": "DATASET",
+                    "field": "customer_id",
+                    "transformations": [
+                      {
+                        "type": "DIRECT",
+                        "subtype": "IDENTITY",
+                        "masking": false
+                      }
+                    ]
+                  }
+                ]
+              },
+              "customer_name": {
+                "inputs": [
+                  {
+                    "namespace": "p09://analytics",
+                    "name": "intermediate.int_order_enriched",
+                    "type": "DATASET",
+                    "field": "customer_name",
+                    "transformations": [
+                      {
+                        "type": "DIRECT",
+                        "subtype": "IDENTITY",
+                        "masking": false
+                      }
+                    ]
+                  }
+                ]
+              },
+              "region": {
+                "inputs": [
+                  {
+                    "namespace": "p09://analytics",
+                    "name": "intermediate.int_order_enriched",
+                    "type": "DATASET",
+                    "field": "region",
+                    "transformations": [
+                      {
+                        "type": "DIRECT",
+                        "subtype": "IDENTITY",
+                        "masking": false
+                      }
+                    ]
+                  }
+                ]
+              },
+              "order_date": {
+                "inputs": [
+                  {
+                    "namespace": "p09://analytics",
+                    "name": "intermediate.int_order_enriched",
+                    "type": "DATASET",
+                    "field": "order_date",
+                    "transformations": [
+                      {
+                        "type": "DIRECT",
+                        "subtype": "IDENTITY",
+                        "masking": false
+                      }
+                    ]
+                  }
+                ]
+              },
+              "amount": {
+                "inputs": [
+                  {
+                    "namespace": "p09://analytics",
+                    "name": "intermediate.int_order_enriched",
+                    "type": "DATASET",
+                    "field": "amount",
+                    "transformations": [
+                      {
+                        "type": "DIRECT",
+                        "subtype": "IDENTITY",
+                        "masking": false
+                      }
+                    ]
+                  }
+                ]
+              },
+              "status": {
+                "inputs": [
+                  {
+                    "namespace": "p09://analytics",
+                    "name": "intermediate.int_order_enriched",
+                    "type": "DATASET",
+                    "field": "status",
+                    "transformations": [
+                      {
+                        "type": "DIRECT",
+                        "subtype": "IDENTITY",
+                        "masking": false
+                      }
+                    ]
+                  }
+                ]
+              },
+              "paid_amount": {
+                "inputs": [
+                  {
+                    "namespace": "p09://analytics",
+                    "name": "intermediate.int_order_enriched",
+                    "type": "DATASET",
+                    "field": "paid_amount",
+                    "transformations": [
+                      {
+                        "type": "DIRECT",
+                        "subtype": "IDENTITY",
+                        "masking": false
+                      }
+                    ]
+                  }
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "eventTime": "2026-09-15T18:41:44.315205Z",
+      "producer": "https://github.com/bodinkc30-Pete/project-09-aws-production-data-engineering-reliability-platform",
+      "schemaURL": "https://openlineage.io/spec/2-0-2/OpenLineage.json#/$defs/DatasetEvent",
+      "dataset": {
+        "namespace": "p09://analytics",
+        "name": "intermediate.int_order_enriched",
+        "facets": {
+          "ownership": {
+            "_producer": "https://github.com/bodinkc30-Pete/project-09-aws-production-data-engineering-reliability-platform",
+            "_schemaURL": "https://openlineage.io/spec/facets/1-0-0/OwnershipDatasetFacet.json",
+            "owners": [
+              {
+                "name": "data-engineering",
+                "type": "MAINTAINER"
+              }
+            ]
+          },
+          "lineage": {
+            "_producer": "https://github.com/bodinkc30-Pete/project-09-aws-production-data-engineering-reliability-platform",
+            "_schemaURL": "https://openlineage.io/spec/facets/1-0-0/LineageFacet.json#/$defs/LineageDatasetFacet",
+            "inputs": [
+              {
+                "namespace": "p09://analytics",
+                "name": "staging.stg_customers",
+                "type": "DATASET"
+              },
+              {
+                "namespace": "p09://analytics",
+                "name": "staging.stg_orders",
+                "type": "DATASET"
+              }
+            ],
+            "fields": {
+              "order_id": {
+                "inputs": [
+                  {
+                    "namespace": "p09://analytics",
+                    "name": "staging.stg_orders",
+                    "type": "DATASET",
+                    "field": "order_id",
+                    "transformations": [
+                      {
+                        "type": "DIRECT",
+                        "subtype": "IDENTITY",
+                        "masking": false
+                      }
+                    ]
+                  }
+                ]
+              },
+              "customer_id": {
+                "inputs": [
+                  {
+                    "namespace": "p09://analytics",
+                    "name": "staging.stg_orders",
+                    "type": "DATASET",
+                    "field": "customer_id",
+                    "transformations": [
+                      {
+                        "type": "DIRECT",
+                        "subtype": "IDENTITY",
+                        "masking": false
+                      }
+                    ]
+                  },
+                  {
+                    "namespace": "p09://analytics",
+                    "name": "staging.stg_customers",
+                    "type": "DATASET",
+                    "field": "customer_id",
+                    "transformations": [
+                      {
+                        "type": "INDIRECT",
+                        "subtype": "JOIN",
+                        "masking": false
+                      }
+                    ]
+                  }
+                ]
+              },
+              "order_ts": {
+                "inputs": [
+                  {
+                    "namespace": "p09://analytics",
+                    "name": "staging.stg_orders",
+                    "type": "DATASET",
+                    "field": "order_ts",
+                    "transformations": [
+                      {
+                        "type": "DIRECT",
+                        "subtype": "IDENTITY",
+                        "masking": false
+                      }
+                    ]
+                  }
+                ]
+              },
+              "order_date": {
+                "inputs": [
+                  {
+                    "namespace": "p09://analytics",
+                    "name": "staging.stg_orders",
+                    "type": "DATASET",
+                    "field": "order_ts",
+                    "transformations": [
+                      {
+                        "type": "DIRECT",
+                        "subtype": "CAST",
+                        "masking": false
+                      }
+                    ]
+                  }
+                ]
+              },
+              "amount": {
+                "inputs": [
+                  {
+                    "namespace": "p09://analytics",
+                    "name": "staging.stg_orders",
+                    "type": "DATASET",
+                    "field": "amount",
+                    "transformations": [
+                      {
+                        "type": "DIRECT",
+                        "subtype": "IDENTITY",
+                        "masking": false
+                      }
+                    ]
+                  }
+                ]
+              },
+              "paid_amount": {
+                "inputs": [
+                  {
+                    "namespace": "p09://analytics",
+                    "name": "staging.stg_orders",
+                    "type": "DATASET",
+                    "field": "amount",
+                    "transformations": [
+                      {
+                        "type": "INDIRECT",
+                        "subtype": "CONDITIONAL",
+                        "masking": false
+                      }
+                    ]
+                  },
+                  {
+                    "namespace": "p09://analytics",
+                    "name": "staging.stg_orders",
+                    "type": "DATASET",
+                    "field": "status",
+                    "transformations": [
+                      {
+                        "type": "INDIRECT",
+                        "subtype": "CONDITIONAL",
+                        "masking": false
+                      }
+                    ]
+                  }
+                ]
+              },
+              "status": {
+                "inputs": [
+                  {
+                    "namespace": "p09://analytics",
+                    "name": "staging.stg_orders",
+                    "type": "DATASET",
+                    "field": "status",
+                    "transformations": [
+                      {
+                        "type": "DIRECT",
+                        "subtype": "IDENTITY",
+                        "masking": false
+                      }
+                    ]
+                  }
+                ]
+              },
+              "customer_name": {
+                "inputs": [
+                  {
+                    "namespace": "p09://analytics",
+                    "name": "staging.stg_customers",
+                    "type": "DATASET",
+                    "field": "customer_name",
+                    "transformations": [
+                      {
+                        "type": "DIRECT",
+                        "subtype": "IDENTITY",
+                        "masking": false
+                      }
+                    ]
+                  }
+                ]
+              },
+              "region": {
+                "inputs": [
+                  {
+                    "namespace": "p09://analytics",
+                    "name": "staging.stg_customers",
+                    "type": "DATASET",
+                    "field": "region",
+                    "transformations": [
+                      {
+                        "type": "DIRECT",
+                        "subtype": "IDENTITY",
+                        "masking": false
+                      }
+                    ]
+                  }
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "eventTime": "2026-09-15T18:41:44.315205Z",
+      "producer": "https://github.com/bodinkc30-Pete/project-09-aws-production-data-engineering-reliability-platform",
+      "schemaURL": "https://openlineage.io/spec/2-0-2/OpenLineage.json#/$defs/DatasetEvent",
+      "dataset": {
+        "namespace": "p09://analytics",
+        "name": "staging.stg_customers",
+        "facets": {
+          "ownership": {
+            "_producer": "https://github.com/bodinkc30-Pete/project-09-aws-production-data-engineering-reliability-platform",
+            "_schemaURL": "https://openlineage.io/spec/facets/1-0-0/OwnershipDatasetFacet.json",
+            "owners": [
+              {
+                "name": "data-engineering",
+                "type": "MAINTAINER"
+              }
+            ]
+          },
+          "lineage": {
+            "_producer": "https://github.com/bodinkc30-Pete/project-09-aws-production-data-engineering-reliability-platform",
+            "_schemaURL": "https://openlineage.io/spec/facets/1-0-0/LineageFacet.json#/$defs/LineageDatasetFacet",
+            "inputs": [
+              {
+                "namespace": "p09://analytics",
+                "name": "raw.raw_customers",
+                "type": "DATASET"
+              }
+            ],
+            "fields": {
+              "customer_id": {
+                "inputs": [
+                  {
+                    "namespace": "p09://analytics",
+                    "name": "raw.raw_customers",
+                    "type": "DATASET",
+                    "field": "customer_id",
+                    "transformations": [
+                      {
+                        "type": "DIRECT",
+                        "subtype": "IDENTITY",
+                        "masking": false
+                      }
+                    ]
+                  }
+                ]
+              },
+              "customer_name": {
+                "inputs": [
+                  {
+                    "namespace": "p09://analytics",
+                    "name": "raw.raw_customers",
+                    "type": "DATASET",
+                    "field": "customer_name",
+                    "transformations": [
+                      {
+                        "type": "DIRECT",
+                        "subtype": "NORMALIZE",
+                        "masking": false
+                      }
+                    ]
+                  }
+                ]
+              },
+              "region": {
+                "inputs": [
+                  {
+                    "namespace": "p09://analytics",
+                    "name": "raw.raw_customers",
+                    "type": "DATASET",
+                    "field": "region",
+                    "transformations": [
+                      {
+                        "type": "DIRECT",
+                        "subtype": "NORMALIZE",
+                        "masking": false
+                      }
+                    ]
+                  }
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "eventTime": "2026-09-15T18:41:44.315205Z",
+      "producer": "https://github.com/bodinkc30-Pete/project-09-aws-production-data-engineering-reliability-platform",
+      "schemaURL": "https://openlineage.io/spec/2-0-2/OpenLineage.json#/$defs/DatasetEvent",
+      "dataset": {
+        "namespace": "p09://analytics",
+        "name": "staging.stg_orders",
+        "facets": {
+          "ownership": {
+            "_producer": "https://github.com/bodinkc30-Pete/project-09-aws-production-data-engineering-reliability-platform",
+            "_schemaURL": "https://openlineage.io/spec/facets/1-0-0/OwnershipDatasetFacet.json",
+            "owners": [
+              {
+                "name": "data-engineering",
+                "type": "MAINTAINER"
+              }
+            ]
+          },
+          "lineage": {
+            "_producer": "https://github.com/bodinkc30-Pete/project-09-aws-production-data-engineering-reliability-platform",
+            "_schemaURL": "https://openlineage.io/spec/facets/1-0-0/LineageFacet.json#/$defs/LineageDatasetFacet",
+            "inputs": [
+              {
+                "namespace": "p09://analytics",
+                "name": "raw.raw_orders",
+                "type": "DATASET"
+              }
+            ],
+            "fields": {
+              "order_id": {
+                "inputs": [
+                  {
+                    "namespace": "p09://analytics",
+                    "name": "raw.raw_orders",
+                    "type": "DATASET",
+                    "field": "order_id",
+                    "transformations": [
+                      {
+                        "type": "DIRECT",
+                        "subtype": "IDENTITY",
+                        "masking": false
+                      }
+                    ]
+                  }
+                ]
+              },
+              "customer_id": {
+                "inputs": [
+                  {
+                    "namespace": "p09://analytics",
+                    "name": "raw.raw_orders",
+                    "type": "DATASET",
+                    "field": "customer_id",
+                    "transformations": [
+                      {
+                        "type": "DIRECT",
+                        "subtype": "IDENTITY",
+                        "masking": false
+                      }
+                    ]
+                  }
+                ]
+              },
+              "order_ts": {
+                "inputs": [
+                  {
+                    "namespace": "p09://analytics",
+                    "name": "raw.raw_orders",
+                    "type": "DATASET",
+                    "field": "order_ts",
+                    "transformations": [
+                      {
+                        "type": "DIRECT",
+                        "subtype": "CAST",
+                        "masking": false
+                      }
+                    ]
+                  }
+                ]
+              },
+              "amount": {
+                "inputs": [
+                  {
+                    "namespace": "p09://analytics",
+                    "name": "raw.raw_orders",
+                    "type": "DATASET",
+                    "field": "amount",
+                    "transformations": [
+                      {
+                        "type": "DIRECT",
+                        "subtype": "CAST",
+                        "masking": false
+                      }
+                    ]
+                  }
+                ]
+              },
+              "status": {
+                "inputs": [
+                  {
+                    "namespace": "p09://analytics",
+                    "name": "raw.raw_orders",
+                    "type": "DATASET",
+                    "field": "status",
+                    "transformations": [
+                      {
+                        "type": "DIRECT",
+                        "subtype": "NORMALIZE",
+                        "masking": false
+                      }
+                    ]
+                  }
+                ]
+              }
+            }
+          }
+        }
+      }
+    }
+  ]
+}

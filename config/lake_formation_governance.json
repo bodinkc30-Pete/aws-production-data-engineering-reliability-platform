@@ -1,0 +1,69 @@
+{
+  "part": 34,
+  "truth_classification": "DETERMINISTIC_LOCAL_ENFORCEMENT_PLUS_VALIDATED_TERRAFORM_DESIGN",
+  "authenticated_aws_enforcement": false,
+  "persistent_resources_created": false,
+  "activation_preconditions": [
+    "REMOVE_IAM_ALLOWED_PRINCIPALS_FROM_GOVERNED_RESOURCES",
+    "CLEAR_DEFAULT_DATABASE_AND_TABLE_CREATE_PERMISSIONS",
+    "VERIFY_LAKE_FORMATION_ADMIN_SEPARATION",
+    "REVIEW_TERRAFORM_PLAN_BEFORE_ANY_APPLY"
+  ],
+  "data_lake_administrators": ["role:data-lake-admin"],
+  "lf_tags": {
+    "DataDomain": ["retail", "finance"],
+    "Sensitivity": ["internal", "restricted"]
+  },
+  "resources": {
+    "retail.orders": {
+      "schema_version": 1,
+      "columns": ["order_id", "customer_id", "amount", "status", "source_system"],
+      "lf_tags": {"DataDomain": "retail", "Sensitivity": "internal"}
+    },
+    "finance.payments": {
+      "schema_version": 1,
+      "columns": ["payment_id", "order_id", "amount", "settlement_account", "status"],
+      "lf_tags": {"DataDomain": "finance", "Sensitivity": "restricted"}
+    }
+  },
+  "grants": [
+    {
+      "principal": "role:retail-analyst",
+      "grant_type": "NAMED_COLUMN",
+      "resource": "retail.orders",
+      "schema_version": 1,
+      "permissions": ["SELECT"],
+      "columns": ["order_id", "amount", "status", "source_system"]
+    },
+    {
+      "principal": "role:finance-analyst",
+      "grant_type": "LF_TAG_POLICY",
+      "resource_type": "TABLE",
+      "permissions": ["SELECT"],
+      "expression": {"DataDomain": ["finance"], "Sensitivity": ["restricted"]}
+    },
+    {
+      "principal": "account:external-consumer",
+      "grant_type": "GOVERNED_SHARE",
+      "resource": "retail.orders",
+      "schema_version": 1,
+      "permissions": ["SELECT", "DESCRIBE"],
+      "columns": ["order_id", "amount", "status"],
+      "grant_option_required": true
+    }
+  ],
+  "sharing": {
+    "mode": "NAMED_RESOURCE_WITH_COLUMN_FILTER",
+    "cross_account_engine": "AWS_RAM_VIA_LAKE_FORMATION",
+    "external_principal": "account:external-consumer",
+    "shared_resource": "retail.orders",
+    "shared_columns": ["order_id", "amount", "status"]
+  },
+  "audit_policy": {
+    "sanitize_identifiers": true,
+    "record_positive_and_negative_paths": true,
+    "record_schema_version": true,
+    "record_matching_grant_type": true
+  },
+  "portfolio_claim": "Deterministic Lake Formation-style fine-grained governance runtime plus validated Terraform design for LF-Tags, table/column permissions and governed sharing"
+}

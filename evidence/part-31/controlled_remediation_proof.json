@@ -1,0 +1,23 @@
+{
+  "without_approval": {
+    "action": "DELETE_DATA",
+    "decision": "HUMAN_APPROVAL_REQUIRED",
+    "auto_executed": false,
+    "human_approval_recorded": false,
+    "risky_action_never_auto_executed": true
+  },
+  "with_approval": {
+    "action": "DELETE_DATA",
+    "decision": "APPROVED_MANUAL_EXECUTION",
+    "auto_executed": false,
+    "human_approval_recorded": true,
+    "risky_action_never_auto_executed": true
+  },
+  "safe_auto_action": {
+    "action": "RETRY_HEALTH_CHECK",
+    "decision": "AUTO_REMEDIATION_ALLOWED",
+    "auto_executed": true,
+    "human_approval_recorded": false,
+    "risky_action_never_auto_executed": true
+  }
+}

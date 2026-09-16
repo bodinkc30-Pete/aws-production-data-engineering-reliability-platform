@@ -1,0 +1,41 @@
+{
+    "Role": {
+        "Path": "/",
+        "RoleName": "p09-dev-glue-role",
+        "RoleId": "REDACTED_IAM_ROLE_ID",
+        "Arn": "arn:aws:iam::REDACTED_AWS_ACCOUNT_ID:role/p09-dev-glue-role",
+        "CreateDate": "2026-09-11T00:56:17+00:00",
+        "AssumeRolePolicyDocument": {
+            "Version": "2012-10-17",
+            "Statement": [
+                {
+                    "Effect": "Allow",
+                    "Principal": {
+                        "Service": "glue.amazonaws.com"
+                    },
+                    "Action": "sts:AssumeRole"
+                }
+            ]
+        },
+        "MaxSessionDuration": 3600,
+        "Tags": [
+            {
+                "Key": "Project",
+                "Value": "P09"
+            },
+            {
+                "Key": "CostMode",
+                "Value": "portfolio-bounded"
+            },
+            {
+                "Key": "Environment",
+                "Value": "dev"
+            },
+            {
+                "Key": "ManagedBy",
+                "Value": "Terraform"
+            }
+        ],
+        "RoleLastUsed": {}
+    }
+}

@@ -1,0 +1,36 @@
+{
+  "part": 33,
+  "required_field_removal": {
+    "detected": true,
+    "errors": [
+      "schema:v1:required_field_removed:amount",
+      "schema:v2:required_field_removed:amount"
+    ]
+  },
+  "incompatible_type_change": {
+    "detected": true,
+    "errors": [
+      "schema:v1:type_changed:amount",
+      "schema:v2:type_changed:amount"
+    ]
+  },
+  "semantic_state_collapse": {
+    "detected": true,
+    "errors": [
+      "semantic_state_collapsed:MISSING->UNKNOWN"
+    ]
+  },
+  "undocumented_producer_change": {
+    "detected": true,
+    "errors": [
+      "undocumented_producer_change:order-ingestion->order-api-v2"
+    ]
+  },
+  "short_deprecation_window": {
+    "detected": true,
+    "errors": [
+      "deprecation_window_too_short:14"
+    ]
+  },
+  "passed": true
+}

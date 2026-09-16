@@ -1,0 +1,213 @@
+{
+  "checks": {
+    "staging_23_exact": true,
+    "orders_total_300": true,
+    "payments_total_300": true,
+    "transactions_total_300": true,
+    "settlements_total_300": true,
+    "vending_total_300": true,
+    "reconciliation_all_pass": true,
+    "publication_gate_published": true,
+    "foreign_keys_resolved": true,
+    "all_marts_nonempty": true,
+    "branch_truth_preserved": true,
+    "business_outputs_present": true
+  },
+  "passed": true,
+  "staging_counts": [
+    {
+      "source_name": "account_balances_daily",
+      "row_count": 2
+    },
+    {
+      "source_name": "accounts",
+      "row_count": 2
+    },
+    {
+      "source_name": "campaign_daily",
+      "row_count": 2
+    },
+    {
+      "source_name": "card_transactions",
+      "row_count": 2
+    },
+    {
+      "source_name": "creator_payments",
+      "row_count": 2
+    },
+    {
+      "source_name": "creators",
+      "row_count": 2
+    },
+    {
+      "source_name": "customers",
+      "row_count": 2
+    },
+    {
+      "source_name": "deposits",
+      "row_count": 2
+    },
+    {
+      "source_name": "live_sessions",
+      "row_count": 2
+    },
+    {
+      "source_name": "loan_repayments",
+      "row_count": 2
+    },
+    {
+      "source_name": "loans",
+      "row_count": 2
+    },
+    {
+      "source_name": "machine_events",
+      "row_count": 2
+    },
+    {
+      "source_name": "machine_inventory",
+      "row_count": 2
+    },
+    {
+      "source_name": "merchants",
+      "row_count": 2
+    },
+    {
+      "source_name": "orders",
+      "row_count": 2
+    },
+    {
+      "source_name": "payments",
+      "row_count": 2
+    },
+    {
+      "source_name": "products",
+      "row_count": 2
+    },
+    {
+      "source_name": "semantic_states",
+      "row_count": 12
+    },
+    {
+      "source_name": "settlements",
+      "row_count": 2
+    },
+    {
+      "source_name": "shop_daily",
+      "row_count": 2
+    },
+    {
+      "source_name": "transactions",
+      "row_count": 2
+    },
+    {
+      "source_name": "vending_machines",
+      "row_count": 2
+    },
+    {
+      "source_name": "vending_sales",
+      "row_count": 2
+    }
+  ],
+  "totals": [
+    {
+      "orders_gross": "300.00",
+      "payments_amount": "300.00",
+      "transactions_amount": "300.00",
+      "settlements_amount": "300.00",
+      "vending_amount": "300.00"
+    }
+  ],
+  "reconciliation": [
+    {
+      "check_name": "orders_row_count",
+      "source_value": "2.0000",
+      "target_value": "2.0000",
+      "difference_value": "0.0000",
+      "status": "PASS"
+    },
+    {
+      "check_name": "payments_amount",
+      "source_value": "300.0000",
+      "target_value": "300.0000",
+      "difference_value": "0.0000",
+      "status": "PASS"
+    },
+    {
+      "check_name": "vending_sales_amount",
+      "source_value": "300.0000",
+      "target_value": "300.0000",
+      "difference_value": "0.0000",
+      "status": "PASS"
+    }
+  ],
+  "publication_gate": [
+    {
+      "layer_name": "WAREHOUSE",
+      "dq_status": "PASS",
+      "reconciliation_status": "PASS",
+      "publication_status": "PUBLISHED",
+      "reason": "DQ and reconciliation passed"
+    }
+  ],
+  "fk_nulls": [
+    {
+      "order_product_null": 0,
+      "vending_fk_null": 0,
+      "transaction_fk_null": 0,
+      "loan_fk_null": 0
+    }
+  ],
+  "mart_counts": [
+    {
+      "daily_commerce": 2,
+      "vending_daily": 2,
+      "financial_daily": 2,
+      "creator_payment_summary": 2
+    }
+  ],
+  "branch_truth": [
+    {
+      "branch_code": "N/A",
+      "value_status": "NOT_APPLICABLE",
+      "source_status": "SOURCE_NOT_PROVIDED_NO_BRANCH_INVENTED"
+    }
+  ],
+  "business_outputs": [
+    {
+      "mart": "commerce",
+      "k": "20260901",
+      "m1": "1",
+      "m2": "100.00"
+    },
+    {
+      "mart": "commerce",
+      "k": "20260902",
+      "m1": "1",
+      "m2": "200.00"
+    },
+    {
+      "mart": "financial",
+      "k": "20260901",
+      "m1": "1",
+      "m2": "100.00"
+    },
+    {
+      "mart": "financial",
+      "k": "20260902",
+      "m1": "1",
+      "m2": "200.00"
+    },
+    {
+      "mart": "vending",
+      "k": "20260901",
+      "m1": "1",
+      "m2": "100.00"
+    },
+    {
+      "mart": "vending",
+      "k": "20260902",
+      "m1": "1",
+      "m2": "200.00"
+    }
+  ]
+}

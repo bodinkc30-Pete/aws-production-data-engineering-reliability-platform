@@ -1,0 +1,7 @@
+{
+  "authenticated_live_check": true,
+  "temporary_test_role_present": false,
+  "temporary_test_secret_present": false,
+  "resources_remaining": 0,
+  "passed": true
+}

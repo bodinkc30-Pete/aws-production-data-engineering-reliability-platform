@@ -1,0 +1,19 @@
+{
+  "part": "Part 1 — Realistic Source Systems & Portfolio-Safe Data",
+  "checks": {
+    "required_artifacts": true,
+    "golden_dataset_count": true,
+    "bad_fixture_count": true,
+    "contracts_cover_golden": true,
+    "baseline_missingness_profile": true,
+    "truth_invariants": true,
+    "no_route53_required": true,
+    "local_only_no_aws": true,
+    "unittest_passed": true
+  },
+  "passed": true,
+  "golden_dataset_count": 23,
+  "bad_fixture_count": 15,
+  "aws_resources_created": 0,
+  "custom_domain_required": false
+}

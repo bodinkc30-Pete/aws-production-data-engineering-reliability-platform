@@ -1,0 +1,41 @@
+{
+  "part": 37,
+  "proof_type": "SANITIZED_SYNTHETIC_COST_CONTROL_PROOF",
+  "attribution": {
+    "passed": true,
+    "reason": "COST_ATTRIBUTED",
+    "by_workload": {
+      "ingestion": 2.0,
+      "warehouse": 2.75
+    },
+    "total_estimated_cost_usd": 4.75
+  },
+  "budget": {
+    "status": "OK",
+    "reason": "WITHIN_BUDGET",
+    "percent_used": 47.5,
+    "threshold_breached": false
+  },
+  "anomaly": {
+    "anomaly": false,
+    "reason": "NO_COST_ANOMALY",
+    "delta_usd": 0.75,
+    "percentage_change": 18.75
+  },
+  "teardown": {
+    "passed": true,
+    "reason": "TEARDOWN_VERIFIED",
+    "expected_resource_ids": [
+      "sample-ingestion-1",
+      "sample-ingestion-2",
+      "sample-warehouse-1"
+    ],
+    "remaining_resource_ids": []
+  },
+  "billing_data_verified": false,
+  "credits_verified": false,
+  "authenticated_aws_runtime": false,
+  "persistent_resources_created": false,
+  "incremental_aws_resource_cost": 0,
+  "passed": true
+}

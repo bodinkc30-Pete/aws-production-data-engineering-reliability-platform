@@ -1,0 +1,19 @@
+project_id: P09
+canonical_name: "Project 09 เนโฌโ€ AWS Production Data Engineering & Reliability Platform"
+primary_cloud: AWS
+career_target:
+  - Data Engineer
+  - Cloud Data Engineer
+anchor_jd: "SUN VENDING TECHNOLOGY PUBLIC COMPANY LIMITED เนโฌโ€ Data Engineer (Hybrid)"
+domain_use_cases:
+  anchor:
+    - retail
+    - ecommerce
+    - vending
+    - payment
+  expansion:
+    - synthetic_banking
+    - synthetic_financial
+execution_rule: "Complete one whole Part at a time; no user-facing A/B/C subdivision"
+current_part: 11
+current_status: CLOSED

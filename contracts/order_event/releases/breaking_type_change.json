@@ -1,0 +1,11 @@
+{
+  "contract_name": "order_event", "contract_version": 3,
+  "schema_path": "contracts/order_event/breaking_type_change.json",
+  "effective_date": "2026-09-16",
+  "producer": {"name": "order-ingestion", "owner": "commerce-platform"},
+  "consumers": [{"name": "order-mart", "owner": "analytics-engineering"}, {"name": "finance-reconciliation", "owner": "data-reliability"}],
+  "semantic_states": ["PRESENT", "ZERO", "MISSING", "UNKNOWN", "REDACTED", "NOT_APPLICABLE"],
+  "semantic_state_aliases": {}, "supersedes": 2,
+  "prior_version_deprecation": {"version": 2, "notice_date": "2026-09-16", "sunset_date": "2026-10-16"},
+  "change_note": "Invalid fixture changes amount number to string"
+}

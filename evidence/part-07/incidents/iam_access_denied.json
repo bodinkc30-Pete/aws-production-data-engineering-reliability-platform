@@ -1,0 +1,24 @@
+{
+  "incident_id": "P09-P7-IAM_ACCESS_DENIED",
+  "status": "DETECTED",
+  "expected_behavior": "External service failure must be classified, contained, and not silently published.",
+  "actual_behavior": "Simulated AccessDenied classification.",
+  "detection": "Adapter returned controlled failure signal.",
+  "incident": {
+    "slug": "iam_access_denied",
+    "title": "IAM AccessDenied",
+    "execution_mode": "DETERMINISTIC_SERVICE_SIMULATION",
+    "severity": "HIGH",
+    "expected_behavior": "External service failure must be classified, contained, and not silently published.",
+    "actual_behavior": "Simulated AccessDenied classification.",
+    "detection": "Adapter returned controlled failure signal.",
+    "technical_status": "FAILED",
+    "data_status": "FAIL",
+    "publication_status": "BLOCKED",
+    "passed": true,
+    "details": {
+      "simulation_disclosure": true,
+      "cloud_runtime_required_for_final_service_proof": true
+    }
+  }
+}

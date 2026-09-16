@@ -1,0 +1,58 @@
+{
+  "batch1": {
+    "accepted": 3,
+    "duplicates": 0,
+    "late": 0,
+    "watermark": "2026-09-01T12:00:00+00:00"
+  },
+  "rerun": {
+    "accepted": 0,
+    "duplicates": 3,
+    "watermark": "2026-09-01T12:00:00+00:00"
+  },
+  "batch2": {
+    "accepted": 1,
+    "duplicates": 1,
+    "watermark": "2026-09-01T13:00:00+00:00"
+  },
+  "failed_before_checkpoint": {
+    "status": "FAILED_BEFORE_CHECKPOINT",
+    "checkpoint_unchanged": true
+  },
+  "late_detection": {
+    "late_count": 1,
+    "accepted": 0
+  },
+  "backfill": {
+    "status": "COMMITTED",
+    "accepted": 1,
+    "mode": "BACKFILL",
+    "watermark_not_rewound": true
+  },
+  "event_semantics": {
+    "zero_window": "ZERO_EVENT",
+    "missing_window": "MISSING_EVENT",
+    "observed_window": "OBSERVED_EVENT"
+  },
+  "retry": {
+    "value": "ok",
+    "attempts": 3,
+    "status": "SUCCESS"
+  },
+  "dependencies": {
+    "publish_ready": true,
+    "reconcile_without_incremental": false
+  },
+  "checks": {
+    "batch1_three_accepted": true,
+    "rerun_no_new_rows": true,
+    "batch2_one_new_one_duplicate": true,
+    "checkpoint_unchanged_on_failure": true,
+    "late_detected_before_backfill": true,
+    "backfill_accepts_without_rewinding_watermark": true,
+    "missing_event_not_zero_event": true,
+    "bounded_retry_succeeds_third_attempt": true,
+    "dependency_order_enforced": true
+  },
+  "passed": true
+}

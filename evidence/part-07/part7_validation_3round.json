@@ -1,0 +1,38 @@
+{
+  "round1_requirements_structure": {
+    "required_artifacts_exist": true,
+    "incident_classes_17": true,
+    "incident_logs_17": true,
+    "missingness_cases_15": true,
+    "incident_matrix_present": true,
+    "signature_case_documented": true
+  },
+  "round2_runtime_failure_behavior": {
+    "pytest_11_pass": true,
+    "all_incidents_detected": true,
+    "missingness_coverage_passed": true,
+    "signature_silent_failure_passed": true,
+    "service_simulation_count_6": true,
+    "service_simulations_disclosed": true,
+    "optional_null_not_false_positive": true
+  },
+  "round3_evidence_security_cloud": {
+    "visual_evidence_four_png": true,
+    "readme_embeds_all_visuals": true,
+    "readme_part7_closed": true,
+    "no_stale_cloud_pending_text": true,
+    "simulation_not_misrepresented": true,
+    "authenticated_cloud_proof": true,
+    "cloud_probes_3_of_3": true,
+    "zero_compute_created_to_fail": true,
+    "live_part7_resources_zero": true,
+    "iam_denial_not_forced": true,
+    "sensitive_scan_clean": true,
+    "closure_report_closed": true
+  },
+  "secret_hits": [],
+  "round1_passed": true,
+  "round2_passed": true,
+  "round3_passed": true,
+  "passed": true
+}

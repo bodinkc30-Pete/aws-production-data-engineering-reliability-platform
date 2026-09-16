@@ -1,0 +1,1971 @@
+{
+  "database": "p09_de_reliability",
+  "crawlers": {
+    "bronze": {
+      "crawler": {
+        "Name": "p09-bronze-crawler",
+        "Role": "p09-dev-glue-role",
+        "Targets": {
+          "S3Targets": [
+            {
+              "Path": "s3://REDACTED_PROJECT_BUCKET/bronze/",
+              "Exclusions": [],
+              "SampleSize": 1
+            }
+          ],
+          "JdbcTargets": [],
+          "MongoDBTargets": [],
+          "DynamoDBTargets": [],
+          "CatalogTargets": [],
+          "DeltaTargets": [],
+          "IcebergTargets": [],
+          "HudiTargets": []
+        },
+        "DatabaseName": "p09_de_reliability",
+        "Classifiers": [],
+        "RecrawlPolicy": {
+          "RecrawlBehavior": "CRAWL_EVERYTHING"
+        },
+        "SchemaChangePolicy": {
+          "UpdateBehavior": "UPDATE_IN_DATABASE",
+          "DeleteBehavior": "LOG"
+        },
+        "LineageConfiguration": {
+          "CrawlerLineageSettings": "ENABLE"
+        },
+        "State": "READY",
+        "TablePrefix": "bronze_",
+        "CrawlElapsedTime": 0,
+        "CreationTime": "2026-09-11T08:25:02+07:00",
+        "LastUpdated": "2026-09-11T08:25:02+07:00",
+        "LastCrawl": {
+          "Status": "SUCCEEDED",
+          "LogGroup": "/aws-glue/crawlers",
+          "LogStream": "p09-bronze-crawler",
+          "MessagePrefix": "5e023ed6-ffad-47ea-a0d1-0662149f8006",
+          "StartTime": "2026-09-11T08:25:03+07:00"
+        },
+        "Version": 1,
+        "LakeFormationConfiguration": {
+          "UseLakeFormationCredentials": false,
+          "AccountId": ""
+        }
+      },
+      "history": [
+        {
+          "state": "RUNNING",
+          "checked_at": "2026-09-11T01:25:06.404116+00:00"
+        },
+        {
+          "state": "RUNNING",
+          "checked_at": "2026-09-11T01:25:17.459044+00:00"
+        },
+        {
+          "state": "RUNNING",
+          "checked_at": "2026-09-11T01:25:28.546387+00:00"
+        },
+        {
+          "state": "RUNNING",
+          "checked_at": "2026-09-11T01:25:39.571486+00:00"
+        },
+        {
+          "state": "READY",
+          "checked_at": "2026-09-11T01:25:50.647898+00:00"
+        }
+      ]
+    },
+    "silver": {
+      "crawler": {
+        "Name": "p09-silver-crawler",
+        "Role": "p09-dev-glue-role",
+        "Targets": {
+          "S3Targets": [
+            {
+              "Path": "s3://REDACTED_PROJECT_BUCKET/silver/",
+              "Exclusions": [],
+              "SampleSize": 1
+            }
+          ],
+          "JdbcTargets": [],
+          "MongoDBTargets": [],
+          "DynamoDBTargets": [],
+          "CatalogTargets": [],
+          "DeltaTargets": [],
+          "IcebergTargets": [],
+          "HudiTargets": []
+        },
+        "DatabaseName": "p09_de_reliability",
+        "Classifiers": [],
+        "RecrawlPolicy": {
+          "RecrawlBehavior": "CRAWL_EVERYTHING"
+        },
+        "SchemaChangePolicy": {
+          "UpdateBehavior": "UPDATE_IN_DATABASE",
+          "DeleteBehavior": "LOG"
+        },
+        "LineageConfiguration": {
+          "CrawlerLineageSettings": "ENABLE"
+        },
+        "State": "READY",
+        "TablePrefix": "silver_",
+        "CrawlElapsedTime": 0,
+        "CreationTime": "2026-09-11T08:25:51+07:00",
+        "LastUpdated": "2026-09-11T08:25:51+07:00",
+        "LastCrawl": {
+          "Status": "SUCCEEDED",
+          "LogGroup": "/aws-glue/crawlers",
+          "LogStream": "p09-silver-crawler",
+          "MessagePrefix": "a51106a6-de73-4da3-adc2-0e89cb3df261",
+          "StartTime": "2026-09-11T08:25:52+07:00"
+        },
+        "Version": 1,
+        "LakeFormationConfiguration": {
+          "UseLakeFormationCredentials": false,
+          "AccountId": ""
+        }
+      },
+      "history": [
+        {
+          "state": "RUNNING",
+          "checked_at": "2026-09-11T01:25:54.973976+00:00"
+        },
+        {
+          "state": "RUNNING",
+          "checked_at": "2026-09-11T01:26:05.986677+00:00"
+        },
+        {
+          "state": "RUNNING",
+          "checked_at": "2026-09-11T01:26:16.987954+00:00"
+        },
+        {
+          "state": "RUNNING",
+          "checked_at": "2026-09-11T01:26:28.011859+00:00"
+        },
+        {
+          "state": "READY",
+          "checked_at": "2026-09-11T01:26:39.012188+00:00"
+        }
+      ]
+    }
+  },
+  "tables": [
+    {
+      "Name": "bronze__keep",
+      "DatabaseName": "p09_de_reliability",
+      "Owner": "owner",
+      "CreateTime": "2026-09-11T08:25:40+07:00",
+      "UpdateTime": "2026-09-11T08:25:40+07:00",
+      "LastAccessTime": "2026-09-11T08:25:40+07:00",
+      "Retention": 0,
+      "StorageDescriptor": {
+        "Columns": [],
+        "Location": "s3://REDACTED_PROJECT_BUCKET/bronze/.keep",
+        "Compressed": true,
+        "NumberOfBuckets": -1,
+        "SerdeInfo": {
+          "Parameters": {}
+        },
+        "BucketColumns": [],
+        "SortColumns": [],
+        "Parameters": {
+          "UPDATED_BY_CRAWLER": "p09-bronze-crawler",
+          "CRAWL_RUN_ID": "5e023ed6-ffad-47ea-a0d1-0662149f8006",
+          "CrawlerSchemaSerializerVersion": "1.0",
+          "compressionType": "unknown",
+          "CrawlerSchemaDeserializerVersion": "1.0",
+          "classification": "UNKNOWN",
+          "typeOfData": "file"
+        },
+        "StoredAsSubDirectories": false
+      },
+      "PartitionKeys": [],
+      "TableType": "EXTERNAL_TABLE",
+      "Parameters": {
+        "UPDATED_BY_CRAWLER": "p09-bronze-crawler",
+        "CRAWL_RUN_ID": "5e023ed6-ffad-47ea-a0d1-0662149f8006",
+        "CrawlerSchemaSerializerVersion": "1.0",
+        "compressionType": "unknown",
+        "CrawlerSchemaDeserializerVersion": "1.0",
+        "classification": "UNKNOWN",
+        "typeOfData": "file"
+      },
+      "CreatedBy": "arn:aws:sts::REDACTED_AWS_ACCOUNT_ID:assumed-role/p09-dev-glue-role/AWS-Crawler",
+      "IsRegisteredWithLakeFormation": false,
+      "CatalogId": "REDACTED_AWS_ACCOUNT_ID",
+      "VersionId": "0",
+      "IsMultiDialectView": false,
+      "IsMaterializedView": false
+    },
+    {
+      "Name": "bronze_campaign_daily",
+      "DatabaseName": "p09_de_reliability",
+      "Owner": "owner",
+      "CreateTime": "2026-09-11T08:25:41+07:00",
+      "UpdateTime": "2026-09-11T08:25:41+07:00",
+      "LastAccessTime": "2026-09-11T08:25:41+07:00",
+      "Retention": 0,
+      "StorageDescriptor": {
+        "Columns": [
+          {
+            "Name": "business_date",
+            "Type": "string"
+          },
+          {
+            "Name": "campaign_id",
+            "Type": "string"
+          },
+          {
+            "Name": "impressions",
+            "Type": "string"
+          },
+          {
+            "Name": "clicks",
+            "Type": "string"
+          },
+          {
+            "Name": "spend",
+            "Type": "string"
+          },
+          {
+            "Name": "revenue",
+            "Type": "string"
+          },
+          {
+            "Name": "is_synthetic",
+            "Type": "string"
+          },
+          {
+            "Name": "ingest_date",
+            "Type": "date"
+          },
+          {
+            "Name": "run_id",
+            "Type": "string"
+          },
+          {
+            "Name": "__source",
+            "Type": "string"
+          },
+          {
+            "Name": "__source_file",
+            "Type": "string"
+          },
+          {
+            "Name": "__run_id",
+            "Type": "string"
+          },
+          {
+            "Name": "__ingested_at",
+            "Type": "timestamp"
+          },
+          {
+            "Name": "__processed_at",
+            "Type": "timestamp"
+          }
+        ],
+        "Location": "s3://REDACTED_PROJECT_BUCKET/bronze/campaign_daily/",
+        "InputFormat": "org.apache.hadoop.hive.ql.io.parquet.MapredParquetInputFormat",
+        "OutputFormat": "org.apache.hadoop.hive.ql.io.parquet.MapredParquetOutputFormat",
+        "Compressed": false,
+        "NumberOfBuckets": -1,
+        "SerdeInfo": {
+          "SerializationLibrary": "org.apache.hadoop.hive.ql.io.parquet.serde.ParquetHiveSerDe",
+          "Parameters": {
+            "serialization.format": "1"
+          }
+        },
+        "BucketColumns": [],
+        "SortColumns": [],
+        "Parameters": {
+          "sizeKey": "5173",
+          "objectCount": "1",
+          "UPDATED_BY_CRAWLER": "p09-bronze-crawler",
+          "CRAWL_RUN_ID": "5e023ed6-ffad-47ea-a0d1-0662149f8006",
+          "recordCount": "2",
+          "CrawlerSchemaSerializerVersion": "1.0",
+          "averageRecordSize": "459",
+          "compressionType": "none",
+          "CrawlerSchemaDeserializerVersion": "1.0",
+          "classification": "parquet",
+          "typeOfData": "file"
+        },
+        "StoredAsSubDirectories": false
+      },
+      "PartitionKeys": [],
+      "TableType": "EXTERNAL_TABLE",
+      "Parameters": {
+        "sizeKey": "5173",
+        "objectCount": "1",
+        "UPDATED_BY_CRAWLER": "p09-bronze-crawler",
+        "CRAWL_RUN_ID": "5e023ed6-ffad-47ea-a0d1-0662149f8006",
+        "recordCount": "2",
+        "CrawlerSchemaSerializerVersion": "1.0",
+        "averageRecordSize": "459",
+        "compressionType": "none",
+        "CrawlerSchemaDeserializerVersion": "1.0",
+        "classification": "parquet",
+        "typeOfData": "file"
+      },
+      "CreatedBy": "arn:aws:sts::REDACTED_AWS_ACCOUNT_ID:assumed-role/p09-dev-glue-role/AWS-Crawler",
+      "IsRegisteredWithLakeFormation": false,
+      "CatalogId": "REDACTED_AWS_ACCOUNT_ID",
+      "VersionId": "0",
+      "IsMultiDialectView": false,
+      "IsMaterializedView": false
+    },
+    {
+      "Name": "bronze_orders",
+      "DatabaseName": "p09_de_reliability",
+      "Owner": "owner",
+      "CreateTime": "2026-09-11T08:25:41+07:00",
+      "UpdateTime": "2026-09-11T08:25:41+07:00",
+      "LastAccessTime": "2026-09-11T08:25:41+07:00",
+      "Retention": 0,
+      "StorageDescriptor": {
+        "Columns": [
+          {
+            "Name": "order_id",
+            "Type": "string"
+          },
+          {
+            "Name": "order_date",
+            "Type": "string"
+          },
+          {
+            "Name": "product_id",
+            "Type": "string"
+          },
+          {
+            "Name": "quantity",
+            "Type": "string"
+          },
+          {
+            "Name": "gross_amount",
+            "Type": "string"
+          },
+          {
+            "Name": "payment_status",
+            "Type": "string"
+          },
+          {
+            "Name": "is_synthetic",
+            "Type": "string"
+          },
+          {
+            "Name": "ingest_date",
+            "Type": "date"
+          },
+          {
+            "Name": "run_id",
+            "Type": "string"
+          },
+          {
+            "Name": "__source",
+            "Type": "string"
+          },
+          {
+            "Name": "__source_file",
+            "Type": "string"
+          },
+          {
+            "Name": "__run_id",
+            "Type": "string"
+          },
+          {
+            "Name": "__ingested_at",
+            "Type": "timestamp"
+          },
+          {
+            "Name": "__processed_at",
+            "Type": "timestamp"
+          }
+        ],
+        "Location": "s3://REDACTED_PROJECT_BUCKET/bronze/orders/",
+        "InputFormat": "org.apache.hadoop.hive.ql.io.parquet.MapredParquetInputFormat",
+        "OutputFormat": "org.apache.hadoop.hive.ql.io.parquet.MapredParquetOutputFormat",
+        "Compressed": false,
+        "NumberOfBuckets": -1,
+        "SerdeInfo": {
+          "SerializationLibrary": "org.apache.hadoop.hive.ql.io.parquet.serde.ParquetHiveSerDe",
+          "Parameters": {
+            "serialization.format": "1"
+          }
+        },
+        "BucketColumns": [],
+        "SortColumns": [],
+        "Parameters": {
+          "sizeKey": "5164",
+          "objectCount": "1",
+          "UPDATED_BY_CRAWLER": "p09-bronze-crawler",
+          "CRAWL_RUN_ID": "5e023ed6-ffad-47ea-a0d1-0662149f8006",
+          "recordCount": "2",
+          "CrawlerSchemaSerializerVersion": "1.0",
+          "averageRecordSize": "465",
+          "compressionType": "none",
+          "CrawlerSchemaDeserializerVersion": "1.0",
+          "classification": "parquet",
+          "typeOfData": "file"
+        },
+        "StoredAsSubDirectories": false
+      },
+      "PartitionKeys": [],
+      "TableType": "EXTERNAL_TABLE",
+      "Parameters": {
+        "sizeKey": "5164",
+        "objectCount": "1",
+        "UPDATED_BY_CRAWLER": "p09-bronze-crawler",
+        "CRAWL_RUN_ID": "5e023ed6-ffad-47ea-a0d1-0662149f8006",
+        "recordCount": "2",
+        "CrawlerSchemaSerializerVersion": "1.0",
+        "averageRecordSize": "465",
+        "compressionType": "none",
+        "CrawlerSchemaDeserializerVersion": "1.0",
+        "classification": "parquet",
+        "typeOfData": "file"
+      },
+      "CreatedBy": "arn:aws:sts::REDACTED_AWS_ACCOUNT_ID:assumed-role/p09-dev-glue-role/AWS-Crawler",
+      "IsRegisteredWithLakeFormation": false,
+      "CatalogId": "REDACTED_AWS_ACCOUNT_ID",
+      "VersionId": "0",
+      "IsMultiDialectView": false,
+      "IsMaterializedView": false
+    },
+    {
+      "Name": "bronze_payments",
+      "DatabaseName": "p09_de_reliability",
+      "Owner": "owner",
+      "CreateTime": "2026-09-11T08:25:41+07:00",
+      "UpdateTime": "2026-09-11T08:25:41+07:00",
+      "LastAccessTime": "2026-09-11T08:25:41+07:00",
+      "Retention": 0,
+      "StorageDescriptor": {
+        "Columns": [
+          {
+            "Name": "payment_id",
+            "Type": "string"
+          },
+          {
+            "Name": "transaction_id",
+            "Type": "string"
+          },
+          {
+            "Name": "payment_ts",
+            "Type": "string"
+          },
+          {
+            "Name": "amount",
+            "Type": "string"
+          },
+          {
+            "Name": "payment_status",
+            "Type": "string"
+          },
+          {
+            "Name": "is_synthetic",
+            "Type": "string"
+          },
+          {
+            "Name": "ingest_date",
+            "Type": "date"
+          },
+          {
+            "Name": "run_id",
+            "Type": "string"
+          },
+          {
+            "Name": "__source",
+            "Type": "string"
+          },
+          {
+            "Name": "__source_file",
+            "Type": "string"
+          },
+          {
+            "Name": "__run_id",
+            "Type": "string"
+          },
+          {
+            "Name": "__ingested_at",
+            "Type": "timestamp"
+          },
+          {
+            "Name": "__processed_at",
+            "Type": "timestamp"
+          }
+        ],
+        "Location": "s3://REDACTED_PROJECT_BUCKET/bronze/payments/",
+        "InputFormat": "org.apache.hadoop.hive.ql.io.parquet.MapredParquetInputFormat",
+        "OutputFormat": "org.apache.hadoop.hive.ql.io.parquet.MapredParquetOutputFormat",
+        "Compressed": false,
+        "NumberOfBuckets": -1,
+        "SerdeInfo": {
+          "SerializationLibrary": "org.apache.hadoop.hive.ql.io.parquet.serde.ParquetHiveSerDe",
+          "Parameters": {
+            "serialization.format": "1"
+          }
+        },
+        "BucketColumns": [],
+        "SortColumns": [],
+        "Parameters": {
+          "sizeKey": "5307",
+          "objectCount": "1",
+          "UPDATED_BY_CRAWLER": "p09-bronze-crawler",
+          "CRAWL_RUN_ID": "5e023ed6-ffad-47ea-a0d1-0662149f8006",
+          "recordCount": "5",
+          "CrawlerSchemaSerializerVersion": "1.0",
+          "averageRecordSize": "241",
+          "compressionType": "none",
+          "CrawlerSchemaDeserializerVersion": "1.0",
+          "classification": "parquet",
+          "typeOfData": "file"
+        },
+        "StoredAsSubDirectories": false
+      },
+      "PartitionKeys": [],
+      "TableType": "EXTERNAL_TABLE",
+      "Parameters": {
+        "sizeKey": "5307",
+        "objectCount": "1",
+        "UPDATED_BY_CRAWLER": "p09-bronze-crawler",
+        "CRAWL_RUN_ID": "5e023ed6-ffad-47ea-a0d1-0662149f8006",
+        "recordCount": "5",
+        "CrawlerSchemaSerializerVersion": "1.0",
+        "averageRecordSize": "241",
+        "compressionType": "none",
+        "CrawlerSchemaDeserializerVersion": "1.0",
+        "classification": "parquet",
+        "typeOfData": "file"
+      },
+      "CreatedBy": "arn:aws:sts::REDACTED_AWS_ACCOUNT_ID:assumed-role/p09-dev-glue-role/AWS-Crawler",
+      "IsRegisteredWithLakeFormation": false,
+      "CatalogId": "REDACTED_AWS_ACCOUNT_ID",
+      "VersionId": "0",
+      "IsMultiDialectView": false,
+      "IsMaterializedView": false
+    },
+    {
+      "Name": "bronze_shop_daily",
+      "DatabaseName": "p09_de_reliability",
+      "Owner": "owner",
+      "CreateTime": "2026-09-11T08:25:41+07:00",
+      "UpdateTime": "2026-09-11T08:25:41+07:00",
+      "LastAccessTime": "2026-09-11T08:25:41+07:00",
+      "Retention": 0,
+      "StorageDescriptor": {
+        "Columns": [
+          {
+            "Name": "business_date",
+            "Type": "string"
+          },
+          {
+            "Name": "shop_id",
+            "Type": "string"
+          },
+          {
+            "Name": "orders",
+            "Type": "string"
+          },
+          {
+            "Name": "units",
+            "Type": "string"
+          },
+          {
+            "Name": "revenue",
+            "Type": "string"
+          },
+          {
+            "Name": "ad_spend",
+            "Type": "string"
+          },
+          {
+            "Name": "is_synthetic",
+            "Type": "string"
+          },
+          {
+            "Name": "ingest_date",
+            "Type": "date"
+          },
+          {
+            "Name": "run_id",
+            "Type": "string"
+          },
+          {
+            "Name": "__source",
+            "Type": "string"
+          },
+          {
+            "Name": "__source_file",
+            "Type": "string"
+          },
+          {
+            "Name": "__run_id",
+            "Type": "string"
+          },
+          {
+            "Name": "__ingested_at",
+            "Type": "timestamp"
+          },
+          {
+            "Name": "__processed_at",
+            "Type": "timestamp"
+          }
+        ],
+        "Location": "s3://REDACTED_PROJECT_BUCKET/bronze/shop_daily/",
+        "InputFormat": "org.apache.hadoop.hive.ql.io.parquet.MapredParquetInputFormat",
+        "OutputFormat": "org.apache.hadoop.hive.ql.io.parquet.MapredParquetOutputFormat",
+        "Compressed": false,
+        "NumberOfBuckets": -1,
+        "SerdeInfo": {
+          "SerializationLibrary": "org.apache.hadoop.hive.ql.io.parquet.serde.ParquetHiveSerDe",
+          "Parameters": {
+            "serialization.format": "1"
+          }
+        },
+        "BucketColumns": [],
+        "SortColumns": [],
+        "Parameters": {
+          "sizeKey": "5117",
+          "objectCount": "1",
+          "UPDATED_BY_CRAWLER": "p09-bronze-crawler",
+          "CRAWL_RUN_ID": "5e023ed6-ffad-47ea-a0d1-0662149f8006",
+          "recordCount": "2",
+          "CrawlerSchemaSerializerVersion": "1.0",
+          "averageRecordSize": "448",
+          "compressionType": "none",
+          "CrawlerSchemaDeserializerVersion": "1.0",
+          "classification": "parquet",
+          "typeOfData": "file"
+        },
+        "StoredAsSubDirectories": false
+      },
+      "PartitionKeys": [],
+      "TableType": "EXTERNAL_TABLE",
+      "Parameters": {
+        "sizeKey": "5117",
+        "objectCount": "1",
+        "UPDATED_BY_CRAWLER": "p09-bronze-crawler",
+        "CRAWL_RUN_ID": "5e023ed6-ffad-47ea-a0d1-0662149f8006",
+        "recordCount": "2",
+        "CrawlerSchemaSerializerVersion": "1.0",
+        "averageRecordSize": "448",
+        "compressionType": "none",
+        "CrawlerSchemaDeserializerVersion": "1.0",
+        "classification": "parquet",
+        "typeOfData": "file"
+      },
+      "CreatedBy": "arn:aws:sts::REDACTED_AWS_ACCOUNT_ID:assumed-role/p09-dev-glue-role/AWS-Crawler",
+      "IsRegisteredWithLakeFormation": false,
+      "CatalogId": "REDACTED_AWS_ACCOUNT_ID",
+      "VersionId": "0",
+      "IsMultiDialectView": false,
+      "IsMaterializedView": false
+    },
+    {
+      "Name": "bronze_transactions",
+      "DatabaseName": "p09_de_reliability",
+      "Owner": "owner",
+      "CreateTime": "2026-09-11T08:25:41+07:00",
+      "UpdateTime": "2026-09-11T08:25:41+07:00",
+      "LastAccessTime": "2026-09-11T08:25:41+07:00",
+      "Retention": 0,
+      "StorageDescriptor": {
+        "Columns": [
+          {
+            "Name": "transaction_id",
+            "Type": "string"
+          },
+          {
+            "Name": "account_id",
+            "Type": "string"
+          },
+          {
+            "Name": "merchant_id",
+            "Type": "string"
+          },
+          {
+            "Name": "transaction_ts",
+            "Type": "string"
+          },
+          {
+            "Name": "amount",
+            "Type": "string"
+          },
+          {
+            "Name": "state",
+            "Type": "string"
+          },
+          {
+            "Name": "is_synthetic",
+            "Type": "string"
+          },
+          {
+            "Name": "ingest_date",
+            "Type": "date"
+          },
+          {
+            "Name": "run_id",
+            "Type": "string"
+          },
+          {
+            "Name": "__source",
+            "Type": "string"
+          },
+          {
+            "Name": "__source_file",
+            "Type": "string"
+          },
+          {
+            "Name": "__run_id",
+            "Type": "string"
+          },
+          {
+            "Name": "__ingested_at",
+            "Type": "timestamp"
+          },
+          {
+            "Name": "__processed_at",
+            "Type": "timestamp"
+          }
+        ],
+        "Location": "s3://REDACTED_PROJECT_BUCKET/bronze/transactions/",
+        "InputFormat": "org.apache.hadoop.hive.ql.io.parquet.MapredParquetInputFormat",
+        "OutputFormat": "org.apache.hadoop.hive.ql.io.parquet.MapredParquetOutputFormat",
+        "Compressed": false,
+        "NumberOfBuckets": -1,
+        "SerdeInfo": {
+          "SerializationLibrary": "org.apache.hadoop.hive.ql.io.parquet.serde.ParquetHiveSerDe",
+          "Parameters": {
+            "serialization.format": "1"
+          }
+        },
+        "BucketColumns": [],
+        "SortColumns": [],
+        "Parameters": {
+          "sizeKey": "5358",
+          "objectCount": "1",
+          "UPDATED_BY_CRAWLER": "p09-bronze-crawler",
+          "CRAWL_RUN_ID": "5e023ed6-ffad-47ea-a0d1-0662149f8006",
+          "recordCount": "2",
+          "CrawlerSchemaSerializerVersion": "1.0",
+          "averageRecordSize": "490",
+          "compressionType": "none",
+          "CrawlerSchemaDeserializerVersion": "1.0",
+          "classification": "parquet",
+          "typeOfData": "file"
+        },
+        "StoredAsSubDirectories": false
+      },
+      "PartitionKeys": [],
+      "TableType": "EXTERNAL_TABLE",
+      "Parameters": {
+        "sizeKey": "5358",
+        "objectCount": "1",
+        "UPDATED_BY_CRAWLER": "p09-bronze-crawler",
+        "CRAWL_RUN_ID": "5e023ed6-ffad-47ea-a0d1-0662149f8006",
+        "recordCount": "2",
+        "CrawlerSchemaSerializerVersion": "1.0",
+        "averageRecordSize": "490",
+        "compressionType": "none",
+        "CrawlerSchemaDeserializerVersion": "1.0",
+        "classification": "parquet",
+        "typeOfData": "file"
+      },
+      "CreatedBy": "arn:aws:sts::REDACTED_AWS_ACCOUNT_ID:assumed-role/p09-dev-glue-role/AWS-Crawler",
+      "IsRegisteredWithLakeFormation": false,
+      "CatalogId": "REDACTED_AWS_ACCOUNT_ID",
+      "VersionId": "0",
+      "IsMultiDialectView": false,
+      "IsMaterializedView": false
+    },
+    {
+      "Name": "bronze_vending_sales",
+      "DatabaseName": "p09_de_reliability",
+      "Owner": "owner",
+      "CreateTime": "2026-09-11T08:25:41+07:00",
+      "UpdateTime": "2026-09-11T08:25:41+07:00",
+      "LastAccessTime": "2026-09-11T08:25:41+07:00",
+      "Retention": 0,
+      "StorageDescriptor": {
+        "Columns": [
+          {
+            "Name": "sale_id",
+            "Type": "string"
+          },
+          {
+            "Name": "machine_id",
+            "Type": "string"
+          },
+          {
+            "Name": "business_ts",
+            "Type": "string"
+          },
+          {
+            "Name": "product_id",
+            "Type": "string"
+          },
+          {
+            "Name": "quantity",
+            "Type": "string"
+          },
+          {
+            "Name": "amount",
+            "Type": "string"
+          },
+          {
+            "Name": "payment_method",
+            "Type": "string"
+          },
+          {
+            "Name": "is_synthetic",
+            "Type": "string"
+          },
+          {
+            "Name": "ingest_date",
+            "Type": "date"
+          },
+          {
+            "Name": "run_id",
+            "Type": "string"
+          },
+          {
+            "Name": "__source",
+            "Type": "string"
+          },
+          {
+            "Name": "__source_file",
+            "Type": "string"
+          },
+          {
+            "Name": "__run_id",
+            "Type": "string"
+          },
+          {
+            "Name": "__ingested_at",
+            "Type": "timestamp"
+          },
+          {
+            "Name": "__processed_at",
+            "Type": "timestamp"
+          }
+        ],
+        "Location": "s3://REDACTED_PROJECT_BUCKET/bronze/vending_sales/",
+        "InputFormat": "org.apache.hadoop.hive.ql.io.parquet.MapredParquetInputFormat",
+        "OutputFormat": "org.apache.hadoop.hive.ql.io.parquet.MapredParquetOutputFormat",
+        "Compressed": false,
+        "NumberOfBuckets": -1,
+        "SerdeInfo": {
+          "SerializationLibrary": "org.apache.hadoop.hive.ql.io.parquet.serde.ParquetHiveSerDe",
+          "Parameters": {
+            "serialization.format": "1"
+          }
+        },
+        "BucketColumns": [],
+        "SortColumns": [],
+        "Parameters": {
+          "sizeKey": "5588",
+          "objectCount": "1",
+          "UPDATED_BY_CRAWLER": "p09-bronze-crawler",
+          "CRAWL_RUN_ID": "5e023ed6-ffad-47ea-a0d1-0662149f8006",
+          "recordCount": "2",
+          "CrawlerSchemaSerializerVersion": "1.0",
+          "averageRecordSize": "512",
+          "compressionType": "none",
+          "CrawlerSchemaDeserializerVersion": "1.0",
+          "classification": "parquet",
+          "typeOfData": "file"
+        },
+        "StoredAsSubDirectories": false
+      },
+      "PartitionKeys": [],
+      "TableType": "EXTERNAL_TABLE",
+      "Parameters": {
+        "sizeKey": "5588",
+        "objectCount": "1",
+        "UPDATED_BY_CRAWLER": "p09-bronze-crawler",
+        "CRAWL_RUN_ID": "5e023ed6-ffad-47ea-a0d1-0662149f8006",
+        "recordCount": "2",
+        "CrawlerSchemaSerializerVersion": "1.0",
+        "averageRecordSize": "512",
+        "compressionType": "none",
+        "CrawlerSchemaDeserializerVersion": "1.0",
+        "classification": "parquet",
+        "typeOfData": "file"
+      },
+      "CreatedBy": "arn:aws:sts::REDACTED_AWS_ACCOUNT_ID:assumed-role/p09-dev-glue-role/AWS-Crawler",
+      "IsRegisteredWithLakeFormation": false,
+      "CatalogId": "REDACTED_AWS_ACCOUNT_ID",
+      "VersionId": "0",
+      "IsMultiDialectView": false,
+      "IsMaterializedView": false
+    },
+    {
+      "Name": "silver__keep",
+      "DatabaseName": "p09_de_reliability",
+      "Owner": "owner",
+      "CreateTime": "2026-09-11T08:26:28+07:00",
+      "UpdateTime": "2026-09-11T08:26:28+07:00",
+      "LastAccessTime": "2026-09-11T08:26:28+07:00",
+      "Retention": 0,
+      "StorageDescriptor": {
+        "Columns": [],
+        "Location": "s3://REDACTED_PROJECT_BUCKET/silver/.keep",
+        "Compressed": true,
+        "NumberOfBuckets": -1,
+        "SerdeInfo": {
+          "Parameters": {}
+        },
+        "BucketColumns": [],
+        "SortColumns": [],
+        "Parameters": {
+          "UPDATED_BY_CRAWLER": "p09-silver-crawler",
+          "CRAWL_RUN_ID": "a51106a6-de73-4da3-adc2-0e89cb3df261",
+          "CrawlerSchemaSerializerVersion": "1.0",
+          "compressionType": "unknown",
+          "CrawlerSchemaDeserializerVersion": "1.0",
+          "classification": "UNKNOWN",
+          "typeOfData": "file"
+        },
+        "StoredAsSubDirectories": false
+      },
+      "PartitionKeys": [],
+      "TableType": "EXTERNAL_TABLE",
+      "Parameters": {
+        "UPDATED_BY_CRAWLER": "p09-silver-crawler",
+        "CRAWL_RUN_ID": "a51106a6-de73-4da3-adc2-0e89cb3df261",
+        "CrawlerSchemaSerializerVersion": "1.0",
+        "compressionType": "unknown",
+        "CrawlerSchemaDeserializerVersion": "1.0",
+        "classification": "UNKNOWN",
+        "typeOfData": "file"
+      },
+      "CreatedBy": "arn:aws:sts::REDACTED_AWS_ACCOUNT_ID:assumed-role/p09-dev-glue-role/AWS-Crawler",
+      "IsRegisteredWithLakeFormation": false,
+      "CatalogId": "REDACTED_AWS_ACCOUNT_ID",
+      "VersionId": "0",
+      "IsMultiDialectView": false,
+      "IsMaterializedView": false
+    },
+    {
+      "Name": "silver__metrics",
+      "DatabaseName": "p09_de_reliability",
+      "Owner": "owner",
+      "CreateTime": "2026-09-11T08:26:29+07:00",
+      "UpdateTime": "2026-09-11T08:26:29+07:00",
+      "LastAccessTime": "2026-09-11T08:26:29+07:00",
+      "Retention": 0,
+      "StorageDescriptor": {
+        "Columns": [
+          {
+            "Name": "dataset",
+            "Type": "string"
+          },
+          {
+            "Name": "input_rows",
+            "Type": "int"
+          },
+          {
+            "Name": "silver_rows",
+            "Type": "int"
+          },
+          {
+            "Name": "quarantine_rows",
+            "Type": "int"
+          },
+          {
+            "Name": "duplicate_rows",
+            "Type": "int"
+          },
+          {
+            "Name": "parse_to_null_rows",
+            "Type": "int"
+          },
+          {
+            "Name": "measured_at",
+            "Type": "string"
+          }
+        ],
+        "Location": "s3://REDACTED_PROJECT_BUCKET/silver/_metrics/",
+        "InputFormat": "org.apache.hadoop.mapred.TextInputFormat",
+        "OutputFormat": "org.apache.hadoop.hive.ql.io.HiveIgnoreKeyTextOutputFormat",
+        "Compressed": false,
+        "NumberOfBuckets": -1,
+        "SerdeInfo": {
+          "SerializationLibrary": "org.openx.data.jsonserde.JsonSerDe",
+          "Parameters": {
+            "paths": "dataset,duplicate_rows,input_rows,measured_at,parse_to_null_rows,quarantine_rows,silver_rows"
+          }
+        },
+        "BucketColumns": [],
+        "SortColumns": [],
+        "Parameters": {
+          "sizeKey": "957",
+          "objectCount": "6",
+          "UPDATED_BY_CRAWLER": "p09-silver-crawler",
+          "CRAWL_RUN_ID": "a51106a6-de73-4da3-adc2-0e89cb3df261",
+          "recordCount": "6",
+          "CrawlerSchemaSerializerVersion": "1.0",
+          "averageRecordSize": "158",
+          "partition_filtering.enabled": "true",
+          "compressionType": "none",
+          "CrawlerSchemaDeserializerVersion": "1.0",
+          "classification": "json",
+          "typeOfData": "file"
+        },
+        "StoredAsSubDirectories": false
+      },
+      "PartitionKeys": [
+        {
+          "Name": "partition_0",
+          "Type": "string"
+        }
+      ],
+      "TableType": "EXTERNAL_TABLE",
+      "Parameters": {
+        "sizeKey": "957",
+        "objectCount": "6",
+        "UPDATED_BY_CRAWLER": "p09-silver-crawler",
+        "CRAWL_RUN_ID": "a51106a6-de73-4da3-adc2-0e89cb3df261",
+        "recordCount": "6",
+        "CrawlerSchemaSerializerVersion": "1.0",
+        "averageRecordSize": "158",
+        "partition_filtering.enabled": "true",
+        "compressionType": "none",
+        "CrawlerSchemaDeserializerVersion": "1.0",
+        "classification": "json",
+        "typeOfData": "file"
+      },
+      "CreatedBy": "arn:aws:sts::REDACTED_AWS_ACCOUNT_ID:assumed-role/p09-dev-glue-role/AWS-Crawler",
+      "IsRegisteredWithLakeFormation": false,
+      "CatalogId": "REDACTED_AWS_ACCOUNT_ID",
+      "VersionId": "1",
+      "IsMultiDialectView": false,
+      "IsMaterializedView": false
+    },
+    {
+      "Name": "silver_campaign_daily",
+      "DatabaseName": "p09_de_reliability",
+      "Owner": "owner",
+      "CreateTime": "2026-09-11T08:26:29+07:00",
+      "UpdateTime": "2026-09-11T08:26:29+07:00",
+      "LastAccessTime": "2026-09-11T08:26:29+07:00",
+      "Retention": 0,
+      "StorageDescriptor": {
+        "Columns": [
+          {
+            "Name": "business_date",
+            "Type": "string"
+          },
+          {
+            "Name": "campaign_id",
+            "Type": "string"
+          },
+          {
+            "Name": "impressions",
+            "Type": "string"
+          },
+          {
+            "Name": "clicks",
+            "Type": "string"
+          },
+          {
+            "Name": "spend",
+            "Type": "double"
+          },
+          {
+            "Name": "revenue",
+            "Type": "double"
+          },
+          {
+            "Name": "is_synthetic",
+            "Type": "string"
+          },
+          {
+            "Name": "ingest_date",
+            "Type": "date"
+          },
+          {
+            "Name": "run_id",
+            "Type": "string"
+          },
+          {
+            "Name": "__source",
+            "Type": "string"
+          },
+          {
+            "Name": "__source_file",
+            "Type": "string"
+          },
+          {
+            "Name": "__run_id",
+            "Type": "string"
+          },
+          {
+            "Name": "__ingested_at",
+            "Type": "timestamp"
+          },
+          {
+            "Name": "__processed_at",
+            "Type": "timestamp"
+          },
+          {
+            "Name": "business_date__raw",
+            "Type": "string"
+          },
+          {
+            "Name": "business_date__value_status",
+            "Type": "string"
+          },
+          {
+            "Name": "campaign_id__raw",
+            "Type": "string"
+          },
+          {
+            "Name": "campaign_id__value_status",
+            "Type": "string"
+          },
+          {
+            "Name": "spend__raw",
+            "Type": "string"
+          },
+          {
+            "Name": "spend__value_status",
+            "Type": "string"
+          },
+          {
+            "Name": "revenue__raw",
+            "Type": "string"
+          },
+          {
+            "Name": "revenue__value_status",
+            "Type": "string"
+          },
+          {
+            "Name": "__dq_errors",
+            "Type": "array<string>"
+          },
+          {
+            "Name": "__record_key",
+            "Type": "string"
+          }
+        ],
+        "Location": "s3://REDACTED_PROJECT_BUCKET/silver/campaign_daily/",
+        "InputFormat": "org.apache.hadoop.hive.ql.io.parquet.MapredParquetInputFormat",
+        "OutputFormat": "org.apache.hadoop.hive.ql.io.parquet.MapredParquetOutputFormat",
+        "Compressed": false,
+        "NumberOfBuckets": -1,
+        "SerdeInfo": {
+          "SerializationLibrary": "org.apache.hadoop.hive.ql.io.parquet.serde.ParquetHiveSerDe",
+          "Parameters": {
+            "serialization.format": "1"
+          }
+        },
+        "BucketColumns": [],
+        "SortColumns": [],
+        "Parameters": {
+          "sizeKey": "8393",
+          "objectCount": "1",
+          "UPDATED_BY_CRAWLER": "p09-silver-crawler",
+          "CRAWL_RUN_ID": "a51106a6-de73-4da3-adc2-0e89cb3df261",
+          "recordCount": "2",
+          "CrawlerSchemaSerializerVersion": "1.0",
+          "averageRecordSize": "729",
+          "compressionType": "none",
+          "CrawlerSchemaDeserializerVersion": "1.0",
+          "classification": "parquet",
+          "typeOfData": "file"
+        },
+        "StoredAsSubDirectories": false
+      },
+      "PartitionKeys": [],
+      "TableType": "EXTERNAL_TABLE",
+      "Parameters": {
+        "sizeKey": "8393",
+        "objectCount": "1",
+        "UPDATED_BY_CRAWLER": "p09-silver-crawler",
+        "CRAWL_RUN_ID": "a51106a6-de73-4da3-adc2-0e89cb3df261",
+        "recordCount": "2",
+        "CrawlerSchemaSerializerVersion": "1.0",
+        "averageRecordSize": "729",
+        "compressionType": "none",
+        "CrawlerSchemaDeserializerVersion": "1.0",
+        "classification": "parquet",
+        "typeOfData": "file"
+      },
+      "CreatedBy": "arn:aws:sts::REDACTED_AWS_ACCOUNT_ID:assumed-role/p09-dev-glue-role/AWS-Crawler",
+      "IsRegisteredWithLakeFormation": false,
+      "CatalogId": "REDACTED_AWS_ACCOUNT_ID",
+      "VersionId": "0",
+      "IsMultiDialectView": false,
+      "IsMaterializedView": false
+    },
+    {
+      "Name": "silver_orders",
+      "DatabaseName": "p09_de_reliability",
+      "Owner": "owner",
+      "CreateTime": "2026-09-11T08:26:29+07:00",
+      "UpdateTime": "2026-09-11T08:26:29+07:00",
+      "LastAccessTime": "2026-09-11T08:26:29+07:00",
+      "Retention": 0,
+      "StorageDescriptor": {
+        "Columns": [
+          {
+            "Name": "order_id",
+            "Type": "string"
+          },
+          {
+            "Name": "order_date",
+            "Type": "string"
+          },
+          {
+            "Name": "product_id",
+            "Type": "string"
+          },
+          {
+            "Name": "quantity",
+            "Type": "int"
+          },
+          {
+            "Name": "gross_amount",
+            "Type": "double"
+          },
+          {
+            "Name": "payment_status",
+            "Type": "string"
+          },
+          {
+            "Name": "is_synthetic",
+            "Type": "string"
+          },
+          {
+            "Name": "ingest_date",
+            "Type": "date"
+          },
+          {
+            "Name": "run_id",
+            "Type": "string"
+          },
+          {
+            "Name": "__source",
+            "Type": "string"
+          },
+          {
+            "Name": "__source_file",
+            "Type": "string"
+          },
+          {
+            "Name": "__run_id",
+            "Type": "string"
+          },
+          {
+            "Name": "__ingested_at",
+            "Type": "timestamp"
+          },
+          {
+            "Name": "__processed_at",
+            "Type": "timestamp"
+          },
+          {
+            "Name": "order_id__raw",
+            "Type": "string"
+          },
+          {
+            "Name": "order_id__value_status",
+            "Type": "string"
+          },
+          {
+            "Name": "product_id__raw",
+            "Type": "string"
+          },
+          {
+            "Name": "product_id__value_status",
+            "Type": "string"
+          },
+          {
+            "Name": "quantity__raw",
+            "Type": "string"
+          },
+          {
+            "Name": "quantity__value_status",
+            "Type": "string"
+          },
+          {
+            "Name": "gross_amount__raw",
+            "Type": "string"
+          },
+          {
+            "Name": "gross_amount__value_status",
+            "Type": "string"
+          },
+          {
+            "Name": "__dq_errors",
+            "Type": "array<string>"
+          },
+          {
+            "Name": "__record_key",
+            "Type": "string"
+          }
+        ],
+        "Location": "s3://REDACTED_PROJECT_BUCKET/silver/orders/",
+        "InputFormat": "org.apache.hadoop.hive.ql.io.parquet.MapredParquetInputFormat",
+        "OutputFormat": "org.apache.hadoop.hive.ql.io.parquet.MapredParquetOutputFormat",
+        "Compressed": false,
+        "NumberOfBuckets": -1,
+        "SerdeInfo": {
+          "SerializationLibrary": "org.apache.hadoop.hive.ql.io.parquet.serde.ParquetHiveSerDe",
+          "Parameters": {
+            "serialization.format": "1"
+          }
+        },
+        "BucketColumns": [],
+        "SortColumns": [],
+        "Parameters": {
+          "sizeKey": "8270",
+          "objectCount": "1",
+          "UPDATED_BY_CRAWLER": "p09-silver-crawler",
+          "CRAWL_RUN_ID": "a51106a6-de73-4da3-adc2-0e89cb3df261",
+          "recordCount": "2",
+          "CrawlerSchemaSerializerVersion": "1.0",
+          "averageRecordSize": "714",
+          "compressionType": "none",
+          "CrawlerSchemaDeserializerVersion": "1.0",
+          "classification": "parquet",
+          "typeOfData": "file"
+        },
+        "StoredAsSubDirectories": false
+      },
+      "PartitionKeys": [],
+      "TableType": "EXTERNAL_TABLE",
+      "Parameters": {
+        "sizeKey": "8270",
+        "objectCount": "1",
+        "UPDATED_BY_CRAWLER": "p09-silver-crawler",
+        "CRAWL_RUN_ID": "a51106a6-de73-4da3-adc2-0e89cb3df261",
+        "recordCount": "2",
+        "CrawlerSchemaSerializerVersion": "1.0",
+        "averageRecordSize": "714",
+        "compressionType": "none",
+        "CrawlerSchemaDeserializerVersion": "1.0",
+        "classification": "parquet",
+        "typeOfData": "file"
+      },
+      "CreatedBy": "arn:aws:sts::REDACTED_AWS_ACCOUNT_ID:assumed-role/p09-dev-glue-role/AWS-Crawler",
+      "IsRegisteredWithLakeFormation": false,
+      "CatalogId": "REDACTED_AWS_ACCOUNT_ID",
+      "VersionId": "0",
+      "IsMultiDialectView": false,
+      "IsMaterializedView": false
+    },
+    {
+      "Name": "silver_payments",
+      "DatabaseName": "p09_de_reliability",
+      "Owner": "owner",
+      "CreateTime": "2026-09-11T08:26:29+07:00",
+      "UpdateTime": "2026-09-11T08:26:29+07:00",
+      "LastAccessTime": "2026-09-11T08:26:29+07:00",
+      "Retention": 0,
+      "StorageDescriptor": {
+        "Columns": [
+          {
+            "Name": "payment_id",
+            "Type": "string"
+          },
+          {
+            "Name": "transaction_id",
+            "Type": "string"
+          },
+          {
+            "Name": "payment_ts",
+            "Type": "string"
+          },
+          {
+            "Name": "amount",
+            "Type": "double"
+          },
+          {
+            "Name": "payment_status",
+            "Type": "string"
+          },
+          {
+            "Name": "is_synthetic",
+            "Type": "string"
+          },
+          {
+            "Name": "ingest_date",
+            "Type": "date"
+          },
+          {
+            "Name": "run_id",
+            "Type": "string"
+          },
+          {
+            "Name": "__source",
+            "Type": "string"
+          },
+          {
+            "Name": "__source_file",
+            "Type": "string"
+          },
+          {
+            "Name": "__run_id",
+            "Type": "string"
+          },
+          {
+            "Name": "__ingested_at",
+            "Type": "timestamp"
+          },
+          {
+            "Name": "__processed_at",
+            "Type": "timestamp"
+          },
+          {
+            "Name": "payment_id__raw",
+            "Type": "string"
+          },
+          {
+            "Name": "payment_id__value_status",
+            "Type": "string"
+          },
+          {
+            "Name": "transaction_id__raw",
+            "Type": "string"
+          },
+          {
+            "Name": "transaction_id__value_status",
+            "Type": "string"
+          },
+          {
+            "Name": "amount__raw",
+            "Type": "string"
+          },
+          {
+            "Name": "amount__value_status",
+            "Type": "string"
+          },
+          {
+            "Name": "__dq_errors",
+            "Type": "array<string>"
+          },
+          {
+            "Name": "__record_key",
+            "Type": "string"
+          }
+        ],
+        "Location": "s3://REDACTED_PROJECT_BUCKET/silver/payments/",
+        "InputFormat": "org.apache.hadoop.hive.ql.io.parquet.MapredParquetInputFormat",
+        "OutputFormat": "org.apache.hadoop.hive.ql.io.parquet.MapredParquetOutputFormat",
+        "Compressed": false,
+        "NumberOfBuckets": -1,
+        "SerdeInfo": {
+          "SerializationLibrary": "org.apache.hadoop.hive.ql.io.parquet.serde.ParquetHiveSerDe",
+          "Parameters": {
+            "serialization.format": "1"
+          }
+        },
+        "BucketColumns": [],
+        "SortColumns": [],
+        "Parameters": {
+          "sizeKey": "7412",
+          "objectCount": "1",
+          "UPDATED_BY_CRAWLER": "p09-silver-crawler",
+          "CRAWL_RUN_ID": "a51106a6-de73-4da3-adc2-0e89cb3df261",
+          "recordCount": "3",
+          "CrawlerSchemaSerializerVersion": "1.0",
+          "averageRecordSize": "571",
+          "compressionType": "none",
+          "CrawlerSchemaDeserializerVersion": "1.0",
+          "classification": "parquet",
+          "typeOfData": "file"
+        },
+        "StoredAsSubDirectories": false
+      },
+      "PartitionKeys": [],
+      "TableType": "EXTERNAL_TABLE",
+      "Parameters": {
+        "sizeKey": "7412",
+        "objectCount": "1",
+        "UPDATED_BY_CRAWLER": "p09-silver-crawler",
+        "CRAWL_RUN_ID": "a51106a6-de73-4da3-adc2-0e89cb3df261",
+        "recordCount": "3",
+        "CrawlerSchemaSerializerVersion": "1.0",
+        "averageRecordSize": "571",
+        "compressionType": "none",
+        "CrawlerSchemaDeserializerVersion": "1.0",
+        "classification": "parquet",
+        "typeOfData": "file"
+      },
+      "CreatedBy": "arn:aws:sts::REDACTED_AWS_ACCOUNT_ID:assumed-role/p09-dev-glue-role/AWS-Crawler",
+      "IsRegisteredWithLakeFormation": false,
+      "CatalogId": "REDACTED_AWS_ACCOUNT_ID",
+      "VersionId": "0",
+      "IsMultiDialectView": false,
+      "IsMaterializedView": false
+    },
+    {
+      "Name": "silver_shop_daily",
+      "DatabaseName": "p09_de_reliability",
+      "Owner": "owner",
+      "CreateTime": "2026-09-11T08:26:29+07:00",
+      "UpdateTime": "2026-09-11T08:26:29+07:00",
+      "LastAccessTime": "2026-09-11T08:26:29+07:00",
+      "Retention": 0,
+      "StorageDescriptor": {
+        "Columns": [
+          {
+            "Name": "business_date",
+            "Type": "string"
+          },
+          {
+            "Name": "shop_id",
+            "Type": "string"
+          },
+          {
+            "Name": "orders",
+            "Type": "int"
+          },
+          {
+            "Name": "units",
+            "Type": "string"
+          },
+          {
+            "Name": "revenue",
+            "Type": "double"
+          },
+          {
+            "Name": "ad_spend",
+            "Type": "string"
+          },
+          {
+            "Name": "is_synthetic",
+            "Type": "string"
+          },
+          {
+            "Name": "ingest_date",
+            "Type": "date"
+          },
+          {
+            "Name": "run_id",
+            "Type": "string"
+          },
+          {
+            "Name": "__source",
+            "Type": "string"
+          },
+          {
+            "Name": "__source_file",
+            "Type": "string"
+          },
+          {
+            "Name": "__run_id",
+            "Type": "string"
+          },
+          {
+            "Name": "__ingested_at",
+            "Type": "timestamp"
+          },
+          {
+            "Name": "__processed_at",
+            "Type": "timestamp"
+          },
+          {
+            "Name": "business_date__raw",
+            "Type": "string"
+          },
+          {
+            "Name": "business_date__value_status",
+            "Type": "string"
+          },
+          {
+            "Name": "shop_id__raw",
+            "Type": "string"
+          },
+          {
+            "Name": "shop_id__value_status",
+            "Type": "string"
+          },
+          {
+            "Name": "orders__raw",
+            "Type": "string"
+          },
+          {
+            "Name": "orders__value_status",
+            "Type": "string"
+          },
+          {
+            "Name": "revenue__raw",
+            "Type": "string"
+          },
+          {
+            "Name": "revenue__value_status",
+            "Type": "string"
+          },
+          {
+            "Name": "__dq_errors",
+            "Type": "array<string>"
+          },
+          {
+            "Name": "__record_key",
+            "Type": "string"
+          }
+        ],
+        "Location": "s3://REDACTED_PROJECT_BUCKET/silver/shop_daily/",
+        "InputFormat": "org.apache.hadoop.hive.ql.io.parquet.MapredParquetInputFormat",
+        "OutputFormat": "org.apache.hadoop.hive.ql.io.parquet.MapredParquetOutputFormat",
+        "Compressed": false,
+        "NumberOfBuckets": -1,
+        "SerdeInfo": {
+          "SerializationLibrary": "org.apache.hadoop.hive.ql.io.parquet.serde.ParquetHiveSerDe",
+          "Parameters": {
+            "serialization.format": "1"
+          }
+        },
+        "BucketColumns": [],
+        "SortColumns": [],
+        "Parameters": {
+          "sizeKey": "8239",
+          "objectCount": "1",
+          "UPDATED_BY_CRAWLER": "p09-silver-crawler",
+          "CRAWL_RUN_ID": "a51106a6-de73-4da3-adc2-0e89cb3df261",
+          "recordCount": "2",
+          "CrawlerSchemaSerializerVersion": "1.0",
+          "averageRecordSize": "707",
+          "compressionType": "none",
+          "CrawlerSchemaDeserializerVersion": "1.0",
+          "classification": "parquet",
+          "typeOfData": "file"
+        },
+        "StoredAsSubDirectories": false
+      },
+      "PartitionKeys": [],
+      "TableType": "EXTERNAL_TABLE",
+      "Parameters": {
+        "sizeKey": "8239",
+        "objectCount": "1",
+        "UPDATED_BY_CRAWLER": "p09-silver-crawler",
+        "CRAWL_RUN_ID": "a51106a6-de73-4da3-adc2-0e89cb3df261",
+        "recordCount": "2",
+        "CrawlerSchemaSerializerVersion": "1.0",
+        "averageRecordSize": "707",
+        "compressionType": "none",
+        "CrawlerSchemaDeserializerVersion": "1.0",
+        "classification": "parquet",
+        "typeOfData": "file"
+      },
+      "CreatedBy": "arn:aws:sts::REDACTED_AWS_ACCOUNT_ID:assumed-role/p09-dev-glue-role/AWS-Crawler",
+      "IsRegisteredWithLakeFormation": false,
+      "CatalogId": "REDACTED_AWS_ACCOUNT_ID",
+      "VersionId": "0",
+      "IsMultiDialectView": false,
+      "IsMaterializedView": false
+    },
+    {
+      "Name": "silver_transactions",
+      "DatabaseName": "p09_de_reliability",
+      "Owner": "owner",
+      "CreateTime": "2026-09-11T08:26:29+07:00",
+      "UpdateTime": "2026-09-11T08:26:29+07:00",
+      "LastAccessTime": "2026-09-11T08:26:29+07:00",
+      "Retention": 0,
+      "StorageDescriptor": {
+        "Columns": [
+          {
+            "Name": "transaction_id",
+            "Type": "string"
+          },
+          {
+            "Name": "account_id",
+            "Type": "string"
+          },
+          {
+            "Name": "merchant_id",
+            "Type": "string"
+          },
+          {
+            "Name": "transaction_ts",
+            "Type": "string"
+          },
+          {
+            "Name": "amount",
+            "Type": "double"
+          },
+          {
+            "Name": "state",
+            "Type": "string"
+          },
+          {
+            "Name": "is_synthetic",
+            "Type": "string"
+          },
+          {
+            "Name": "ingest_date",
+            "Type": "date"
+          },
+          {
+            "Name": "run_id",
+            "Type": "string"
+          },
+          {
+            "Name": "__source",
+            "Type": "string"
+          },
+          {
+            "Name": "__source_file",
+            "Type": "string"
+          },
+          {
+            "Name": "__run_id",
+            "Type": "string"
+          },
+          {
+            "Name": "__ingested_at",
+            "Type": "timestamp"
+          },
+          {
+            "Name": "__processed_at",
+            "Type": "timestamp"
+          },
+          {
+            "Name": "transaction_id__raw",
+            "Type": "string"
+          },
+          {
+            "Name": "transaction_id__value_status",
+            "Type": "string"
+          },
+          {
+            "Name": "account_id__raw",
+            "Type": "string"
+          },
+          {
+            "Name": "account_id__value_status",
+            "Type": "string"
+          },
+          {
+            "Name": "amount__raw",
+            "Type": "string"
+          },
+          {
+            "Name": "amount__value_status",
+            "Type": "string"
+          },
+          {
+            "Name": "__dq_errors",
+            "Type": "array<string>"
+          },
+          {
+            "Name": "__record_key",
+            "Type": "string"
+          }
+        ],
+        "Location": "s3://REDACTED_PROJECT_BUCKET/silver/transactions/",
+        "InputFormat": "org.apache.hadoop.hive.ql.io.parquet.MapredParquetInputFormat",
+        "OutputFormat": "org.apache.hadoop.hive.ql.io.parquet.MapredParquetOutputFormat",
+        "Compressed": false,
+        "NumberOfBuckets": -1,
+        "SerdeInfo": {
+          "SerializationLibrary": "org.apache.hadoop.hive.ql.io.parquet.serde.ParquetHiveSerDe",
+          "Parameters": {
+            "serialization.format": "1"
+          }
+        },
+        "BucketColumns": [],
+        "SortColumns": [],
+        "Parameters": {
+          "sizeKey": "7914",
+          "objectCount": "1",
+          "UPDATED_BY_CRAWLER": "p09-silver-crawler",
+          "CRAWL_RUN_ID": "a51106a6-de73-4da3-adc2-0e89cb3df261",
+          "recordCount": "2",
+          "CrawlerSchemaSerializerVersion": "1.0",
+          "averageRecordSize": "705",
+          "compressionType": "none",
+          "CrawlerSchemaDeserializerVersion": "1.0",
+          "classification": "parquet",
+          "typeOfData": "file"
+        },
+        "StoredAsSubDirectories": false
+      },
+      "PartitionKeys": [],
+      "TableType": "EXTERNAL_TABLE",
+      "Parameters": {
+        "sizeKey": "7914",
+        "objectCount": "1",
+        "UPDATED_BY_CRAWLER": "p09-silver-crawler",
+        "CRAWL_RUN_ID": "a51106a6-de73-4da3-adc2-0e89cb3df261",
+        "recordCount": "2",
+        "CrawlerSchemaSerializerVersion": "1.0",
+        "averageRecordSize": "705",
+        "compressionType": "none",
+        "CrawlerSchemaDeserializerVersion": "1.0",
+        "classification": "parquet",
+        "typeOfData": "file"
+      },
+      "CreatedBy": "arn:aws:sts::REDACTED_AWS_ACCOUNT_ID:assumed-role/p09-dev-glue-role/AWS-Crawler",
+      "IsRegisteredWithLakeFormation": false,
+      "CatalogId": "REDACTED_AWS_ACCOUNT_ID",
+      "VersionId": "0",
+      "IsMultiDialectView": false,
+      "IsMaterializedView": false
+    },
+    {
+      "Name": "silver_vending_sales",
+      "DatabaseName": "p09_de_reliability",
+      "Owner": "owner",
+      "CreateTime": "2026-09-11T08:26:29+07:00",
+      "UpdateTime": "2026-09-11T08:26:29+07:00",
+      "LastAccessTime": "2026-09-11T08:26:29+07:00",
+      "Retention": 0,
+      "StorageDescriptor": {
+        "Columns": [
+          {
+            "Name": "sale_id",
+            "Type": "string"
+          },
+          {
+            "Name": "machine_id",
+            "Type": "string"
+          },
+          {
+            "Name": "business_ts",
+            "Type": "string"
+          },
+          {
+            "Name": "product_id",
+            "Type": "string"
+          },
+          {
+            "Name": "quantity",
+            "Type": "int"
+          },
+          {
+            "Name": "amount",
+            "Type": "double"
+          },
+          {
+            "Name": "payment_method",
+            "Type": "string"
+          },
+          {
+            "Name": "is_synthetic",
+            "Type": "string"
+          },
+          {
+            "Name": "ingest_date",
+            "Type": "date"
+          },
+          {
+            "Name": "run_id",
+            "Type": "string"
+          },
+          {
+            "Name": "__source",
+            "Type": "string"
+          },
+          {
+            "Name": "__source_file",
+            "Type": "string"
+          },
+          {
+            "Name": "__run_id",
+            "Type": "string"
+          },
+          {
+            "Name": "__ingested_at",
+            "Type": "timestamp"
+          },
+          {
+            "Name": "__processed_at",
+            "Type": "timestamp"
+          },
+          {
+            "Name": "sale_id__raw",
+            "Type": "string"
+          },
+          {
+            "Name": "sale_id__value_status",
+            "Type": "string"
+          },
+          {
+            "Name": "machine_id__raw",
+            "Type": "string"
+          },
+          {
+            "Name": "machine_id__value_status",
+            "Type": "string"
+          },
+          {
+            "Name": "quantity__raw",
+            "Type": "string"
+          },
+          {
+            "Name": "quantity__value_status",
+            "Type": "string"
+          },
+          {
+            "Name": "amount__raw",
+            "Type": "string"
+          },
+          {
+            "Name": "amount__value_status",
+            "Type": "string"
+          },
+          {
+            "Name": "__dq_errors",
+            "Type": "array<string>"
+          },
+          {
+            "Name": "__record_key",
+            "Type": "string"
+          }
+        ],
+        "Location": "s3://REDACTED_PROJECT_BUCKET/silver/vending_sales/",
+        "InputFormat": "org.apache.hadoop.hive.ql.io.parquet.MapredParquetInputFormat",
+        "OutputFormat": "org.apache.hadoop.hive.ql.io.parquet.MapredParquetOutputFormat",
+        "Compressed": false,
+        "NumberOfBuckets": -1,
+        "SerdeInfo": {
+          "SerializationLibrary": "org.apache.hadoop.hive.ql.io.parquet.serde.ParquetHiveSerDe",
+          "Parameters": {
+            "serialization.format": "1"
+          }
+        },
+        "BucketColumns": [],
+        "SortColumns": [],
+        "Parameters": {
+          "sizeKey": "8637",
+          "objectCount": "1",
+          "UPDATED_BY_CRAWLER": "p09-silver-crawler",
+          "CRAWL_RUN_ID": "a51106a6-de73-4da3-adc2-0e89cb3df261",
+          "recordCount": "2",
+          "CrawlerSchemaSerializerVersion": "1.0",
+          "averageRecordSize": "759",
+          "compressionType": "none",
+          "CrawlerSchemaDeserializerVersion": "1.0",
+          "classification": "parquet",
+          "typeOfData": "file"
+        },
+        "StoredAsSubDirectories": false
+      },
+      "PartitionKeys": [],
+      "TableType": "EXTERNAL_TABLE",
+      "Parameters": {
+        "sizeKey": "8637",
+        "objectCount": "1",
+        "UPDATED_BY_CRAWLER": "p09-silver-crawler",
+        "CRAWL_RUN_ID": "a51106a6-de73-4da3-adc2-0e89cb3df261",
+        "recordCount": "2",
+        "CrawlerSchemaSerializerVersion": "1.0",
+        "averageRecordSize": "759",
+        "compressionType": "none",
+        "CrawlerSchemaDeserializerVersion": "1.0",
+        "classification": "parquet",
+        "typeOfData": "file"
+      },
+      "CreatedBy": "arn:aws:sts::REDACTED_AWS_ACCOUNT_ID:assumed-role/p09-dev-glue-role/AWS-Crawler",
+      "IsRegisteredWithLakeFormation": false,
+      "CatalogId": "REDACTED_AWS_ACCOUNT_ID",
+      "VersionId": "0",
+      "IsMultiDialectView": false,
+      "IsMaterializedView": false
+    }
+  ]
+}

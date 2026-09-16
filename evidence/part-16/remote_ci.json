@@ -1,0 +1,22 @@
+{
+    "part":  16,
+    "repository":  "bodinkc30-Pete/project-09-aws-production-data-engineering-reliability-platform",
+    "branch":  "part16-oidc-proof",
+    "run_id":  34828540582,
+    "workflow":  "project-09-ci-cd",
+    "event":  "workflow_dispatch",
+    "head_sha":  "6383e1df0ff53d5e9cc73f6c56ad4d4817f1ed81",
+    "conclusion":  "success",
+    "jobs":  {
+                 "terraform-validate":  "success",
+                 "regression":  "success",
+                 "oidc-policy":  "success",
+                 "environment-policy":  "success",
+                 "oidc-claim-proof":  "success",
+                 "repository-hygiene":  "success",
+                 "terraform-authenticated":  "skipped"
+             },
+    "github_oidc_claim_proof":  "authenticated_success",
+    "aws_sts_exchange":  "not_run_session_expired",
+    "truthful_claim":  "GitHub OIDC token claims authenticated; AWS STS AssumeRoleWithWebIdentity not proven"
+}

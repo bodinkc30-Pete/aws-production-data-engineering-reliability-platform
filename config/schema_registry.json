@@ -1,0 +1,16 @@
+{
+  "part": 20,
+  "registry_name": "p09-contracts",
+  "schema_name": "order-event",
+  "data_format": "JSON",
+  "compatibility": "BACKWARD_ALL",
+  "allowed_compatibility_modes": ["NONE", "DISABLED", "BACKWARD", "BACKWARD_ALL", "FORWARD", "FORWARD_ALL", "FULL", "FULL_ALL"],
+  "consumer_unknown_field_policy": "IGNORE",
+  "required_fields": ["event_id", "order_id", "event_type", "event_time", "amount"],
+  "rollback_rule": "rollback_producer_to_last_accepted_schema_version_and_do_not_move_registry_checkpoint_to_rejected_version",
+  "breaking_changes": ["remove_required_field", "change_required_field_type", "make_required_field_optional"],
+  "compatible_changes": ["add_optional_field", "reorder_fields", "unknown_new_field_for_tolerant_consumer"],
+  "aws_runtime_status": "NOT_RUN_SESSION_EXPIRED_COST_NOT_APPROVED",
+  "persistent_resources_created": false,
+  "portfolio_claim": "Local-compatible contract evolution with validated AWS Glue Schema Registry design"
+}

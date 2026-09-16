@@ -1,0 +1,330 @@
+{
+  "summary": {
+    "bronze_outcomes": [
+      "PASS",
+      "FAIL",
+      "PASS",
+      "PASS",
+      "PASS",
+      "PASS",
+      "FAIL",
+      "PASS"
+    ],
+    "silver_outcomes": [
+      "PASS",
+      "PASS",
+      "PASS",
+      "PASS",
+      "PASS",
+      "PASS"
+    ],
+    "bronze_has_failure": true,
+    "silver_all_passed": true
+  },
+  "evaluations": {
+    "bronze_payments": {
+      "evaluation": {
+        "RunId": "dqrun-0c15460000317b60bcc18a8a50fb01c90ee9975f",
+        "DataSource": {
+          "GlueTable": {
+            "DatabaseName": "p09_de_reliability",
+            "TableName": "bronze_payments",
+            "CatalogId": "REDACTED_AWS_ACCOUNT_ID"
+          }
+        },
+        "Role": "arn:aws:iam::REDACTED_AWS_ACCOUNT_ID:role/p09-dev-glue-role",
+        "NumberOfWorkers": 2,
+        "Timeout": 5,
+        "AdditionalRunOptions": {
+          "CloudWatchMetricsEnabled": true,
+          "ResultsS3Prefix": "s3://REDACTED_PROJECT_BUCKET/dq-results/part-03/bronze_payments/",
+          "ObservationScope": "ALL",
+          "ObservationMode": "SCHEDULED"
+        },
+        "Status": "SUCCEEDED",
+        "StartedOn": "2026-09-11T08:30:14.140000+07:00",
+        "LastModifiedOn": "2026-09-11T08:32:18.199000+07:00",
+        "CompletedOn": "2026-09-11T08:32:18.199000+07:00",
+        "ExecutionTime": 123,
+        "RulesetNames": [
+          "p09-bronze-payments-truth"
+        ],
+        "ResultIds": [
+          "dqresult-e9fb30d5b33f9c2829c6e59cee4aee7fe6e8ab0f"
+        ],
+        "AdditionalDataSources": {},
+        "poll_history": [
+          {
+            "status": "STARTING",
+            "checked_at": "2026-09-11T01:30:16.542120+00:00"
+          },
+          {
+            "status": "STARTING",
+            "checked_at": "2026-09-11T01:30:27.646563+00:00"
+          },
+          {
+            "status": "RUNNING",
+            "checked_at": "2026-09-11T01:30:38.727831+00:00"
+          },
+          {
+            "status": "RUNNING",
+            "checked_at": "2026-09-11T01:30:49.841970+00:00"
+          },
+          {
+            "status": "RUNNING",
+            "checked_at": "2026-09-11T01:31:00.918540+00:00"
+          },
+          {
+            "status": "RUNNING",
+            "checked_at": "2026-09-11T01:31:11.900052+00:00"
+          },
+          {
+            "status": "RUNNING",
+            "checked_at": "2026-09-11T01:31:22.864289+00:00"
+          },
+          {
+            "status": "RUNNING",
+            "checked_at": "2026-09-11T01:31:33.892571+00:00"
+          },
+          {
+            "status": "RUNNING",
+            "checked_at": "2026-09-11T01:31:44.913526+00:00"
+          },
+          {
+            "status": "RUNNING",
+            "checked_at": "2026-09-11T01:31:55.955207+00:00"
+          },
+          {
+            "status": "RUNNING",
+            "checked_at": "2026-09-11T01:32:06.983314+00:00"
+          },
+          {
+            "status": "RUNNING",
+            "checked_at": "2026-09-11T01:32:17.971113+00:00"
+          },
+          {
+            "status": "SUCCEEDED",
+            "checked_at": "2026-09-11T01:32:29.017355+00:00"
+          }
+        ]
+      },
+      "results": [
+        {
+          "ResultId": "dqresult-e9fb30d5b33f9c2829c6e59cee4aee7fe6e8ab0f",
+          "ProfileId": "dqprofile-2cee8e42f78b5ca3165003c606274c59357bf349",
+          "Score": 0.75,
+          "DataSource": {
+            "GlueTable": {
+              "DatabaseName": "p09_de_reliability",
+              "TableName": "bronze_payments",
+              "CatalogId": "REDACTED_AWS_ACCOUNT_ID"
+            }
+          },
+          "RulesetName": "p09-bronze-payments-truth",
+          "StartedOn": "2026-09-11T08:31:44.432000+07:00",
+          "CompletedOn": "2026-09-11T08:31:54.771000+07:00",
+          "RulesetEvaluationRunId": "dqrun-0c15460000317b60bcc18a8a50fb01c90ee9975f",
+          "RuleResults": [
+            {
+              "Name": "Rule_1",
+              "Description": "RowCount > 0",
+              "Result": "PASS",
+              "EvaluatedMetrics": {
+                "Dataset.*.RowCount": 7.0
+              }
+            },
+            {
+              "Name": "Rule_2",
+              "Description": "ColumnValues \"payment_id\" != NULL",
+              "EvaluationMessage": "Value: 0.8571428571428571 does not meet the constraint requirement!",
+              "Result": "FAIL",
+              "EvaluatedMetrics": {
+                "Column.payment_id.ColumnValues.Compliance": 0.8571428571428571
+              }
+            },
+            {
+              "Name": "Rule_3",
+              "Description": "ColumnValues \"payment_id\" != EMPTY",
+              "Result": "PASS",
+              "EvaluatedMetrics": {
+                "Column.payment_id.ColumnValues.Compliance": 1.0
+              }
+            },
+            {
+              "Name": "Rule_4",
+              "Description": "ColumnValues \"payment_id\" != WHITESPACES_ONLY",
+              "Result": "PASS",
+              "EvaluatedMetrics": {
+                "Column.payment_id.ColumnValues.Compliance": 1.0
+              }
+            },
+            {
+              "Name": "Rule_5",
+              "Description": "ColumnValues \"transaction_id\" != NULL",
+              "Result": "PASS",
+              "EvaluatedMetrics": {
+                "Column.transaction_id.ColumnValues.Compliance": 1.0
+              }
+            },
+            {
+              "Name": "Rule_6",
+              "Description": "ColumnValues \"transaction_id\" != EMPTY",
+              "Result": "PASS",
+              "EvaluatedMetrics": {
+                "Column.transaction_id.ColumnValues.Compliance": 1.0
+              }
+            },
+            {
+              "Name": "Rule_7",
+              "Description": "ColumnValues \"transaction_id\" != WHITESPACES_ONLY",
+              "EvaluationMessage": "Value: 0.8571428571428571 does not meet the constraint requirement!",
+              "Result": "FAIL",
+              "EvaluatedMetrics": {
+                "Column.transaction_id.ColumnValues.Compliance": 0.8571428571428571
+              }
+            },
+            {
+              "Name": "Rule_8",
+              "Description": "Completeness \"amount\" = 1.0",
+              "Result": "PASS",
+              "EvaluatedMetrics": {
+                "Column.amount.Completeness": 1.0
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "silver_payments": {
+      "evaluation": {
+        "RunId": "dqrun-171b4028ac8b434fd5b0e26993c815d09697c7ef",
+        "DataSource": {
+          "GlueTable": {
+            "DatabaseName": "p09_de_reliability",
+            "TableName": "silver_payments",
+            "CatalogId": "REDACTED_AWS_ACCOUNT_ID"
+          }
+        },
+        "Role": "arn:aws:iam::REDACTED_AWS_ACCOUNT_ID:role/p09-dev-glue-role",
+        "NumberOfWorkers": 2,
+        "Timeout": 5,
+        "AdditionalRunOptions": {
+          "CloudWatchMetricsEnabled": true,
+          "ResultsS3Prefix": "s3://REDACTED_PROJECT_BUCKET/dq-results/part-03/silver_payments/",
+          "ObservationScope": "ALL",
+          "ObservationMode": "SCHEDULED"
+        },
+        "Status": "SUCCEEDED",
+        "StartedOn": "2026-09-11T08:32:32.926000+07:00",
+        "LastModifiedOn": "2026-09-11T08:33:35.161000+07:00",
+        "CompletedOn": "2026-09-11T08:33:35.161000+07:00",
+        "ExecutionTime": 61,
+        "RulesetNames": [
+          "p09-silver-payments-truth"
+        ],
+        "ResultIds": [
+          "dqresult-551502bcb18bfd8568c1f7066ebc960f8009a657"
+        ],
+        "AdditionalDataSources": {},
+        "poll_history": [
+          {
+            "status": "STARTING",
+            "checked_at": "2026-09-11T01:32:35.298615+00:00"
+          },
+          {
+            "status": "STARTING",
+            "checked_at": "2026-09-11T01:32:46.346605+00:00"
+          },
+          {
+            "status": "RUNNING",
+            "checked_at": "2026-09-11T01:32:57.328255+00:00"
+          },
+          {
+            "status": "RUNNING",
+            "checked_at": "2026-09-11T01:33:08.395345+00:00"
+          },
+          {
+            "status": "RUNNING",
+            "checked_at": "2026-09-11T01:33:19.523743+00:00"
+          },
+          {
+            "status": "RUNNING",
+            "checked_at": "2026-09-11T01:33:30.531920+00:00"
+          },
+          {
+            "status": "SUCCEEDED",
+            "checked_at": "2026-09-11T01:33:41.547629+00:00"
+          }
+        ]
+      },
+      "results": [
+        {
+          "ResultId": "dqresult-551502bcb18bfd8568c1f7066ebc960f8009a657",
+          "ProfileId": "dqprofile-18c30c92072dced54de02235acf1a218170ac4c0",
+          "Score": 1.0,
+          "DataSource": {
+            "GlueTable": {
+              "DatabaseName": "p09_de_reliability",
+              "TableName": "silver_payments",
+              "CatalogId": "REDACTED_AWS_ACCOUNT_ID"
+            }
+          },
+          "RulesetName": "p09-silver-payments-truth",
+          "StartedOn": "2026-09-11T08:32:59.195000+07:00",
+          "CompletedOn": "2026-09-11T08:33:07.954000+07:00",
+          "RulesetEvaluationRunId": "dqrun-171b4028ac8b434fd5b0e26993c815d09697c7ef",
+          "RuleResults": [
+            {
+              "Name": "Rule_1",
+              "Description": "RowCount > 0",
+              "Result": "PASS",
+              "EvaluatedMetrics": {
+                "Dataset.*.RowCount": 3.0
+              }
+            },
+            {
+              "Name": "Rule_2",
+              "Description": "IsComplete \"payment_id\"",
+              "Result": "PASS",
+              "EvaluatedMetrics": {
+                "Column.payment_id.Completeness": 1.0
+              }
+            },
+            {
+              "Name": "Rule_3",
+              "Description": "IsComplete \"transaction_id\"",
+              "Result": "PASS",
+              "EvaluatedMetrics": {
+                "Column.transaction_id.Completeness": 1.0
+              }
+            },
+            {
+              "Name": "Rule_4",
+              "Description": "IsComplete \"amount\"",
+              "Result": "PASS",
+              "EvaluatedMetrics": {
+                "Column.amount.Completeness": 1.0
+              }
+            },
+            {
+              "Name": "Rule_5",
+              "Description": "Completeness \"amount\" = 1.0",
+              "Result": "PASS",
+              "EvaluatedMetrics": {
+                "Column.amount.Completeness": 1.0
+              }
+            },
+            {
+              "Name": "Rule_6",
+              "Description": "IsUnique \"payment_id\"",
+              "Result": "PASS",
+              "EvaluatedMetrics": {
+                "Column.payment_id.Uniqueness": 1.0
+              }
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

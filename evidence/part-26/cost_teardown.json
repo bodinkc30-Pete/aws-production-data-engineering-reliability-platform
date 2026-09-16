@@ -1,0 +1,13 @@
+{
+  "part": 26,
+  "aws_runtime_status": "NOT_RUN_SESSION_EXPIRED_COST_NOT_APPROVED",
+  "aws_identity_exit_code": 255,
+  "persistent_resources_created": false,
+  "redshift_namespaces_created": 0,
+  "redshift_workgroups_created": 0,
+  "redshift_statements_executed": 0,
+  "local_runtime": "DuckDB 1.5.5",
+  "incremental_aws_resource_cost": 0,
+  "teardown_required": false,
+  "passed": true
+}

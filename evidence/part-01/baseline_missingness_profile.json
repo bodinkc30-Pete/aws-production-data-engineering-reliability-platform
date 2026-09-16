@@ -1,0 +1,1299 @@
+{
+  "account_balances_daily": {
+    "business_date": {
+      "row_count": 2,
+      "null_or_missing_count": 0,
+      "empty_count": 0,
+      "whitespace_only_count": 0,
+      "zero_count": 0,
+      "unknown_count": 0,
+      "not_applicable_count": 0
+    },
+    "account_id": {
+      "row_count": 2,
+      "null_or_missing_count": 0,
+      "empty_count": 0,
+      "whitespace_only_count": 0,
+      "zero_count": 0,
+      "unknown_count": 0,
+      "not_applicable_count": 0
+    },
+    "closing_balance": {
+      "row_count": 2,
+      "null_or_missing_count": 0,
+      "empty_count": 0,
+      "whitespace_only_count": 0,
+      "zero_count": 0,
+      "unknown_count": 0,
+      "not_applicable_count": 0
+    },
+    "currency": {
+      "row_count": 2,
+      "null_or_missing_count": 0,
+      "empty_count": 0,
+      "whitespace_only_count": 0,
+      "zero_count": 0,
+      "unknown_count": 0,
+      "not_applicable_count": 0
+    },
+    "is_synthetic": {
+      "row_count": 2,
+      "null_or_missing_count": 0,
+      "empty_count": 0,
+      "whitespace_only_count": 0,
+      "zero_count": 0,
+      "unknown_count": 0,
+      "not_applicable_count": 0
+    }
+  },
+  "accounts": {
+    "account_id": {
+      "row_count": 2,
+      "null_or_missing_count": 0,
+      "empty_count": 0,
+      "whitespace_only_count": 0,
+      "zero_count": 0,
+      "unknown_count": 0,
+      "not_applicable_count": 0
+    },
+    "customer_id": {
+      "row_count": 2,
+      "null_or_missing_count": 0,
+      "empty_count": 0,
+      "whitespace_only_count": 0,
+      "zero_count": 0,
+      "unknown_count": 0,
+      "not_applicable_count": 0
+    },
+    "account_type": {
+      "row_count": 2,
+      "null_or_missing_count": 0,
+      "empty_count": 0,
+      "whitespace_only_count": 0,
+      "zero_count": 0,
+      "unknown_count": 0,
+      "not_applicable_count": 0
+    },
+    "currency": {
+      "row_count": 2,
+      "null_or_missing_count": 0,
+      "empty_count": 0,
+      "whitespace_only_count": 0,
+      "zero_count": 0,
+      "unknown_count": 0,
+      "not_applicable_count": 0
+    },
+    "status": {
+      "row_count": 2,
+      "null_or_missing_count": 0,
+      "empty_count": 0,
+      "whitespace_only_count": 0,
+      "zero_count": 0,
+      "unknown_count": 0,
+      "not_applicable_count": 0
+    },
+    "is_synthetic": {
+      "row_count": 2,
+      "null_or_missing_count": 0,
+      "empty_count": 0,
+      "whitespace_only_count": 0,
+      "zero_count": 0,
+      "unknown_count": 0,
+      "not_applicable_count": 0
+    }
+  },
+  "campaign_daily": {
+    "business_date": {
+      "row_count": 2,
+      "null_or_missing_count": 0,
+      "empty_count": 0,
+      "whitespace_only_count": 0,
+      "zero_count": 0,
+      "unknown_count": 0,
+      "not_applicable_count": 0
+    },
+    "campaign_id": {
+      "row_count": 2,
+      "null_or_missing_count": 0,
+      "empty_count": 0,
+      "whitespace_only_count": 0,
+      "zero_count": 0,
+      "unknown_count": 0,
+      "not_applicable_count": 0
+    },
+    "impressions": {
+      "row_count": 2,
+      "null_or_missing_count": 0,
+      "empty_count": 0,
+      "whitespace_only_count": 0,
+      "zero_count": 0,
+      "unknown_count": 0,
+      "not_applicable_count": 0
+    },
+    "clicks": {
+      "row_count": 2,
+      "null_or_missing_count": 0,
+      "empty_count": 0,
+      "whitespace_only_count": 0,
+      "zero_count": 0,
+      "unknown_count": 0,
+      "not_applicable_count": 0
+    },
+    "spend": {
+      "row_count": 2,
+      "null_or_missing_count": 0,
+      "empty_count": 0,
+      "whitespace_only_count": 0,
+      "zero_count": 1,
+      "unknown_count": 0,
+      "not_applicable_count": 0
+    },
+    "revenue": {
+      "row_count": 2,
+      "null_or_missing_count": 0,
+      "empty_count": 0,
+      "whitespace_only_count": 0,
+      "zero_count": 0,
+      "unknown_count": 0,
+      "not_applicable_count": 0
+    },
+    "is_synthetic": {
+      "row_count": 2,
+      "null_or_missing_count": 0,
+      "empty_count": 0,
+      "whitespace_only_count": 0,
+      "zero_count": 0,
+      "unknown_count": 0,
+      "not_applicable_count": 0
+    }
+  },
+  "card_transactions": {
+    "card_txn_id": {
+      "row_count": 2,
+      "null_or_missing_count": 0,
+      "empty_count": 0,
+      "whitespace_only_count": 0,
+      "zero_count": 0,
+      "unknown_count": 0,
+      "not_applicable_count": 0
+    },
+    "transaction_id": {
+      "row_count": 2,
+      "null_or_missing_count": 0,
+      "empty_count": 0,
+      "whitespace_only_count": 0,
+      "zero_count": 0,
+      "unknown_count": 0,
+      "not_applicable_count": 0
+    },
+    "card_token": {
+      "row_count": 2,
+      "null_or_missing_count": 0,
+      "empty_count": 0,
+      "whitespace_only_count": 0,
+      "zero_count": 0,
+      "unknown_count": 0,
+      "not_applicable_count": 0
+    },
+    "authorization_status": {
+      "row_count": 2,
+      "null_or_missing_count": 0,
+      "empty_count": 0,
+      "whitespace_only_count": 0,
+      "zero_count": 0,
+      "unknown_count": 0,
+      "not_applicable_count": 0
+    },
+    "amount": {
+      "row_count": 2,
+      "null_or_missing_count": 0,
+      "empty_count": 0,
+      "whitespace_only_count": 0,
+      "zero_count": 0,
+      "unknown_count": 0,
+      "not_applicable_count": 0
+    },
+    "is_synthetic": {
+      "row_count": 2,
+      "null_or_missing_count": 0,
+      "empty_count": 0,
+      "whitespace_only_count": 0,
+      "zero_count": 0,
+      "unknown_count": 0,
+      "not_applicable_count": 0
+    }
+  },
+  "creator_payments": {
+    "creator_payment_id": {
+      "row_count": 2,
+      "null_or_missing_count": 0,
+      "empty_count": 0,
+      "whitespace_only_count": 0,
+      "zero_count": 0,
+      "unknown_count": 0,
+      "not_applicable_count": 0
+    },
+    "creator_id": {
+      "row_count": 2,
+      "null_or_missing_count": 0,
+      "empty_count": 0,
+      "whitespace_only_count": 0,
+      "zero_count": 0,
+      "unknown_count": 0,
+      "not_applicable_count": 0
+    },
+    "amount": {
+      "row_count": 2,
+      "null_or_missing_count": 0,
+      "empty_count": 0,
+      "whitespace_only_count": 0,
+      "zero_count": 0,
+      "unknown_count": 0,
+      "not_applicable_count": 0
+    },
+    "payment_cycle": {
+      "row_count": 2,
+      "null_or_missing_count": 0,
+      "empty_count": 0,
+      "whitespace_only_count": 0,
+      "zero_count": 0,
+      "unknown_count": 0,
+      "not_applicable_count": 0
+    },
+    "status": {
+      "row_count": 2,
+      "null_or_missing_count": 0,
+      "empty_count": 0,
+      "whitespace_only_count": 0,
+      "zero_count": 0,
+      "unknown_count": 0,
+      "not_applicable_count": 0
+    },
+    "is_synthetic": {
+      "row_count": 2,
+      "null_or_missing_count": 0,
+      "empty_count": 0,
+      "whitespace_only_count": 0,
+      "zero_count": 0,
+      "unknown_count": 0,
+      "not_applicable_count": 0
+    }
+  },
+  "creators": {
+    "creator_id": {
+      "row_count": 2,
+      "null_or_missing_count": 0,
+      "empty_count": 0,
+      "whitespace_only_count": 0,
+      "zero_count": 0,
+      "unknown_count": 0,
+      "not_applicable_count": 0
+    },
+    "creator_tier": {
+      "row_count": 2,
+      "null_or_missing_count": 0,
+      "empty_count": 0,
+      "whitespace_only_count": 0,
+      "zero_count": 0,
+      "unknown_count": 0,
+      "not_applicable_count": 0
+    },
+    "status": {
+      "row_count": 2,
+      "null_or_missing_count": 0,
+      "empty_count": 0,
+      "whitespace_only_count": 0,
+      "zero_count": 0,
+      "unknown_count": 0,
+      "not_applicable_count": 0
+    },
+    "display_alias": {
+      "row_count": 2,
+      "null_or_missing_count": 0,
+      "empty_count": 0,
+      "whitespace_only_count": 0,
+      "zero_count": 0,
+      "unknown_count": 0,
+      "not_applicable_count": 0
+    },
+    "is_synthetic": {
+      "row_count": 2,
+      "null_or_missing_count": 0,
+      "empty_count": 0,
+      "whitespace_only_count": 0,
+      "zero_count": 0,
+      "unknown_count": 0,
+      "not_applicable_count": 0
+    }
+  },
+  "customers": {
+    "customer_id": {
+      "row_count": 2,
+      "null_or_missing_count": 0,
+      "empty_count": 0,
+      "whitespace_only_count": 0,
+      "zero_count": 0,
+      "unknown_count": 0,
+      "not_applicable_count": 0
+    },
+    "customer_segment": {
+      "row_count": 2,
+      "null_or_missing_count": 0,
+      "empty_count": 0,
+      "whitespace_only_count": 0,
+      "zero_count": 0,
+      "unknown_count": 0,
+      "not_applicable_count": 0
+    },
+    "kyc_status": {
+      "row_count": 2,
+      "null_or_missing_count": 0,
+      "empty_count": 0,
+      "whitespace_only_count": 0,
+      "zero_count": 0,
+      "unknown_count": 0,
+      "not_applicable_count": 0
+    },
+    "profile_status": {
+      "row_count": 2,
+      "null_or_missing_count": 0,
+      "empty_count": 0,
+      "whitespace_only_count": 0,
+      "zero_count": 0,
+      "unknown_count": 0,
+      "not_applicable_count": 0
+    },
+    "is_synthetic": {
+      "row_count": 2,
+      "null_or_missing_count": 0,
+      "empty_count": 0,
+      "whitespace_only_count": 0,
+      "zero_count": 0,
+      "unknown_count": 0,
+      "not_applicable_count": 0
+    }
+  },
+  "deposits": {
+    "deposit_id": {
+      "row_count": 2,
+      "null_or_missing_count": 0,
+      "empty_count": 0,
+      "whitespace_only_count": 0,
+      "zero_count": 0,
+      "unknown_count": 0,
+      "not_applicable_count": 0
+    },
+    "account_id": {
+      "row_count": 2,
+      "null_or_missing_count": 0,
+      "empty_count": 0,
+      "whitespace_only_count": 0,
+      "zero_count": 0,
+      "unknown_count": 0,
+      "not_applicable_count": 0
+    },
+    "deposit_date": {
+      "row_count": 2,
+      "null_or_missing_count": 0,
+      "empty_count": 0,
+      "whitespace_only_count": 0,
+      "zero_count": 0,
+      "unknown_count": 0,
+      "not_applicable_count": 0
+    },
+    "amount": {
+      "row_count": 2,
+      "null_or_missing_count": 0,
+      "empty_count": 0,
+      "whitespace_only_count": 0,
+      "zero_count": 0,
+      "unknown_count": 0,
+      "not_applicable_count": 0
+    },
+    "status": {
+      "row_count": 2,
+      "null_or_missing_count": 0,
+      "empty_count": 0,
+      "whitespace_only_count": 0,
+      "zero_count": 0,
+      "unknown_count": 0,
+      "not_applicable_count": 0
+    },
+    "is_synthetic": {
+      "row_count": 2,
+      "null_or_missing_count": 0,
+      "empty_count": 0,
+      "whitespace_only_count": 0,
+      "zero_count": 0,
+      "unknown_count": 0,
+      "not_applicable_count": 0
+    }
+  },
+  "live_sessions": {
+    "live_id": {
+      "row_count": 2,
+      "null_or_missing_count": 0,
+      "empty_count": 0,
+      "whitespace_only_count": 0,
+      "zero_count": 0,
+      "unknown_count": 0,
+      "not_applicable_count": 0
+    },
+    "creator_id": {
+      "row_count": 2,
+      "null_or_missing_count": 0,
+      "empty_count": 0,
+      "whitespace_only_count": 0,
+      "zero_count": 0,
+      "unknown_count": 0,
+      "not_applicable_count": 0
+    },
+    "business_date": {
+      "row_count": 2,
+      "null_or_missing_count": 0,
+      "empty_count": 0,
+      "whitespace_only_count": 0,
+      "zero_count": 0,
+      "unknown_count": 0,
+      "not_applicable_count": 0
+    },
+    "minutes": {
+      "row_count": 2,
+      "null_or_missing_count": 0,
+      "empty_count": 0,
+      "whitespace_only_count": 0,
+      "zero_count": 0,
+      "unknown_count": 0,
+      "not_applicable_count": 0
+    },
+    "orders": {
+      "row_count": 2,
+      "null_or_missing_count": 0,
+      "empty_count": 0,
+      "whitespace_only_count": 0,
+      "zero_count": 0,
+      "unknown_count": 0,
+      "not_applicable_count": 0
+    },
+    "gmv": {
+      "row_count": 2,
+      "null_or_missing_count": 0,
+      "empty_count": 0,
+      "whitespace_only_count": 0,
+      "zero_count": 0,
+      "unknown_count": 0,
+      "not_applicable_count": 0
+    },
+    "is_synthetic": {
+      "row_count": 2,
+      "null_or_missing_count": 0,
+      "empty_count": 0,
+      "whitespace_only_count": 0,
+      "zero_count": 0,
+      "unknown_count": 0,
+      "not_applicable_count": 0
+    }
+  },
+  "loan_repayments": {
+    "repayment_id": {
+      "row_count": 2,
+      "null_or_missing_count": 0,
+      "empty_count": 0,
+      "whitespace_only_count": 0,
+      "zero_count": 0,
+      "unknown_count": 0,
+      "not_applicable_count": 0
+    },
+    "loan_id": {
+      "row_count": 2,
+      "null_or_missing_count": 0,
+      "empty_count": 0,
+      "whitespace_only_count": 0,
+      "zero_count": 0,
+      "unknown_count": 0,
+      "not_applicable_count": 0
+    },
+    "payment_date": {
+      "row_count": 2,
+      "null_or_missing_count": 0,
+      "empty_count": 0,
+      "whitespace_only_count": 0,
+      "zero_count": 0,
+      "unknown_count": 0,
+      "not_applicable_count": 0
+    },
+    "amount": {
+      "row_count": 2,
+      "null_or_missing_count": 0,
+      "empty_count": 0,
+      "whitespace_only_count": 0,
+      "zero_count": 0,
+      "unknown_count": 0,
+      "not_applicable_count": 0
+    },
+    "status": {
+      "row_count": 2,
+      "null_or_missing_count": 0,
+      "empty_count": 0,
+      "whitespace_only_count": 0,
+      "zero_count": 0,
+      "unknown_count": 0,
+      "not_applicable_count": 0
+    },
+    "is_synthetic": {
+      "row_count": 2,
+      "null_or_missing_count": 0,
+      "empty_count": 0,
+      "whitespace_only_count": 0,
+      "zero_count": 0,
+      "unknown_count": 0,
+      "not_applicable_count": 0
+    }
+  },
+  "loans": {
+    "loan_id": {
+      "row_count": 2,
+      "null_or_missing_count": 0,
+      "empty_count": 0,
+      "whitespace_only_count": 0,
+      "zero_count": 0,
+      "unknown_count": 0,
+      "not_applicable_count": 0
+    },
+    "customer_id": {
+      "row_count": 2,
+      "null_or_missing_count": 0,
+      "empty_count": 0,
+      "whitespace_only_count": 0,
+      "zero_count": 0,
+      "unknown_count": 0,
+      "not_applicable_count": 0
+    },
+    "principal_amount": {
+      "row_count": 2,
+      "null_or_missing_count": 0,
+      "empty_count": 0,
+      "whitespace_only_count": 0,
+      "zero_count": 0,
+      "unknown_count": 0,
+      "not_applicable_count": 0
+    },
+    "status": {
+      "row_count": 2,
+      "null_or_missing_count": 0,
+      "empty_count": 0,
+      "whitespace_only_count": 0,
+      "zero_count": 0,
+      "unknown_count": 0,
+      "not_applicable_count": 0
+    },
+    "origination_date": {
+      "row_count": 2,
+      "null_or_missing_count": 0,
+      "empty_count": 0,
+      "whitespace_only_count": 0,
+      "zero_count": 0,
+      "unknown_count": 0,
+      "not_applicable_count": 0
+    },
+    "is_synthetic": {
+      "row_count": 2,
+      "null_or_missing_count": 0,
+      "empty_count": 0,
+      "whitespace_only_count": 0,
+      "zero_count": 0,
+      "unknown_count": 0,
+      "not_applicable_count": 0
+    }
+  },
+  "machine_events": {
+    "event_id": {
+      "row_count": 2,
+      "null_or_missing_count": 0,
+      "empty_count": 0,
+      "whitespace_only_count": 0,
+      "zero_count": 0,
+      "unknown_count": 0,
+      "not_applicable_count": 0
+    },
+    "machine_id": {
+      "row_count": 2,
+      "null_or_missing_count": 0,
+      "empty_count": 0,
+      "whitespace_only_count": 0,
+      "zero_count": 0,
+      "unknown_count": 0,
+      "not_applicable_count": 0
+    },
+    "event_ts": {
+      "row_count": 2,
+      "null_or_missing_count": 0,
+      "empty_count": 0,
+      "whitespace_only_count": 0,
+      "zero_count": 0,
+      "unknown_count": 0,
+      "not_applicable_count": 0
+    },
+    "event_type": {
+      "row_count": 2,
+      "null_or_missing_count": 0,
+      "empty_count": 0,
+      "whitespace_only_count": 0,
+      "zero_count": 0,
+      "unknown_count": 0,
+      "not_applicable_count": 0
+    },
+    "event_value": {
+      "row_count": 2,
+      "null_or_missing_count": 0,
+      "empty_count": 0,
+      "whitespace_only_count": 0,
+      "zero_count": 0,
+      "unknown_count": 0,
+      "not_applicable_count": 0
+    },
+    "is_synthetic": {
+      "row_count": 2,
+      "null_or_missing_count": 0,
+      "empty_count": 0,
+      "whitespace_only_count": 0,
+      "zero_count": 0,
+      "unknown_count": 0,
+      "not_applicable_count": 0
+    }
+  },
+  "machine_inventory": {
+    "machine_id": {
+      "row_count": 2,
+      "null_or_missing_count": 0,
+      "empty_count": 0,
+      "whitespace_only_count": 0,
+      "zero_count": 0,
+      "unknown_count": 0,
+      "not_applicable_count": 0
+    },
+    "product_id": {
+      "row_count": 2,
+      "null_or_missing_count": 0,
+      "empty_count": 0,
+      "whitespace_only_count": 0,
+      "zero_count": 0,
+      "unknown_count": 0,
+      "not_applicable_count": 0
+    },
+    "business_ts": {
+      "row_count": 2,
+      "null_or_missing_count": 0,
+      "empty_count": 0,
+      "whitespace_only_count": 0,
+      "zero_count": 0,
+      "unknown_count": 0,
+      "not_applicable_count": 0
+    },
+    "on_hand_qty": {
+      "row_count": 2,
+      "null_or_missing_count": 0,
+      "empty_count": 0,
+      "whitespace_only_count": 0,
+      "zero_count": 0,
+      "unknown_count": 0,
+      "not_applicable_count": 0
+    },
+    "capacity_qty": {
+      "row_count": 2,
+      "null_or_missing_count": 0,
+      "empty_count": 0,
+      "whitespace_only_count": 0,
+      "zero_count": 0,
+      "unknown_count": 0,
+      "not_applicable_count": 0
+    },
+    "is_synthetic": {
+      "row_count": 2,
+      "null_or_missing_count": 0,
+      "empty_count": 0,
+      "whitespace_only_count": 0,
+      "zero_count": 0,
+      "unknown_count": 0,
+      "not_applicable_count": 0
+    }
+  },
+  "merchants": {
+    "merchant_id": {
+      "row_count": 2,
+      "null_or_missing_count": 0,
+      "empty_count": 0,
+      "whitespace_only_count": 0,
+      "zero_count": 0,
+      "unknown_count": 0,
+      "not_applicable_count": 0
+    },
+    "merchant_category": {
+      "row_count": 2,
+      "null_or_missing_count": 0,
+      "empty_count": 0,
+      "whitespace_only_count": 0,
+      "zero_count": 0,
+      "unknown_count": 0,
+      "not_applicable_count": 0
+    },
+    "region_code": {
+      "row_count": 2,
+      "null_or_missing_count": 0,
+      "empty_count": 0,
+      "whitespace_only_count": 0,
+      "zero_count": 0,
+      "unknown_count": 0,
+      "not_applicable_count": 0
+    },
+    "status": {
+      "row_count": 2,
+      "null_or_missing_count": 0,
+      "empty_count": 0,
+      "whitespace_only_count": 0,
+      "zero_count": 0,
+      "unknown_count": 0,
+      "not_applicable_count": 0
+    },
+    "is_synthetic": {
+      "row_count": 2,
+      "null_or_missing_count": 0,
+      "empty_count": 0,
+      "whitespace_only_count": 0,
+      "zero_count": 0,
+      "unknown_count": 0,
+      "not_applicable_count": 0
+    }
+  },
+  "orders": {
+    "order_id": {
+      "row_count": 2,
+      "null_or_missing_count": 0,
+      "empty_count": 0,
+      "whitespace_only_count": 0,
+      "zero_count": 0,
+      "unknown_count": 0,
+      "not_applicable_count": 0
+    },
+    "order_date": {
+      "row_count": 2,
+      "null_or_missing_count": 0,
+      "empty_count": 0,
+      "whitespace_only_count": 0,
+      "zero_count": 0,
+      "unknown_count": 0,
+      "not_applicable_count": 0
+    },
+    "product_id": {
+      "row_count": 2,
+      "null_or_missing_count": 0,
+      "empty_count": 0,
+      "whitespace_only_count": 0,
+      "zero_count": 0,
+      "unknown_count": 0,
+      "not_applicable_count": 0
+    },
+    "quantity": {
+      "row_count": 2,
+      "null_or_missing_count": 0,
+      "empty_count": 0,
+      "whitespace_only_count": 0,
+      "zero_count": 0,
+      "unknown_count": 0,
+      "not_applicable_count": 0
+    },
+    "gross_amount": {
+      "row_count": 2,
+      "null_or_missing_count": 0,
+      "empty_count": 0,
+      "whitespace_only_count": 0,
+      "zero_count": 0,
+      "unknown_count": 0,
+      "not_applicable_count": 0
+    },
+    "payment_status": {
+      "row_count": 2,
+      "null_or_missing_count": 0,
+      "empty_count": 0,
+      "whitespace_only_count": 0,
+      "zero_count": 0,
+      "unknown_count": 0,
+      "not_applicable_count": 0
+    },
+    "is_synthetic": {
+      "row_count": 2,
+      "null_or_missing_count": 0,
+      "empty_count": 0,
+      "whitespace_only_count": 0,
+      "zero_count": 0,
+      "unknown_count": 0,
+      "not_applicable_count": 0
+    }
+  },
+  "payments": {
+    "payment_id": {
+      "row_count": 2,
+      "null_or_missing_count": 0,
+      "empty_count": 0,
+      "whitespace_only_count": 0,
+      "zero_count": 0,
+      "unknown_count": 0,
+      "not_applicable_count": 0
+    },
+    "transaction_id": {
+      "row_count": 2,
+      "null_or_missing_count": 0,
+      "empty_count": 0,
+      "whitespace_only_count": 0,
+      "zero_count": 0,
+      "unknown_count": 0,
+      "not_applicable_count": 0
+    },
+    "payment_ts": {
+      "row_count": 2,
+      "null_or_missing_count": 0,
+      "empty_count": 0,
+      "whitespace_only_count": 0,
+      "zero_count": 0,
+      "unknown_count": 0,
+      "not_applicable_count": 0
+    },
+    "amount": {
+      "row_count": 2,
+      "null_or_missing_count": 0,
+      "empty_count": 0,
+      "whitespace_only_count": 0,
+      "zero_count": 0,
+      "unknown_count": 0,
+      "not_applicable_count": 0
+    },
+    "payment_status": {
+      "row_count": 2,
+      "null_or_missing_count": 0,
+      "empty_count": 0,
+      "whitespace_only_count": 0,
+      "zero_count": 0,
+      "unknown_count": 0,
+      "not_applicable_count": 0
+    },
+    "is_synthetic": {
+      "row_count": 2,
+      "null_or_missing_count": 0,
+      "empty_count": 0,
+      "whitespace_only_count": 0,
+      "zero_count": 0,
+      "unknown_count": 0,
+      "not_applicable_count": 0
+    }
+  },
+  "products": {
+    "product_id": {
+      "row_count": 2,
+      "null_or_missing_count": 0,
+      "empty_count": 0,
+      "whitespace_only_count": 0,
+      "zero_count": 0,
+      "unknown_count": 0,
+      "not_applicable_count": 0
+    },
+    "sku": {
+      "row_count": 2,
+      "null_or_missing_count": 0,
+      "empty_count": 0,
+      "whitespace_only_count": 0,
+      "zero_count": 0,
+      "unknown_count": 0,
+      "not_applicable_count": 0
+    },
+    "product_name": {
+      "row_count": 2,
+      "null_or_missing_count": 0,
+      "empty_count": 0,
+      "whitespace_only_count": 0,
+      "zero_count": 0,
+      "unknown_count": 0,
+      "not_applicable_count": 0
+    },
+    "category": {
+      "row_count": 2,
+      "null_or_missing_count": 0,
+      "empty_count": 0,
+      "whitespace_only_count": 0,
+      "zero_count": 0,
+      "unknown_count": 0,
+      "not_applicable_count": 0
+    },
+    "unit_price": {
+      "row_count": 2,
+      "null_or_missing_count": 0,
+      "empty_count": 0,
+      "whitespace_only_count": 0,
+      "zero_count": 0,
+      "unknown_count": 0,
+      "not_applicable_count": 0
+    },
+    "is_synthetic": {
+      "row_count": 2,
+      "null_or_missing_count": 0,
+      "empty_count": 0,
+      "whitespace_only_count": 0,
+      "zero_count": 0,
+      "unknown_count": 0,
+      "not_applicable_count": 0
+    }
+  },
+  "semantic_states": {
+    "state_id": {
+      "row_count": 12,
+      "null_or_missing_count": 0,
+      "empty_count": 0,
+      "whitespace_only_count": 0,
+      "zero_count": 0,
+      "unknown_count": 0,
+      "not_applicable_count": 0
+    },
+    "semantic_state": {
+      "row_count": 12,
+      "null_or_missing_count": 0,
+      "empty_count": 0,
+      "whitespace_only_count": 0,
+      "zero_count": 0,
+      "unknown_count": 1,
+      "not_applicable_count": 1
+    },
+    "example_value": {
+      "row_count": 12,
+      "null_or_missing_count": 2,
+      "empty_count": 2,
+      "whitespace_only_count": 1,
+      "zero_count": 1,
+      "unknown_count": 1,
+      "not_applicable_count": 1
+    },
+    "meaning": {
+      "row_count": 12,
+      "null_or_missing_count": 0,
+      "empty_count": 0,
+      "whitespace_only_count": 0,
+      "zero_count": 0,
+      "unknown_count": 0,
+      "not_applicable_count": 0
+    },
+    "is_synthetic": {
+      "row_count": 12,
+      "null_or_missing_count": 0,
+      "empty_count": 0,
+      "whitespace_only_count": 0,
+      "zero_count": 0,
+      "unknown_count": 0,
+      "not_applicable_count": 0
+    }
+  },
+  "settlements": {
+    "settlement_id": {
+      "row_count": 2,
+      "null_or_missing_count": 0,
+      "empty_count": 0,
+      "whitespace_only_count": 0,
+      "zero_count": 0,
+      "unknown_count": 0,
+      "not_applicable_count": 0
+    },
+    "payment_id": {
+      "row_count": 2,
+      "null_or_missing_count": 0,
+      "empty_count": 0,
+      "whitespace_only_count": 0,
+      "zero_count": 0,
+      "unknown_count": 0,
+      "not_applicable_count": 0
+    },
+    "settlement_date": {
+      "row_count": 2,
+      "null_or_missing_count": 0,
+      "empty_count": 0,
+      "whitespace_only_count": 0,
+      "zero_count": 0,
+      "unknown_count": 0,
+      "not_applicable_count": 0
+    },
+    "settlement_amount": {
+      "row_count": 2,
+      "null_or_missing_count": 0,
+      "empty_count": 0,
+      "whitespace_only_count": 0,
+      "zero_count": 0,
+      "unknown_count": 0,
+      "not_applicable_count": 0
+    },
+    "status": {
+      "row_count": 2,
+      "null_or_missing_count": 0,
+      "empty_count": 0,
+      "whitespace_only_count": 0,
+      "zero_count": 0,
+      "unknown_count": 0,
+      "not_applicable_count": 0
+    },
+    "is_synthetic": {
+      "row_count": 2,
+      "null_or_missing_count": 0,
+      "empty_count": 0,
+      "whitespace_only_count": 0,
+      "zero_count": 0,
+      "unknown_count": 0,
+      "not_applicable_count": 0
+    }
+  },
+  "shop_daily": {
+    "business_date": {
+      "row_count": 2,
+      "null_or_missing_count": 0,
+      "empty_count": 0,
+      "whitespace_only_count": 0,
+      "zero_count": 0,
+      "unknown_count": 0,
+      "not_applicable_count": 0
+    },
+    "shop_id": {
+      "row_count": 2,
+      "null_or_missing_count": 0,
+      "empty_count": 0,
+      "whitespace_only_count": 0,
+      "zero_count": 0,
+      "unknown_count": 0,
+      "not_applicable_count": 0
+    },
+    "orders": {
+      "row_count": 2,
+      "null_or_missing_count": 0,
+      "empty_count": 0,
+      "whitespace_only_count": 0,
+      "zero_count": 0,
+      "unknown_count": 0,
+      "not_applicable_count": 0
+    },
+    "units": {
+      "row_count": 2,
+      "null_or_missing_count": 0,
+      "empty_count": 0,
+      "whitespace_only_count": 0,
+      "zero_count": 0,
+      "unknown_count": 0,
+      "not_applicable_count": 0
+    },
+    "revenue": {
+      "row_count": 2,
+      "null_or_missing_count": 0,
+      "empty_count": 0,
+      "whitespace_only_count": 0,
+      "zero_count": 0,
+      "unknown_count": 0,
+      "not_applicable_count": 0
+    },
+    "ad_spend": {
+      "row_count": 2,
+      "null_or_missing_count": 1,
+      "empty_count": 1,
+      "whitespace_only_count": 0,
+      "zero_count": 0,
+      "unknown_count": 0,
+      "not_applicable_count": 0
+    },
+    "is_synthetic": {
+      "row_count": 2,
+      "null_or_missing_count": 0,
+      "empty_count": 0,
+      "whitespace_only_count": 0,
+      "zero_count": 0,
+      "unknown_count": 0,
+      "not_applicable_count": 0
+    }
+  },
+  "transactions": {
+    "transaction_id": {
+      "row_count": 2,
+      "null_or_missing_count": 0,
+      "empty_count": 0,
+      "whitespace_only_count": 0,
+      "zero_count": 0,
+      "unknown_count": 0,
+      "not_applicable_count": 0
+    },
+    "account_id": {
+      "row_count": 2,
+      "null_or_missing_count": 0,
+      "empty_count": 0,
+      "whitespace_only_count": 0,
+      "zero_count": 0,
+      "unknown_count": 0,
+      "not_applicable_count": 0
+    },
+    "merchant_id": {
+      "row_count": 2,
+      "null_or_missing_count": 0,
+      "empty_count": 0,
+      "whitespace_only_count": 0,
+      "zero_count": 0,
+      "unknown_count": 0,
+      "not_applicable_count": 0
+    },
+    "transaction_ts": {
+      "row_count": 2,
+      "null_or_missing_count": 0,
+      "empty_count": 0,
+      "whitespace_only_count": 0,
+      "zero_count": 0,
+      "unknown_count": 0,
+      "not_applicable_count": 0
+    },
+    "amount": {
+      "row_count": 2,
+      "null_or_missing_count": 0,
+      "empty_count": 0,
+      "whitespace_only_count": 0,
+      "zero_count": 0,
+      "unknown_count": 0,
+      "not_applicable_count": 0
+    },
+    "state": {
+      "row_count": 2,
+      "null_or_missing_count": 0,
+      "empty_count": 0,
+      "whitespace_only_count": 0,
+      "zero_count": 0,
+      "unknown_count": 0,
+      "not_applicable_count": 0
+    },
+    "is_synthetic": {
+      "row_count": 2,
+      "null_or_missing_count": 0,
+      "empty_count": 0,
+      "whitespace_only_count": 0,
+      "zero_count": 0,
+      "unknown_count": 0,
+      "not_applicable_count": 0
+    }
+  },
+  "vending_machines": {
+    "machine_id": {
+      "row_count": 2,
+      "null_or_missing_count": 0,
+      "empty_count": 0,
+      "whitespace_only_count": 0,
+      "zero_count": 0,
+      "unknown_count": 0,
+      "not_applicable_count": 0
+    },
+    "location_code": {
+      "row_count": 2,
+      "null_or_missing_count": 0,
+      "empty_count": 0,
+      "whitespace_only_count": 0,
+      "zero_count": 0,
+      "unknown_count": 0,
+      "not_applicable_count": 0
+    },
+    "machine_model": {
+      "row_count": 2,
+      "null_or_missing_count": 0,
+      "empty_count": 0,
+      "whitespace_only_count": 0,
+      "zero_count": 0,
+      "unknown_count": 0,
+      "not_applicable_count": 0
+    },
+    "status": {
+      "row_count": 2,
+      "null_or_missing_count": 0,
+      "empty_count": 0,
+      "whitespace_only_count": 0,
+      "zero_count": 0,
+      "unknown_count": 0,
+      "not_applicable_count": 0
+    },
+    "is_synthetic": {
+      "row_count": 2,
+      "null_or_missing_count": 0,
+      "empty_count": 0,
+      "whitespace_only_count": 0,
+      "zero_count": 0,
+      "unknown_count": 0,
+      "not_applicable_count": 0
+    }
+  },
+  "vending_sales": {
+    "sale_id": {
+      "row_count": 2,
+      "null_or_missing_count": 0,
+      "empty_count": 0,
+      "whitespace_only_count": 0,
+      "zero_count": 0,
+      "unknown_count": 0,
+      "not_applicable_count": 0
+    },
+    "machine_id": {
+      "row_count": 2,
+      "null_or_missing_count": 0,
+      "empty_count": 0,
+      "whitespace_only_count": 0,
+      "zero_count": 0,
+      "unknown_count": 0,
+      "not_applicable_count": 0
+    },
+    "business_ts": {
+      "row_count": 2,
+      "null_or_missing_count": 0,
+      "empty_count": 0,
+      "whitespace_only_count": 0,
+      "zero_count": 0,
+      "unknown_count": 0,
+      "not_applicable_count": 0
+    },
+    "product_id": {
+      "row_count": 2,
+      "null_or_missing_count": 0,
+      "empty_count": 0,
+      "whitespace_only_count": 0,
+      "zero_count": 0,
+      "unknown_count": 0,
+      "not_applicable_count": 0
+    },
+    "quantity": {
+      "row_count": 2,
+      "null_or_missing_count": 0,
+      "empty_count": 0,
+      "whitespace_only_count": 0,
+      "zero_count": 0,
+      "unknown_count": 0,
+      "not_applicable_count": 0
+    },
+    "amount": {
+      "row_count": 2,
+      "null_or_missing_count": 0,
+      "empty_count": 0,
+      "whitespace_only_count": 0,
+      "zero_count": 0,
+      "unknown_count": 0,
+      "not_applicable_count": 0
+    },
+    "payment_method": {
+      "row_count": 2,
+      "null_or_missing_count": 0,
+      "empty_count": 0,
+      "whitespace_only_count": 0,
+      "zero_count": 0,
+      "unknown_count": 0,
+      "not_applicable_count": 0
+    },
+    "is_synthetic": {
+      "row_count": 2,
+      "null_or_missing_count": 0,
+      "empty_count": 0,
+      "whitespace_only_count": 0,
+      "zero_count": 0,
+      "unknown_count": 0,
+      "not_applicable_count": 0
+    }
+  }
+}

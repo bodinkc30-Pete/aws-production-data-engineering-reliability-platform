@@ -1,0 +1,34 @@
+{
+  "stream": "p09-part6-stream",
+  "mode": "ON_DEMAND",
+  "records_put": 3,
+  "put_acknowledged": 3,
+  "records_read": 3,
+  "event_ids": [
+    "KS001",
+    "KS002",
+    "KS003"
+  ],
+  "explicit_zero_event_count": 1,
+  "decoded_events": [
+    {
+      "event_id": "KS001",
+      "window_id": "W_STREAM",
+      "event_count": 1,
+      "amount": 10.0
+    },
+    {
+      "event_id": "KS002",
+      "window_id": "W_STREAM_ZERO",
+      "event_count": 0,
+      "amount": 0.0
+    },
+    {
+      "event_id": "KS003",
+      "window_id": "W_STREAM",
+      "event_count": 1,
+      "amount": 20.0
+    }
+  ],
+  "passed": true
+}

@@ -1,0 +1,12 @@
+﻿{
+    "part":  23,
+    "aws_runtime_status":  "NOT_RUN_SESSION_EXPIRED_COST_NOT_APPROVED",
+    "aws_identity_exit_code":  255,
+    "persistent_resources_created":  false,
+    "glue_databases_created":  0,
+    "iceberg_tables_created":  0,
+    "table_optimizers_created":  0,
+    "incremental_aws_cost":  0,
+    "teardown_required":  false,
+    "passed":  true
+}

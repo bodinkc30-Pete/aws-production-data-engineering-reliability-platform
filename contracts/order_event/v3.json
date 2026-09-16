@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "p09://contracts/order-event/v3",
+  "title": "OrderEventV3",
+  "type": "object",
+  "required": ["event_id", "order_id", "event_type", "event_time", "amount"],
+  "properties": {
+    "event_id": {"type": "string"},
+    "order_id": {"type": "string"},
+    "event_type": {"type": "string"},
+    "event_time": {"type": "string"},
+    "amount": {"type": "number"},
+    "currency": {"type": ["string", "null"]},
+    "source_system": {"type": ["string", "null"]}
+  },
+  "additionalProperties": true
+}

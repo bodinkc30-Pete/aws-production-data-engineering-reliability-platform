@@ -1,0 +1,32 @@
+{
+    "part":  16,
+    "issuer":  "https://token.actions.githubusercontent.com",
+    "audience":  "sts.amazonaws.com",
+    "repository_subject_prefix":  "repo:bodinkc30-Pete@302559130/aws-production-data-engineering-reliability-platform@1373516053",
+    "subject_mode":  "immutable",
+    "max_session_duration_seconds":  3600,
+    "environments":  {
+                         "dev":  {
+                                     "promotion_from":  [
+
+                                                        ],
+                                     "role_name":  "p09-dev-github-oidc-deploy"
+                                 },
+                         "test":  {
+                                      "promotion_from":  [
+                                                             "dev"
+                                                         ],
+                                      "role_name":  "p09-test-github-oidc-deploy"
+                                  },
+                         "prod":  {
+                                      "promotion_from":  [
+                                                             "test"
+                                                         ],
+                                      "role_name":  "p09-prod-github-oidc-deploy"
+                                  }
+                     },
+    "aws_exchange_status":  "BLOCKED_SESSION_EXPIRED",
+    "github_oidc_runtime_status":  "AUTHENTICATED_GITHUB_CLAIMS_PROVED",
+    "long_lived_aws_keys_allowed":  false,
+    "role_arn_storage":  "github_environment_variable"
+}

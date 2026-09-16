@@ -1,0 +1,28 @@
+{
+  "part": 29,
+  "runtime": "deterministic_failure_lab",
+  "upstream_failure_blocked_downstream": true,
+  "retryable_task_recovered": true,
+  "retry_timeline": [
+    "attempt=1:TIMEOUT",
+    "attempt=2:SUCCESS"
+  ],
+  "deterministic_data_failure_no_retry": true,
+  "missed_schedule_detected": [
+    "2026-09-11"
+  ],
+  "backfill_overlap": "REJECT_OVERLAP",
+  "pool_waves": [
+    [
+      1,
+      1
+    ],
+    [
+      2
+    ],
+    [
+      1
+    ]
+  ],
+  "passed": true
+}

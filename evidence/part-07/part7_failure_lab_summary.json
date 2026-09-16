@@ -1,0 +1,426 @@
+{
+  "incident_count": 17,
+  "incidents": [
+    {
+      "slug": "missing_s3_file",
+      "title": "Missing S3 file",
+      "execution_mode": "LOCAL_REAL_FILE_CHECK",
+      "severity": "HIGH",
+      "expected_behavior": "Missing dependency must stop publication before downstream processing.",
+      "actual_behavior": "Dependency path was absent.",
+      "detection": "EXISTS check failed before processing.",
+      "technical_status": "FAILED",
+      "data_status": "FAIL",
+      "publication_status": "BLOCKED",
+      "passed": true,
+      "details": {
+        "path": "data\\part-07\\does_not_exist.csv"
+      }
+    },
+    {
+      "slug": "empty_corrupt_csv",
+      "title": "Empty / corrupt CSV",
+      "execution_mode": "LOCAL_REAL_PARSER",
+      "severity": "HIGH",
+      "expected_behavior": "Malformed or empty input must fail validation and avoid publish.",
+      "actual_behavior": "Strict CSV parsing rejected malformed quoting.",
+      "detection": "Parser error / zero usable rows.",
+      "technical_status": "FAILED",
+      "data_status": "FAIL",
+      "publication_status": "BLOCKED",
+      "passed": true,
+      "details": {}
+    },
+    {
+      "slug": "missing_column",
+      "title": "Missing column",
+      "execution_mode": "LOCAL_REAL_DATA_FIXTURE",
+      "severity": "HIGH",
+      "expected_behavior": "Corruption must be detected and publication blocked.",
+      "actual_behavior": "Fixture evaluated as EXPECTED_FAIL_DETECTED.",
+      "detection": "SCHEMA_MISSING_COLUMN",
+      "technical_status": "FAILED",
+      "data_status": "FAIL",
+      "publication_status": "BLOCKED",
+      "passed": true,
+      "details": {
+        "fixture": "08_missing_required_column.csv",
+        "rule": "SCHEMA_MISSING_COLUMN",
+        "outcome": "EXPECTED_FAIL_DETECTED"
+      }
+    },
+    {
+      "slug": "schema_drift",
+      "title": "Schema / datatype drift",
+      "execution_mode": "LOCAL_REAL_DATA_FIXTURE",
+      "severity": "HIGH",
+      "expected_behavior": "Corruption must be detected and publication blocked.",
+      "actual_behavior": "Fixture evaluated as EXPECTED_FAIL_DETECTED.",
+      "detection": "PARSE_TO_NULL",
+      "technical_status": "FAILED",
+      "data_status": "FAIL",
+      "publication_status": "BLOCKED",
+      "passed": true,
+      "details": {
+        "fixture": "09_parse_to_null.csv",
+        "rule": "PARSE_TO_NULL",
+        "outcome": "EXPECTED_FAIL_DETECTED"
+      }
+    },
+    {
+      "slug": "duplicate_payment",
+      "title": "Duplicate payment",
+      "execution_mode": "LOCAL_REAL_DATA_FIXTURE",
+      "severity": "CRITICAL",
+      "expected_behavior": "Corruption must be detected and publication blocked.",
+      "actual_behavior": "Fixture evaluated as EXPECTED_FAIL_DETECTED.",
+      "detection": "REPLAY_DUPLICATE",
+      "technical_status": "FAILED",
+      "data_status": "FAIL",
+      "publication_status": "BLOCKED",
+      "passed": true,
+      "details": {
+        "fixture": "12_replay_duplicate.csv",
+        "rule": "REPLAY_DUPLICATE",
+        "outcome": "EXPECTED_FAIL_DETECTED"
+      }
+    },
+    {
+      "slug": "duplicate_event",
+      "title": "Duplicate event",
+      "execution_mode": "LOCAL_REAL_DATA_FIXTURE",
+      "severity": "HIGH",
+      "expected_behavior": "Corruption must be detected and publication blocked.",
+      "actual_behavior": "Fixture evaluated as EXPECTED_FAIL_DETECTED.",
+      "detection": "REPLAY_DUPLICATE",
+      "technical_status": "FAILED",
+      "data_status": "FAIL",
+      "publication_status": "BLOCKED",
+      "passed": true,
+      "details": {
+        "fixture": "12_replay_duplicate.csv",
+        "rule": "REPLAY_DUPLICATE",
+        "outcome": "EXPECTED_FAIL_DETECTED"
+      }
+    },
+    {
+      "slug": "late_event",
+      "title": "Late event",
+      "execution_mode": "LOCAL_REAL_DATA_FIXTURE",
+      "severity": "HIGH",
+      "expected_behavior": "Corruption must be detected and publication blocked.",
+      "actual_behavior": "Fixture evaluated as EXPECTED_FAIL_DETECTED.",
+      "detection": "LATE_RECORD",
+      "technical_status": "FAILED",
+      "data_status": "FAIL",
+      "publication_status": "BLOCKED",
+      "passed": true,
+      "details": {
+        "fixture": "11_late_record.csv",
+        "rule": "LATE_RECORD",
+        "outcome": "EXPECTED_FAIL_DETECTED"
+      }
+    },
+    {
+      "slug": "api_timeout_5xx",
+      "title": "API timeout / 5xx",
+      "execution_mode": "DETERMINISTIC_SERVICE_SIMULATION",
+      "severity": "HIGH",
+      "expected_behavior": "External service failure must be classified, contained, and not silently published.",
+      "actual_behavior": "Simulated HTTP timeout / 503 response.",
+      "detection": "Adapter returned controlled failure signal.",
+      "technical_status": "FAILED",
+      "data_status": "FAIL",
+      "publication_status": "BLOCKED",
+      "passed": true,
+      "details": {
+        "simulation_disclosure": true,
+        "cloud_runtime_required_for_final_service_proof": true
+      }
+    },
+    {
+      "slug": "db_unavailable",
+      "title": "Database unavailable",
+      "execution_mode": "DETERMINISTIC_SERVICE_SIMULATION",
+      "severity": "HIGH",
+      "expected_behavior": "External service failure must be classified, contained, and not silently published.",
+      "actual_behavior": "Simulated connection refusal before read.",
+      "detection": "Adapter returned controlled failure signal.",
+      "technical_status": "FAILED",
+      "data_status": "FAIL",
+      "publication_status": "BLOCKED",
+      "passed": true,
+      "details": {
+        "simulation_disclosure": true,
+        "cloud_runtime_required_for_final_service_proof": true
+      }
+    },
+    {
+      "slug": "iam_access_denied",
+      "title": "IAM AccessDenied",
+      "execution_mode": "DETERMINISTIC_SERVICE_SIMULATION",
+      "severity": "HIGH",
+      "expected_behavior": "External service failure must be classified, contained, and not silently published.",
+      "actual_behavior": "Simulated AccessDenied classification.",
+      "detection": "Adapter returned controlled failure signal.",
+      "technical_status": "FAILED",
+      "data_status": "FAIL",
+      "publication_status": "BLOCKED",
+      "passed": true,
+      "details": {
+        "simulation_disclosure": true,
+        "cloud_runtime_required_for_final_service_proof": true
+      }
+    },
+    {
+      "slug": "glue_job_failure",
+      "title": "Glue job failure",
+      "execution_mode": "DETERMINISTIC_SERVICE_SIMULATION",
+      "severity": "HIGH",
+      "expected_behavior": "External service failure must be classified, contained, and not silently published.",
+      "actual_behavior": "Simulated Glue FAILED terminal state.",
+      "detection": "Adapter returned controlled failure signal.",
+      "technical_status": "FAILED",
+      "data_status": "FAIL",
+      "publication_status": "BLOCKED",
+      "passed": true,
+      "details": {
+        "simulation_disclosure": true,
+        "cloud_runtime_required_for_final_service_proof": true
+      }
+    },
+    {
+      "slug": "spark_skew_oom",
+      "title": "Spark skew / OOM",
+      "execution_mode": "DETERMINISTIC_SERVICE_SIMULATION",
+      "severity": "HIGH",
+      "expected_behavior": "External service failure must be classified, contained, and not silently published.",
+      "actual_behavior": "Simulated partition skew beyond safety threshold.",
+      "detection": "Adapter returned controlled failure signal.",
+      "technical_status": "FAILED",
+      "data_status": "FAIL",
+      "publication_status": "BLOCKED",
+      "passed": true,
+      "details": {
+        "simulation_disclosure": true,
+        "cloud_runtime_required_for_final_service_proof": true
+      }
+    },
+    {
+      "slug": "redshift_failure",
+      "title": "Redshift load / query failure",
+      "execution_mode": "DETERMINISTIC_SERVICE_SIMULATION",
+      "severity": "HIGH",
+      "expected_behavior": "External service failure must be classified, contained, and not silently published.",
+      "actual_behavior": "Simulated Redshift statement FAILED state.",
+      "detection": "Adapter returned controlled failure signal.",
+      "technical_status": "FAILED",
+      "data_status": "FAIL",
+      "publication_status": "BLOCKED",
+      "passed": true,
+      "details": {
+        "simulation_disclosure": true,
+        "cloud_runtime_required_for_final_service_proof": true
+      }
+    },
+    {
+      "slug": "partial_load",
+      "title": "Partial load",
+      "execution_mode": "LOCAL_DETERMINISTIC_RECONCILIATION",
+      "severity": "CRITICAL",
+      "expected_behavior": "Source and target counts must reconcile before publish.",
+      "actual_behavior": "Only 8 of 10 source rows reached target.",
+      "detection": "Row-count reconciliation mismatch.",
+      "technical_status": "FAILED",
+      "data_status": "FAIL",
+      "publication_status": "BLOCKED",
+      "passed": true,
+      "details": {
+        "source_rows": 10,
+        "target_rows": 8
+      }
+    },
+    {
+      "slug": "slow_query",
+      "title": "Slow query",
+      "execution_mode": "LOCAL_DETERMINISTIC_PERFORMANCE_SIGNAL",
+      "severity": "MEDIUM",
+      "expected_behavior": "Query exceeding threshold must be flagged for diagnosis.",
+      "actual_behavior": "Observed duration exceeded threshold.",
+      "detection": "Duration threshold breach.",
+      "technical_status": "SUCCEEDED",
+      "data_status": "PASS",
+      "publication_status": "PUBLISHED",
+      "passed": true,
+      "details": {
+        "threshold_ms": 1000,
+        "observed_ms": 2500
+      }
+    },
+    {
+      "slug": "reconciliation_mismatch",
+      "title": "Reconciliation mismatch",
+      "execution_mode": "LOCAL_DETERMINISTIC_RECONCILIATION",
+      "severity": "CRITICAL",
+      "expected_behavior": "Business totals must match before publish.",
+      "actual_behavior": "Target amount differs from source by 1.00.",
+      "detection": "Amount reconciliation difference != 0.",
+      "technical_status": "FAILED",
+      "data_status": "FAIL",
+      "publication_status": "BLOCKED",
+      "passed": true,
+      "details": {
+        "source_amount": 300.0,
+        "target_amount": 299.0,
+        "difference": 1.0
+      }
+    },
+    {
+      "slug": "silent_data_failure",
+      "title": "Silent data failure signature",
+      "execution_mode": "LOCAL_REAL_DATA_FIXTURE",
+      "severity": "CRITICAL",
+      "expected_behavior": "Technical execution may succeed, but required-field DQ failure must block Gold publication.",
+      "actual_behavior": "Pipeline technical status stayed SUCCEEDED while required amount was missing.",
+      "detection": "Required-field DQ rule failed; publication gate changed to BLOCKED.",
+      "technical_status": "SUCCEEDED",
+      "data_status": "FAIL",
+      "publication_status": "BLOCKED",
+      "passed": true,
+      "details": {
+        "fixture": "01_required_numeric_null.csv",
+        "dq_rule": "REQUIRED_NUMERIC_MISSING",
+        "truth_rule": "TECHNICAL_SUCCESS_NE_DATA_SUCCESS"
+      }
+    }
+  ],
+  "missingness_fixture_count": 15,
+  "missingness_coverage": [
+    {
+      "fixture": "01_required_numeric_null.csv",
+      "rule": "REQUIRED_NUMERIC_MISSING",
+      "detected": true,
+      "expected_valid": false,
+      "outcome": "EXPECTED_FAIL_DETECTED",
+      "detail": ""
+    },
+    {
+      "fixture": "02_required_string_empty.csv",
+      "rule": "REQUIRED_STRING_EMPTY",
+      "detected": true,
+      "expected_valid": false,
+      "outcome": "EXPECTED_FAIL_DETECTED",
+      "detail": ""
+    },
+    {
+      "fixture": "03_required_string_whitespace.csv",
+      "rule": "REQUIRED_STRING_WHITESPACE",
+      "detected": true,
+      "expected_valid": false,
+      "outcome": "EXPECTED_FAIL_DETECTED",
+      "detail": ""
+    },
+    {
+      "fixture": "04_zero_incorrectly_to_null.csv",
+      "rule": "ZERO_TO_NULL",
+      "detected": true,
+      "expected_valid": false,
+      "outcome": "EXPECTED_FAIL_DETECTED",
+      "detail": ""
+    },
+    {
+      "fixture": "05_null_incorrectly_to_zero.csv",
+      "rule": "NULL_TO_ZERO",
+      "detected": true,
+      "expected_valid": false,
+      "outcome": "EXPECTED_FAIL_DETECTED",
+      "detail": ""
+    },
+    {
+      "fixture": "06_optional_null_valid.csv",
+      "rule": "OPTIONAL_NULL_VALID",
+      "detected": false,
+      "expected_valid": true,
+      "outcome": "PASS_VALID_OPTIONAL",
+      "detail": "Optional null is valid and must not be rejected"
+    },
+    {
+      "fixture": "07_conditional_required_missing.csv",
+      "rule": "CONDITIONAL_REQUIRED_MISSING",
+      "detected": true,
+      "expected_valid": false,
+      "outcome": "EXPECTED_FAIL_DETECTED",
+      "detail": ""
+    },
+    {
+      "fixture": "08_missing_required_column.csv",
+      "rule": "SCHEMA_MISSING_COLUMN",
+      "detected": true,
+      "expected_valid": false,
+      "outcome": "EXPECTED_FAIL_DETECTED",
+      "detail": ""
+    },
+    {
+      "fixture": "09_parse_to_null.csv",
+      "rule": "PARSE_TO_NULL",
+      "detected": true,
+      "expected_valid": false,
+      "outcome": "EXPECTED_FAIL_DETECTED",
+      "detail": ""
+    },
+    {
+      "fixture": "10_unexpected_missing_reference.csv",
+      "rule": "REFERENCE_INTEGRITY",
+      "detected": true,
+      "expected_valid": false,
+      "outcome": "EXPECTED_FAIL_DETECTED",
+      "detail": ""
+    },
+    {
+      "fixture": "11_late_record.csv",
+      "rule": "LATE_RECORD",
+      "detected": true,
+      "expected_valid": false,
+      "outcome": "EXPECTED_FAIL_DETECTED",
+      "detail": ""
+    },
+    {
+      "fixture": "12_replay_duplicate.csv",
+      "rule": "REPLAY_DUPLICATE",
+      "detected": true,
+      "expected_valid": false,
+      "outcome": "EXPECTED_FAIL_DETECTED",
+      "detail": ""
+    },
+    {
+      "fixture": "13_equal_rows_missingness_mismatch.csv",
+      "rule": "MISSINGNESS_MISMATCH",
+      "detected": true,
+      "expected_valid": false,
+      "outcome": "EXPECTED_FAIL_DETECTED",
+      "detail": ""
+    },
+    {
+      "fixture": "14_missing_rate_spike.csv",
+      "rule": "MISSING_RATE_SPIKE",
+      "detected": true,
+      "expected_valid": false,
+      "outcome": "EXPECTED_FAIL_DETECTED",
+      "detail": ""
+    },
+    {
+      "fixture": "15_estimated_presented_as_actual.csv",
+      "rule": "ESTIMATED_AS_ACTUAL",
+      "detected": true,
+      "expected_valid": false,
+      "outcome": "EXPECTED_FAIL_DETECTED",
+      "detail": ""
+    }
+  ],
+  "all_incidents_detected": true,
+  "missingness_coverage_passed": true,
+  "signature_silent_failure_passed": true,
+  "service_simulation_count": 6,
+  "cloud_runtime_service_proof_pending": true,
+  "passed": true
+}

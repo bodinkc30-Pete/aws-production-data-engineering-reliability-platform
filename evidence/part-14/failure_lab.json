@@ -1,0 +1,19 @@
+{
+  "cases": {
+    "production_identifier_in_dev": [
+      "resource_prefix_environment_mismatch"
+    ],
+    "missing_required_variable": [
+      "required_variables_empty"
+    ],
+    "unsafe_cross_environment_reference": [
+      "cross_environment_references_not_allowed"
+    ]
+  },
+  "detected": {
+    "production_identifier_in_dev": true,
+    "missing_required_variable": true,
+    "unsafe_cross_environment_reference": true
+  },
+  "all_expected_failures_detected": true
+}

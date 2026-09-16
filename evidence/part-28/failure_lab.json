@@ -1,0 +1,22 @@
+{
+  "part": 28,
+  "runtime": "deterministic_failure_lab",
+  "missing_partition_detected": true,
+  "duplicate_warehouse_row_detected": true,
+  "amount_mismatch_detected": true,
+  "null_vs_zero_detected": true,
+  "semantic_state_mismatch_detected": true,
+  "hash_mismatch_detected": true,
+  "before_recovery_passed": false,
+  "before_recovery_issues": [
+    "AMOUNT_MISMATCH",
+    "DUPLICATE_KEY",
+    "HASH_MISMATCH",
+    "MISSING_PARTITION",
+    "NULL_VS_ZERO_MISMATCH",
+    "SEMANTIC_STATE_MISMATCH"
+  ],
+  "after_recovery_passed": true,
+  "after_recovery_drilldown": [],
+  "passed": true
+}

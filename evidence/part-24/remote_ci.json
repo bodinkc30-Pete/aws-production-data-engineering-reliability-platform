@@ -1,0 +1,18 @@
+﻿{
+    "part":  24,
+    "run_id":  34921364530,
+    "branch":  "part24-athena-proof",
+    "head_sha":  "b680c433fd4a111cd5bc423faf8001d431e2e1f8",
+    "overall_conclusion":  "success",
+    "athena_optimization_policy":  "success",
+    "regression":  "success",
+    "terraform_validate":  "success",
+    "repository_hygiene":  "success",
+    "iceberg_lakehouse_policy":  "success",
+    "dlq_operational_policy":  "success",
+    "replay_backfill_policy":  "success",
+    "schema_contract_policy":  "success",
+    "terraform_authenticated":  "skipped",
+    "authenticated_aws_runtime":  false,
+    "aws_runtime_status":  "NOT_RUN_SESSION_EXPIRED_COST_NOT_APPROVED"
+}

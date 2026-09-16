@@ -1,0 +1,40 @@
+﻿event-ingestion-policy	Validate event-driven ingestion behavior	2026-09-14T14:51:44.8738147Z 14 passed in 0.05s
+streaming-reliability-policy	Set up job	๏ปฟ2026-09-14T14:52:14.2797849Z Current runner version: '2.337.0'
+streaming-reliability-policy	Set up job	2026-09-14T14:52:14.2837473Z ##[group]Runner Image Provisioner
+streaming-reliability-policy	Set up job	2026-09-14T14:52:14.2838952Z Hosted Compute Agent
+streaming-reliability-policy	Set up job	2026-09-14T14:52:14.2839912Z Version: 20260828.587
+streaming-reliability-policy	Set up job	2026-09-14T14:52:14.2840606Z Commit: abac92662cab4cc7352de4f9f9d2e2419aad9c29
+streaming-reliability-policy	Set up job	2026-09-14T14:52:14.2842164Z Build Date: 2026-08-28T16:44:25Z
+streaming-reliability-policy	Set up job	2026-09-14T14:52:14.2843422Z Worker ID: {3c9cd930-3d12-4f4c-9d23-55138a95b0a5}
+streaming-reliability-policy	Set up job	2026-09-14T14:52:14.2844785Z Azure Region: westus
+streaming-reliability-policy	Set up job	2026-09-14T14:52:14.2845926Z ##[endgroup]
+streaming-reliability-policy	Set up job	2026-09-14T14:52:14.2848685Z ##[group]Operating System
+streaming-reliability-policy	Set up job	2026-09-14T14:52:14.2849752Z Ubuntu
+streaming-reliability-policy	Set up job	2026-09-14T14:52:14.2851151Z 24.04.5
+streaming-reliability-policy	Set up job	2026-09-14T14:52:14.2852199Z LTS
+streaming-reliability-policy	Set up job	2026-09-14T14:52:14.2853230Z ##[endgroup]
+streaming-reliability-policy	Set up job	2026-09-14T14:52:14.2854221Z ##[group]Runner Image
+streaming-reliability-policy	Set up job	2026-09-14T14:52:14.2855270Z Image: ubuntu-24.04
+streaming-reliability-policy	Set up job	2026-09-14T14:52:14.2856430Z Version: 20260907.300.1
+streaming-reliability-policy	Set up job	2026-09-14T14:52:14.2858493Z Included Software: https://github.com/actions/runner-images/blob/ubuntu24/20260907.300/images/ubuntu/Ubuntu2404-Readme.md
+streaming-reliability-policy	Set up job	2026-09-14T14:52:14.2862085Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu24%2F20260907.300
+streaming-reliability-policy	Set up job	2026-09-14T14:52:14.2863928Z ##[endgroup]
+streaming-reliability-policy	Set up job	2026-09-14T14:52:14.2866176Z ##[group]GITHUB_TOKEN Permissions
+streaming-reliability-policy	Set up job	2026-09-14T14:52:14.2869395Z Contents: read
+streaming-reliability-policy	Set up job	2026-09-14T14:52:14.2870943Z Metadata: read
+streaming-reliability-policy	Set up job	2026-09-14T14:52:14.2872117Z ##[endgroup]
+streaming-reliability-policy	Set up job	2026-09-14T14:52:14.2875167Z Secret source: Actions
+streaming-reliability-policy	Set up job	2026-09-14T14:52:14.2876807Z Cache mode: write
+streaming-reliability-policy	Set up job	2026-09-14T14:52:14.2878416Z Prepare workflow directory
+streaming-reliability-policy	Set up job	2026-09-14T14:52:14.3286808Z Prepare all required actions
+streaming-reliability-policy	Set up job	2026-09-14T14:52:14.3338213Z Getting action download info
+streaming-reliability-policy	Set up job	2026-09-14T14:52:14.6752404Z Download action repository 'actions/checkout@v7' (SHA:3d3c42e5aac5ba805825da76410c181273ba90b1)
+streaming-reliability-policy	Set up job	2026-09-14T14:52:14.8221886Z Download action repository 'actions/setup-python@v7' (SHA:5fda3b95a4ea91299a34e894583c3862153e4b97)
+streaming-reliability-policy	Set up job	2026-09-14T14:52:15.0222839Z Complete job name: streaming-reliability-policy
+streaming-reliability-policy	Run actions/checkout@v7	๏ปฟ2026-09-14T14:52:15.1009052Z ##[group]Run actions/checkout@v7
+streaming-reliability-policy	Run actions/checkout@v7	2026-09-14T14:52:15.1010011Z with:
+streaming-reliability-policy	Run actions/checkout@v7	2026-09-14T14:52:15.1011033Z   repository: bodinkc30-Pete/project-09-aws-production-data-engineering-reliability-platform
+streaming-reliability-policy	Run actions/checkout@v7	2026-09-14T14:52:15.1015525Z   token: ***
+streaming-reliability-policy	Run actions/checkout@v7	2026-09-14T14:52:15.1015956Z   ssh-strict: true
+streaming-reliability-policy	Run actions/checkout@v7	2026-09-14T14:52:15.1016388Z   ssh-user: git
+streaming-reliability-policy	Run actions/checkout@v7	2026-09-14T14:52:15.1016836Z   persist-credentials: true

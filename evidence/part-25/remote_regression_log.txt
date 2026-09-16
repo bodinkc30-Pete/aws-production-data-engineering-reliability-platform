@@ -1,0 +1,38 @@
+﻿regression	Full regression	2026-09-15T02:53:08.5110480Z 345 passed in 0.96s
+regression	Production-style acceptance	๏ปฟ2026-09-15T02:53:08.5480083Z ##[group]Run python scripts/run_part11_acceptance.py
+regression	Production-style acceptance	2026-09-15T02:53:08.5480643Z ^[[36;1mpython scripts/run_part11_acceptance.py^[[0m
+regression	Production-style acceptance	2026-09-15T02:53:08.5519213Z shell: /usr/bin/bash -e {0}
+regression	Production-style acceptance	2026-09-15T02:53:08.5519563Z env:
+regression	Production-style acceptance	2026-09-15T02:53:08.5519932Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.14/x64
+regression	Production-style acceptance	2026-09-15T02:53:08.5520578Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.14/x64/lib/pkgconfig
+regression	Production-style acceptance	2026-09-15T02:53:08.5521209Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.14/x64
+regression	Production-style acceptance	2026-09-15T02:53:08.5521769Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.14/x64
+regression	Production-style acceptance	2026-09-15T02:53:08.5522526Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.14/x64
+regression	Production-style acceptance	2026-09-15T02:53:08.5523102Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.14/x64/lib
+regression	Production-style acceptance	2026-09-15T02:53:08.5523717Z   P09_REGRESSION_JUNIT: evidence/part-11/ci_full_regression.xml
+regression	Production-style acceptance	2026-09-15T02:53:08.5524211Z ##[endgroup]
+regression	Production-style acceptance	2026-09-15T02:53:08.5896556Z {
+regression	Production-style acceptance	2026-09-15T02:53:08.5897892Z   "run_type": "production-style portfolio acceptance using synthetic/local and previously authenticated AWS evidence",
+regression	Production-style acceptance	2026-09-15T02:53:08.5906556Z   "real_bank_production_claim": false,
+regression	Production-style acceptance	2026-09-15T02:53:08.5907543Z   "golden_datasets": 23,
+regression	Production-style acceptance	2026-09-15T02:53:08.5908321Z   "negative_fixtures": 15,
+regression	Production-style acceptance	2026-09-15T02:53:08.5909224Z   "full_regression": {
+regression	Production-style acceptance	2026-09-15T02:53:08.5909917Z     "tests": 345,
+regression	Production-style acceptance	2026-09-15T02:53:08.5910570Z     "failures": 0,
+regression	Production-style acceptance	2026-09-15T02:53:08.5911231Z     "errors": 0
+regression	Production-style acceptance	2026-09-15T02:53:08.5911868Z   },
+regression	Production-style acceptance	2026-09-15T02:53:08.5912485Z   "checks": {
+regression	Production-style acceptance	2026-09-15T02:53:08.5913160Z     "golden_dataset_count_23": true,
+regression	Production-style acceptance	2026-09-15T02:53:08.5913994Z     "negative_fixture_count_15": true,
+regression	Production-style acceptance	2026-09-15T02:53:08.5914755Z     "part5_quality_passed": true,
+regression	Production-style acceptance	2026-09-15T02:53:08.5915765Z     "part5_regression_passed": true,
+regression	Production-style acceptance	2026-09-15T02:53:08.5916543Z     "part5_uat_passed": true,
+regression	Production-style acceptance	2026-09-15T02:53:08.5917188Z     "silent_failure_detected": true,
+regression	Production-style acceptance	2026-09-15T02:53:08.5917963Z     "publication_blocked_on_data_fail": true,
+regression	Production-style acceptance	2026-09-15T02:53:08.5918860Z     "recovery_and_reconciliation_passed": true,
+regression	Production-style acceptance	2026-09-15T02:53:08.5919765Z     "performance_evidence_passed": true,
+regression	Production-style acceptance	2026-09-15T02:53:08.5920445Z     "security_governance_passed": true,
+regression	Production-style acceptance	2026-09-15T02:53:08.5921091Z     "full_regression_minimum_155_passed": true
+regression	Production-style acceptance	2026-09-15T02:53:08.5921809Z   },
+regression	Production-style acceptance	2026-09-15T02:53:08.5922346Z   "passed": true
+regression	Production-style acceptance	2026-09-15T02:53:08.5922876Z }

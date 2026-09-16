@@ -1,0 +1,11 @@
+{
+  "part": 19,
+  "aws_runtime_status": "NOT_RUN_SESSION_EXPIRED_COST_NOT_APPROVED",
+  "dms_replication_instances_created": 0,
+  "dms_endpoints_created": 0,
+  "dms_replication_tasks_created": 0,
+  "persistent_resources_created": false,
+  "incremental_aws_cost": 0,
+  "teardown_required": false,
+  "truth_statement": "Validated design and deterministic CDC behavior only; no authenticated DMS runtime claim."
+}

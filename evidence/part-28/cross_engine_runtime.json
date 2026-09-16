@@ -1,0 +1,280 @@
+{
+  "reference_engine": "s3_parquet",
+  "matrix": {
+    "s3_parquet": {
+      "row_count": 6,
+      "distinct_key_count": 6,
+      "duplicate_keys": [],
+      "key_set": [
+        "T001",
+        "T002",
+        "T003",
+        "T004",
+        "T005",
+        "T006"
+      ],
+      "amount_sum": "45.85",
+      "null_amount_count": 1,
+      "zero_amount_count": 1,
+      "semantic_state_counts": {
+        "ESTIMATED": 1,
+        "MISSING": 1,
+        "SYNTHETIC": 3,
+        "ZERO": 1
+      },
+      "partitions": [
+        "2026-09-01",
+        "2026-09-02"
+      ],
+      "hashes": {
+        "T001": "8379102bc647b4bd36f03a876d9d76453a5869c82c4f1d27779fa48806a8c85d",
+        "T002": "e6c10b72733e96e4c33438d2d9a49a7c433fd92b7448dfaf04bc717edf3b1e8b",
+        "T003": "257476796138400f51aeda6cd62c8eb08b6ab401d41c4c42c32e32b1d2dbe50b",
+        "T004": "c74ccc27e684dad21132f9f35dbaebae5aa80748c1358fbaee8ebe4fd7d514ff",
+        "T005": "8d5c9e8a67a34390dbfc4b148dbd026c39206ffb4645910f804f97287712229f",
+        "T006": "ba73d1cacbce211652433dc8eee378f824ca19beac9b68010292a6ec4cf0cfbf"
+      }
+    },
+    "athena_equivalent": {
+      "row_count": 6,
+      "distinct_key_count": 6,
+      "duplicate_keys": [],
+      "key_set": [
+        "T001",
+        "T002",
+        "T003",
+        "T004",
+        "T005",
+        "T006"
+      ],
+      "amount_sum": "45.85",
+      "null_amount_count": 1,
+      "zero_amount_count": 1,
+      "semantic_state_counts": {
+        "ESTIMATED": 1,
+        "MISSING": 1,
+        "SYNTHETIC": 3,
+        "ZERO": 1
+      },
+      "partitions": [
+        "2026-09-01",
+        "2026-09-02"
+      ],
+      "hashes": {
+        "T001": "8379102bc647b4bd36f03a876d9d76453a5869c82c4f1d27779fa48806a8c85d",
+        "T002": "e6c10b72733e96e4c33438d2d9a49a7c433fd92b7448dfaf04bc717edf3b1e8b",
+        "T003": "257476796138400f51aeda6cd62c8eb08b6ab401d41c4c42c32e32b1d2dbe50b",
+        "T004": "c74ccc27e684dad21132f9f35dbaebae5aa80748c1358fbaee8ebe4fd7d514ff",
+        "T005": "8d5c9e8a67a34390dbfc4b148dbd026c39206ffb4645910f804f97287712229f",
+        "T006": "ba73d1cacbce211652433dc8eee378f824ca19beac9b68010292a6ec4cf0cfbf"
+      }
+    },
+    "redshift_equivalent": {
+      "row_count": 6,
+      "distinct_key_count": 6,
+      "duplicate_keys": [],
+      "key_set": [
+        "T001",
+        "T002",
+        "T003",
+        "T004",
+        "T005",
+        "T006"
+      ],
+      "amount_sum": "45.85",
+      "null_amount_count": 1,
+      "zero_amount_count": 1,
+      "semantic_state_counts": {
+        "ESTIMATED": 1,
+        "MISSING": 1,
+        "SYNTHETIC": 3,
+        "ZERO": 1
+      },
+      "partitions": [
+        "2026-09-01",
+        "2026-09-02"
+      ],
+      "hashes": {
+        "T001": "8379102bc647b4bd36f03a876d9d76453a5869c82c4f1d27779fa48806a8c85d",
+        "T002": "e6c10b72733e96e4c33438d2d9a49a7c433fd92b7448dfaf04bc717edf3b1e8b",
+        "T003": "257476796138400f51aeda6cd62c8eb08b6ab401d41c4c42c32e32b1d2dbe50b",
+        "T004": "c74ccc27e684dad21132f9f35dbaebae5aa80748c1358fbaee8ebe4fd7d514ff",
+        "T005": "8d5c9e8a67a34390dbfc4b148dbd026c39206ffb4645910f804f97287712229f",
+        "T006": "ba73d1cacbce211652433dc8eee378f824ca19beac9b68010292a6ec4cf0cfbf"
+      }
+    }
+  },
+  "comparisons": {
+    "athena_equivalent": {
+      "reference": {
+        "row_count": 6,
+        "distinct_key_count": 6,
+        "duplicate_keys": [],
+        "key_set": [
+          "T001",
+          "T002",
+          "T003",
+          "T004",
+          "T005",
+          "T006"
+        ],
+        "amount_sum": "45.85",
+        "null_amount_count": 1,
+        "zero_amount_count": 1,
+        "semantic_state_counts": {
+          "ESTIMATED": 1,
+          "MISSING": 1,
+          "SYNTHETIC": 3,
+          "ZERO": 1
+        },
+        "partitions": [
+          "2026-09-01",
+          "2026-09-02"
+        ],
+        "hashes": {
+          "T001": "8379102bc647b4bd36f03a876d9d76453a5869c82c4f1d27779fa48806a8c85d",
+          "T002": "e6c10b72733e96e4c33438d2d9a49a7c433fd92b7448dfaf04bc717edf3b1e8b",
+          "T003": "257476796138400f51aeda6cd62c8eb08b6ab401d41c4c42c32e32b1d2dbe50b",
+          "T004": "c74ccc27e684dad21132f9f35dbaebae5aa80748c1358fbaee8ebe4fd7d514ff",
+          "T005": "8d5c9e8a67a34390dbfc4b148dbd026c39206ffb4645910f804f97287712229f",
+          "T006": "ba73d1cacbce211652433dc8eee378f824ca19beac9b68010292a6ec4cf0cfbf"
+        }
+      },
+      "candidate": {
+        "row_count": 6,
+        "distinct_key_count": 6,
+        "duplicate_keys": [],
+        "key_set": [
+          "T001",
+          "T002",
+          "T003",
+          "T004",
+          "T005",
+          "T006"
+        ],
+        "amount_sum": "45.85",
+        "null_amount_count": 1,
+        "zero_amount_count": 1,
+        "semantic_state_counts": {
+          "ESTIMATED": 1,
+          "MISSING": 1,
+          "SYNTHETIC": 3,
+          "ZERO": 1
+        },
+        "partitions": [
+          "2026-09-01",
+          "2026-09-02"
+        ],
+        "hashes": {
+          "T001": "8379102bc647b4bd36f03a876d9d76453a5869c82c4f1d27779fa48806a8c85d",
+          "T002": "e6c10b72733e96e4c33438d2d9a49a7c433fd92b7448dfaf04bc717edf3b1e8b",
+          "T003": "257476796138400f51aeda6cd62c8eb08b6ab401d41c4c42c32e32b1d2dbe50b",
+          "T004": "c74ccc27e684dad21132f9f35dbaebae5aa80748c1358fbaee8ebe4fd7d514ff",
+          "T005": "8d5c9e8a67a34390dbfc4b148dbd026c39206ffb4645910f804f97287712229f",
+          "T006": "ba73d1cacbce211652433dc8eee378f824ca19beac9b68010292a6ec4cf0cfbf"
+        }
+      },
+      "row_count_diff": 0,
+      "missing_keys": [],
+      "extra_keys": [],
+      "missing_partitions": [],
+      "extra_partitions": [],
+      "aggregate_amount_diff": "0.00",
+      "amount_mismatches": [],
+      "hash_mismatches": [],
+      "semantic_mismatches": [],
+      "null_zero_mismatches": [],
+      "drilldown": [],
+      "passed": true
+    },
+    "redshift_equivalent": {
+      "reference": {
+        "row_count": 6,
+        "distinct_key_count": 6,
+        "duplicate_keys": [],
+        "key_set": [
+          "T001",
+          "T002",
+          "T003",
+          "T004",
+          "T005",
+          "T006"
+        ],
+        "amount_sum": "45.85",
+        "null_amount_count": 1,
+        "zero_amount_count": 1,
+        "semantic_state_counts": {
+          "ESTIMATED": 1,
+          "MISSING": 1,
+          "SYNTHETIC": 3,
+          "ZERO": 1
+        },
+        "partitions": [
+          "2026-09-01",
+          "2026-09-02"
+        ],
+        "hashes": {
+          "T001": "8379102bc647b4bd36f03a876d9d76453a5869c82c4f1d27779fa48806a8c85d",
+          "T002": "e6c10b72733e96e4c33438d2d9a49a7c433fd92b7448dfaf04bc717edf3b1e8b",
+          "T003": "257476796138400f51aeda6cd62c8eb08b6ab401d41c4c42c32e32b1d2dbe50b",
+          "T004": "c74ccc27e684dad21132f9f35dbaebae5aa80748c1358fbaee8ebe4fd7d514ff",
+          "T005": "8d5c9e8a67a34390dbfc4b148dbd026c39206ffb4645910f804f97287712229f",
+          "T006": "ba73d1cacbce211652433dc8eee378f824ca19beac9b68010292a6ec4cf0cfbf"
+        }
+      },
+      "candidate": {
+        "row_count": 6,
+        "distinct_key_count": 6,
+        "duplicate_keys": [],
+        "key_set": [
+          "T001",
+          "T002",
+          "T003",
+          "T004",
+          "T005",
+          "T006"
+        ],
+        "amount_sum": "45.85",
+        "null_amount_count": 1,
+        "zero_amount_count": 1,
+        "semantic_state_counts": {
+          "ESTIMATED": 1,
+          "MISSING": 1,
+          "SYNTHETIC": 3,
+          "ZERO": 1
+        },
+        "partitions": [
+          "2026-09-01",
+          "2026-09-02"
+        ],
+        "hashes": {
+          "T001": "8379102bc647b4bd36f03a876d9d76453a5869c82c4f1d27779fa48806a8c85d",
+          "T002": "e6c10b72733e96e4c33438d2d9a49a7c433fd92b7448dfaf04bc717edf3b1e8b",
+          "T003": "257476796138400f51aeda6cd62c8eb08b6ab401d41c4c42c32e32b1d2dbe50b",
+          "T004": "c74ccc27e684dad21132f9f35dbaebae5aa80748c1358fbaee8ebe4fd7d514ff",
+          "T005": "8d5c9e8a67a34390dbfc4b148dbd026c39206ffb4645910f804f97287712229f",
+          "T006": "ba73d1cacbce211652433dc8eee378f824ca19beac9b68010292a6ec4cf0cfbf"
+        }
+      },
+      "row_count_diff": 0,
+      "missing_keys": [],
+      "extra_keys": [],
+      "missing_partitions": [],
+      "extra_partitions": [],
+      "aggregate_amount_diff": "0.00",
+      "amount_mismatches": [],
+      "hash_mismatches": [],
+      "semantic_mismatches": [],
+      "null_zero_mismatches": [],
+      "drilldown": [],
+      "passed": true
+    }
+  },
+  "passed": true,
+  "part": 28,
+  "runtime": "actual_local_compatible_cross_engine",
+  "pyarrow_version": "25.0.1",
+  "duckdb_version": "1.5.5",
+  "partition_count": 2,
+  "storage_files": 2
+}

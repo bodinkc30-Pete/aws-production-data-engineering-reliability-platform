@@ -1,0 +1,25 @@
+{
+  "incident_id": "P09-P7-SILENT_DATA_FAILURE",
+  "status": "DETECTED",
+  "expected_behavior": "Technical execution may succeed, but required-field DQ failure must block Gold publication.",
+  "actual_behavior": "Pipeline technical status stayed SUCCEEDED while required amount was missing.",
+  "detection": "Required-field DQ rule failed; publication gate changed to BLOCKED.",
+  "incident": {
+    "slug": "silent_data_failure",
+    "title": "Silent data failure signature",
+    "execution_mode": "LOCAL_REAL_DATA_FIXTURE",
+    "severity": "CRITICAL",
+    "expected_behavior": "Technical execution may succeed, but required-field DQ failure must block Gold publication.",
+    "actual_behavior": "Pipeline technical status stayed SUCCEEDED while required amount was missing.",
+    "detection": "Required-field DQ rule failed; publication gate changed to BLOCKED.",
+    "technical_status": "SUCCEEDED",
+    "data_status": "FAIL",
+    "publication_status": "BLOCKED",
+    "passed": true,
+    "details": {
+      "fixture": "01_required_numeric_null.csv",
+      "dq_rule": "REQUIRED_NUMERIC_MISSING",
+      "truth_rule": "TECHNICAL_SUCCESS_NE_DATA_SUCCESS"
+    }
+  }
+}

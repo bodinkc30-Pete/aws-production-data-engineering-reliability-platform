@@ -1,0 +1,122 @@
+{
+  "part": 33,
+  "gate": "PR_STYLE_DATA_CONTRACT_CHECK",
+  "compatibility_mode": "BACKWARD_ALL",
+  "minimum_deprecation_days": 30,
+  "results": {
+    "compatible_v3": {
+      "contract_name": "order_event",
+      "candidate_version": 3,
+      "status": "PASS",
+      "merge_allowed": true,
+      "errors": [],
+      "schema_change": {
+        "added_fields": [
+          "source_system"
+        ],
+        "removed_fields": [],
+        "new_optional_fields": [
+          "source_system"
+        ],
+        "required_removed": [],
+        "type_changes": []
+      },
+      "deprecation_window_days": 30
+    },
+    "required_field_removal": {
+      "contract_name": "order_event",
+      "candidate_version": 3,
+      "status": "BLOCK",
+      "merge_allowed": false,
+      "errors": [
+        "schema:v1:required_field_removed:amount",
+        "schema:v2:required_field_removed:amount"
+      ],
+      "schema_change": {
+        "added_fields": [],
+        "removed_fields": [
+          "amount",
+          "currency"
+        ],
+        "new_optional_fields": [],
+        "required_removed": [
+          "amount"
+        ],
+        "type_changes": []
+      },
+      "deprecation_window_days": 30
+    },
+    "incompatible_type_change": {
+      "contract_name": "order_event",
+      "candidate_version": 3,
+      "status": "BLOCK",
+      "merge_allowed": false,
+      "errors": [
+        "schema:v1:type_changed:amount",
+        "schema:v2:type_changed:amount"
+      ],
+      "schema_change": {
+        "added_fields": [],
+        "removed_fields": [
+          "currency"
+        ],
+        "new_optional_fields": [],
+        "required_removed": [],
+        "type_changes": [
+          "amount"
+        ]
+      },
+      "deprecation_window_days": 30
+    },
+    "semantic_state_collapse": {
+      "contract_name": "order_event",
+      "candidate_version": 3,
+      "status": "BLOCK",
+      "merge_allowed": false,
+      "errors": [
+        "semantic_state_collapsed:MISSING->UNKNOWN"
+      ],
+      "schema_change": {
+        "added_fields": [
+          "source_system"
+        ],
+        "removed_fields": [],
+        "new_optional_fields": [
+          "source_system"
+        ],
+        "required_removed": [],
+        "type_changes": []
+      },
+      "deprecation_window_days": 30
+    },
+    "undocumented_producer_change": {
+      "contract_name": "order_event",
+      "candidate_version": 3,
+      "status": "BLOCK",
+      "merge_allowed": false,
+      "errors": [
+        "undocumented_producer_change:order-ingestion->order-api-v2"
+      ],
+      "schema_change": {
+        "added_fields": [
+          "source_system"
+        ],
+        "removed_fields": [],
+        "new_optional_fields": [
+          "source_system"
+        ],
+        "required_removed": [],
+        "type_changes": []
+      },
+      "deprecation_window_days": 30
+    }
+  },
+  "expected_status": {
+    "compatible_v3": "PASS",
+    "required_field_removal": "BLOCK",
+    "incompatible_type_change": "BLOCK",
+    "semantic_state_collapse": "BLOCK",
+    "undocumented_producer_change": "BLOCK"
+  },
+  "passed": true
+}

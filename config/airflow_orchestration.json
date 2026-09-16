@@ -1,0 +1,21 @@
+{
+  "part": 29,
+  "airflow_version": "3.3.1",
+  "python_version": "3.12",
+  "mwaa_amazon_provider_version": "9.34.0",
+  "dag_id": "p09_part29_pipeline",
+  "schedule": "0 2 * * *",
+  "catchup": false,
+  "max_active_runs": 1,
+  "pool": "p09_data_platform_pool",
+  "pool_slots": 2,
+  "default_retries": 2,
+  "retry_delay_seconds": 5,
+  "backfill_max_active_runs": 1,
+  "backfill_overlap_policy": "REJECT_OVERLAP",
+  "deterministic_data_failure_retryable": false,
+  "transient_failure_retryable": true,
+  "mwaa_runtime_status": "NOT_RUN_SESSION_EXPIRED_COST_NOT_APPROVED",
+  "persistent_resources_created": false,
+  "portfolio_claim": "Actual local Airflow 3.3.1 orchestration runtime plus MWAA-compatible AWS operator design"
+}

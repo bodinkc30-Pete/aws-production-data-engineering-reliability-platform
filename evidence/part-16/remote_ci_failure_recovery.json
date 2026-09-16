@@ -1,0 +1,17 @@
+{
+    "part":  16,
+    "initial_remote_run":  34828296020,
+    "initial_conclusion":  "failure",
+    "failed_job":  "oidc-policy",
+    "root_cause":  "pytest was not installed in the isolated oidc-policy GitHub Actions job",
+    "correction":  [
+                       "add explicit pytest install step to oidc-policy job",
+                       "upgrade actions/checkout to v7",
+                       "upgrade actions/setup-python to v7",
+                       "upgrade actions/github-script to v9"
+                   ],
+    "prevention":  "Each isolated CI job installs its own runtime dependencies; current Node 24 action majors avoid deprecated Node 20 runtime warnings",
+    "final_remote_run":  34828540582,
+    "final_conclusion":  "success",
+    "oidc_claim_proof":  "success"
+}

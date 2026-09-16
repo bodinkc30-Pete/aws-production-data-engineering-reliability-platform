@@ -1,0 +1,15 @@
+{
+  "part": 36,
+  "policy_valid": true,
+  "restore_drill_valid": true,
+  "failure_lab_valid": true,
+  "rpo_minutes": 60,
+  "rto_minutes": 120,
+  "regional_strategy_valid": true,
+  "ci_gate_present": true,
+  "authenticated_aws_runtime": false,
+  "persistent_resources_created": false,
+  "incremental_aws_resource_cost": 0,
+  "errors": [],
+  "passed": true
+}

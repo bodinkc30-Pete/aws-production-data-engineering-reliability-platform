@@ -1,0 +1,77 @@
+{
+  "Records": [
+    [
+      {
+        "longValue": 0
+      },
+      {
+        "longValue": 0
+      },
+      {
+        "longValue": 0
+      },
+      {
+        "longValue": 0
+      }
+    ]
+  ],
+  "ColumnMetadata": [
+    {
+      "isCaseSensitive": false,
+      "isCurrency": false,
+      "isSigned": true,
+      "label": "order_product_null",
+      "name": "order_product_null",
+      "nullable": 1,
+      "precision": 19,
+      "scale": 0,
+      "schemaName": "",
+      "tableName": "",
+      "typeName": "int8",
+      "length": 0
+    },
+    {
+      "isCaseSensitive": false,
+      "isCurrency": false,
+      "isSigned": true,
+      "label": "vending_fk_null",
+      "name": "vending_fk_null",
+      "nullable": 1,
+      "precision": 19,
+      "scale": 0,
+      "schemaName": "",
+      "tableName": "",
+      "typeName": "int8",
+      "length": 0
+    },
+    {
+      "isCaseSensitive": false,
+      "isCurrency": false,
+      "isSigned": true,
+      "label": "transaction_fk_null",
+      "name": "transaction_fk_null",
+      "nullable": 1,
+      "precision": 19,
+      "scale": 0,
+      "schemaName": "",
+      "tableName": "",
+      "typeName": "int8",
+      "length": 0
+    },
+    {
+      "isCaseSensitive": false,
+      "isCurrency": false,
+      "isSigned": true,
+      "label": "loan_fk_null",
+      "name": "loan_fk_null",
+      "nullable": 1,
+      "precision": 19,
+      "scale": 0,
+      "schemaName": "",
+      "tableName": "",
+      "typeName": "int8",
+      "length": 0
+    }
+  ],
+  "TotalNumRows": 1
+}

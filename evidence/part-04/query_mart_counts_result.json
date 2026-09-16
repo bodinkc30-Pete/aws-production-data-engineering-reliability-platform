@@ -1,0 +1,77 @@
+{
+  "Records": [
+    [
+      {
+        "longValue": 2
+      },
+      {
+        "longValue": 2
+      },
+      {
+        "longValue": 2
+      },
+      {
+        "longValue": 2
+      }
+    ]
+  ],
+  "ColumnMetadata": [
+    {
+      "isCaseSensitive": false,
+      "isCurrency": false,
+      "isSigned": true,
+      "label": "daily_commerce",
+      "name": "daily_commerce",
+      "nullable": 1,
+      "precision": 19,
+      "scale": 0,
+      "schemaName": "",
+      "tableName": "",
+      "typeName": "int8",
+      "length": 0
+    },
+    {
+      "isCaseSensitive": false,
+      "isCurrency": false,
+      "isSigned": true,
+      "label": "vending_daily",
+      "name": "vending_daily",
+      "nullable": 1,
+      "precision": 19,
+      "scale": 0,
+      "schemaName": "",
+      "tableName": "",
+      "typeName": "int8",
+      "length": 0
+    },
+    {
+      "isCaseSensitive": false,
+      "isCurrency": false,
+      "isSigned": true,
+      "label": "financial_daily",
+      "name": "financial_daily",
+      "nullable": 1,
+      "precision": 19,
+      "scale": 0,
+      "schemaName": "",
+      "tableName": "",
+      "typeName": "int8",
+      "length": 0
+    },
+    {
+      "isCaseSensitive": false,
+      "isCurrency": false,
+      "isSigned": true,
+      "label": "creator_payment_summary",
+      "name": "creator_payment_summary",
+      "nullable": 1,
+      "precision": 19,
+      "scale": 0,
+      "schemaName": "",
+      "tableName": "",
+      "typeName": "int8",
+      "length": 0
+    }
+  ],
+  "TotalNumRows": 1
+}

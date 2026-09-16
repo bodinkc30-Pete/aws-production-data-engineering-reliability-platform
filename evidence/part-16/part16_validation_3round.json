@@ -1,0 +1,39 @@
+{
+    "part":  16,
+    "status":  "CLOSED",
+    "round_1_requirements_structure":  {
+                                           "github_environments_present":  [
+                                                                               "dev",
+                                                                               "test",
+                                                                               "prod"
+                                                                           ],
+                                           "immutable_subject_boundaries":  true,
+                                           "least_privilege_policy_model":  true,
+                                           "session_limit_seconds":  3600,
+                                           "long_lived_aws_keys_allowed":  false,
+                                           "remote_state_enabled_all_environments":  false,
+                                           "passed":  true
+                                       },
+    "round_2_tests_runtime":  {
+                                  "targeted_tests":  "12/12 PASS",
+                                  "full_regression":  "206/206 PASS",
+                                  "failure_lab":  true,
+                                  "terraform_root_validate":  true,
+                                  "terraform_oidc_module_validate":  true,
+                                  "authenticated_github_oidc_run":  34828540582,
+                                  "authenticated_github_oidc_claim_proof":  true,
+                                  "aws_sts_exchange":  "NOT_RUN_SESSION_EXPIRED",
+                                  "passed":  true
+                              },
+    "round_3_evidence_security_truth":  {
+                                            "repository_hygiene_files_scanned":  522,
+                                            "sensitive_findings":  0,
+                                            "remote_ci_conclusion":  "success",
+                                            "initial_remote_failure_fixed":  true,
+                                            "aws_runtime_overclaimed":  false,
+                                            "aws_iam_resources_created_in_part16":  false,
+                                            "portfolio_claim":  "GitHub OIDC federation design + environment-scoped IAM/trust validation + authenticated GitHub OIDC claim proof",
+                                            "passed":  true
+                                        },
+    "all_rounds_passed":  true
+}

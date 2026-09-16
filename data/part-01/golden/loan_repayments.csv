@@ -1,0 +1,3 @@
+repayment_id,loan_id,payment_date,amount,status,is_synthetic
+REPAYMENT001,LOAN001,2026-09-01,100.00,ACTIVE,TRUE
+REPAYMENT002,LOAN002,2026-09-02,200.00,ACTIVE,TRUE

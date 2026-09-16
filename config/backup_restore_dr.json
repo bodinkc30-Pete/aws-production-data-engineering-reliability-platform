@@ -1,0 +1,65 @@
+{
+  "part": 36,
+  "objectives": {
+    "rpo_minutes": 60,
+    "rto_minutes": 120
+  },
+  "backup_inventory": [
+    {
+      "asset": "s3_data",
+      "critical": true,
+      "backup_method": "S3_VERSIONING_PLUS_AWS_BACKUP_DESIGN",
+      "recovery_order": 4
+    },
+    {
+      "asset": "catalog_metadata",
+      "critical": true,
+      "backup_method": "VERSIONED_METADATA_EXPORT_AND_RECREATE",
+      "recovery_order": 3
+    },
+    {
+      "asset": "terraform_state",
+      "critical": true,
+      "backup_method": "VERSIONED_REMOTE_STATE_DESIGN",
+      "recovery_order": 2
+    }
+    ,{
+      "asset": "pipeline_configuration",
+      "critical": true,
+      "backup_method": "GIT_RELEASE_PLUS_VERSIONED_CONFIG_ARTIFACT",
+      "recovery_order": 1
+    }
+  ],
+  "restore_sequence": [
+    "DECLARE_INCIDENT",
+    "FREEZE_WRITES",
+    "SELECT_RECOVERY_POINT",
+    "RESTORE_CONTROL_STATE",
+    "RESTORE_METADATA",
+    "RESTORE_DATA",
+    "RECONCILE",
+    "RESUME_WRITES"
+  ],
+  "regional_strategy": {
+    "primary_region": "ap-southeast-1",
+    "recovery_region": "ap-southeast-2",
+    "failover_allowed": true,
+    "manual_promotion": true,
+    "automatic_dns_failover_claimed": false
+  }
+  ,"verification": {
+    "require_row_count_match": true,
+    "require_checksum_match": true,
+    "require_metadata_match": true,
+    "resume_only_after_reconciliation": true
+  },
+  "retention": {
+    "backup_retention_days": 35,
+    "versioning_enabled": true,
+    "point_in_time_recovery_concept": true
+  },
+  "truth_classification": "DETERMINISTIC_LOCAL_DRILL_PLUS_VALIDATED_TERRAFORM_DESIGN",
+  "authenticated_aws_runtime": false,
+  "persistent_resources_created": false,
+  "incremental_aws_resource_cost": 0
+}

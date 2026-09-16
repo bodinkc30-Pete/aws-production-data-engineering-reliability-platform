@@ -1,0 +1,16 @@
+﻿{
+    "part":  25,
+    "run_id":  34922855466,
+    "branch":  "part25-dbt-proof",
+    "head_sha":  "ccf9478e23f24f1ae718bc7bf268bbcba03cb0ef",
+    "overall_conclusion":  "success",
+    "dbt_analytics_policy":  "success",
+    "regression":  "success",
+    "terraform_validate":  "success",
+    "repository_hygiene":  "success",
+    "athena_optimization_policy":  "success",
+    "iceberg_lakehouse_policy":  "success",
+    "terraform_authenticated":  "skipped",
+    "runtime":  "remote_ci_local_duckdb",
+    "authenticated_aws_runtime":  false
+}

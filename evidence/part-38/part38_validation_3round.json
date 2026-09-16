@@ -1,0 +1,47 @@
+{
+  "part": 38,
+  "status": "CLOSED",
+  "phase2_status": "CLOSED",
+  "round_1_requirements_structure": {
+    "parts_12_37_closure_records_passed": 26,
+    "parts_17_37_failure_labs_passed": 21,
+    "portfolio_package_complete": true,
+    "readme_extended_phase2_complete": true,
+    "jd_mapping_v2_present": true,
+    "interview_talking_points_v2_present": true,
+    "enterprise_acceptance_ci_gate_present": true,
+    "passed": true
+  },
+  "round_2_runtime_tests_remote_ci": {
+    "part38_targeted_tests_passed": 26,
+    "full_cross_wave_regression_passed": 607,
+    "full_cross_wave_regression_failures": 0,
+    "full_cross_wave_regression_errors": 0,
+    "enterprise_acceptance_passed": true,
+    "signature_failure_lab_passed": true,
+    "initial_implementation_ci_failure_run": 35066523087,
+    "initial_ci_failure_reason": "Part 38 job did not prepare Part 32 dbt lineage artifacts before full regression",
+    "root_cause_fix_commit": "6d597bb",
+    "remote_ci_run": 35066937971,
+    "remote_ci_conclusion": "success",
+    "enterprise_acceptance_v2_job": "success",
+    "global_regression_job": "success",
+    "repository_hygiene_job": "success",
+    "passed": true
+  },
+  "round_3_evidence_security_release": {
+    "repository_hygiene_passed": true,
+    "files_scanned": 1183,
+    "sensitive_findings": 0,
+    "real_enterprise_production_claim": false,
+    "all_phase2_authenticated_aws_runtime_claim": false,
+    "exact_aws_bill_claim": false,
+    "credit_balance_claim": false,
+    "part38_persistent_resources_created": false,
+    "part38_incremental_aws_resource_cost": 0,
+    "release_version": "v2.0.0",
+    "release_publish_requires_closure_commit_ci_success": true,
+    "passed": true
+  },
+  "all_rounds_passed": true
+}

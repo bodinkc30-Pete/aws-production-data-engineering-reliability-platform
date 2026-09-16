@@ -1,0 +1,10 @@
+{
+  "part": 15,
+  "runtime": "deterministic_simulation",
+  "state_mismatch_detected": true,
+  "drift_exit_2_action": "REVIEW_AND_RECONCILE",
+  "destructive_change_detected": true,
+  "destructive_change_action": "BLOCK_AND_REVIEW",
+  "automatic_apply_allowed": false,
+  "passed": true
+}

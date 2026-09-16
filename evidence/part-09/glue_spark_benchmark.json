@@ -1,0 +1,40 @@
+{
+  "authenticated": true,
+  "source_rows": 1000000,
+  "source_bytes_local": 5946231,
+  "glue_version": "5.0",
+  "worker_type": "G.1X",
+  "workers": 2,
+  "timeout_minutes": 10,
+  "max_retries": 0,
+  "job_state": "SUCCEEDED",
+  "execution_time_seconds": 69,
+  "dpu_seconds": 139.0,
+  "job_error_message": null,
+  "spark_metrics": {
+    "rows": 1000000,
+    "source_partitions": 2,
+    "repartitioned_partitions": 10,
+    "target_partitions": 10,
+    "write_seconds": 6.412480500000001,
+    "spark_shuffle_partitions": 10
+  },
+  "s3_output": {
+    "object_count": 10,
+    "output_bytes": 4466744,
+    "partition_directory_count": 10,
+    "partition_names": [
+      "event_date=2026-09-01",
+      "event_date=2026-09-02",
+      "event_date=2026-09-03",
+      "event_date=2026-09-04",
+      "event_date=2026-09-05",
+      "event_date=2026-09-06",
+      "event_date=2026-09-07",
+      "event_date=2026-09-08",
+      "event_date=2026-09-09",
+      "event_date=2026-09-10"
+    ]
+  },
+  "passed": true
+}

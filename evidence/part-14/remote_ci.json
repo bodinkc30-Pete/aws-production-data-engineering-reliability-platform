@@ -1,0 +1,16 @@
+{
+  "repository_visibility": "PRIVATE",
+  "run_id": 34794736344,
+  "status": "completed",
+  "conclusion": "success",
+  "remote_regression_tests": 183,
+  "jobs": {
+    "environment-policy": "success",
+    "repository-hygiene": "success",
+    "terraform-validate": "success",
+    "regression": "success",
+    "terraform-authenticated": "skipped"
+  },
+  "authenticated_terraform_expected_manual_only": true,
+  "evidence_passed": true
+}

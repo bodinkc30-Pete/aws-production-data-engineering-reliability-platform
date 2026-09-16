@@ -1,0 +1,29 @@
+{
+  "local_scales": [
+    100000,
+    1000000,
+    10000000
+  ],
+  "local_max_scale": 10000000,
+  "glue_passed": true,
+  "glue_teardown_passed": true,
+  "redshift_passed": true,
+  "redshift_teardown_passed": true,
+  "local_10m_query_speedup": 2.2972651824050203,
+  "local_10m_bytes_reduction_pct": 91.71971368102624,
+  "local_10m_dq_overhead_pct": 98.35861510415306,
+  "skew_improvement_pct": 84.68119799767544,
+  "glue_rows": 1000000,
+  "glue_execution_seconds": 69,
+  "glue_dpu_seconds": 139.0,
+  "glue_target_partitions": 10,
+  "redshift_baseline_median_ms": 51.241,
+  "redshift_tuned_median_ms": 54.595,
+  "redshift_query_speedup": 0.9386,
+  "redshift_improvement_pct": -6.55,
+  "redshift_tuning_improved_query": false,
+  "pytest_tests": 10,
+  "pytest_failures": 0,
+  "pytest_errors": 0,
+  "passed": true
+}

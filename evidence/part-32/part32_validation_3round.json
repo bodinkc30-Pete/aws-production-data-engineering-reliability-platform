@@ -1,0 +1,42 @@
+﻿{
+    "part":  32,
+    "status":  "CLOSED",
+    "portfolio_claim":  "Actual OpenLineage Python 1.53.0 metadata lineage over reproducibly rebuilt dbt artifacts with field-level change impact and remote CI proof",
+    "round_1_requirements_structure":  {
+                                           "job_dataset_lineage_events":  true,
+                                           "ownership":  true,
+                                           "field_level_impact":  true,
+                                           "lineage_validation":  true,
+                                           "change_impact_report":  true,
+                                           "reproducible_dbt_artifact_build":  true,
+                                           "passed":  true
+                                       },
+    "round_2_runtime_tests_failure_behavior":  {
+                                                   "part32_tests_passed":  19,
+                                                   "full_regression_passed":  478,
+                                                   "run_events_serialized":  4,
+                                                   "dataset_events_serialized":  4,
+                                                   "graph_nodes":  7,
+                                                   "graph_edges":  6,
+                                                   "field_edges":  27,
+                                                   "missing_lineage_edge_proved":  true,
+                                                   "renamed_field_proved":  true,
+                                                   "orphan_model_proved":  true,
+                                                   "stale_lineage_metadata_proved":  true,
+                                                   "remote_ci_run":  35008691370,
+                                                   "remote_ci_passed":  true,
+                                                   "passed":  true
+                                               },
+    "round_3_evidence_security_cost":  {
+                                           "repository_hygiene_passed":  true,
+                                           "files_scanned":  990,
+                                           "sensitive_findings":  0,
+                                           "terraform_root_validate_passed":  true,
+                                           "persistent_aws_resources_created":  false,
+                                           "authenticated_aws_runtime_claimed":  false,
+                                           "lineage_backend_deployed":  false,
+                                           "incremental_aws_resource_cost":  0,
+                                           "passed":  true
+                                       },
+    "all_rounds_passed":  true
+}

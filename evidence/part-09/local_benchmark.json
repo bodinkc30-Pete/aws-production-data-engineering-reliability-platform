@@ -1,0 +1,64 @@
+{
+  "scales": [
+    {
+      "rows": 100000,
+      "unpartitioned_bytes": 595884,
+      "partitioned_bytes": 495782,
+      "target_partition_bytes": 50495,
+      "write_unpartitioned_s": 0.023825799995393027,
+      "write_partitioned_s": 0.021348399997805245,
+      "query_unpartitioned_s": 0.0035523000042303465,
+      "query_partitioned_s": 0.0006565999938175082,
+      "baseline_scan_s": 0.0007416000007651746,
+      "dq_scan_s": 0.0012525000056484714,
+      "dq_overhead_pct": 68.89158634791745,
+      "query_speedup": 5.41014321912658,
+      "bytes_reduction_pct": 91.52603526860933,
+      "throughput_rows_per_s": 4197130.842168408
+    },
+    {
+      "rows": 1000000,
+      "unpartitioned_bytes": 5946231,
+      "partitioned_bytes": 4834804,
+      "target_partition_bytes": 492248,
+      "write_unpartitioned_s": 0.16151689999969676,
+      "write_partitioned_s": 0.04404999999678694,
+      "query_unpartitioned_s": 0.005549599998630583,
+      "query_partitioned_s": 0.0020556000017677434,
+      "baseline_scan_s": 0.0024316999988514,
+      "dq_scan_s": 0.004139799995755311,
+      "dq_overhead_pct": 70.24303975452247,
+      "query_speedup": 2.6997470295087194,
+      "bytes_reduction_pct": 91.7216805065259,
+      "throughput_rows_per_s": 6191302.58197054
+    },
+    {
+      "rows": 10000000,
+      "unpartitioned_bytes": 59449780,
+      "partitioned_bytes": 48361655,
+      "target_partition_bytes": 4922612,
+      "write_unpartitioned_s": 2.3303157000045758,
+      "write_partitioned_s": 0.5915560000066762,
+      "query_unpartitioned_s": 0.06360530000529252,
+      "query_partitioned_s": 0.027687399997375906,
+      "baseline_scan_s": 0.03623160000279313,
+      "dq_scan_s": 0.07186849999561673,
+      "dq_overhead_pct": 98.35861510415306,
+      "query_speedup": 2.2972651824050203,
+      "bytes_reduction_pct": 91.71971368102624,
+      "throughput_rows_per_s": 4291264.054900529
+    }
+  ],
+  "skew": {
+    "rows": 1000000,
+    "partitions": 8,
+    "hot_key_share": 0.8,
+    "baseline_max_partition_rows": 824242,
+    "salted_max_partition_rows": 126264,
+    "baseline_max_to_mean": 6.593936,
+    "salted_max_to_mean": 1.010112,
+    "improvement_pct": 84.68119799767544
+  },
+  "target_date": "2026-09-01",
+  "partition_count": 10
+}

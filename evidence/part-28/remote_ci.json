@@ -1,0 +1,17 @@
+﻿{
+    "part":  28,
+    "run_id":  34961259337,
+    "branch":  "part28-cross-engine-proof",
+    "head_sha":  "d98d729eaf172131c3fcd215d958d3960adef316",
+    "overall_conclusion":  "success",
+    "cross_engine_reconciliation_policy":  "success",
+    "regression":  "success",
+    "terraform_validate":  "success",
+    "repository_hygiene":  "success",
+    "redshift_workload_policy":  "success",
+    "scd2_warehouse_policy":  "success",
+    "athena_optimization_policy":  "success",
+    "terraform_authenticated":  "skipped",
+    "authenticated_aws_runtime":  false,
+    "aws_runtime_status":  "NOT_RUN_SESSION_EXPIRED_COST_NOT_APPROVED"
+}

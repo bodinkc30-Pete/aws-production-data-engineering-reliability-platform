@@ -1,0 +1,1571 @@
+{
+  "golden_contracts": [
+    {
+      "dataset": "account_balances_daily",
+      "row_count": 2,
+      "status": "PASS",
+      "violations": [],
+      "profile": {
+        "business_date": {
+          "row_count": 2,
+          "null_or_missing_count": 0,
+          "empty_count": 0,
+          "whitespace_only_count": 0,
+          "zero_count": 0,
+          "unknown_count": 0,
+          "not_applicable_count": 0
+        },
+        "account_id": {
+          "row_count": 2,
+          "null_or_missing_count": 0,
+          "empty_count": 0,
+          "whitespace_only_count": 0,
+          "zero_count": 0,
+          "unknown_count": 0,
+          "not_applicable_count": 0
+        },
+        "closing_balance": {
+          "row_count": 2,
+          "null_or_missing_count": 0,
+          "empty_count": 0,
+          "whitespace_only_count": 0,
+          "zero_count": 0,
+          "unknown_count": 0,
+          "not_applicable_count": 0
+        },
+        "currency": {
+          "row_count": 2,
+          "null_or_missing_count": 0,
+          "empty_count": 0,
+          "whitespace_only_count": 0,
+          "zero_count": 0,
+          "unknown_count": 0,
+          "not_applicable_count": 0
+        },
+        "is_synthetic": {
+          "row_count": 2,
+          "null_or_missing_count": 0,
+          "empty_count": 0,
+          "whitespace_only_count": 0,
+          "zero_count": 0,
+          "unknown_count": 0,
+          "not_applicable_count": 0
+        }
+      }
+    },
+    {
+      "dataset": "accounts",
+      "row_count": 2,
+      "status": "PASS",
+      "violations": [],
+      "profile": {
+        "account_id": {
+          "row_count": 2,
+          "null_or_missing_count": 0,
+          "empty_count": 0,
+          "whitespace_only_count": 0,
+          "zero_count": 0,
+          "unknown_count": 0,
+          "not_applicable_count": 0
+        },
+        "customer_id": {
+          "row_count": 2,
+          "null_or_missing_count": 0,
+          "empty_count": 0,
+          "whitespace_only_count": 0,
+          "zero_count": 0,
+          "unknown_count": 0,
+          "not_applicable_count": 0
+        },
+        "account_type": {
+          "row_count": 2,
+          "null_or_missing_count": 0,
+          "empty_count": 0,
+          "whitespace_only_count": 0,
+          "zero_count": 0,
+          "unknown_count": 0,
+          "not_applicable_count": 0
+        },
+        "currency": {
+          "row_count": 2,
+          "null_or_missing_count": 0,
+          "empty_count": 0,
+          "whitespace_only_count": 0,
+          "zero_count": 0,
+          "unknown_count": 0,
+          "not_applicable_count": 0
+        },
+        "status": {
+          "row_count": 2,
+          "null_or_missing_count": 0,
+          "empty_count": 0,
+          "whitespace_only_count": 0,
+          "zero_count": 0,
+          "unknown_count": 0,
+          "not_applicable_count": 0
+        },
+        "is_synthetic": {
+          "row_count": 2,
+          "null_or_missing_count": 0,
+          "empty_count": 0,
+          "whitespace_only_count": 0,
+          "zero_count": 0,
+          "unknown_count": 0,
+          "not_applicable_count": 0
+        }
+      }
+    },
+    {
+      "dataset": "campaign_daily",
+      "row_count": 2,
+      "status": "PASS",
+      "violations": [],
+      "profile": {
+        "business_date": {
+          "row_count": 2,
+          "null_or_missing_count": 0,
+          "empty_count": 0,
+          "whitespace_only_count": 0,
+          "zero_count": 0,
+          "unknown_count": 0,
+          "not_applicable_count": 0
+        },
+        "campaign_id": {
+          "row_count": 2,
+          "null_or_missing_count": 0,
+          "empty_count": 0,
+          "whitespace_only_count": 0,
+          "zero_count": 0,
+          "unknown_count": 0,
+          "not_applicable_count": 0
+        },
+        "impressions": {
+          "row_count": 2,
+          "null_or_missing_count": 0,
+          "empty_count": 0,
+          "whitespace_only_count": 0,
+          "zero_count": 0,
+          "unknown_count": 0,
+          "not_applicable_count": 0
+        },
+        "clicks": {
+          "row_count": 2,
+          "null_or_missing_count": 0,
+          "empty_count": 0,
+          "whitespace_only_count": 0,
+          "zero_count": 0,
+          "unknown_count": 0,
+          "not_applicable_count": 0
+        },
+        "spend": {
+          "row_count": 2,
+          "null_or_missing_count": 0,
+          "empty_count": 0,
+          "whitespace_only_count": 0,
+          "zero_count": 1,
+          "unknown_count": 0,
+          "not_applicable_count": 0
+        },
+        "revenue": {
+          "row_count": 2,
+          "null_or_missing_count": 0,
+          "empty_count": 0,
+          "whitespace_only_count": 0,
+          "zero_count": 0,
+          "unknown_count": 0,
+          "not_applicable_count": 0
+        },
+        "is_synthetic": {
+          "row_count": 2,
+          "null_or_missing_count": 0,
+          "empty_count": 0,
+          "whitespace_only_count": 0,
+          "zero_count": 0,
+          "unknown_count": 0,
+          "not_applicable_count": 0
+        }
+      }
+    },
+    {
+      "dataset": "card_transactions",
+      "row_count": 2,
+      "status": "PASS",
+      "violations": [],
+      "profile": {
+        "card_txn_id": {
+          "row_count": 2,
+          "null_or_missing_count": 0,
+          "empty_count": 0,
+          "whitespace_only_count": 0,
+          "zero_count": 0,
+          "unknown_count": 0,
+          "not_applicable_count": 0
+        },
+        "transaction_id": {
+          "row_count": 2,
+          "null_or_missing_count": 0,
+          "empty_count": 0,
+          "whitespace_only_count": 0,
+          "zero_count": 0,
+          "unknown_count": 0,
+          "not_applicable_count": 0
+        },
+        "card_token": {
+          "row_count": 2,
+          "null_or_missing_count": 0,
+          "empty_count": 0,
+          "whitespace_only_count": 0,
+          "zero_count": 0,
+          "unknown_count": 0,
+          "not_applicable_count": 0
+        },
+        "authorization_status": {
+          "row_count": 2,
+          "null_or_missing_count": 0,
+          "empty_count": 0,
+          "whitespace_only_count": 0,
+          "zero_count": 0,
+          "unknown_count": 0,
+          "not_applicable_count": 0
+        },
+        "amount": {
+          "row_count": 2,
+          "null_or_missing_count": 0,
+          "empty_count": 0,
+          "whitespace_only_count": 0,
+          "zero_count": 0,
+          "unknown_count": 0,
+          "not_applicable_count": 0
+        },
+        "is_synthetic": {
+          "row_count": 2,
+          "null_or_missing_count": 0,
+          "empty_count": 0,
+          "whitespace_only_count": 0,
+          "zero_count": 0,
+          "unknown_count": 0,
+          "not_applicable_count": 0
+        }
+      }
+    },
+    {
+      "dataset": "creator_payments",
+      "row_count": 2,
+      "status": "PASS",
+      "violations": [],
+      "profile": {
+        "creator_payment_id": {
+          "row_count": 2,
+          "null_or_missing_count": 0,
+          "empty_count": 0,
+          "whitespace_only_count": 0,
+          "zero_count": 0,
+          "unknown_count": 0,
+          "not_applicable_count": 0
+        },
+        "creator_id": {
+          "row_count": 2,
+          "null_or_missing_count": 0,
+          "empty_count": 0,
+          "whitespace_only_count": 0,
+          "zero_count": 0,
+          "unknown_count": 0,
+          "not_applicable_count": 0
+        },
+        "amount": {
+          "row_count": 2,
+          "null_or_missing_count": 0,
+          "empty_count": 0,
+          "whitespace_only_count": 0,
+          "zero_count": 0,
+          "unknown_count": 0,
+          "not_applicable_count": 0
+        },
+        "payment_cycle": {
+          "row_count": 2,
+          "null_or_missing_count": 0,
+          "empty_count": 0,
+          "whitespace_only_count": 0,
+          "zero_count": 0,
+          "unknown_count": 0,
+          "not_applicable_count": 0
+        },
+        "status": {
+          "row_count": 2,
+          "null_or_missing_count": 0,
+          "empty_count": 0,
+          "whitespace_only_count": 0,
+          "zero_count": 0,
+          "unknown_count": 0,
+          "not_applicable_count": 0
+        },
+        "is_synthetic": {
+          "row_count": 2,
+          "null_or_missing_count": 0,
+          "empty_count": 0,
+          "whitespace_only_count": 0,
+          "zero_count": 0,
+          "unknown_count": 0,
+          "not_applicable_count": 0
+        }
+      }
+    },
+    {
+      "dataset": "creators",
+      "row_count": 2,
+      "status": "PASS",
+      "violations": [],
+      "profile": {
+        "creator_id": {
+          "row_count": 2,
+          "null_or_missing_count": 0,
+          "empty_count": 0,
+          "whitespace_only_count": 0,
+          "zero_count": 0,
+          "unknown_count": 0,
+          "not_applicable_count": 0
+        },
+        "creator_tier": {
+          "row_count": 2,
+          "null_or_missing_count": 0,
+          "empty_count": 0,
+          "whitespace_only_count": 0,
+          "zero_count": 0,
+          "unknown_count": 0,
+          "not_applicable_count": 0
+        },
+        "status": {
+          "row_count": 2,
+          "null_or_missing_count": 0,
+          "empty_count": 0,
+          "whitespace_only_count": 0,
+          "zero_count": 0,
+          "unknown_count": 0,
+          "not_applicable_count": 0
+        },
+        "display_alias": {
+          "row_count": 2,
+          "null_or_missing_count": 0,
+          "empty_count": 0,
+          "whitespace_only_count": 0,
+          "zero_count": 0,
+          "unknown_count": 0,
+          "not_applicable_count": 0
+        },
+        "is_synthetic": {
+          "row_count": 2,
+          "null_or_missing_count": 0,
+          "empty_count": 0,
+          "whitespace_only_count": 0,
+          "zero_count": 0,
+          "unknown_count": 0,
+          "not_applicable_count": 0
+        }
+      }
+    },
+    {
+      "dataset": "customers",
+      "row_count": 2,
+      "status": "PASS",
+      "violations": [],
+      "profile": {
+        "customer_id": {
+          "row_count": 2,
+          "null_or_missing_count": 0,
+          "empty_count": 0,
+          "whitespace_only_count": 0,
+          "zero_count": 0,
+          "unknown_count": 0,
+          "not_applicable_count": 0
+        },
+        "customer_segment": {
+          "row_count": 2,
+          "null_or_missing_count": 0,
+          "empty_count": 0,
+          "whitespace_only_count": 0,
+          "zero_count": 0,
+          "unknown_count": 0,
+          "not_applicable_count": 0
+        },
+        "kyc_status": {
+          "row_count": 2,
+          "null_or_missing_count": 0,
+          "empty_count": 0,
+          "whitespace_only_count": 0,
+          "zero_count": 0,
+          "unknown_count": 0,
+          "not_applicable_count": 0
+        },
+        "profile_status": {
+          "row_count": 2,
+          "null_or_missing_count": 0,
+          "empty_count": 0,
+          "whitespace_only_count": 0,
+          "zero_count": 0,
+          "unknown_count": 0,
+          "not_applicable_count": 0
+        },
+        "is_synthetic": {
+          "row_count": 2,
+          "null_or_missing_count": 0,
+          "empty_count": 0,
+          "whitespace_only_count": 0,
+          "zero_count": 0,
+          "unknown_count": 0,
+          "not_applicable_count": 0
+        }
+      }
+    },
+    {
+      "dataset": "deposits",
+      "row_count": 2,
+      "status": "PASS",
+      "violations": [],
+      "profile": {
+        "deposit_id": {
+          "row_count": 2,
+          "null_or_missing_count": 0,
+          "empty_count": 0,
+          "whitespace_only_count": 0,
+          "zero_count": 0,
+          "unknown_count": 0,
+          "not_applicable_count": 0
+        },
+        "account_id": {
+          "row_count": 2,
+          "null_or_missing_count": 0,
+          "empty_count": 0,
+          "whitespace_only_count": 0,
+          "zero_count": 0,
+          "unknown_count": 0,
+          "not_applicable_count": 0
+        },
+        "deposit_date": {
+          "row_count": 2,
+          "null_or_missing_count": 0,
+          "empty_count": 0,
+          "whitespace_only_count": 0,
+          "zero_count": 0,
+          "unknown_count": 0,
+          "not_applicable_count": 0
+        },
+        "amount": {
+          "row_count": 2,
+          "null_or_missing_count": 0,
+          "empty_count": 0,
+          "whitespace_only_count": 0,
+          "zero_count": 0,
+          "unknown_count": 0,
+          "not_applicable_count": 0
+        },
+        "status": {
+          "row_count": 2,
+          "null_or_missing_count": 0,
+          "empty_count": 0,
+          "whitespace_only_count": 0,
+          "zero_count": 0,
+          "unknown_count": 0,
+          "not_applicable_count": 0
+        },
+        "is_synthetic": {
+          "row_count": 2,
+          "null_or_missing_count": 0,
+          "empty_count": 0,
+          "whitespace_only_count": 0,
+          "zero_count": 0,
+          "unknown_count": 0,
+          "not_applicable_count": 0
+        }
+      }
+    },
+    {
+      "dataset": "live_sessions",
+      "row_count": 2,
+      "status": "PASS",
+      "violations": [],
+      "profile": {
+        "live_id": {
+          "row_count": 2,
+          "null_or_missing_count": 0,
+          "empty_count": 0,
+          "whitespace_only_count": 0,
+          "zero_count": 0,
+          "unknown_count": 0,
+          "not_applicable_count": 0
+        },
+        "creator_id": {
+          "row_count": 2,
+          "null_or_missing_count": 0,
+          "empty_count": 0,
+          "whitespace_only_count": 0,
+          "zero_count": 0,
+          "unknown_count": 0,
+          "not_applicable_count": 0
+        },
+        "business_date": {
+          "row_count": 2,
+          "null_or_missing_count": 0,
+          "empty_count": 0,
+          "whitespace_only_count": 0,
+          "zero_count": 0,
+          "unknown_count": 0,
+          "not_applicable_count": 0
+        },
+        "minutes": {
+          "row_count": 2,
+          "null_or_missing_count": 0,
+          "empty_count": 0,
+          "whitespace_only_count": 0,
+          "zero_count": 0,
+          "unknown_count": 0,
+          "not_applicable_count": 0
+        },
+        "orders": {
+          "row_count": 2,
+          "null_or_missing_count": 0,
+          "empty_count": 0,
+          "whitespace_only_count": 0,
+          "zero_count": 0,
+          "unknown_count": 0,
+          "not_applicable_count": 0
+        },
+        "gmv": {
+          "row_count": 2,
+          "null_or_missing_count": 0,
+          "empty_count": 0,
+          "whitespace_only_count": 0,
+          "zero_count": 0,
+          "unknown_count": 0,
+          "not_applicable_count": 0
+        },
+        "is_synthetic": {
+          "row_count": 2,
+          "null_or_missing_count": 0,
+          "empty_count": 0,
+          "whitespace_only_count": 0,
+          "zero_count": 0,
+          "unknown_count": 0,
+          "not_applicable_count": 0
+        }
+      }
+    },
+    {
+      "dataset": "loan_repayments",
+      "row_count": 2,
+      "status": "PASS",
+      "violations": [],
+      "profile": {
+        "repayment_id": {
+          "row_count": 2,
+          "null_or_missing_count": 0,
+          "empty_count": 0,
+          "whitespace_only_count": 0,
+          "zero_count": 0,
+          "unknown_count": 0,
+          "not_applicable_count": 0
+        },
+        "loan_id": {
+          "row_count": 2,
+          "null_or_missing_count": 0,
+          "empty_count": 0,
+          "whitespace_only_count": 0,
+          "zero_count": 0,
+          "unknown_count": 0,
+          "not_applicable_count": 0
+        },
+        "payment_date": {
+          "row_count": 2,
+          "null_or_missing_count": 0,
+          "empty_count": 0,
+          "whitespace_only_count": 0,
+          "zero_count": 0,
+          "unknown_count": 0,
+          "not_applicable_count": 0
+        },
+        "amount": {
+          "row_count": 2,
+          "null_or_missing_count": 0,
+          "empty_count": 0,
+          "whitespace_only_count": 0,
+          "zero_count": 0,
+          "unknown_count": 0,
+          "not_applicable_count": 0
+        },
+        "status": {
+          "row_count": 2,
+          "null_or_missing_count": 0,
+          "empty_count": 0,
+          "whitespace_only_count": 0,
+          "zero_count": 0,
+          "unknown_count": 0,
+          "not_applicable_count": 0
+        },
+        "is_synthetic": {
+          "row_count": 2,
+          "null_or_missing_count": 0,
+          "empty_count": 0,
+          "whitespace_only_count": 0,
+          "zero_count": 0,
+          "unknown_count": 0,
+          "not_applicable_count": 0
+        }
+      }
+    },
+    {
+      "dataset": "loans",
+      "row_count": 2,
+      "status": "PASS",
+      "violations": [],
+      "profile": {
+        "loan_id": {
+          "row_count": 2,
+          "null_or_missing_count": 0,
+          "empty_count": 0,
+          "whitespace_only_count": 0,
+          "zero_count": 0,
+          "unknown_count": 0,
+          "not_applicable_count": 0
+        },
+        "customer_id": {
+          "row_count": 2,
+          "null_or_missing_count": 0,
+          "empty_count": 0,
+          "whitespace_only_count": 0,
+          "zero_count": 0,
+          "unknown_count": 0,
+          "not_applicable_count": 0
+        },
+        "principal_amount": {
+          "row_count": 2,
+          "null_or_missing_count": 0,
+          "empty_count": 0,
+          "whitespace_only_count": 0,
+          "zero_count": 0,
+          "unknown_count": 0,
+          "not_applicable_count": 0
+        },
+        "status": {
+          "row_count": 2,
+          "null_or_missing_count": 0,
+          "empty_count": 0,
+          "whitespace_only_count": 0,
+          "zero_count": 0,
+          "unknown_count": 0,
+          "not_applicable_count": 0
+        },
+        "origination_date": {
+          "row_count": 2,
+          "null_or_missing_count": 0,
+          "empty_count": 0,
+          "whitespace_only_count": 0,
+          "zero_count": 0,
+          "unknown_count": 0,
+          "not_applicable_count": 0
+        },
+        "is_synthetic": {
+          "row_count": 2,
+          "null_or_missing_count": 0,
+          "empty_count": 0,
+          "whitespace_only_count": 0,
+          "zero_count": 0,
+          "unknown_count": 0,
+          "not_applicable_count": 0
+        }
+      }
+    },
+    {
+      "dataset": "machine_events",
+      "row_count": 2,
+      "status": "PASS",
+      "violations": [],
+      "profile": {
+        "event_id": {
+          "row_count": 2,
+          "null_or_missing_count": 0,
+          "empty_count": 0,
+          "whitespace_only_count": 0,
+          "zero_count": 0,
+          "unknown_count": 0,
+          "not_applicable_count": 0
+        },
+        "machine_id": {
+          "row_count": 2,
+          "null_or_missing_count": 0,
+          "empty_count": 0,
+          "whitespace_only_count": 0,
+          "zero_count": 0,
+          "unknown_count": 0,
+          "not_applicable_count": 0
+        },
+        "event_ts": {
+          "row_count": 2,
+          "null_or_missing_count": 0,
+          "empty_count": 0,
+          "whitespace_only_count": 0,
+          "zero_count": 0,
+          "unknown_count": 0,
+          "not_applicable_count": 0
+        },
+        "event_type": {
+          "row_count": 2,
+          "null_or_missing_count": 0,
+          "empty_count": 0,
+          "whitespace_only_count": 0,
+          "zero_count": 0,
+          "unknown_count": 0,
+          "not_applicable_count": 0
+        },
+        "event_value": {
+          "row_count": 2,
+          "null_or_missing_count": 0,
+          "empty_count": 0,
+          "whitespace_only_count": 0,
+          "zero_count": 0,
+          "unknown_count": 0,
+          "not_applicable_count": 0
+        },
+        "is_synthetic": {
+          "row_count": 2,
+          "null_or_missing_count": 0,
+          "empty_count": 0,
+          "whitespace_only_count": 0,
+          "zero_count": 0,
+          "unknown_count": 0,
+          "not_applicable_count": 0
+        }
+      }
+    },
+    {
+      "dataset": "machine_inventory",
+      "row_count": 2,
+      "status": "PASS",
+      "violations": [],
+      "profile": {
+        "machine_id": {
+          "row_count": 2,
+          "null_or_missing_count": 0,
+          "empty_count": 0,
+          "whitespace_only_count": 0,
+          "zero_count": 0,
+          "unknown_count": 0,
+          "not_applicable_count": 0
+        },
+        "product_id": {
+          "row_count": 2,
+          "null_or_missing_count": 0,
+          "empty_count": 0,
+          "whitespace_only_count": 0,
+          "zero_count": 0,
+          "unknown_count": 0,
+          "not_applicable_count": 0
+        },
+        "business_ts": {
+          "row_count": 2,
+          "null_or_missing_count": 0,
+          "empty_count": 0,
+          "whitespace_only_count": 0,
+          "zero_count": 0,
+          "unknown_count": 0,
+          "not_applicable_count": 0
+        },
+        "on_hand_qty": {
+          "row_count": 2,
+          "null_or_missing_count": 0,
+          "empty_count": 0,
+          "whitespace_only_count": 0,
+          "zero_count": 0,
+          "unknown_count": 0,
+          "not_applicable_count": 0
+        },
+        "capacity_qty": {
+          "row_count": 2,
+          "null_or_missing_count": 0,
+          "empty_count": 0,
+          "whitespace_only_count": 0,
+          "zero_count": 0,
+          "unknown_count": 0,
+          "not_applicable_count": 0
+        },
+        "is_synthetic": {
+          "row_count": 2,
+          "null_or_missing_count": 0,
+          "empty_count": 0,
+          "whitespace_only_count": 0,
+          "zero_count": 0,
+          "unknown_count": 0,
+          "not_applicable_count": 0
+        }
+      }
+    },
+    {
+      "dataset": "merchants",
+      "row_count": 2,
+      "status": "PASS",
+      "violations": [],
+      "profile": {
+        "merchant_id": {
+          "row_count": 2,
+          "null_or_missing_count": 0,
+          "empty_count": 0,
+          "whitespace_only_count": 0,
+          "zero_count": 0,
+          "unknown_count": 0,
+          "not_applicable_count": 0
+        },
+        "merchant_category": {
+          "row_count": 2,
+          "null_or_missing_count": 0,
+          "empty_count": 0,
+          "whitespace_only_count": 0,
+          "zero_count": 0,
+          "unknown_count": 0,
+          "not_applicable_count": 0
+        },
+        "region_code": {
+          "row_count": 2,
+          "null_or_missing_count": 0,
+          "empty_count": 0,
+          "whitespace_only_count": 0,
+          "zero_count": 0,
+          "unknown_count": 0,
+          "not_applicable_count": 0
+        },
+        "status": {
+          "row_count": 2,
+          "null_or_missing_count": 0,
+          "empty_count": 0,
+          "whitespace_only_count": 0,
+          "zero_count": 0,
+          "unknown_count": 0,
+          "not_applicable_count": 0
+        },
+        "is_synthetic": {
+          "row_count": 2,
+          "null_or_missing_count": 0,
+          "empty_count": 0,
+          "whitespace_only_count": 0,
+          "zero_count": 0,
+          "unknown_count": 0,
+          "not_applicable_count": 0
+        }
+      }
+    },
+    {
+      "dataset": "orders",
+      "row_count": 2,
+      "status": "PASS",
+      "violations": [],
+      "profile": {
+        "order_id": {
+          "row_count": 2,
+          "null_or_missing_count": 0,
+          "empty_count": 0,
+          "whitespace_only_count": 0,
+          "zero_count": 0,
+          "unknown_count": 0,
+          "not_applicable_count": 0
+        },
+        "order_date": {
+          "row_count": 2,
+          "null_or_missing_count": 0,
+          "empty_count": 0,
+          "whitespace_only_count": 0,
+          "zero_count": 0,
+          "unknown_count": 0,
+          "not_applicable_count": 0
+        },
+        "product_id": {
+          "row_count": 2,
+          "null_or_missing_count": 0,
+          "empty_count": 0,
+          "whitespace_only_count": 0,
+          "zero_count": 0,
+          "unknown_count": 0,
+          "not_applicable_count": 0
+        },
+        "quantity": {
+          "row_count": 2,
+          "null_or_missing_count": 0,
+          "empty_count": 0,
+          "whitespace_only_count": 0,
+          "zero_count": 0,
+          "unknown_count": 0,
+          "not_applicable_count": 0
+        },
+        "gross_amount": {
+          "row_count": 2,
+          "null_or_missing_count": 0,
+          "empty_count": 0,
+          "whitespace_only_count": 0,
+          "zero_count": 0,
+          "unknown_count": 0,
+          "not_applicable_count": 0
+        },
+        "payment_status": {
+          "row_count": 2,
+          "null_or_missing_count": 0,
+          "empty_count": 0,
+          "whitespace_only_count": 0,
+          "zero_count": 0,
+          "unknown_count": 0,
+          "not_applicable_count": 0
+        },
+        "is_synthetic": {
+          "row_count": 2,
+          "null_or_missing_count": 0,
+          "empty_count": 0,
+          "whitespace_only_count": 0,
+          "zero_count": 0,
+          "unknown_count": 0,
+          "not_applicable_count": 0
+        }
+      }
+    },
+    {
+      "dataset": "payments",
+      "row_count": 2,
+      "status": "PASS",
+      "violations": [],
+      "profile": {
+        "payment_id": {
+          "row_count": 2,
+          "null_or_missing_count": 0,
+          "empty_count": 0,
+          "whitespace_only_count": 0,
+          "zero_count": 0,
+          "unknown_count": 0,
+          "not_applicable_count": 0
+        },
+        "transaction_id": {
+          "row_count": 2,
+          "null_or_missing_count": 0,
+          "empty_count": 0,
+          "whitespace_only_count": 0,
+          "zero_count": 0,
+          "unknown_count": 0,
+          "not_applicable_count": 0
+        },
+        "payment_ts": {
+          "row_count": 2,
+          "null_or_missing_count": 0,
+          "empty_count": 0,
+          "whitespace_only_count": 0,
+          "zero_count": 0,
+          "unknown_count": 0,
+          "not_applicable_count": 0
+        },
+        "amount": {
+          "row_count": 2,
+          "null_or_missing_count": 0,
+          "empty_count": 0,
+          "whitespace_only_count": 0,
+          "zero_count": 0,
+          "unknown_count": 0,
+          "not_applicable_count": 0
+        },
+        "payment_status": {
+          "row_count": 2,
+          "null_or_missing_count": 0,
+          "empty_count": 0,
+          "whitespace_only_count": 0,
+          "zero_count": 0,
+          "unknown_count": 0,
+          "not_applicable_count": 0
+        },
+        "is_synthetic": {
+          "row_count": 2,
+          "null_or_missing_count": 0,
+          "empty_count": 0,
+          "whitespace_only_count": 0,
+          "zero_count": 0,
+          "unknown_count": 0,
+          "not_applicable_count": 0
+        }
+      }
+    },
+    {
+      "dataset": "products",
+      "row_count": 2,
+      "status": "PASS",
+      "violations": [],
+      "profile": {
+        "product_id": {
+          "row_count": 2,
+          "null_or_missing_count": 0,
+          "empty_count": 0,
+          "whitespace_only_count": 0,
+          "zero_count": 0,
+          "unknown_count": 0,
+          "not_applicable_count": 0
+        },
+        "sku": {
+          "row_count": 2,
+          "null_or_missing_count": 0,
+          "empty_count": 0,
+          "whitespace_only_count": 0,
+          "zero_count": 0,
+          "unknown_count": 0,
+          "not_applicable_count": 0
+        },
+        "product_name": {
+          "row_count": 2,
+          "null_or_missing_count": 0,
+          "empty_count": 0,
+          "whitespace_only_count": 0,
+          "zero_count": 0,
+          "unknown_count": 0,
+          "not_applicable_count": 0
+        },
+        "category": {
+          "row_count": 2,
+          "null_or_missing_count": 0,
+          "empty_count": 0,
+          "whitespace_only_count": 0,
+          "zero_count": 0,
+          "unknown_count": 0,
+          "not_applicable_count": 0
+        },
+        "unit_price": {
+          "row_count": 2,
+          "null_or_missing_count": 0,
+          "empty_count": 0,
+          "whitespace_only_count": 0,
+          "zero_count": 0,
+          "unknown_count": 0,
+          "not_applicable_count": 0
+        },
+        "is_synthetic": {
+          "row_count": 2,
+          "null_or_missing_count": 0,
+          "empty_count": 0,
+          "whitespace_only_count": 0,
+          "zero_count": 0,
+          "unknown_count": 0,
+          "not_applicable_count": 0
+        }
+      }
+    },
+    {
+      "dataset": "semantic_states",
+      "row_count": 12,
+      "status": "PASS",
+      "violations": [],
+      "profile": {
+        "state_id": {
+          "row_count": 12,
+          "null_or_missing_count": 0,
+          "empty_count": 0,
+          "whitespace_only_count": 0,
+          "zero_count": 0,
+          "unknown_count": 0,
+          "not_applicable_count": 0
+        },
+        "semantic_state": {
+          "row_count": 12,
+          "null_or_missing_count": 0,
+          "empty_count": 0,
+          "whitespace_only_count": 0,
+          "zero_count": 0,
+          "unknown_count": 1,
+          "not_applicable_count": 1
+        },
+        "example_value": {
+          "row_count": 12,
+          "null_or_missing_count": 2,
+          "empty_count": 2,
+          "whitespace_only_count": 1,
+          "zero_count": 1,
+          "unknown_count": 1,
+          "not_applicable_count": 1
+        },
+        "meaning": {
+          "row_count": 12,
+          "null_or_missing_count": 0,
+          "empty_count": 0,
+          "whitespace_only_count": 0,
+          "zero_count": 0,
+          "unknown_count": 0,
+          "not_applicable_count": 0
+        },
+        "is_synthetic": {
+          "row_count": 12,
+          "null_or_missing_count": 0,
+          "empty_count": 0,
+          "whitespace_only_count": 0,
+          "zero_count": 0,
+          "unknown_count": 0,
+          "not_applicable_count": 0
+        }
+      }
+    },
+    {
+      "dataset": "settlements",
+      "row_count": 2,
+      "status": "PASS",
+      "violations": [],
+      "profile": {
+        "settlement_id": {
+          "row_count": 2,
+          "null_or_missing_count": 0,
+          "empty_count": 0,
+          "whitespace_only_count": 0,
+          "zero_count": 0,
+          "unknown_count": 0,
+          "not_applicable_count": 0
+        },
+        "payment_id": {
+          "row_count": 2,
+          "null_or_missing_count": 0,
+          "empty_count": 0,
+          "whitespace_only_count": 0,
+          "zero_count": 0,
+          "unknown_count": 0,
+          "not_applicable_count": 0
+        },
+        "settlement_date": {
+          "row_count": 2,
+          "null_or_missing_count": 0,
+          "empty_count": 0,
+          "whitespace_only_count": 0,
+          "zero_count": 0,
+          "unknown_count": 0,
+          "not_applicable_count": 0
+        },
+        "settlement_amount": {
+          "row_count": 2,
+          "null_or_missing_count": 0,
+          "empty_count": 0,
+          "whitespace_only_count": 0,
+          "zero_count": 0,
+          "unknown_count": 0,
+          "not_applicable_count": 0
+        },
+        "status": {
+          "row_count": 2,
+          "null_or_missing_count": 0,
+          "empty_count": 0,
+          "whitespace_only_count": 0,
+          "zero_count": 0,
+          "unknown_count": 0,
+          "not_applicable_count": 0
+        },
+        "is_synthetic": {
+          "row_count": 2,
+          "null_or_missing_count": 0,
+          "empty_count": 0,
+          "whitespace_only_count": 0,
+          "zero_count": 0,
+          "unknown_count": 0,
+          "not_applicable_count": 0
+        }
+      }
+    },
+    {
+      "dataset": "shop_daily",
+      "row_count": 2,
+      "status": "PASS",
+      "violations": [],
+      "profile": {
+        "business_date": {
+          "row_count": 2,
+          "null_or_missing_count": 0,
+          "empty_count": 0,
+          "whitespace_only_count": 0,
+          "zero_count": 0,
+          "unknown_count": 0,
+          "not_applicable_count": 0
+        },
+        "shop_id": {
+          "row_count": 2,
+          "null_or_missing_count": 0,
+          "empty_count": 0,
+          "whitespace_only_count": 0,
+          "zero_count": 0,
+          "unknown_count": 0,
+          "not_applicable_count": 0
+        },
+        "orders": {
+          "row_count": 2,
+          "null_or_missing_count": 0,
+          "empty_count": 0,
+          "whitespace_only_count": 0,
+          "zero_count": 0,
+          "unknown_count": 0,
+          "not_applicable_count": 0
+        },
+        "units": {
+          "row_count": 2,
+          "null_or_missing_count": 0,
+          "empty_count": 0,
+          "whitespace_only_count": 0,
+          "zero_count": 0,
+          "unknown_count": 0,
+          "not_applicable_count": 0
+        },
+        "revenue": {
+          "row_count": 2,
+          "null_or_missing_count": 0,
+          "empty_count": 0,
+          "whitespace_only_count": 0,
+          "zero_count": 0,
+          "unknown_count": 0,
+          "not_applicable_count": 0
+        },
+        "ad_spend": {
+          "row_count": 2,
+          "null_or_missing_count": 1,
+          "empty_count": 1,
+          "whitespace_only_count": 0,
+          "zero_count": 0,
+          "unknown_count": 0,
+          "not_applicable_count": 0
+        },
+        "is_synthetic": {
+          "row_count": 2,
+          "null_or_missing_count": 0,
+          "empty_count": 0,
+          "whitespace_only_count": 0,
+          "zero_count": 0,
+          "unknown_count": 0,
+          "not_applicable_count": 0
+        }
+      }
+    },
+    {
+      "dataset": "transactions",
+      "row_count": 2,
+      "status": "PASS",
+      "violations": [],
+      "profile": {
+        "transaction_id": {
+          "row_count": 2,
+          "null_or_missing_count": 0,
+          "empty_count": 0,
+          "whitespace_only_count": 0,
+          "zero_count": 0,
+          "unknown_count": 0,
+          "not_applicable_count": 0
+        },
+        "account_id": {
+          "row_count": 2,
+          "null_or_missing_count": 0,
+          "empty_count": 0,
+          "whitespace_only_count": 0,
+          "zero_count": 0,
+          "unknown_count": 0,
+          "not_applicable_count": 0
+        },
+        "merchant_id": {
+          "row_count": 2,
+          "null_or_missing_count": 0,
+          "empty_count": 0,
+          "whitespace_only_count": 0,
+          "zero_count": 0,
+          "unknown_count": 0,
+          "not_applicable_count": 0
+        },
+        "transaction_ts": {
+          "row_count": 2,
+          "null_or_missing_count": 0,
+          "empty_count": 0,
+          "whitespace_only_count": 0,
+          "zero_count": 0,
+          "unknown_count": 0,
+          "not_applicable_count": 0
+        },
+        "amount": {
+          "row_count": 2,
+          "null_or_missing_count": 0,
+          "empty_count": 0,
+          "whitespace_only_count": 0,
+          "zero_count": 0,
+          "unknown_count": 0,
+          "not_applicable_count": 0
+        },
+        "state": {
+          "row_count": 2,
+          "null_or_missing_count": 0,
+          "empty_count": 0,
+          "whitespace_only_count": 0,
+          "zero_count": 0,
+          "unknown_count": 0,
+          "not_applicable_count": 0
+        },
+        "is_synthetic": {
+          "row_count": 2,
+          "null_or_missing_count": 0,
+          "empty_count": 0,
+          "whitespace_only_count": 0,
+          "zero_count": 0,
+          "unknown_count": 0,
+          "not_applicable_count": 0
+        }
+      }
+    },
+    {
+      "dataset": "vending_machines",
+      "row_count": 2,
+      "status": "PASS",
+      "violations": [],
+      "profile": {
+        "machine_id": {
+          "row_count": 2,
+          "null_or_missing_count": 0,
+          "empty_count": 0,
+          "whitespace_only_count": 0,
+          "zero_count": 0,
+          "unknown_count": 0,
+          "not_applicable_count": 0
+        },
+        "location_code": {
+          "row_count": 2,
+          "null_or_missing_count": 0,
+          "empty_count": 0,
+          "whitespace_only_count": 0,
+          "zero_count": 0,
+          "unknown_count": 0,
+          "not_applicable_count": 0
+        },
+        "machine_model": {
+          "row_count": 2,
+          "null_or_missing_count": 0,
+          "empty_count": 0,
+          "whitespace_only_count": 0,
+          "zero_count": 0,
+          "unknown_count": 0,
+          "not_applicable_count": 0
+        },
+        "status": {
+          "row_count": 2,
+          "null_or_missing_count": 0,
+          "empty_count": 0,
+          "whitespace_only_count": 0,
+          "zero_count": 0,
+          "unknown_count": 0,
+          "not_applicable_count": 0
+        },
+        "is_synthetic": {
+          "row_count": 2,
+          "null_or_missing_count": 0,
+          "empty_count": 0,
+          "whitespace_only_count": 0,
+          "zero_count": 0,
+          "unknown_count": 0,
+          "not_applicable_count": 0
+        }
+      }
+    },
+    {
+      "dataset": "vending_sales",
+      "row_count": 2,
+      "status": "PASS",
+      "violations": [],
+      "profile": {
+        "sale_id": {
+          "row_count": 2,
+          "null_or_missing_count": 0,
+          "empty_count": 0,
+          "whitespace_only_count": 0,
+          "zero_count": 0,
+          "unknown_count": 0,
+          "not_applicable_count": 0
+        },
+        "machine_id": {
+          "row_count": 2,
+          "null_or_missing_count": 0,
+          "empty_count": 0,
+          "whitespace_only_count": 0,
+          "zero_count": 0,
+          "unknown_count": 0,
+          "not_applicable_count": 0
+        },
+        "business_ts": {
+          "row_count": 2,
+          "null_or_missing_count": 0,
+          "empty_count": 0,
+          "whitespace_only_count": 0,
+          "zero_count": 0,
+          "unknown_count": 0,
+          "not_applicable_count": 0
+        },
+        "product_id": {
+          "row_count": 2,
+          "null_or_missing_count": 0,
+          "empty_count": 0,
+          "whitespace_only_count": 0,
+          "zero_count": 0,
+          "unknown_count": 0,
+          "not_applicable_count": 0
+        },
+        "quantity": {
+          "row_count": 2,
+          "null_or_missing_count": 0,
+          "empty_count": 0,
+          "whitespace_only_count": 0,
+          "zero_count": 0,
+          "unknown_count": 0,
+          "not_applicable_count": 0
+        },
+        "amount": {
+          "row_count": 2,
+          "null_or_missing_count": 0,
+          "empty_count": 0,
+          "whitespace_only_count": 0,
+          "zero_count": 0,
+          "unknown_count": 0,
+          "not_applicable_count": 0
+        },
+        "payment_method": {
+          "row_count": 2,
+          "null_or_missing_count": 0,
+          "empty_count": 0,
+          "whitespace_only_count": 0,
+          "zero_count": 0,
+          "unknown_count": 0,
+          "not_applicable_count": 0
+        },
+        "is_synthetic": {
+          "row_count": 2,
+          "null_or_missing_count": 0,
+          "empty_count": 0,
+          "whitespace_only_count": 0,
+          "zero_count": 0,
+          "unknown_count": 0,
+          "not_applicable_count": 0
+        }
+      }
+    }
+  ],
+  "negative_fixtures": [
+    {
+      "fixture": "01_required_numeric_null.csv",
+      "rule": "REQUIRED_NUMERIC_MISSING",
+      "detected": true,
+      "expected_valid": false,
+      "outcome": "EXPECTED_FAIL_DETECTED",
+      "detail": ""
+    },
+    {
+      "fixture": "02_required_string_empty.csv",
+      "rule": "REQUIRED_STRING_EMPTY",
+      "detected": true,
+      "expected_valid": false,
+      "outcome": "EXPECTED_FAIL_DETECTED",
+      "detail": ""
+    },
+    {
+      "fixture": "03_required_string_whitespace.csv",
+      "rule": "REQUIRED_STRING_WHITESPACE",
+      "detected": true,
+      "expected_valid": false,
+      "outcome": "EXPECTED_FAIL_DETECTED",
+      "detail": ""
+    },
+    {
+      "fixture": "04_zero_incorrectly_to_null.csv",
+      "rule": "ZERO_TO_NULL",
+      "detected": true,
+      "expected_valid": false,
+      "outcome": "EXPECTED_FAIL_DETECTED",
+      "detail": ""
+    },
+    {
+      "fixture": "05_null_incorrectly_to_zero.csv",
+      "rule": "NULL_TO_ZERO",
+      "detected": true,
+      "expected_valid": false,
+      "outcome": "EXPECTED_FAIL_DETECTED",
+      "detail": ""
+    },
+    {
+      "fixture": "06_optional_null_valid.csv",
+      "rule": "OPTIONAL_NULL_VALID",
+      "detected": false,
+      "expected_valid": true,
+      "outcome": "PASS_VALID_OPTIONAL",
+      "detail": "Optional null is valid and must not be rejected"
+    },
+    {
+      "fixture": "07_conditional_required_missing.csv",
+      "rule": "CONDITIONAL_REQUIRED_MISSING",
+      "detected": true,
+      "expected_valid": false,
+      "outcome": "EXPECTED_FAIL_DETECTED",
+      "detail": ""
+    },
+    {
+      "fixture": "08_missing_required_column.csv",
+      "rule": "SCHEMA_MISSING_COLUMN",
+      "detected": true,
+      "expected_valid": false,
+      "outcome": "EXPECTED_FAIL_DETECTED",
+      "detail": ""
+    },
+    {
+      "fixture": "09_parse_to_null.csv",
+      "rule": "PARSE_TO_NULL",
+      "detected": true,
+      "expected_valid": false,
+      "outcome": "EXPECTED_FAIL_DETECTED",
+      "detail": ""
+    },
+    {
+      "fixture": "10_unexpected_missing_reference.csv",
+      "rule": "REFERENCE_INTEGRITY",
+      "detected": true,
+      "expected_valid": false,
+      "outcome": "EXPECTED_FAIL_DETECTED",
+      "detail": ""
+    },
+    {
+      "fixture": "11_late_record.csv",
+      "rule": "LATE_RECORD",
+      "detected": true,
+      "expected_valid": false,
+      "outcome": "EXPECTED_FAIL_DETECTED",
+      "detail": ""
+    },
+    {
+      "fixture": "12_replay_duplicate.csv",
+      "rule": "REPLAY_DUPLICATE",
+      "detected": true,
+      "expected_valid": false,
+      "outcome": "EXPECTED_FAIL_DETECTED",
+      "detail": ""
+    },
+    {
+      "fixture": "13_equal_rows_missingness_mismatch.csv",
+      "rule": "MISSINGNESS_MISMATCH",
+      "detected": true,
+      "expected_valid": false,
+      "outcome": "EXPECTED_FAIL_DETECTED",
+      "detail": ""
+    },
+    {
+      "fixture": "14_missing_rate_spike.csv",
+      "rule": "MISSING_RATE_SPIKE",
+      "detected": true,
+      "expected_valid": false,
+      "outcome": "EXPECTED_FAIL_DETECTED",
+      "detail": ""
+    },
+    {
+      "fixture": "15_estimated_presented_as_actual.csv",
+      "rule": "ESTIMATED_AS_ACTUAL",
+      "detected": true,
+      "expected_valid": false,
+      "outcome": "EXPECTED_FAIL_DETECTED",
+      "detail": ""
+    }
+  ],
+  "summary": {
+    "golden_datasets": 23,
+    "golden_passed": 23,
+    "negative_fixtures": 15,
+    "expected_negative_behaviour_verified": true,
+    "part3_transformation_acceptance": true,
+    "part4_source_to_target_acceptance": true,
+    "publication_gate_published": true
+  },
+  "passed": true
+}

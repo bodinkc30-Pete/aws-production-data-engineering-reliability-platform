@@ -1,0 +1,34 @@
+[0m02:41:29  Running with dbt=1.12.4
+[0m02:41:29  dbt version: 1.12.4
+[0m02:41:29  python version: 3.12.10
+[0m02:41:29  python path: C:\Users\preme15\AppData\Local\Temp\p09-dbt25-venv\Scripts\python.exe
+[0m02:41:29  os info: Windows-11-10.0.26200-SP0
+[0m02:41:29  Using profiles dir at .
+[0m02:41:29  Using profiles.yml file at .\profiles.yml
+[0m02:41:29  Using dbt_project.yml file at D:\Neo-Workspace\01-Active-Projects\PROJECT-09-AWS-PRODUCTION-DATA-ENGINEERING-RELIABILITY-PLATFORM\analytics\dbt\p09_analytics\dbt_project.yml
+[0m02:41:29  adapter type: duckdb
+[0m02:41:29  adapter version: 1.11.0
+[0m02:41:29  Configuration:
+[0m02:41:29    profiles.yml file [[32mOK found and valid[0m]
+[0m02:41:29    dbt_project.yml file [[32mOK found and valid[0m]
+[0m02:41:29  Required dependencies:
+[0m02:41:29   - git [[32mOK found[0m]
+
+[0m02:41:29  Connection:
+[0m02:41:29    database: p09-part25-good
+[0m02:41:29    schema: main
+[0m02:41:29    path: C:\Users\preme15\AppData\Local\Temp\p09-part25-good.duckdb
+[0m02:41:29    config_options: None
+[0m02:41:29    extensions: None
+[0m02:41:29    settings: {}
+[0m02:41:29    external_root: .
+[0m02:41:29    use_credential_provider: None
+[0m02:41:29    attach: None
+[0m02:41:29    filesystems: None
+[0m02:41:29    remote: None
+[0m02:41:29    plugins: None
+[0m02:41:29    disable_transactions: False
+[0m02:41:29  Registered adapter: duckdb=1.11.0
+[0m02:41:32    Connection test: [[32mOK connection ok[0m]
+
+[0m02:41:32  [32mAll checks passed![0m

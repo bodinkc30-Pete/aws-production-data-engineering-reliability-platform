@@ -1,0 +1,14 @@
+﻿{
+    "public_access_block":  {
+                                "BlockPublicAcls":  true,
+                                "IgnorePublicAcls":  true,
+                                "BlockPublicPolicy":  true,
+                                "RestrictPublicBuckets":  true
+                            },
+    "encryption":  "AES256",
+    "versioning":  "Enabled",
+    "lifecycle_status":  "Enabled",
+    "lifecycle_expiration_days":  14,
+    "anonymous_get_denied":  true,
+    "passed":  true
+}

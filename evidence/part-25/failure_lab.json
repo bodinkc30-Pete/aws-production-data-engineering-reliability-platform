@@ -1,0 +1,29 @@
+{
+  "part": 25,
+  "runtime": "dbt_core_duckdb_local_compatible",
+  "uniqueness_failure": {
+    "return_code": 1,
+    "expected_marker": "unique_stg_orders_order_id",
+    "marker_seen": true,
+    "failed_as_expected": true
+  },
+  "not_null_failure": {
+    "return_code": 1,
+    "expected_marker": "not_null_stg_orders_order_id",
+    "marker_seen": true,
+    "failed_as_expected": true
+  },
+  "relationship_failure": {
+    "return_code": 1,
+    "expected_marker": "relationships_stg_orders_customer_id",
+    "marker_seen": true,
+    "failed_as_expected": true
+  },
+  "breaking_source_schema": {
+    "return_code": 1,
+    "failed_as_expected": true,
+    "missing_column_seen": true
+  },
+  "good_path_still_passes": true,
+  "passed": true
+}

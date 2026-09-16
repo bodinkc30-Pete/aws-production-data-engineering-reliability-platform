@@ -1,0 +1,23 @@
+{
+  "pytest_tests": 16,
+  "pytest_failures": 0,
+  "pytest_errors": 0,
+  "local_incremental_passed": true,
+  "orchestration_succeeded": true,
+  "scheduled_batch_configured": true,
+  "schedule_disabled_for_cost_safety": true,
+  "stream_records_put": 3,
+  "stream_records_read": 3,
+  "explicit_zero_event_count": 1,
+  "aws_runtime_passed": true,
+  "teardown_passed": true,
+  "resources_remaining": 0,
+  "watermark_rerun_idempotent": true,
+  "checkpoint_safe_on_failure": true,
+  "late_record_detected": true,
+  "backfill_safe": true,
+  "missing_event_not_zero_event": true,
+  "retry_bounded": true,
+  "dependency_order_enforced": true,
+  "passed": true
+}

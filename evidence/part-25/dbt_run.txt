@@ -1,0 +1,20 @@
+[0m02:41:43  Running with dbt=1.12.4
+[0m02:41:43  Registered adapter: duckdb=1.11.0
+[0m02:41:43  Found 4 models, 24 data tests, 2 seeds, 2 sources, 1 exposure, 501 macros
+[0m02:41:43  
+[0m02:41:43  Concurrency: 4 threads (target='dev')
+[0m02:41:43  
+[0m02:41:43  1 of 4 START sql view model staging.stg_customers .............................. [RUN]
+[0m02:41:43  2 of 4 START sql view model staging.stg_orders ................................. [RUN]
+[0m02:41:44  1 of 4 OK created sql view model staging.stg_customers ......................... [[32mOK[0m in 0.05s]
+[0m02:41:44  2 of 4 OK created sql view model staging.stg_orders ............................ [[32mOK[0m in 0.05s]
+[0m02:41:44  3 of 4 START sql view model intermediate.int_order_enriched .................... [RUN]
+[0m02:41:44  3 of 4 OK created sql view model intermediate.int_order_enriched ............... [[32mOK[0m in 0.01s]
+[0m02:41:44  4 of 4 START sql table model marts.fct_orders .................................. [RUN]
+[0m02:41:44  4 of 4 OK created sql table model marts.fct_orders ............................. [[32mOK[0m in 0.04s]
+[0m02:41:44  
+[0m02:41:44  Finished running 1 table model, 3 view models in 0 hours 0 minutes and 0.23 seconds (0.23s).
+[0m02:41:44  
+[0m02:41:44  [32mCompleted successfully[0m
+[0m02:41:44  
+[0m02:41:44  Done. PASS=4 WARN=0 ERROR=0 SKIP=0 NO-OP=0 REUSED=0 TOTAL=4

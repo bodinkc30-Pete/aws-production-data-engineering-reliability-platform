@@ -1,0 +1,17 @@
+{
+  "Id": "e99ebae9-29ce-4d4b-8e29-49be9a81e4af",
+  "DbUser": "IAMR:project06-terraform-deployer",
+  "Database": "p09db",
+  "Duration": 607347582,
+  "Status": "FINISHED",
+  "CreatedAt": "2026-09-11T09:35:12.872000+07:00",
+  "UpdatedAt": "2026-09-11T09:35:14.048000+07:00",
+  "RedshiftPid": 1073840628,
+  "HasResultSet": true,
+  "QueryString": "select (select count(*) from core.fact_order_item where product_key is null)::bigint order_product_null,(select count(*) from core.fact_vending_sale where machine_key is null or product_key is null)::bigint vending_fk_null,(select count(*) from core.fact_transaction where account_key is null or merchant_key is null)::bigint transaction_fk_null,(select count(*) from core.fact_loan where customer_key is null or financial_product_key is null)::bigint loan_fk_null",
+  "ResultRows": 1,
+  "ResultSize": 80,
+  "RedshiftQueryId": 2626,
+  "WorkgroupName": "p09-dev-wg",
+  "ResultFormat": "json"
+}

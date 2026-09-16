@@ -1,0 +1,111 @@
+{
+  "part": 38,
+  "name": "Enterprise Acceptance v2 & Portfolio Release",
+  "required_closed_parts": [
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37
+  ],
+  "failure_evidence_parts": [
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37
+  ],
+  "minimum_full_regression_tests": 581,
+  "waves": {
+    "platform_foundation": [
+      12,
+      13,
+      14,
+      15,
+      16
+    ],
+    "ingestion_cdc": [
+      17,
+      18,
+      19,
+      20,
+      21,
+      22
+    ],
+    "lakehouse_analytics": [
+      23,
+      24,
+      25
+    ],
+    "warehouse_reconciliation": [
+      26,
+      27,
+      28
+    ],
+    "orchestration_observability": [
+      29,
+      30,
+      31,
+      32,
+      33
+    ],
+    "security_resilience_finops": [
+      34,
+      35,
+      36,
+      37
+    ]
+  },
+  "required_portfolio_docs": [
+    "FINAL_ENTERPRISE_ACCEPTANCE_V2.md",
+    "PORTFOLIO_EVIDENCE_INDEX_V2.md",
+    "JD_TO_EVIDENCE_MAPPING_V2.md",
+    "INTERVIEW_TALKING_POINTS_V2.md",
+    "PORTFOLIO_VISUAL_PACKAGE.md"
+  ],
+  "truth_boundary": {
+    "real_enterprise_production_claim": false,
+    "all_phase2_authenticated_aws_runtime_claim": false,
+    "exact_aws_bill_claim": false,
+    "credit_balance_claim": false,
+    "part38_persistent_resources_created": false,
+    "part38_incremental_aws_resource_cost": 0
+  }
+}

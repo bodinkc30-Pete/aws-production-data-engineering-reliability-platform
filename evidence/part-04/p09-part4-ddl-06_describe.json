@@ -1,0 +1,31 @@
+{
+  "Id": "20270275-1e62-4391-8bc1-c6e24a64ef6f",
+  "DbUser": "IAMR:project06-terraform-deployer",
+  "Database": "p09db",
+  "Duration": 62499074,
+  "Status": "FINISHED",
+  "CreatedAt": "2026-09-11T09:32:04.893000+07:00",
+  "UpdatedAt": "2026-09-11T09:32:05.691000+07:00",
+  "RedshiftPid": 1073864833,
+  "HasResultSet": false,
+  "ResultRows": -1,
+  "ResultSize": -1,
+  "RedshiftQueryId": 0,
+  "SubStatements": [
+    {
+      "Id": "20270275-1e62-4391-8bc1-c6e24a64ef6f:1",
+      "Duration": 62499074,
+      "Status": "FINISHED",
+      "CreatedAt": "2026-09-11T09:32:05.080000+07:00",
+      "UpdatedAt": "2026-09-11T09:32:05.443000+07:00",
+      "QueryString": "create table if not exists mart.creator_payment_summary(creator_id varchar(64), payment_count bigint, paid_amount decimal(18,2));",
+      "ResultRows": 0,
+      "ResultSize": 0,
+      "RedshiftQueryId": 0,
+      "HasResultSet": false
+    }
+  ],
+  "WorkgroupName": "p09-dev-wg",
+  "ResultFormat": "json",
+  "ExecutionMode": "TRANSACTION"
+}

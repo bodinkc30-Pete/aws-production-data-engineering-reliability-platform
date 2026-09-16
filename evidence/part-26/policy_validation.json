@@ -1,0 +1,11 @@
+{
+  "part": 26,
+  "contract_valid": true,
+  "redshift_sql_design_valid": true,
+  "null_semantics_valid": true,
+  "ci_scd2_gate_present": true,
+  "aws_runtime_status": "NOT_RUN_SESSION_EXPIRED_COST_NOT_APPROVED",
+  "persistent_resources_created": false,
+  "errors": [],
+  "passed": true
+}

@@ -1,0 +1,41 @@
+﻿{
+    "part":  25,
+    "status":  "CLOSED",
+    "portfolio_claim":  "Actual local dbt Core + DuckDB runtime with remote Linux CI proof; no AWS dbt runtime claimed",
+    "round_1_requirements_structure":  {
+                                           "staging_intermediate_mart_layers":  true,
+                                           "sources":  true,
+                                           "generic_tests":  true,
+                                           "singular_tests":  true,
+                                           "docs":  true,
+                                           "lineage":  true,
+                                           "ci_invocation":  true,
+                                           "passed":  true
+                                       },
+    "round_2_runtime_tests_failure_behavior":  {
+                                                   "targeted_tests_passed":  15,
+                                                   "full_regression_passed":  345,
+                                                   "dbt_run_models":  4,
+                                                   "dbt_tests_passed":  24,
+                                                   "dbt_build_pass":  28,
+                                                   "uniqueness_failure_proved":  true,
+                                                   "not_null_failure_proved":  true,
+                                                   "relationship_failure_proved":  true,
+                                                   "breaking_source_schema_proved":  true,
+                                                   "remote_ci_run":  34922855466,
+                                                   "remote_ci_passed":  true,
+                                                   "passed":  true,
+                                                   "dbt_build_mode":  "after_seed_excluding_seed_resource"
+                                               },
+    "round_3_evidence_security_cost":  {
+                                           "repository_hygiene_passed":  true,
+                                           "sensitive_findings":  0,
+                                           "terraform_root_validate_passed":  true,
+                                           "runtime_classification":  "actual_local_compatible_runtime",
+                                           "persistent_aws_resources_created":  false,
+                                           "authenticated_aws_runtime_claimed":  false,
+                                           "incremental_aws_resource_cost":  0,
+                                           "passed":  true
+                                       },
+    "all_rounds_passed":  true
+}

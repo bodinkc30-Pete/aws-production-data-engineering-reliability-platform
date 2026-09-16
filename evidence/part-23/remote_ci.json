@@ -1,0 +1,20 @@
+﻿{
+    "part":  23,
+    "run_id":  34919978939,
+    "branch":  "part23-iceberg-proof",
+    "head_sha":  "dd1389718696525cb36172f627334e124a497c37",
+    "overall_conclusion":  "success",
+    "iceberg_lakehouse_policy":  "success",
+    "regression":  "success",
+    "terraform_validate":  "success",
+    "repository_hygiene":  "success",
+    "dlq_operational_policy":  "success",
+    "replay_backfill_policy":  "success",
+    "schema_contract_policy":  "success",
+    "dms_cdc_policy":  "success",
+    "streaming_reliability_policy":  "success",
+    "oidc_claim_proof":  "success",
+    "terraform_authenticated":  "skipped",
+    "authenticated_aws_runtime":  false,
+    "aws_runtime_status":  "NOT_RUN_SESSION_EXPIRED_COST_NOT_APPROVED"
+}

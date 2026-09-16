@@ -1,0 +1,22 @@
+{
+  "Sqls": [
+    "create table if not exists staging.creators(creator_id varchar(64),creator_tier varchar(64),status varchar(64),display_alias varchar(128),is_synthetic varchar(16));",
+    "create table if not exists staging.creator_payments(creator_payment_id varchar(64),creator_id varchar(64),amount varchar(64),payment_cycle varchar(64),status varchar(64),is_synthetic varchar(16));",
+    "create table if not exists staging.customers(customer_id varchar(64),customer_segment varchar(64),kyc_status varchar(64),profile_status varchar(64),is_synthetic varchar(16));",
+    "create table if not exists staging.accounts(account_id varchar(64),customer_id varchar(64),account_type varchar(64),currency varchar(16),status varchar(64),is_synthetic varchar(16));",
+    "create table if not exists staging.merchants(merchant_id varchar(64),merchant_category varchar(128),region_code varchar(64),status varchar(64),is_synthetic varchar(16));",
+    "create table if not exists staging.transactions(transaction_id varchar(64),account_id varchar(64),merchant_id varchar(64),transaction_ts varchar(64),amount varchar(64),state varchar(64),is_synthetic varchar(16));",
+    "create table if not exists staging.card_transactions(card_txn_id varchar(64),transaction_id varchar(64),card_token varchar(128),authorization_status varchar(64),amount varchar(64),is_synthetic varchar(16));",
+    "create table if not exists staging.payments(payment_id varchar(64),transaction_id varchar(64),payment_ts varchar(64),amount varchar(64),payment_status varchar(64),is_synthetic varchar(16));",
+    "create table if not exists staging.settlements(settlement_id varchar(64),payment_id varchar(64),settlement_date varchar(64),settlement_amount varchar(64),status varchar(64),is_synthetic varchar(16));",
+    "create table if not exists staging.account_balances_daily(business_date varchar(64),account_id varchar(64),closing_balance varchar(64),currency varchar(16),is_synthetic varchar(16));",
+    "create table if not exists staging.deposits(deposit_id varchar(64),account_id varchar(64),deposit_date varchar(64),amount varchar(64),status varchar(64),is_synthetic varchar(16));",
+    "create table if not exists staging.loans(loan_id varchar(64),customer_id varchar(64),principal_amount varchar(64),status varchar(64),origination_date varchar(64),is_synthetic varchar(16));"
+  ],
+  "Database": "p09db",
+  "WorkgroupName": "p09-dev-wg",
+  "StatementName": "p09-part4-ddl-02",
+  "ClientToken": "697fbbec538d437cbceaa07a08ba5bf5",
+  "ExecutionMode": "TRANSACTION",
+  "ResultFormat": "JSON"
+}

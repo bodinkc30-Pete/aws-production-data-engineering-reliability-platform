@@ -1,0 +1,18 @@
+﻿{
+    "part":  26,
+    "run_id":  34926050968,
+    "branch":  "part26-scd2-proof",
+    "head_sha":  "971da8671ec03f41c02a0f78b4a06ea54ba9f108",
+    "overall_conclusion":  "success",
+    "scd2_warehouse_policy":  "success",
+    "regression":  "success",
+    "terraform_validate":  "success",
+    "repository_hygiene":  "success",
+    "dbt_analytics_policy":  "success",
+    "athena_optimization_policy":  "success",
+    "iceberg_lakehouse_policy":  "success",
+    "terraform_authenticated":  "skipped",
+    "runtime":  "remote_ci_duckdb_1.5.5",
+    "authenticated_aws_runtime":  false,
+    "aws_runtime_status":  "NOT_RUN_SESSION_EXPIRED_COST_NOT_APPROVED"
+}

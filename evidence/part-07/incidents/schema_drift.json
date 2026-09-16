@@ -1,0 +1,25 @@
+{
+  "incident_id": "P09-P7-SCHEMA_DRIFT",
+  "status": "DETECTED",
+  "expected_behavior": "Corruption must be detected and publication blocked.",
+  "actual_behavior": "Fixture evaluated as EXPECTED_FAIL_DETECTED.",
+  "detection": "PARSE_TO_NULL",
+  "incident": {
+    "slug": "schema_drift",
+    "title": "Schema / datatype drift",
+    "execution_mode": "LOCAL_REAL_DATA_FIXTURE",
+    "severity": "HIGH",
+    "expected_behavior": "Corruption must be detected and publication blocked.",
+    "actual_behavior": "Fixture evaluated as EXPECTED_FAIL_DETECTED.",
+    "detection": "PARSE_TO_NULL",
+    "technical_status": "FAILED",
+    "data_status": "FAIL",
+    "publication_status": "BLOCKED",
+    "passed": true,
+    "details": {
+      "fixture": "09_parse_to_null.csv",
+      "rule": "PARSE_TO_NULL",
+      "outcome": "EXPECTED_FAIL_DETECTED"
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "Sqls": [
+    "delete from core.fact_campaign_daily;",
+    "delete from core.fact_shop_daily;",
+    "delete from core.fact_order_item;",
+    "delete from core.dim_branch;",
+    "delete from core.dim_channel;",
+    "delete from core.dim_financial_product;",
+    "delete from core.dim_merchant;",
+    "delete from core.dim_account;",
+    "delete from core.dim_customer;",
+    "delete from core.dim_creator;",
+    "delete from core.dim_machine;",
+    "delete from core.dim_store;"
+  ],
+  "Database": "p09db",
+  "WorkgroupName": "p09-dev-wg",
+  "StatementName": "p09-part4-transform-02",
+  "ClientToken": "d29e3277379042aa8a36455c5c950b14",
+  "ExecutionMode": "TRANSACTION",
+  "ResultFormat": "JSON"
+}

@@ -1,0 +1,11 @@
+{
+  "part": 36,
+  "execution_mode": "LOCAL_FIRST_DESIGN_VALIDATION",
+  "authenticated_aws_runtime": false,
+  "aws_backup_jobs_started": 0,
+  "aws_api_mutations": 0,
+  "persistent_resources_created": false,
+  "incremental_aws_resource_cost": 0,
+  "teardown_required": false,
+  "passed": true
+}

@@ -1,0 +1,3 @@
+deposit_id,account_id,deposit_date,amount,status,is_synthetic
+DEPOSIT001,ACCOUNT001,2026-09-01,100.00,ACTIVE,TRUE
+DEPOSIT002,ACCOUNT002,2026-09-02,200.00,ACTIVE,TRUE

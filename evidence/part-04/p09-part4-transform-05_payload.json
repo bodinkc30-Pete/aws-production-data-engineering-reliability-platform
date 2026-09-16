@@ -1,0 +1,22 @@
+{
+  "Sqls": [
+    "insert into core.fact_payment(payment_id,transaction_id,payment_ts,date_key,amount,payment_status,is_synthetic)\nselect trim(payment_id),nullif(trim(transaction_id),''),try_cast(nullif(trim(payment_ts),'') as timestamp),cast(to_char(cast(try_cast(nullif(trim(payment_ts),'') as timestamp) as date),'YYYYMMDD') as integer),try_cast(nullif(trim(amount),'') as decimal(18,2)),nullif(trim(payment_status),''),lower(trim(is_synthetic))='true' from staging.payments where nullif(trim(payment_id),'') is not null;",
+    "insert into core.fact_settlement(settlement_id,payment_id,settlement_date,date_key,settlement_amount,status,is_synthetic)\nselect trim(settlement_id),nullif(trim(payment_id),''),try_cast(nullif(trim(settlement_date),'') as date),cast(to_char(try_cast(nullif(trim(settlement_date),'') as date),'YYYYMMDD') as integer),try_cast(nullif(trim(settlement_amount),'') as decimal(18,2)),nullif(trim(status),''),lower(trim(is_synthetic))='true' from staging.settlements where nullif(trim(settlement_id),'') is not null;",
+    "insert into core.fact_account_balance_daily(date_key,account_key,closing_balance,currency,is_synthetic)\nselect cast(to_char(try_cast(nullif(trim(b.business_date),'') as date),'YYYYMMDD') as integer),a.account_key,try_cast(nullif(trim(b.closing_balance),'') as decimal(18,2)),nullif(trim(b.currency),''),lower(trim(b.is_synthetic))='true' from staging.account_balances_daily b left join core.dim_account a on a.account_id=trim(b.account_id);",
+    "insert into core.fact_deposit_balance(deposit_id,account_key,as_of_date,date_key,amount,status,source_status,is_synthetic)\nselect trim(d.deposit_id),a.account_key,try_cast(nullif(trim(d.deposit_date),'') as date),cast(to_char(try_cast(nullif(trim(d.deposit_date),'') as date),'YYYYMMDD') as integer),try_cast(nullif(trim(d.amount),'') as decimal(18,2)),nullif(trim(d.status),''),'DEPOSIT_EVENT_AS_POSITION_NOT_LEDGER_BALANCE',lower(trim(d.is_synthetic))='true' from staging.deposits d left join core.dim_account a on a.account_id=trim(d.account_id) where nullif(trim(d.deposit_id),'') is not null;",
+    "insert into core.fact_loan(loan_id,customer_key,financial_product_key,principal_amount,status,origination_date,date_key,is_synthetic)\nselect trim(l.loan_id),c.customer_key,fp.financial_product_key,try_cast(nullif(trim(l.principal_amount),'') as decimal(18,2)),nullif(trim(l.status),''),try_cast(nullif(trim(l.origination_date),'') as date),cast(to_char(try_cast(nullif(trim(l.origination_date),'') as date),'YYYYMMDD') as integer),lower(trim(l.is_synthetic))='true' from staging.loans l left join core.dim_customer c on c.customer_id=trim(l.customer_id) left join core.dim_financial_product fp on fp.product_code='LOAN' where nullif(trim(l.loan_id),'') is not null;",
+    "insert into core.fact_loan_repayment(repayment_id,loan_id,payment_date,date_key,amount,status,is_synthetic)\nselect trim(repayment_id),nullif(trim(loan_id),''),try_cast(nullif(trim(payment_date),'') as date),cast(to_char(try_cast(nullif(trim(payment_date),'') as date),'YYYYMMDD') as integer),try_cast(nullif(trim(amount),'') as decimal(18,2)),nullif(trim(status),''),lower(trim(is_synthetic))='true' from staging.loan_repayments where nullif(trim(repayment_id),'') is not null;",
+    "delete from mart.daily_commerce;",
+    "delete from mart.vending_daily;",
+    "delete from mart.financial_daily;",
+    "delete from mart.creator_payment_summary;",
+    "insert into mart.daily_commerce(date_key,orders,units,gross_revenue,ad_spend,roas)\nselect coalesce(o.date_key,s.date_key),coalesce(o.orders,0),coalesce(o.units,0),coalesce(o.gross_revenue,0),coalesce(s.ad_spend,0),case when coalesce(s.ad_spend,0)=0 then null else coalesce(o.gross_revenue,0)/s.ad_spend end\nfrom (select date_key,count(*) orders,sum(quantity) units,sum(gross_amount) gross_revenue from core.fact_order_item group by 1) o\nfull join (select date_key,sum(ad_spend) ad_spend from core.fact_shop_daily group by 1) s on s.date_key=o.date_key;",
+    "insert into mart.vending_daily(date_key,sales_count,units,sales_amount,active_machines)\nselect date_key,count(*),sum(quantity),sum(amount),count(distinct machine_key) from core.fact_vending_sale group by 1;"
+  ],
+  "Database": "p09db",
+  "WorkgroupName": "p09-dev-wg",
+  "StatementName": "p09-part4-transform-05",
+  "ClientToken": "29109a7d44b644c594a3fd96a9703e4a",
+  "ExecutionMode": "TRANSACTION",
+  "ResultFormat": "JSON"
+}

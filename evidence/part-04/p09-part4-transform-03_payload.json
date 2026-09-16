@@ -1,0 +1,22 @@
+{
+  "Sqls": [
+    "delete from core.dim_sku;",
+    "delete from core.dim_product;",
+    "delete from core.dim_date;",
+    "insert into core.dim_date(date_key,full_date,year_num,month_num,day_num)\nselect distinct cast(to_char(d,'YYYYMMDD') as integer), d, extract(year from d), extract(month from d), extract(day from d)\nfrom (\n select try_cast(nullif(trim(order_date),'') as date) d from staging.orders union all\n select try_cast(nullif(trim(business_date),'') as date) from staging.shop_daily union all\n select try_cast(nullif(trim(business_date),'') as date) from staging.campaign_daily union all\n select cast(try_cast(nullif(trim(business_ts),'') as timestamp) as date) from staging.vending_sales union all\n select cast(try_cast(nullif(trim(event_ts),'') as timestamp) as date) from staging.machine_events union all\n select cast(try_cast(nullif(trim(business_ts),'') as timestamp) as date) from staging.machine_inventory union all\n select try_cast(nullif(trim(business_date),'') as date) from staging.live_sessions union all\n select cast(try_cast(nullif(trim(transaction_ts),'') as timestamp) as date) from staging.transactions union all\n select cast(try_cast(nullif(trim(payment_ts),'') as timestamp) as date) from staging.payments union all\n select try_cast(nullif(trim(settlement_date),'') as date) from staging.settlements union all\n select try_cast(nullif(trim(business_date),'') as date) from staging.account_balances_daily union all\n select try_cast(nullif(trim(deposit_date),'') as date) from staging.deposits union all\n select try_cast(nullif(trim(origination_date),'') as date) from staging.loans union all\n select try_cast(nullif(trim(payment_date),'') as date) from staging.loan_repayments\n) x where d is not null;",
+    "insert into core.dim_product(product_id,product_name,category,unit_price,is_synthetic)\nselect trim(product_id), nullif(trim(product_name),''), nullif(trim(category),''), try_cast(nullif(trim(unit_price),'') as decimal(18,2)), lower(trim(is_synthetic))='true' from staging.products where nullif(trim(product_id),'') is not null;",
+    "insert into core.dim_sku(sku,product_id) select trim(sku),trim(product_id) from staging.products where nullif(trim(sku),'') is not null and nullif(trim(product_id),'') is not null;",
+    "insert into core.dim_store(store_id) select distinct trim(shop_id) from staging.shop_daily where nullif(trim(shop_id),'') is not null;",
+    "insert into core.dim_machine(machine_id,location_code,machine_model,status,is_synthetic) select trim(machine_id),nullif(trim(location_code),''),nullif(trim(machine_model),''),nullif(trim(status),''),lower(trim(is_synthetic))='true' from staging.vending_machines where nullif(trim(machine_id),'') is not null;",
+    "insert into core.dim_creator(creator_id,creator_tier,status,display_alias,is_synthetic) select trim(creator_id),nullif(trim(creator_tier),''),nullif(trim(status),''),nullif(trim(display_alias),''),lower(trim(is_synthetic))='true' from staging.creators where nullif(trim(creator_id),'') is not null;",
+    "insert into core.dim_customer(customer_id,customer_segment,kyc_status,profile_status,is_synthetic) select trim(customer_id),nullif(trim(customer_segment),''),nullif(trim(kyc_status),''),nullif(trim(profile_status),''),lower(trim(is_synthetic))='true' from staging.customers where nullif(trim(customer_id),'') is not null;",
+    "insert into core.dim_account(account_id,customer_id,account_type,currency,status,is_synthetic) select trim(account_id),nullif(trim(customer_id),''),nullif(trim(account_type),''),nullif(trim(currency),''),nullif(trim(status),''),lower(trim(is_synthetic))='true' from staging.accounts where nullif(trim(account_id),'') is not null;",
+    "insert into core.dim_merchant(merchant_id,merchant_category,region_code,status,is_synthetic) select trim(merchant_id),nullif(trim(merchant_category),''),nullif(trim(region_code),''),nullif(trim(status),''),lower(trim(is_synthetic))='true' from staging.merchants where nullif(trim(merchant_id),'') is not null;"
+  ],
+  "Database": "p09db",
+  "WorkgroupName": "p09-dev-wg",
+  "StatementName": "p09-part4-transform-03",
+  "ClientToken": "cb1424642e504373a80392559073651c",
+  "ExecutionMode": "TRANSACTION",
+  "ResultFormat": "JSON"
+}

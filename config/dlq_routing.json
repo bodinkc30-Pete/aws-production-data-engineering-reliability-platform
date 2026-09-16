@@ -1,0 +1,21 @@
+{
+  "part": 22,
+  "queue_type": "standard",
+  "max_receive_count": 5,
+  "dlq_retention_seconds": 1209600,
+  "redrive_rate_per_second": 25,
+  "redrive_rate_limit_max": 500,
+  "permanent_failure_codes": ["INVALID_SCHEMA", "CONTRACT_VIOLATION", "UNSUPPORTED_EVENT"],
+  "transient_failure_codes": ["TIMEOUT", "DEPENDENCY_UNAVAILABLE", "THROTTLED"],
+  "owners": {
+    "PERMANENT_INVALID": "data-platform-oncall",
+    "TRANSIENT_EXHAUSTED": "platform-oncall",
+    "DELIVERY_FAILURE": "cloud-platform-oncall"
+  },
+  "alert_route": "sns:p09-dlq-alerts",
+  "redrive_requires": ["correction_applied", "validation_passed", "owner_approved"],
+  "zero_loss_equation": "processed + retrying + dlq == received",
+  "aws_runtime_status": "NOT_RUN_SESSION_EXPIRED_COST_NOT_APPROVED",
+  "persistent_resources_created": false,
+  "portfolio_claim": "Local-compatible poison-event containment and controlled SQS DLQ redrive design"
+}

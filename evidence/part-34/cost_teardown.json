@@ -1,0 +1,11 @@
+{
+  "part": 34,
+  "aws_identity_exit_code": 255,
+  "truth_classification": "DETERMINISTIC_LOCAL_ENFORCEMENT_PLUS_VALIDATED_TERRAFORM_DESIGN",
+  "authenticated_aws_enforcement": false,
+  "persistent_resources_created": false,
+  "aws_api_mutations": 0,
+  "incremental_aws_resource_cost": 0,
+  "teardown_required": false,
+  "passed": true
+}

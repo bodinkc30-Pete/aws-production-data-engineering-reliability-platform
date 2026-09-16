@@ -1,0 +1,17 @@
+{
+    "part":  16,
+    "environments":  {
+                         "dev":  {
+                                     "exists":  true,
+                                     "remote_state_enabled":  "false"
+                                 },
+                         "test":  {
+                                      "exists":  true,
+                                      "remote_state_enabled":  "false"
+                                  },
+                         "prod":  {
+                                      "exists":  true,
+                                      "remote_state_enabled":  "false"
+                                  }
+                     }
+}

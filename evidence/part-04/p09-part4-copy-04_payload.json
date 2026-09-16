@@ -1,0 +1,20 @@
+{
+  "Sqls": [
+    "delete from staging.settlements;",
+    "copy staging.settlements(settlement_id,payment_id,settlement_date,settlement_amount,status,is_synthetic) from 's3://REDACTED_PROJECT_BUCKET/raw/settlements/ingest_date=2026-09-11/run_id=20260911T005822Z-d58b0cc2/settlements.csv' iam_role default csv ignoreheader 1 blanksasnull emptyasnull trimblanks timeformat 'auto' dateformat 'auto';",
+    "delete from staging.account_balances_daily;",
+    "copy staging.account_balances_daily(business_date,account_id,closing_balance,currency,is_synthetic) from 's3://REDACTED_PROJECT_BUCKET/raw/account_balances_daily/ingest_date=2026-09-11/run_id=20260911T005822Z-d58b0cc2/account_balances_daily.csv' iam_role default csv ignoreheader 1 blanksasnull emptyasnull trimblanks timeformat 'auto' dateformat 'auto';",
+    "delete from staging.deposits;",
+    "copy staging.deposits(deposit_id,account_id,deposit_date,amount,status,is_synthetic) from 's3://REDACTED_PROJECT_BUCKET/raw/deposits/ingest_date=2026-09-11/run_id=20260911T005822Z-d58b0cc2/deposits.csv' iam_role default csv ignoreheader 1 blanksasnull emptyasnull trimblanks timeformat 'auto' dateformat 'auto';",
+    "delete from staging.loans;",
+    "copy staging.loans(loan_id,customer_id,principal_amount,status,origination_date,is_synthetic) from 's3://REDACTED_PROJECT_BUCKET/raw/loans/ingest_date=2026-09-11/run_id=20260911T005822Z-d58b0cc2/loans.csv' iam_role default csv ignoreheader 1 blanksasnull emptyasnull trimblanks timeformat 'auto' dateformat 'auto';",
+    "delete from staging.loan_repayments;",
+    "copy staging.loan_repayments(repayment_id,loan_id,payment_date,amount,status,is_synthetic) from 's3://REDACTED_PROJECT_BUCKET/raw/loan_repayments/ingest_date=2026-09-11/run_id=20260911T005822Z-d58b0cc2/loan_repayments.csv' iam_role default csv ignoreheader 1 blanksasnull emptyasnull trimblanks timeformat 'auto' dateformat 'auto';"
+  ],
+  "Database": "p09db",
+  "WorkgroupName": "p09-dev-wg",
+  "StatementName": "p09-part4-copy-04",
+  "ClientToken": "97b7d86be1e8433d9cfbd23ca9c4859d",
+  "ExecutionMode": "TRANSACTION",
+  "ResultFormat": "JSON"
+}

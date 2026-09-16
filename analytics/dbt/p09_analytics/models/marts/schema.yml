@@ -1,0 +1,23 @@
+version: 2
+
+models:
+  - name: fct_orders
+    description: Analytics-ready order fact table for portfolio proof.
+    columns:
+      - name: order_id
+        description: Unique order business key.
+        data_tests:
+          - not_null
+          - unique
+      - name: customer_id
+        data_tests:
+          - not_null
+      - name: order_date
+        data_tests:
+          - not_null
+      - name: amount
+        data_tests:
+          - not_null
+      - name: paid_amount
+        data_tests:
+          - not_null

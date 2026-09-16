@@ -1,0 +1,24 @@
+{
+  "part": 27,
+  "materialized_view": "mv_daily_financial",
+  "candidate_rule": "repeated_aggregation_high_scan_low_result_cardinality",
+  "refresh_policy": "manual_after_publish_with_scheduled_or_auto_refresh_as_redshift_option",
+  "staleness_policy": "explicit_mv_reference_must_block_or_warn_when_base_version_exceeds_refresh_version",
+  "auto_rewrite_policy": "fresh_materialized_view_only",
+  "query_monitoring": {
+    "max_execution_seconds": 60,
+    "max_scan_rows": 5000000,
+    "action": "ABORT"
+  },
+  "workload": {
+    "primary_slots": 4,
+    "concurrency_scaling": "AUTO_WHEN_ELIGIBLE",
+    "secondary_slots": 4,
+    "spike_queries": 16
+  },
+  "measurement": ["median_ms", "p95_ms", "queue_ms", "rows_scanned", "plan_text"],
+  "slower_result_rule": "retain_and_report_do_not_hide",
+  "aws_runtime_status": "NOT_RUN_SESSION_EXPIRED_COST_NOT_APPROVED",
+  "persistent_resources_created": false,
+  "portfolio_claim": "Actual local DuckDB measured workload proof plus Redshift-compatible MV/WLM/QMR design"
+}

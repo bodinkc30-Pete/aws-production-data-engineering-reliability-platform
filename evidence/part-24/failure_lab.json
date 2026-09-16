@@ -1,0 +1,58 @@
+{
+  "part": 24,
+  "runtime": "deterministic_simulation",
+  "baseline_full_scan": {
+    "status": "OK",
+    "bytes_scanned": 8053063680,
+    "raw_partition_bytes": 8053063680,
+    "files_opened": 240,
+    "rows": 60000000,
+    "column_fraction": 1.0,
+    "predicate_fraction": 1.0,
+    "estimated_duration_ms": 21120.0,
+    "estimated_scan_cost_usd": 0.03662109
+  },
+  "optimized_before_compaction": {
+    "status": "OK",
+    "bytes_scanned": 5033164,
+    "raw_partition_bytes": 134217728,
+    "files_opened": 4,
+    "rows": 250000,
+    "column_fraction": 0.15,
+    "predicate_fraction": 0.25,
+    "estimated_duration_ms": 44.0,
+    "estimated_scan_cost_usd": 2.289e-05
+  },
+  "optimized_after_compaction": {
+    "status": "OK",
+    "bytes_scanned": 5033164,
+    "raw_partition_bytes": 134217728,
+    "files_opened": 1,
+    "rows": 250000,
+    "column_fraction": 0.15,
+    "predicate_fraction": 0.25,
+    "estimated_duration_ms": 20.0,
+    "estimated_scan_cost_usd": 2.289e-05
+  },
+  "file_strategy_before": {
+    "file_count": 240,
+    "total_bytes": 8053063680,
+    "average_file_mib": 32.0,
+    "small_file_count": 240,
+    "target_file_mib": 128
+  },
+  "file_strategy_after": {
+    "file_count": 60,
+    "total_bytes": 8053063680,
+    "average_file_mib": 128.0,
+    "small_file_count": 0,
+    "target_file_mib": 128
+  },
+  "scan_reduction_pct": 99.9375,
+  "duration_reduction_pct": 99.905303,
+  "full_scan_guard": "BYTES_CUTOFF_BLOCKED",
+  "missing_partition": "MISSING_PARTITION",
+  "malformed_parquet": "MALFORMED_PARQUET",
+  "stale_catalog": "STALE_CATALOG",
+  "passed": true
+}

@@ -1,0 +1,2 @@
+metric,actual_value,estimated_value,is_estimated,presented_as_actual,expected
+ad_spend,,300000,TRUE,TRUE,GOVERNANCE_FAIL

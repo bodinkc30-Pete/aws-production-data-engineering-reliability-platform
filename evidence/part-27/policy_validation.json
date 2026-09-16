@@ -1,0 +1,12 @@
+{
+  "part": 27,
+  "contract_valid": true,
+  "mv_design_present": true,
+  "workload_monitoring_present": true,
+  "query_plan_comparison_present": true,
+  "ci_workload_gate_present": true,
+  "aws_runtime_status": "NOT_RUN_SESSION_EXPIRED_COST_NOT_APPROVED",
+  "persistent_resources_created": false,
+  "errors": [],
+  "passed": true
+}

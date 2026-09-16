@@ -1,0 +1,119 @@
+{
+  "checks": {
+    "warehouse_table_inventory_57": true,
+    "core_target_27": true,
+    "all_core_targets_nonempty": true
+  },
+  "passed": true,
+  "inventory_count": 57,
+  "core_counts": [
+    {
+      "object_name": "dim_account",
+      "row_count": 2
+    },
+    {
+      "object_name": "dim_branch",
+      "row_count": 1
+    },
+    {
+      "object_name": "dim_channel",
+      "row_count": 4
+    },
+    {
+      "object_name": "dim_creator",
+      "row_count": 2
+    },
+    {
+      "object_name": "dim_customer",
+      "row_count": 2
+    },
+    {
+      "object_name": "dim_date",
+      "row_count": 2
+    },
+    {
+      "object_name": "dim_financial_product",
+      "row_count": 4
+    },
+    {
+      "object_name": "dim_machine",
+      "row_count": 2
+    },
+    {
+      "object_name": "dim_merchant",
+      "row_count": 2
+    },
+    {
+      "object_name": "dim_product",
+      "row_count": 2
+    },
+    {
+      "object_name": "dim_sku",
+      "row_count": 2
+    },
+    {
+      "object_name": "dim_store",
+      "row_count": 2
+    },
+    {
+      "object_name": "fact_account_balance_daily",
+      "row_count": 2
+    },
+    {
+      "object_name": "fact_campaign_daily",
+      "row_count": 2
+    },
+    {
+      "object_name": "fact_card_transaction",
+      "row_count": 2
+    },
+    {
+      "object_name": "fact_creator_payment",
+      "row_count": 2
+    },
+    {
+      "object_name": "fact_deposit_balance",
+      "row_count": 2
+    },
+    {
+      "object_name": "fact_inventory_movement",
+      "row_count": 2
+    },
+    {
+      "object_name": "fact_loan",
+      "row_count": 2
+    },
+    {
+      "object_name": "fact_loan_repayment",
+      "row_count": 2
+    },
+    {
+      "object_name": "fact_order_item",
+      "row_count": 2
+    },
+    {
+      "object_name": "fact_payment",
+      "row_count": 2
+    },
+    {
+      "object_name": "fact_settlement",
+      "row_count": 2
+    },
+    {
+      "object_name": "fact_shop_daily",
+      "row_count": 2
+    },
+    {
+      "object_name": "fact_transaction",
+      "row_count": 2
+    },
+    {
+      "object_name": "fact_vending_event",
+      "row_count": 2
+    },
+    {
+      "object_name": "fact_vending_sale",
+      "row_count": 2
+    }
+  ]
+}

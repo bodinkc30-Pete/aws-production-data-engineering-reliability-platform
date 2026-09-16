@@ -1,0 +1,60 @@
+{
+  "Records": [
+    [
+      {
+        "stringValue": "N/A"
+      },
+      {
+        "stringValue": "NOT_APPLICABLE"
+      },
+      {
+        "stringValue": "SOURCE_NOT_PROVIDED_NO_BRANCH_INVENTED"
+      }
+    ]
+  ],
+  "ColumnMetadata": [
+    {
+      "isCaseSensitive": true,
+      "isCurrency": false,
+      "isSigned": false,
+      "label": "branch_code",
+      "name": "branch_code",
+      "nullable": 0,
+      "precision": 64,
+      "scale": 0,
+      "schemaName": "core",
+      "tableName": "dim_branch",
+      "typeName": "varchar",
+      "length": 0
+    },
+    {
+      "isCaseSensitive": true,
+      "isCurrency": false,
+      "isSigned": false,
+      "label": "value_status",
+      "name": "value_status",
+      "nullable": 0,
+      "precision": 64,
+      "scale": 0,
+      "schemaName": "core",
+      "tableName": "dim_branch",
+      "typeName": "varchar",
+      "length": 0
+    },
+    {
+      "isCaseSensitive": true,
+      "isCurrency": false,
+      "isSigned": false,
+      "label": "source_status",
+      "name": "source_status",
+      "nullable": 0,
+      "precision": 128,
+      "scale": 0,
+      "schemaName": "core",
+      "tableName": "dim_branch",
+      "typeName": "varchar",
+      "length": 0
+    }
+  ],
+  "TotalNumRows": 1
+}

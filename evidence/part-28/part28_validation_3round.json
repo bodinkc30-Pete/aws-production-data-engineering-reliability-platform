@@ -1,0 +1,38 @@
+﻿{
+    "part":  28,
+    "status":  "CLOSED",
+    "portfolio_claim":  "Actual local-compatible S3 Parquet / Athena-style / Redshift-style cross-engine reconciliation with deterministic mismatch recovery and remote CI proof",
+    "round_1_requirements_structure":  {
+                                           "row_reconciliation":  true,
+                                           "key_reconciliation":  true,
+                                           "amount_reconciliation":  true,
+                                           "hash_reconciliation":  true,
+                                           "tolerance_policy":  true,
+                                           "semantic_state_consistency":  true,
+                                           "discrepancy_drill_down":  true,
+                                           "passed":  true
+                                       },
+    "round_2_runtime_tests_failure_behavior":  {
+                                                   "part28_tests_passed":  20,
+                                                   "full_regression_passed":  401,
+                                                   "actual_cross_engine_runtime_passed":  true,
+                                                   "missing_partition_proved":  true,
+                                                   "duplicate_warehouse_row_proved":  true,
+                                                   "amount_mismatch_proved":  true,
+                                                   "null_vs_zero_mismatch_proved":  true,
+                                                   "deterministic_recovery_proved":  true,
+                                                   "remote_ci_run":  34961259337,
+                                                   "remote_ci_passed":  true,
+                                                   "passed":  true
+                                               },
+    "round_3_evidence_security_cost":  {
+                                           "repository_hygiene_passed":  true,
+                                           "sensitive_findings":  0,
+                                           "terraform_root_validate_passed":  true,
+                                           "persistent_aws_resources_created":  false,
+                                           "authenticated_aws_runtime_claimed":  false,
+                                           "incremental_aws_resource_cost":  0,
+                                           "passed":  true
+                                       },
+    "all_rounds_passed":  true
+}

@@ -1,0 +1,110 @@
+﻿{
+  "part": 36,
+  "drill_type": "DETERMINISTIC_LOCAL_RECOVERY_SIMULATION",
+  "objectives": {
+    "rpo_minutes": 60,
+    "rto_minutes": 120
+  },
+  "inventory": [
+    {
+      "asset": "pipeline_configuration",
+      "critical": true,
+      "backup_method": "GIT_RELEASE_PLUS_VERSIONED_CONFIG_ARTIFACT",
+      "recovery_order": 1
+    },
+    {
+      "asset": "terraform_state",
+      "critical": true,
+      "backup_method": "VERSIONED_REMOTE_STATE_DESIGN",
+      "recovery_order": 2
+    },
+    {
+      "asset": "catalog_metadata",
+      "critical": true,
+      "backup_method": "VERSIONED_METADATA_EXPORT_AND_RECREATE",
+      "recovery_order": 3
+    },
+    {
+      "asset": "s3_data",
+      "critical": true,
+      "backup_method": "S3_VERSIONING_PLUS_AWS_BACKUP_DESIGN",
+      "recovery_order": 4
+    }
+  ],
+  "restore_sequence": [
+    "DECLARE_INCIDENT",
+    "FREEZE_WRITES",
+    "SELECT_RECOVERY_POINT",
+    "RESTORE_CONTROL_STATE",
+    "RESTORE_METADATA",
+    "RESTORE_DATA",
+    "RECONCILE",
+    "RESUME_WRITES"
+  ],
+  "regional_strategy": {
+    "primary_region": "ap-southeast-1",
+    "recovery_region": "ap-southeast-2",
+    "failover_allowed": true,
+    "manual_promotion": true,
+    "automatic_dns_failover_claimed": false
+  },
+  "scenarios": {
+    "deleted_object": {
+      "status": "RECOVERED",
+      "reason": "RESTORE_VERIFIED",
+      "incident": "DELETED_OBJECT",
+      "recovered": true,
+      "reconciliation_passed": true,
+      "recovery_region_used": false,
+      "rpo_met": true,
+      "rto_met": true,
+      "backup_age_minutes": 15,
+      "elapsed_minutes": 24
+    },
+    "deleted_table": {
+      "status": "RECOVERED",
+      "reason": "RESTORE_VERIFIED",
+      "incident": "DELETED_TABLE",
+      "recovered": true,
+      "reconciliation_passed": true,
+      "recovery_region_used": false,
+      "rpo_met": true,
+      "rto_met": true,
+      "backup_age_minutes": 15,
+      "elapsed_minutes": 31
+    },
+    "corrupted_state": {
+      "status": "RECOVERED",
+      "reason": "RESTORE_VERIFIED",
+      "incident": "CORRUPTED_STATE",
+      "recovered": true,
+      "reconciliation_passed": true,
+      "recovery_region_used": false,
+      "rpo_met": true,
+      "rto_met": true,
+      "backup_age_minutes": 15,
+      "elapsed_minutes": 42
+    },
+    "regional_failover": {
+      "status": "RECOVERED",
+      "reason": "RESTORE_VERIFIED",
+      "incident": "PRIMARY_PATH_UNAVAILABLE",
+      "recovered": true,
+      "reconciliation_passed": true,
+      "recovery_region_used": true,
+      "rpo_met": true,
+      "rto_met": true,
+      "backup_age_minutes": 15,
+      "elapsed_minutes": 67
+    }
+  },
+  "timed_drill_seconds": 3.3e-05,
+  "all_recovered": true,
+  "all_reconciled": true,
+  "all_rpo_met": true,
+  "all_rto_met": true,
+  "authenticated_aws_runtime": false,
+  "persistent_resources_created": false,
+  "incremental_aws_resource_cost": 0,
+  "passed": true
+}

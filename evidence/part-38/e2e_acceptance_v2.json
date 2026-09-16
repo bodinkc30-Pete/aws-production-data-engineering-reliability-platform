@@ -1,0 +1,44 @@
+{
+  "part": 38,
+  "closures": {
+    "passed": true,
+    "checked_count": 26,
+    "closed_count": 26,
+    "missing_or_failed_parts": []
+  },
+  "failure_evidence": {
+    "passed": true,
+    "checked_count": 21,
+    "verified_count": 21,
+    "missing_or_failed_parts": []
+  },
+  "full_regression": {
+    "tests": 607,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "regression_passed": true,
+  "portfolio_docs": {
+    "passed": true,
+    "missing": []
+  },
+  "claim_boundary": {
+    "passed": true,
+    "violations": []
+  },
+  "truth_boundary": {
+    "real_enterprise_production_claim": false,
+    "all_phase2_authenticated_aws_runtime_claim": false,
+    "exact_aws_bill_claim": false,
+    "credit_balance_claim": false,
+    "part38_persistent_resources_created": false,
+    "part38_incremental_aws_resource_cost": 0
+  },
+  "decision": {
+    "status": "ACCEPTED",
+    "reason": "ENTERPRISE_ACCEPTANCE_PASSED",
+    "passed": true
+  },
+  "passed": true
+}

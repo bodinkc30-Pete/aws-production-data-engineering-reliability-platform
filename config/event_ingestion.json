@@ -1,0 +1,17 @@
+{
+  "part": 17,
+  "source": "aws.s3",
+  "detail_type": "Object Created",
+  "raw_prefix": "raw/",
+  "delivery_semantics": "at_least_once",
+  "ordering_semantics": "not_guaranteed",
+  "dedup_fields": ["bucket", "key", "version-id", "sequencer", "detail-type"],
+  "main_queue": {"visibility_timeout_seconds": 120, "retention_seconds": 345600},
+  "consumer_dlq": {"max_receive_count": 5, "retention_seconds": 1209600},
+  "eventbridge_delivery": {"maximum_event_age_seconds": 3600, "maximum_retry_attempts": 8},
+  "eventbridge_dlq_type": "standard_sqs",
+  "idempotency_store": "dynamodb_design_memory_test_double",
+  "authenticated_aws_runtime": false,
+  "aws_runtime_status": "NOT_RUN_SESSION_EXPIRED",
+  "persistent_resources_created": false
+}

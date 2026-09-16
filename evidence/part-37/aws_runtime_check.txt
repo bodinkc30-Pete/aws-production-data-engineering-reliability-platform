@@ -1,0 +1,8 @@
+Part: 37
+AWS identity check: NOT_AUTHENTICATED_OR_SESSION_EXPIRED
+Authenticated AWS FinOps runtime executed: false
+Live AWS Budgets created: false
+Live Cost Explorer anomaly resources created: false
+Persistent AWS resources created: false
+Billing data fetched or verified: false
+Credits/refunds fetched or verified: false

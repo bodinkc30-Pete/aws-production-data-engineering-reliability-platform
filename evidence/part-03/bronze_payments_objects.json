@@ -1,0 +1,13 @@
+﻿{
+    "KeyCount": null,
+    "Contents": [
+        {
+            "Key": "bronze/payments/part-00000-0b42f1b7-f8dc-48cf-80e6-36706ebf8b8b-c000.snappy.parquet",
+            "Size": 5307
+        },
+        {
+            "Key": "bronze/payments/part-00001-0b42f1b7-f8dc-48cf-80e6-36706ebf8b8b-c000.snappy.parquet",
+            "Size": 5049
+        }
+    ]
+}

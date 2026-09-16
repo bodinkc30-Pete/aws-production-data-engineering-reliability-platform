@@ -1,0 +1,67 @@
+{
+  "technical_status": "HEALTHY",
+  "data_status": "BREACH",
+  "overall_status": "BREACH",
+  "slis": [
+    {
+      "metric": "freshness",
+      "good_periods": 18,
+      "bad_periods": 2,
+      "total_periods": 20,
+      "compliance": 0.9,
+      "slo_target": 0.95,
+      "allowed_bad_periods": 1,
+      "remaining_budget": 0,
+      "burn_rate": 2.0,
+      "status": "SLO_BREACH"
+    },
+    {
+      "metric": "completeness",
+      "good_periods": 20,
+      "bad_periods": 0,
+      "total_periods": 20,
+      "compliance": 1.0,
+      "slo_target": 0.95,
+      "allowed_bad_periods": 1,
+      "remaining_budget": 1,
+      "burn_rate": 0.0,
+      "status": "HEALTHY"
+    },
+    {
+      "metric": "accuracy",
+      "good_periods": 18,
+      "bad_periods": 2,
+      "total_periods": 20,
+      "compliance": 0.9,
+      "slo_target": 0.95,
+      "allowed_bad_periods": 1,
+      "remaining_budget": 0,
+      "burn_rate": 2.0,
+      "status": "SLO_BREACH"
+    },
+    {
+      "metric": "volume",
+      "good_periods": 20,
+      "bad_periods": 0,
+      "total_periods": 20,
+      "compliance": 1.0,
+      "slo_target": 0.95,
+      "allowed_bad_periods": 1,
+      "remaining_budget": 1,
+      "burn_rate": 0.0,
+      "status": "HEALTHY"
+    },
+    {
+      "metric": "pipeline_availability",
+      "good_periods": 20,
+      "bad_periods": 0,
+      "total_periods": 20,
+      "compliance": 1.0,
+      "slo_target": 0.99,
+      "allowed_bad_periods": 0,
+      "remaining_budget": 0,
+      "burn_rate": 0.0,
+      "status": "HEALTHY"
+    }
+  ]
+}

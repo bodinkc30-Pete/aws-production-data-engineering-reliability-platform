@@ -1,0 +1,38 @@
+name: Data incident
+description: Report a data-quality, reconciliation, freshness or publication-control incident
+title: "[DATA INCIDENT] "
+labels: [data-quality]
+body:
+  - type: textarea
+    id: signature
+    attributes:
+      label: Incident signature
+      description: Describe the failing dataset, business key, metric or contract without sensitive values.
+    validations:
+      required: true
+  - type: dropdown
+    id: technical
+    attributes:
+      label: Technical execution status
+      options: [SUCCEEDED, FAILED, UNKNOWN]
+    validations:
+      required: true
+  - type: dropdown
+    id: data_status
+    attributes:
+      label: Data status
+      options: [PASS, FAIL, UNKNOWN]
+    validations:
+      required: true
+  - type: textarea
+    id: controls
+    attributes:
+      label: Detection / containment / recovery
+      description: Include DQ, publication gate, RCA, corrected-source backfill and reconciliation where applicable.
+  - type: checkboxes
+    id: truth
+    attributes:
+      label: Truth Preservation
+      options:
+        - label: Missing business facts were not inferred or silently converted to zero.
+          required: true

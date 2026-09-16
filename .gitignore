@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Secrets / local config
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials*
+secrets*
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Generated runtime data
+logs/
+tmp/
+.cache/
+
+# Terraform local/state
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+
+# Keep portfolio evidence, docs, fixtures, and test reports versionable unless sensitive.
+
+# Terraform reusable modules use the root provider lock
+infra/terraform/modules/**/.terraform.lock.hcl
+
+## dbt generated runtime
+analytics/dbt/**/target/
+analytics/dbt/**/logs/
+analytics/dbt/**/dbt_packages/
+analytics/dbt/**/*.duckdb
+analytics/dbt/**/.user.yml

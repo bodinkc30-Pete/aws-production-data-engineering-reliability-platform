@@ -1,0 +1,11 @@
+{
+  "Sqls": [
+    "create table if not exists mart.creator_payment_summary(creator_id varchar(64), payment_count bigint, paid_amount decimal(18,2));"
+  ],
+  "Database": "p09db",
+  "WorkgroupName": "p09-dev-wg",
+  "StatementName": "p09-part4-ddl-06",
+  "ClientToken": "b583b691b85b4bafafd055296471d9cb",
+  "ExecutionMode": "TRANSACTION",
+  "ResultFormat": "JSON"
+}

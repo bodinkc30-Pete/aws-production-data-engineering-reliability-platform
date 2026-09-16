@@ -1,0 +1,11 @@
+{
+  "part": 20,
+  "runtime": "deterministic_simulation",
+  "removed_required_rejected": true,
+  "type_change_rejected": true,
+  "reordered_fields_accepted": true,
+  "optional_field_accepted": true,
+  "unknown_new_field_tolerated": true,
+  "rollback_to_version": 1,
+  "passed": true
+}

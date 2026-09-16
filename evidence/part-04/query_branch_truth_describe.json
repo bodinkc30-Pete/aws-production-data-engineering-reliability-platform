@@ -1,0 +1,17 @@
+{
+  "Id": "76750b32-42cb-4ec8-8b67-be21f167849b",
+  "DbUser": "IAMR:project06-terraform-deployer",
+  "Database": "p09db",
+  "Duration": 159359627,
+  "Status": "FINISHED",
+  "CreatedAt": "2026-09-11T09:35:21.120000+07:00",
+  "UpdatedAt": "2026-09-11T09:35:21.857000+07:00",
+  "RedshiftPid": 1073865213,
+  "HasResultSet": true,
+  "QueryString": "select branch_code,value_status,source_status from core.dim_branch",
+  "ResultRows": 1,
+  "ResultSize": 55,
+  "RedshiftQueryId": 2642,
+  "WorkgroupName": "p09-dev-wg",
+  "ResultFormat": "json"
+}

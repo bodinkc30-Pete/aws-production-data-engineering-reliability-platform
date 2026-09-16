@@ -1,0 +1,14 @@
+{
+  "part": 35,
+  "aws_identity_exit_code": 255,
+  "aws_runtime_status": "NOT_RUN_SESSION_EXPIRED",
+  "authenticated_aws_runtime": false,
+  "kms_keys_created": 0,
+  "secrets_created": 0,
+  "secret_values_created_or_read": 0,
+  "aws_api_mutations": 0,
+  "persistent_resources_created": false,
+  "incremental_aws_resource_cost": 0,
+  "teardown_required": false,
+  "passed": true
+}

@@ -1,0 +1,11 @@
+{
+  "part": 17,
+  "contract_valid": true,
+  "terraform_event_path_valid": true,
+  "least_privilege_static_valid": true,
+  "customer_managed_queue_kms_required": true,
+  "aws_runtime_status": "NOT_RUN_SESSION_EXPIRED",
+  "persistent_resources_created": false,
+  "errors": [],
+  "passed": true
+}

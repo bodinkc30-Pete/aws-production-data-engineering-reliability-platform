@@ -1,0 +1,41 @@
+{
+  "part": 29,
+  "status": "CLOSED",
+  "portfolio_claim": "Actual Apache Airflow 3.3.1 local Linux runtime plus MWAA-compatible AWS operator design, deterministic failure/backfill controls, and remote CI proof",
+  "round_1_requirements_structure": {
+    "dag_design_present": true,
+    "task_dependencies_present": true,
+    "retry_policy_present": true,
+    "pool_concurrency_present": true,
+    "backfill_controls_present": true,
+    "parameterization_present": true,
+    "aws_operator_compatibility_present": true,
+    "passed": true
+  },
+  "round_2_runtime_tests_failure_behavior": {
+    "part29_tests_passed": 17,
+    "full_regression_passed": 418,
+    "actual_airflow_runtime_passed": true,
+    "dag_test_state_success": true,
+    "publication_published": true,
+    "upstream_failure_blocked": true,
+    "retryable_task_recovered": true,
+    "deterministic_data_failure_no_retry": true,
+    "missed_schedule_detected": true,
+    "backfill_overlap_rejected": true,
+    "remote_ci_run": 34976718582,
+    "remote_ci_passed": true,
+    "passed": true
+  },
+  "round_3_evidence_security_cost": {
+    "repository_hygiene_passed": true,
+    "files_scanned": 890,
+    "sensitive_findings": 0,
+    "terraform_root_validate_passed": true,
+    "persistent_aws_resources_created": false,
+    "authenticated_mwaa_runtime_claimed": false,
+    "incremental_aws_resource_cost": 0,
+    "passed": true
+  },
+  "all_rounds_passed": true
+}

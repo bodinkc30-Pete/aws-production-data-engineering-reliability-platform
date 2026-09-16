@@ -1,0 +1,24 @@
+{
+  "round_1_requirements_structure": {
+    "codeowners": true,
+    "pr_risk_classification": true,
+    "required_ci_contexts_defined": true,
+    "status": "PASS"
+  },
+  "round_2_runtime_tests": {
+    "part13_tests": "5/5 PASS",
+    "full_regression": "176/176 PASS",
+    "repository_hygiene": "PASS",
+    "terraform_validate": "PASS",
+    "remote_ci_run": 34792415499,
+    "remote_ci_conclusion": "success",
+    "status": "PASS"
+  },
+  "round_3_evidence_security_claims": {
+    "sensitive_scan": "PASS",
+    "branch_protection_overclaimed": false,
+    "private_plan_limitation_recorded": true,
+    "status": "PASS"
+  },
+  "overall": "PASS"
+}

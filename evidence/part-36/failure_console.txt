@@ -1,0 +1,76 @@
+﻿{
+  "part": 36,
+  "failure_cases": {
+    "missing_backup": {
+      "status": "BLOCKED",
+      "reason": "NO_VALID_BACKUP",
+      "incident": "DELETED_OBJECT",
+      "recovered": false,
+      "reconciliation_passed": false,
+      "recovery_region_used": false,
+      "rpo_met": true,
+      "rto_met": true,
+      "backup_age_minutes": 15,
+      "elapsed_minutes": 30,
+      "expected_reason": "NO_VALID_BACKUP",
+      "detected": true
+    },
+    "corrupted_state_without_control_backup": {
+      "status": "BLOCKED",
+      "reason": "CONTROL_STATE_BACKUP_MISSING",
+      "incident": "CORRUPTED_STATE",
+      "recovered": false,
+      "reconciliation_passed": false,
+      "recovery_region_used": false,
+      "rpo_met": true,
+      "rto_met": true,
+      "backup_age_minutes": 15,
+      "elapsed_minutes": 30,
+      "expected_reason": "CONTROL_STATE_BACKUP_MISSING",
+      "detected": true
+    },
+    "recovery_region_unavailable": {
+      "status": "BLOCKED",
+      "reason": "RECOVERY_REGION_UNAVAILABLE",
+      "incident": "PRIMARY_PATH_UNAVAILABLE",
+      "recovered": false,
+      "reconciliation_passed": false,
+      "recovery_region_used": false,
+      "rpo_met": true,
+      "rto_met": true,
+      "backup_age_minutes": 15,
+      "elapsed_minutes": 30,
+      "expected_reason": "RECOVERY_REGION_UNAVAILABLE",
+      "detected": true
+    },
+    "incomplete_restore": {
+      "status": "BLOCKED",
+      "reason": "RESTORE_RECONCILIATION_FAILED",
+      "incident": "INCOMPLETE_RESTORE",
+      "recovered": false,
+      "reconciliation_passed": false,
+      "recovery_region_used": false,
+      "rpo_met": true,
+      "rto_met": true,
+      "backup_age_minutes": 15,
+      "elapsed_minutes": 30,
+      "expected_reason": "RESTORE_RECONCILIATION_FAILED",
+      "detected": true
+    },
+    "stale_recovery_point": {
+      "status": "BLOCKED",
+      "reason": "RPO_VIOLATION",
+      "incident": "DELETED_TABLE",
+      "recovered": false,
+      "reconciliation_passed": false,
+      "recovery_region_used": false,
+      "rpo_met": false,
+      "rto_met": true,
+      "backup_age_minutes": 61,
+      "elapsed_minutes": 30,
+      "expected_reason": "RPO_VIOLATION",
+      "detected": true
+    }
+  },
+  "passed": true
+}

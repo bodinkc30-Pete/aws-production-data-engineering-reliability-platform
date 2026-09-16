@@ -1,0 +1,19 @@
+﻿{
+    "part":  22,
+    "run_id":  34918957544,
+    "branch":  "part22-dlq-proof",
+    "head_sha":  "5d81357f80f9908d9d6cdd603bd6c9a39f129f75",
+    "overall_conclusion":  "success",
+    "dlq_operational_policy":  "success",
+    "regression":  "success",
+    "terraform_validate":  "success",
+    "repository_hygiene":  "success",
+    "replay_backfill_policy":  "success",
+    "schema_contract_policy":  "success",
+    "dms_cdc_policy":  "success",
+    "streaming_reliability_policy":  "success",
+    "oidc_claim_proof":  "success",
+    "terraform_authenticated":  "skipped",
+    "authenticated_aws_runtime":  false,
+    "aws_runtime_status":  "NOT_RUN_SESSION_EXPIRED_COST_NOT_APPROVED"
+}

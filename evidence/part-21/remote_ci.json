@@ -1,0 +1,18 @@
+{
+    "part":  21,
+    "run_id":  34918085554,
+    "branch":  "part21-replay-proof",
+    "head_sha":  "87aab1a8d1d410b9f3fb9b5b4102b2d71af2c547",
+    "overall_conclusion":  "success",
+    "replay_backfill_policy":  "success",
+    "regression":  "success",
+    "terraform_validate":  "success",
+    "repository_hygiene":  "success",
+    "schema_contract_policy":  "success",
+    "dms_cdc_policy":  "success",
+    "streaming_reliability_policy":  "success",
+    "oidc_claim_proof":  "success",
+    "terraform_authenticated":  "skipped",
+    "authenticated_aws_runtime":  false,
+    "aws_runtime_status":  "NOT_RUN_SESSION_EXPIRED_COST_NOT_APPROVED"
+}

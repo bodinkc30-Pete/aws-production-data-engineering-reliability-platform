@@ -1,0 +1,32 @@
+{
+  "part": 12,
+  "status": "CLOSED",
+  "round1_requirements_structure": {
+    "remote_strategy_defined": true,
+    "private_visibility_selected": true,
+    "release_tag_and_notes_present": true,
+    "pr_and_issue_templates_present": true,
+    "security_policy_present": true,
+    "passed": true
+  },
+  "round2_runtime_tests": {
+    "local_full_regression_tests": 171,
+    "local_full_regression_passed": true,
+    "local_hygiene_passed": true,
+    "github_actions_regression_passed": true,
+    "github_actions_terraform_validate_passed": true,
+    "manual_authenticated_job_not_auto_run": true,
+    "passed": true
+  },
+  "round3_evidence_security_release": {
+    "remote_is_private": true,
+    "canonical_history_pushed": false,
+    "remote_history_commit_count_initial": 2,
+    "remote_tree_sensitive_findings": 0,
+    "remote_history_sensitive_findings": 0,
+    "canonical_local_remote_count": 0,
+    "v1_release_published": true,
+    "passed": true
+  },
+  "overall_passed": true
+}

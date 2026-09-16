@@ -1,0 +1,12 @@
+{
+  "part": 18,
+  "contract_valid": true,
+  "terraform_design_valid": true,
+  "checkpointing_present": true,
+  "dedup_present": true,
+  "lag_monitoring_present": true,
+  "aws_runtime_status": "NOT_RUN_SESSION_EXPIRED",
+  "persistent_resources_created": false,
+  "errors": [],
+  "passed": true
+}

@@ -1,0 +1,13 @@
+test_bad_fixture_count (test_part1_data.Part1DataTests.test_bad_fixture_count) ... ok
+test_contracts_cover_all_golden_datasets (test_part1_data.Part1DataTests.test_contracts_cover_all_golden_datasets) ... ok
+test_estimated_not_actual_fixture (test_part1_data.Part1DataTests.test_estimated_not_actual_fixture) ... ok
+test_legitimate_zero_preserved (test_part1_data.Part1DataTests.test_legitimate_zero_preserved) ... ok
+test_missingness_profile_dimensions (test_part1_data.Part1DataTests.test_missingness_profile_dimensions) ... ok
+test_public_rows_are_synthetic (test_part1_data.Part1DataTests.test_public_rows_are_synthetic) ... ok
+test_required_domain_datasets (test_part1_data.Part1DataTests.test_required_domain_datasets) ... ok
+test_truth_semantic_states_present (test_part1_data.Part1DataTests.test_truth_semantic_states_present) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.003s
+
+OK

@@ -1,0 +1,23 @@
+﻿{
+    "JobRun": {
+        "Id": "jr_685bdbdc767247756f9337064f7523dfef1bf7103d518d0bd3f7a981dcf04fb8",
+        "Attempt": 0,
+        "JobName": "p09-bronze-silver",
+        "JobMode": "SCRIPT",
+        "JobRunQueuingEnabled": false,
+        "StartedOn": "2026-09-11T08:22:47.650000+07:00",
+        "LastModifiedOn": "2026-09-11T08:24:58.839000+07:00",
+        "CompletedOn": "2026-09-11T08:24:58.839000+07:00",
+        "JobRunState": "SUCCEEDED",
+        "PredecessorRuns": [],
+        "AllocatedCapacity": 2,
+        "ExecutionTime": 123,
+        "Timeout": 10,
+        "MaxCapacity": 2.0,
+        "WorkerType": "G.1X",
+        "NumberOfWorkers": 2,
+        "LogGroupName": "/aws-glue/jobs",
+        "GlueVersion": "5.0",
+        "DPUSeconds": 247.0
+    }
+}

@@ -1,0 +1,13 @@
+{
+  "part": 34,
+  "policy_valid": true,
+  "positive_negative_access_proof": true,
+  "failure_lab_valid": true,
+  "terraform_design_present": true,
+  "ci_gate_present": true,
+  "sanitized_identifiers": true,
+  "authenticated_aws_enforcement": false,
+  "persistent_resources_created": false,
+  "errors": [],
+  "passed": true
+}

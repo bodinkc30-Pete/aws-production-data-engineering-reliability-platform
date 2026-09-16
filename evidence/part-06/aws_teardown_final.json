@@ -1,0 +1,9 @@
+{
+  "state_machine_remaining": 0,
+  "event_rules_remaining": 0,
+  "kinesis_stream_remaining": 0,
+  "iam_roles_remaining": [],
+  "part6_s3_temp_objects_remaining": [],
+  "cleanup_errors": [],
+  "passed": true
+}

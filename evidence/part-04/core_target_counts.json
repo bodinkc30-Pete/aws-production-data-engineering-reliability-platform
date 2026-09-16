@@ -1,0 +1,251 @@
+{
+  "Records": [
+    [
+      {
+        "stringValue": "dim_account"
+      },
+      {
+        "longValue": 2
+      }
+    ],
+    [
+      {
+        "stringValue": "dim_branch"
+      },
+      {
+        "longValue": 1
+      }
+    ],
+    [
+      {
+        "stringValue": "dim_channel"
+      },
+      {
+        "longValue": 4
+      }
+    ],
+    [
+      {
+        "stringValue": "dim_creator"
+      },
+      {
+        "longValue": 2
+      }
+    ],
+    [
+      {
+        "stringValue": "dim_customer"
+      },
+      {
+        "longValue": 2
+      }
+    ],
+    [
+      {
+        "stringValue": "dim_date"
+      },
+      {
+        "longValue": 2
+      }
+    ],
+    [
+      {
+        "stringValue": "dim_financial_product"
+      },
+      {
+        "longValue": 4
+      }
+    ],
+    [
+      {
+        "stringValue": "dim_machine"
+      },
+      {
+        "longValue": 2
+      }
+    ],
+    [
+      {
+        "stringValue": "dim_merchant"
+      },
+      {
+        "longValue": 2
+      }
+    ],
+    [
+      {
+        "stringValue": "dim_product"
+      },
+      {
+        "longValue": 2
+      }
+    ],
+    [
+      {
+        "stringValue": "dim_sku"
+      },
+      {
+        "longValue": 2
+      }
+    ],
+    [
+      {
+        "stringValue": "dim_store"
+      },
+      {
+        "longValue": 2
+      }
+    ],
+    [
+      {
+        "stringValue": "fact_account_balance_daily"
+      },
+      {
+        "longValue": 2
+      }
+    ],
+    [
+      {
+        "stringValue": "fact_campaign_daily"
+      },
+      {
+        "longValue": 2
+      }
+    ],
+    [
+      {
+        "stringValue": "fact_card_transaction"
+      },
+      {
+        "longValue": 2
+      }
+    ],
+    [
+      {
+        "stringValue": "fact_creator_payment"
+      },
+      {
+        "longValue": 2
+      }
+    ],
+    [
+      {
+        "stringValue": "fact_deposit_balance"
+      },
+      {
+        "longValue": 2
+      }
+    ],
+    [
+      {
+        "stringValue": "fact_inventory_movement"
+      },
+      {
+        "longValue": 2
+      }
+    ],
+    [
+      {
+        "stringValue": "fact_loan"
+      },
+      {
+        "longValue": 2
+      }
+    ],
+    [
+      {
+        "stringValue": "fact_loan_repayment"
+      },
+      {
+        "longValue": 2
+      }
+    ],
+    [
+      {
+        "stringValue": "fact_order_item"
+      },
+      {
+        "longValue": 2
+      }
+    ],
+    [
+      {
+        "stringValue": "fact_payment"
+      },
+      {
+        "longValue": 2
+      }
+    ],
+    [
+      {
+        "stringValue": "fact_settlement"
+      },
+      {
+        "longValue": 2
+      }
+    ],
+    [
+      {
+        "stringValue": "fact_shop_daily"
+      },
+      {
+        "longValue": 2
+      }
+    ],
+    [
+      {
+        "stringValue": "fact_transaction"
+      },
+      {
+        "longValue": 2
+      }
+    ],
+    [
+      {
+        "stringValue": "fact_vending_event"
+      },
+      {
+        "longValue": 2
+      }
+    ],
+    [
+      {
+        "stringValue": "fact_vending_sale"
+      },
+      {
+        "longValue": 2
+      }
+    ]
+  ],
+  "ColumnMetadata": [
+    {
+      "isCaseSensitive": true,
+      "isCurrency": false,
+      "isSigned": false,
+      "label": "object_name",
+      "name": "object_name",
+      "nullable": 1,
+      "precision": 26,
+      "scale": 0,
+      "schemaName": "",
+      "tableName": "",
+      "typeName": "varchar",
+      "length": 0
+    },
+    {
+      "isCaseSensitive": false,
+      "isCurrency": false,
+      "isSigned": true,
+      "label": "row_count",
+      "name": "row_count",
+      "nullable": 1,
+      "precision": 19,
+      "scale": 0,
+      "schemaName": "",
+      "tableName": "",
+      "typeName": "int8",
+      "length": 0
+    }
+  ],
+  "TotalNumRows": 27
+}

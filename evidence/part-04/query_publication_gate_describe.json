@@ -1,0 +1,17 @@
+{
+  "Id": "30e2f1f8-4cd6-4549-86c2-a5b58ac06149",
+  "DbUser": "IAMR:project06-terraform-deployer",
+  "Database": "p09db",
+  "Duration": 150577568,
+  "Status": "FINISHED",
+  "CreatedAt": "2026-09-11T09:35:09.616000+07:00",
+  "UpdatedAt": "2026-09-11T09:35:10.296000+07:00",
+  "RedshiftPid": 1073988079,
+  "HasResultSet": true,
+  "QueryString": "select layer_name,dq_status,reconciliation_status,publication_status,reason from audit.ctl_publication_gate where run_id='p09-part4-20260911'",
+  "ResultRows": 1,
+  "ResultSize": 54,
+  "RedshiftQueryId": 2621,
+  "WorkgroupName": "p09-dev-wg",
+  "ResultFormat": "json"
+}

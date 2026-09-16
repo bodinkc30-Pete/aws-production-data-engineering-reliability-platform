@@ -1,0 +1,23 @@
+{
+  "part": 28,
+  "reference_engine": "s3_parquet",
+  "engines": ["s3_parquet", "athena_equivalent", "redshift_equivalent"],
+  "business_key": "transaction_id",
+  "partition_field": "business_date",
+  "amount_field": "amount",
+  "semantic_state_field": "semantic_state",
+  "currency_scale": "0.01",
+  "amount_abs_tolerance": "0.01",
+  "row_count_tolerance": 0,
+  "key_mismatch_tolerance": 0,
+  "hash_mismatch_tolerance": 0,
+  "semantic_mismatch_tolerance": 0,
+  "missing_partition_policy": "FAIL",
+  "duplicate_key_policy": "FAIL",
+  "null_zero_policy": "DISTINCT_SEMANTIC_STATES",
+  "canonical_hash": "sha256_utf8_normalized_fields",
+  "runtime_classification": "actual_local_compatible_cross_engine",
+  "aws_runtime_status": "NOT_RUN_SESSION_EXPIRED_COST_NOT_APPROVED",
+  "persistent_resources_created": false,
+  "portfolio_claim": "Local-compatible S3 Parquet, Athena-style query, and Redshift-style warehouse reconciliation with deterministic mismatch recovery and remote CI proof"
+}

@@ -1,0 +1,11 @@
+select schemaname,tablename from pg_tables where schemaname in ('staging','core','mart','audit') order by 1,2;
+select 'dim_product' object_name,count(*) row_count from core.dim_product union all select 'dim_machine',count(*) from core.dim_machine union all select 'fact_order_item',count(*) from core.fact_order_item union all select 'fact_vending_sale',count(*) from core.fact_vending_sale union all select 'fact_transaction',count(*) from core.fact_transaction union all select 'fact_payment',count(*) from core.fact_payment;
+select * from audit.ctl_reconciliation where run_id='{RUN_ID}' order by check_name;
+select * from audit.ctl_publication_gate where run_id='{RUN_ID}';
+select * from mart.daily_commerce order by date_key limit 20;
+select * from mart.vending_daily order by date_key limit 20;
+select * from mart.financial_daily order by date_key limit 20;
+select branch_code,value_status,source_status from core.dim_branch;
+select count(*) as null_product_fk from core.fact_order_item where product_key is null;
+select count(*) as null_machine_fk from core.fact_vending_sale where machine_key is null;
+select count(*) as null_account_fk from core.fact_transaction where account_key is null;

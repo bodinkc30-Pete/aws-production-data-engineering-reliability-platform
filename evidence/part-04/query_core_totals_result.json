@@ -1,0 +1,94 @@
+{
+  "Records": [
+    [
+      {
+        "stringValue": "300.00"
+      },
+      {
+        "stringValue": "300.00"
+      },
+      {
+        "stringValue": "300.00"
+      },
+      {
+        "stringValue": "300.00"
+      },
+      {
+        "stringValue": "300.00"
+      }
+    ]
+  ],
+  "ColumnMetadata": [
+    {
+      "isCaseSensitive": false,
+      "isCurrency": false,
+      "isSigned": true,
+      "label": "orders_gross",
+      "name": "orders_gross",
+      "nullable": 1,
+      "precision": 38,
+      "scale": 2,
+      "schemaName": "",
+      "tableName": "",
+      "typeName": "numeric",
+      "length": 0
+    },
+    {
+      "isCaseSensitive": false,
+      "isCurrency": false,
+      "isSigned": true,
+      "label": "payments_amount",
+      "name": "payments_amount",
+      "nullable": 1,
+      "precision": 38,
+      "scale": 2,
+      "schemaName": "",
+      "tableName": "",
+      "typeName": "numeric",
+      "length": 0
+    },
+    {
+      "isCaseSensitive": false,
+      "isCurrency": false,
+      "isSigned": true,
+      "label": "transactions_amount",
+      "name": "transactions_amount",
+      "nullable": 1,
+      "precision": 38,
+      "scale": 2,
+      "schemaName": "",
+      "tableName": "",
+      "typeName": "numeric",
+      "length": 0
+    },
+    {
+      "isCaseSensitive": false,
+      "isCurrency": false,
+      "isSigned": true,
+      "label": "settlements_amount",
+      "name": "settlements_amount",
+      "nullable": 1,
+      "precision": 38,
+      "scale": 2,
+      "schemaName": "",
+      "tableName": "",
+      "typeName": "numeric",
+      "length": 0
+    },
+    {
+      "isCaseSensitive": false,
+      "isCurrency": false,
+      "isSigned": true,
+      "label": "vending_amount",
+      "name": "vending_amount",
+      "nullable": 1,
+      "precision": 38,
+      "scale": 2,
+      "schemaName": "",
+      "tableName": "",
+      "typeName": "numeric",
+      "length": 0
+    }
+  ],
+  "TotalNumRows": 1
+}

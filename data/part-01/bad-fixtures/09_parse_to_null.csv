@@ -1,0 +1,2 @@
+transaction_id,amount,expected
+BAD09,NOT_A_NUMBER,PARSE_TO_NULL_FAIL

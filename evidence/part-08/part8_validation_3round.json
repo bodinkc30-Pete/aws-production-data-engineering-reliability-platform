@@ -1,0 +1,42 @@
+{
+  "round1_requirements_structure": {
+    "required_artifacts_exist": true,
+    "technical_data_status_separated": true,
+    "monitoring_fields_present": true,
+    "null_empty_invalid_metrics_present": true,
+    "runbook_present": true,
+    "retry_matrix_present": true,
+    "rca_present": true
+  },
+  "round2_runtime_recovery": {
+    "local_scenario_passed": true,
+    "technical_success_but_data_fail": true,
+    "publication_blocked": true,
+    "missing_rate_anomaly_detected": true,
+    "no_retry_for_data_defect": true,
+    "recovery_published": true,
+    "post_recovery_reconciliation_passed": true,
+    "recovery_missing_zero": true,
+    "recovery_amount_350": true
+  },
+  "round3_evidence_security_cloud": {
+    "pytest_final_pass": true,
+    "cloudwatch_runtime_passed": true,
+    "alarm_state_observed": true,
+    "recovery_ok_observed": true,
+    "cloudwatch_logs_retained": true,
+    "teardown_zero": true,
+    "live_resources_zero": true,
+    "visual_evidence_three_png": true,
+    "readme_embeds_all_visuals": true,
+    "readme_part8_closed": true,
+    "no_stale_cloudwatch_pending_text": true,
+    "closure_report_closed": true,
+    "sensitive_scan_clean": true
+  },
+  "secret_hits": [],
+  "round1_passed": true,
+  "round2_passed": true,
+  "round3_passed": true,
+  "passed": true
+}

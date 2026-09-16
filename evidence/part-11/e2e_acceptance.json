@@ -1,0 +1,25 @@
+{
+  "run_type": "production-style portfolio acceptance using synthetic/local and previously authenticated AWS evidence",
+  "real_bank_production_claim": false,
+  "golden_datasets": 23,
+  "negative_fixtures": 15,
+  "full_regression": {
+    "tests": 164,
+    "failures": 0,
+    "errors": 0
+  },
+  "checks": {
+    "golden_dataset_count_23": true,
+    "negative_fixture_count_15": true,
+    "part5_quality_passed": true,
+    "part5_regression_passed": true,
+    "part5_uat_passed": true,
+    "silent_failure_detected": true,
+    "publication_blocked_on_data_fail": true,
+    "recovery_and_reconciliation_passed": true,
+    "performance_evidence_passed": true,
+    "security_governance_passed": true,
+    "full_regression_minimum_155_passed": true
+  },
+  "passed": true
+}

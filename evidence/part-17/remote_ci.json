@@ -1,0 +1,17 @@
+{
+    "part":  17,
+    "run_id":  34833958360,
+    "branch":  "part17-event-proof",
+    "head_sha":  "11e408e9cc657659c75c0f52f311db06391310a2",
+    "overall_conclusion":  "success",
+    "event_ingestion_policy":  "success",
+    "regression":  "success",
+    "terraform_validate":  "success",
+    "repository_hygiene":  "success",
+    "environment_policy":  "success",
+    "oidc_policy":  "success",
+    "oidc_claim_proof":  "success",
+    "terraform_authenticated":  "skipped",
+    "authenticated_aws_runtime":  false,
+    "aws_runtime_status":  "NOT_RUN_SESSION_EXPIRED"
+}

@@ -1,0 +1,11 @@
+﻿{
+    "mwaa_environments_created":  0,
+    "part":  29,
+    "passed":  true,
+    "teardown_required":  false,
+    "aws_operator_calls_executed":  0,
+    "mwaa_runtime_status":  "NOT_RUN_SESSION_EXPIRED_COST_NOT_APPROVED",
+    "persistent_resources_created":  false,
+    "aws_identity_exit_code":  255,
+    "incremental_aws_resource_cost":  0
+}

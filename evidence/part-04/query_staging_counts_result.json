@@ -1,0 +1,219 @@
+{
+  "Records": [
+    [
+      {
+        "stringValue": "account_balances_daily"
+      },
+      {
+        "longValue": 2
+      }
+    ],
+    [
+      {
+        "stringValue": "accounts"
+      },
+      {
+        "longValue": 2
+      }
+    ],
+    [
+      {
+        "stringValue": "campaign_daily"
+      },
+      {
+        "longValue": 2
+      }
+    ],
+    [
+      {
+        "stringValue": "card_transactions"
+      },
+      {
+        "longValue": 2
+      }
+    ],
+    [
+      {
+        "stringValue": "creator_payments"
+      },
+      {
+        "longValue": 2
+      }
+    ],
+    [
+      {
+        "stringValue": "creators"
+      },
+      {
+        "longValue": 2
+      }
+    ],
+    [
+      {
+        "stringValue": "customers"
+      },
+      {
+        "longValue": 2
+      }
+    ],
+    [
+      {
+        "stringValue": "deposits"
+      },
+      {
+        "longValue": 2
+      }
+    ],
+    [
+      {
+        "stringValue": "live_sessions"
+      },
+      {
+        "longValue": 2
+      }
+    ],
+    [
+      {
+        "stringValue": "loan_repayments"
+      },
+      {
+        "longValue": 2
+      }
+    ],
+    [
+      {
+        "stringValue": "loans"
+      },
+      {
+        "longValue": 2
+      }
+    ],
+    [
+      {
+        "stringValue": "machine_events"
+      },
+      {
+        "longValue": 2
+      }
+    ],
+    [
+      {
+        "stringValue": "machine_inventory"
+      },
+      {
+        "longValue": 2
+      }
+    ],
+    [
+      {
+        "stringValue": "merchants"
+      },
+      {
+        "longValue": 2
+      }
+    ],
+    [
+      {
+        "stringValue": "orders"
+      },
+      {
+        "longValue": 2
+      }
+    ],
+    [
+      {
+        "stringValue": "payments"
+      },
+      {
+        "longValue": 2
+      }
+    ],
+    [
+      {
+        "stringValue": "products"
+      },
+      {
+        "longValue": 2
+      }
+    ],
+    [
+      {
+        "stringValue": "semantic_states"
+      },
+      {
+        "longValue": 12
+      }
+    ],
+    [
+      {
+        "stringValue": "settlements"
+      },
+      {
+        "longValue": 2
+      }
+    ],
+    [
+      {
+        "stringValue": "shop_daily"
+      },
+      {
+        "longValue": 2
+      }
+    ],
+    [
+      {
+        "stringValue": "transactions"
+      },
+      {
+        "longValue": 2
+      }
+    ],
+    [
+      {
+        "stringValue": "vending_machines"
+      },
+      {
+        "longValue": 2
+      }
+    ],
+    [
+      {
+        "stringValue": "vending_sales"
+      },
+      {
+        "longValue": 2
+      }
+    ]
+  ],
+  "ColumnMetadata": [
+    {
+      "isCaseSensitive": true,
+      "isCurrency": false,
+      "isSigned": false,
+      "label": "source_name",
+      "name": "source_name",
+      "nullable": 1,
+      "precision": 22,
+      "scale": 0,
+      "schemaName": "",
+      "tableName": "",
+      "typeName": "varchar",
+      "length": 0
+    },
+    {
+      "isCaseSensitive": false,
+      "isCurrency": false,
+      "isSigned": true,
+      "label": "row_count",
+      "name": "row_count",
+      "nullable": 1,
+      "precision": 19,
+      "scale": 0,
+      "schemaName": "",
+      "tableName": "",
+      "typeName": "int8",
+      "length": 0
+    }
+  ],
+  "TotalNumRows": 23
+}

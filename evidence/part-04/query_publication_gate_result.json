@@ -1,0 +1,94 @@
+{
+  "Records": [
+    [
+      {
+        "stringValue": "WAREHOUSE"
+      },
+      {
+        "stringValue": "PASS"
+      },
+      {
+        "stringValue": "PASS"
+      },
+      {
+        "stringValue": "PUBLISHED"
+      },
+      {
+        "stringValue": "DQ and reconciliation passed"
+      }
+    ]
+  ],
+  "ColumnMetadata": [
+    {
+      "isCaseSensitive": true,
+      "isCurrency": false,
+      "isSigned": false,
+      "label": "layer_name",
+      "name": "layer_name",
+      "nullable": 0,
+      "precision": 64,
+      "scale": 0,
+      "schemaName": "audit",
+      "tableName": "ctl_publication_gate",
+      "typeName": "varchar",
+      "length": 0
+    },
+    {
+      "isCaseSensitive": true,
+      "isCurrency": false,
+      "isSigned": false,
+      "label": "dq_status",
+      "name": "dq_status",
+      "nullable": 0,
+      "precision": 16,
+      "scale": 0,
+      "schemaName": "audit",
+      "tableName": "ctl_publication_gate",
+      "typeName": "varchar",
+      "length": 0
+    },
+    {
+      "isCaseSensitive": true,
+      "isCurrency": false,
+      "isSigned": false,
+      "label": "reconciliation_status",
+      "name": "reconciliation_status",
+      "nullable": 0,
+      "precision": 16,
+      "scale": 0,
+      "schemaName": "audit",
+      "tableName": "ctl_publication_gate",
+      "typeName": "varchar",
+      "length": 0
+    },
+    {
+      "isCaseSensitive": true,
+      "isCurrency": false,
+      "isSigned": false,
+      "label": "publication_status",
+      "name": "publication_status",
+      "nullable": 0,
+      "precision": 16,
+      "scale": 0,
+      "schemaName": "audit",
+      "tableName": "ctl_publication_gate",
+      "typeName": "varchar",
+      "length": 0
+    },
+    {
+      "isCaseSensitive": true,
+      "isCurrency": false,
+      "isSigned": false,
+      "label": "reason",
+      "name": "reason",
+      "nullable": 1,
+      "precision": 512,
+      "scale": 0,
+      "schemaName": "audit",
+      "tableName": "ctl_publication_gate",
+      "typeName": "varchar",
+      "length": 0
+    }
+  ],
+  "TotalNumRows": 1
+}

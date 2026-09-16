@@ -1,0 +1,13 @@
+version: 2
+
+exposures:
+  - name: retail_order_reporting
+    label: Retail Order Reporting
+    type: dashboard
+    maturity: medium
+    description: Logical downstream consumer used to prove documented dbt lineage.
+    depends_on:
+      - ref('fct_orders')
+    owner:
+      name: Data Engineering
+      email: data-engineering@example.invalid

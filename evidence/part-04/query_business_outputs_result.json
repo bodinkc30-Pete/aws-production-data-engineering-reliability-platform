@@ -1,0 +1,147 @@
+{
+  "Records": [
+    [
+      {
+        "stringValue": "commerce"
+      },
+      {
+        "stringValue": "20260901"
+      },
+      {
+        "stringValue": "1"
+      },
+      {
+        "stringValue": "100.00"
+      }
+    ],
+    [
+      {
+        "stringValue": "commerce"
+      },
+      {
+        "stringValue": "20260902"
+      },
+      {
+        "stringValue": "1"
+      },
+      {
+        "stringValue": "200.00"
+      }
+    ],
+    [
+      {
+        "stringValue": "financial"
+      },
+      {
+        "stringValue": "20260901"
+      },
+      {
+        "stringValue": "1"
+      },
+      {
+        "stringValue": "100.00"
+      }
+    ],
+    [
+      {
+        "stringValue": "financial"
+      },
+      {
+        "stringValue": "20260902"
+      },
+      {
+        "stringValue": "1"
+      },
+      {
+        "stringValue": "200.00"
+      }
+    ],
+    [
+      {
+        "stringValue": "vending"
+      },
+      {
+        "stringValue": "20260901"
+      },
+      {
+        "stringValue": "1"
+      },
+      {
+        "stringValue": "100.00"
+      }
+    ],
+    [
+      {
+        "stringValue": "vending"
+      },
+      {
+        "stringValue": "20260902"
+      },
+      {
+        "stringValue": "1"
+      },
+      {
+        "stringValue": "200.00"
+      }
+    ]
+  ],
+  "ColumnMetadata": [
+    {
+      "isCaseSensitive": true,
+      "isCurrency": false,
+      "isSigned": false,
+      "label": "mart",
+      "name": "mart",
+      "nullable": 1,
+      "precision": 9,
+      "scale": 0,
+      "schemaName": "",
+      "tableName": "",
+      "typeName": "varchar",
+      "length": 0
+    },
+    {
+      "isCaseSensitive": true,
+      "isCurrency": false,
+      "isSigned": false,
+      "label": "k",
+      "name": "k",
+      "nullable": 1,
+      "precision": 11,
+      "scale": 0,
+      "schemaName": "",
+      "tableName": "",
+      "typeName": "varchar",
+      "length": 0
+    },
+    {
+      "isCaseSensitive": true,
+      "isCurrency": false,
+      "isSigned": false,
+      "label": "m1",
+      "name": "m1",
+      "nullable": 1,
+      "precision": 21,
+      "scale": 0,
+      "schemaName": "",
+      "tableName": "",
+      "typeName": "varchar",
+      "length": 0
+    },
+    {
+      "isCaseSensitive": true,
+      "isCurrency": false,
+      "isSigned": false,
+      "label": "m2",
+      "name": "m2",
+      "nullable": 1,
+      "precision": 21,
+      "scale": 0,
+      "schemaName": "",
+      "tableName": "",
+      "typeName": "varchar",
+      "length": 0
+    }
+  ],
+  "TotalNumRows": 6
+}

@@ -1,0 +1,3 @@
+business_date,campaign_id,impressions,clicks,spend,revenue,is_synthetic
+2026-09-01,CAMPAIGN001,1,1,100.00,100.00,TRUE
+2026-09-02,CAMPAIGN002,2,2,0,200.00,TRUE

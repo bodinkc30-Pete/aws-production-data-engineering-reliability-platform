@@ -1,0 +1,26 @@
+{
+  "round1_requirements_structure": {
+    "required_governance_artifacts_present": true,
+    "business_glossary_present": true,
+    "critical_data_ownership_present": true,
+    "data_access_matrix_present": true,
+    "round1_passed": true
+  },
+  "round2_runtime_governance": {
+    "pytest_tests": 12,
+    "pytest_failures": 0,
+    "runtime_evidence_passed": true,
+    "temporary_resources_remaining": 0,
+    "round2_passed": true
+  },
+  "round3_evidence_security_git": {
+    "visuals_inspected": 3,
+    "readme_closed": true,
+    "config_closed": true,
+    "sensitive_files_scanned": 22,
+    "sensitive_hits": 0,
+    "git_diff_check_passed": true,
+    "round3_passed": true
+  },
+  "passed": true
+}

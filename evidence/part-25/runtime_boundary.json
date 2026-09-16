@@ -1,0 +1,14 @@
+{
+  "part": 25,
+  "runtime_classification": "actual_local_compatible_runtime",
+  "engine": "DuckDB",
+  "dbt_core_version": "1.12.4",
+  "dbt_duckdb_version": "1.11.0",
+  "python_version": "3.12",
+  "aws_runtime_required": false,
+  "authenticated_aws_runtime_claimed": false,
+  "persistent_aws_resources_created": false,
+  "incremental_aws_resource_cost": 0,
+  "teardown_required": false,
+  "passed": true
+}

@@ -1,0 +1,194 @@
+{
+  "bucket": "REDACTED_PROJECT_BUCKET",
+  "region": "ap-southeast-1",
+  "run_id": "20260911T005822Z-d58b0cc2",
+  "ingested_at": "2026-09-11T00:58:22.953975+00:00",
+  "attempted": 23,
+  "uploaded": 23,
+  "records": [
+    {
+      "dataset": "account_balances_daily",
+      "object_key": "raw/account_balances_daily/ingest_date=2026-09-11/run_id=20260911T005822Z-d58b0cc2/account_balances_daily.csv",
+      "status": "UPLOADED",
+      "source": "account_balances_daily",
+      "run_id": "20260911T005822Z-d58b0cc2",
+      "ingested_at": "2026-09-11T00:58:22.953975+00:00"
+    },
+    {
+      "dataset": "accounts",
+      "object_key": "raw/accounts/ingest_date=2026-09-11/run_id=20260911T005822Z-d58b0cc2/accounts.csv",
+      "status": "UPLOADED",
+      "source": "accounts",
+      "run_id": "20260911T005822Z-d58b0cc2",
+      "ingested_at": "2026-09-11T00:58:22.953975+00:00"
+    },
+    {
+      "dataset": "campaign_daily",
+      "object_key": "raw/campaign_daily/ingest_date=2026-09-11/run_id=20260911T005822Z-d58b0cc2/campaign_daily.csv",
+      "status": "UPLOADED",
+      "source": "campaign_daily",
+      "run_id": "20260911T005822Z-d58b0cc2",
+      "ingested_at": "2026-09-11T00:58:22.953975+00:00"
+    },
+    {
+      "dataset": "card_transactions",
+      "object_key": "raw/card_transactions/ingest_date=2026-09-11/run_id=20260911T005822Z-d58b0cc2/card_transactions.csv",
+      "status": "UPLOADED",
+      "source": "card_transactions",
+      "run_id": "20260911T005822Z-d58b0cc2",
+      "ingested_at": "2026-09-11T00:58:22.953975+00:00"
+    },
+    {
+      "dataset": "creator_payments",
+      "object_key": "raw/creator_payments/ingest_date=2026-09-11/run_id=20260911T005822Z-d58b0cc2/creator_payments.csv",
+      "status": "UPLOADED",
+      "source": "creator_payments",
+      "run_id": "20260911T005822Z-d58b0cc2",
+      "ingested_at": "2026-09-11T00:58:22.953975+00:00"
+    },
+    {
+      "dataset": "creators",
+      "object_key": "raw/creators/ingest_date=2026-09-11/run_id=20260911T005822Z-d58b0cc2/creators.csv",
+      "status": "UPLOADED",
+      "source": "creators",
+      "run_id": "20260911T005822Z-d58b0cc2",
+      "ingested_at": "2026-09-11T00:58:22.953975+00:00"
+    },
+    {
+      "dataset": "customers",
+      "object_key": "raw/customers/ingest_date=2026-09-11/run_id=20260911T005822Z-d58b0cc2/customers.csv",
+      "status": "UPLOADED",
+      "source": "customers",
+      "run_id": "20260911T005822Z-d58b0cc2",
+      "ingested_at": "2026-09-11T00:58:22.953975+00:00"
+    },
+    {
+      "dataset": "deposits",
+      "object_key": "raw/deposits/ingest_date=2026-09-11/run_id=20260911T005822Z-d58b0cc2/deposits.csv",
+      "status": "UPLOADED",
+      "source": "deposits",
+      "run_id": "20260911T005822Z-d58b0cc2",
+      "ingested_at": "2026-09-11T00:58:22.953975+00:00"
+    },
+    {
+      "dataset": "live_sessions",
+      "object_key": "raw/live_sessions/ingest_date=2026-09-11/run_id=20260911T005822Z-d58b0cc2/live_sessions.csv",
+      "status": "UPLOADED",
+      "source": "live_sessions",
+      "run_id": "20260911T005822Z-d58b0cc2",
+      "ingested_at": "2026-09-11T00:58:22.953975+00:00"
+    },
+    {
+      "dataset": "loan_repayments",
+      "object_key": "raw/loan_repayments/ingest_date=2026-09-11/run_id=20260911T005822Z-d58b0cc2/loan_repayments.csv",
+      "status": "UPLOADED",
+      "source": "loan_repayments",
+      "run_id": "20260911T005822Z-d58b0cc2",
+      "ingested_at": "2026-09-11T00:58:22.953975+00:00"
+    },
+    {
+      "dataset": "loans",
+      "object_key": "raw/loans/ingest_date=2026-09-11/run_id=20260911T005822Z-d58b0cc2/loans.csv",
+      "status": "UPLOADED",
+      "source": "loans",
+      "run_id": "20260911T005822Z-d58b0cc2",
+      "ingested_at": "2026-09-11T00:58:22.953975+00:00"
+    },
+    {
+      "dataset": "machine_events",
+      "object_key": "raw/machine_events/ingest_date=2026-09-11/run_id=20260911T005822Z-d58b0cc2/machine_events.csv",
+      "status": "UPLOADED",
+      "source": "machine_events",
+      "run_id": "20260911T005822Z-d58b0cc2",
+      "ingested_at": "2026-09-11T00:58:22.953975+00:00"
+    },
+    {
+      "dataset": "machine_inventory",
+      "object_key": "raw/machine_inventory/ingest_date=2026-09-11/run_id=20260911T005822Z-d58b0cc2/machine_inventory.csv",
+      "status": "UPLOADED",
+      "source": "machine_inventory",
+      "run_id": "20260911T005822Z-d58b0cc2",
+      "ingested_at": "2026-09-11T00:58:22.953975+00:00"
+    },
+    {
+      "dataset": "merchants",
+      "object_key": "raw/merchants/ingest_date=2026-09-11/run_id=20260911T005822Z-d58b0cc2/merchants.csv",
+      "status": "UPLOADED",
+      "source": "merchants",
+      "run_id": "20260911T005822Z-d58b0cc2",
+      "ingested_at": "2026-09-11T00:58:22.953975+00:00"
+    },
+    {
+      "dataset": "orders",
+      "object_key": "raw/orders/ingest_date=2026-09-11/run_id=20260911T005822Z-d58b0cc2/orders.csv",
+      "status": "UPLOADED",
+      "source": "orders",
+      "run_id": "20260911T005822Z-d58b0cc2",
+      "ingested_at": "2026-09-11T00:58:22.953975+00:00"
+    },
+    {
+      "dataset": "payments",
+      "object_key": "raw/payments/ingest_date=2026-09-11/run_id=20260911T005822Z-d58b0cc2/payments.csv",
+      "status": "UPLOADED",
+      "source": "payments",
+      "run_id": "20260911T005822Z-d58b0cc2",
+      "ingested_at": "2026-09-11T00:58:22.953975+00:00"
+    },
+    {
+      "dataset": "products",
+      "object_key": "raw/products/ingest_date=2026-09-11/run_id=20260911T005822Z-d58b0cc2/products.csv",
+      "status": "UPLOADED",
+      "source": "products",
+      "run_id": "20260911T005822Z-d58b0cc2",
+      "ingested_at": "2026-09-11T00:58:22.953975+00:00"
+    },
+    {
+      "dataset": "semantic_states",
+      "object_key": "raw/semantic_states/ingest_date=2026-09-11/run_id=20260911T005822Z-d58b0cc2/semantic_states.csv",
+      "status": "UPLOADED",
+      "source": "semantic_states",
+      "run_id": "20260911T005822Z-d58b0cc2",
+      "ingested_at": "2026-09-11T00:58:22.953975+00:00"
+    },
+    {
+      "dataset": "settlements",
+      "object_key": "raw/settlements/ingest_date=2026-09-11/run_id=20260911T005822Z-d58b0cc2/settlements.csv",
+      "status": "UPLOADED",
+      "source": "settlements",
+      "run_id": "20260911T005822Z-d58b0cc2",
+      "ingested_at": "2026-09-11T00:58:22.953975+00:00"
+    },
+    {
+      "dataset": "shop_daily",
+      "object_key": "raw/shop_daily/ingest_date=2026-09-11/run_id=20260911T005822Z-d58b0cc2/shop_daily.csv",
+      "status": "UPLOADED",
+      "source": "shop_daily",
+      "run_id": "20260911T005822Z-d58b0cc2",
+      "ingested_at": "2026-09-11T00:58:22.953975+00:00"
+    },
+    {
+      "dataset": "transactions",
+      "object_key": "raw/transactions/ingest_date=2026-09-11/run_id=20260911T005822Z-d58b0cc2/transactions.csv",
+      "status": "UPLOADED",
+      "source": "transactions",
+      "run_id": "20260911T005822Z-d58b0cc2",
+      "ingested_at": "2026-09-11T00:58:22.953975+00:00"
+    },
+    {
+      "dataset": "vending_machines",
+      "object_key": "raw/vending_machines/ingest_date=2026-09-11/run_id=20260911T005822Z-d58b0cc2/vending_machines.csv",
+      "status": "UPLOADED",
+      "source": "vending_machines",
+      "run_id": "20260911T005822Z-d58b0cc2",
+      "ingested_at": "2026-09-11T00:58:22.953975+00:00"
+    },
+    {
+      "dataset": "vending_sales",
+      "object_key": "raw/vending_sales/ingest_date=2026-09-11/run_id=20260911T005822Z-d58b0cc2/vending_sales.csv",
+      "status": "UPLOADED",
+      "source": "vending_sales",
+      "run_id": "20260911T005822Z-d58b0cc2",
+      "ingested_at": "2026-09-11T00:58:22.953975+00:00"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "change_type": "RENAMED_FIELD",
+  "source_dataset": "source.p09_analytics.raw.raw_orders",
+  "source_field": "amount",
+  "renamed_to": "order_amount",
+  "affected_fields": [
+    {
+      "dataset": "model.p09_analytics.stg_orders",
+      "field": "amount",
+      "transformation": "CAST"
+    },
+    {
+      "dataset": "model.p09_analytics.int_order_enriched",
+      "field": "amount",
+      "transformation": "IDENTITY"
+    },
+    {
+      "dataset": "model.p09_analytics.int_order_enriched",
+      "field": "paid_amount",
+      "transformation": "CONDITIONAL"
+    },
+    {
+      "dataset": "model.p09_analytics.fct_orders",
+      "field": "amount",
+      "transformation": "IDENTITY"
+    },
+    {
+      "dataset": "model.p09_analytics.fct_orders",
+      "field": "paid_amount",
+      "transformation": "IDENTITY"
+    }
+  ],
+  "affected_datasets": [
+    "model.p09_analytics.stg_orders",
+    "model.p09_analytics.int_order_enriched",
+    "model.p09_analytics.fct_orders",
+    "exposure.p09_analytics.retail_order_reporting"
+  ],
+  "approval": "BLOCK_UNTIL_CONTRACT_AND_CONSUMERS_UPDATED"
+}

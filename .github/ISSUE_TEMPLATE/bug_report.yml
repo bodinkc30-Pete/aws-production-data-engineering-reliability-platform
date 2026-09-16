@@ -1,0 +1,29 @@
+name: Engineering defect
+description: Report a reproducible pipeline, data, test, IaC or reliability defect
+title: "[DEFECT] "
+labels: [bug]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: What failed and what was expected?
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence
+      description: Provide sanitized logs, test output, run IDs or screenshots. Never paste credentials or secrets.
+    validations:
+      required: true
+  - type: textarea
+    id: impact
+    attributes:
+      label: Data and business impact
+      description: Include technical status, data status, publication status and affected scope where applicable.
+  - type: textarea
+    id: recovery
+    attributes:
+      label: Recovery / prevention
+      description: Describe containment, fix, reconciliation, regression and prevention.

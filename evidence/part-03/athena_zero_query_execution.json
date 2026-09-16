@@ -1,0 +1,41 @@
+{
+    "QueryExecution":  {
+                           "QueryExecutionId":  "0d41e511-74ca-4a55-9e96-6bb5d1e5ebee",
+                           "Query":  "SELECT count(*) AS row_count, sum(CASE WHEN amount = 0 THEN 1 ELSE 0 END) AS zero_count, sum(CASE WHEN amount IS NULL THEN 1 ELSE 0 END) AS null_amount_count FROM p09_de_reliability.silver_payments",
+                           "StatementType":  "DML",
+                           "ResultConfiguration":  {
+                                                       "OutputLocation":  "s3://REDACTED_PROJECT_BUCKET/athena-results/part-03/0d41e511-74ca-4a55-9e96-6bb5d1e5ebee.csv"
+                                                   },
+                           "ResultReuseConfiguration":  {
+                                                            "ResultReuseByAgeConfiguration":  {
+                                                                                                  "Enabled":  false
+                                                                                              }
+                                                        },
+                           "QueryExecutionContext":  {
+                                                         "Database":  "p09_de_reliability"
+                                                     },
+                           "Status":  {
+                                          "State":  "SUCCEEDED",
+                                          "SubmissionDateTime":  "2026-09-11T08:52:11.594000+07:00",
+                                          "CompletionDateTime":  "2026-09-11T08:52:12.214000+07:00"
+                                      },
+                           "Statistics":  {
+                                              "EngineExecutionTimeInMillis":  454,
+                                              "DataScannedInBytes":  51,
+                                              "TotalExecutionTimeInMillis":  620,
+                                              "QueryQueueTimeInMillis":  104,
+                                              "ServicePreProcessingTimeInMillis":  40,
+                                              "QueryPlanningTimeInMillis":  69,
+                                              "ServiceProcessingTimeInMillis":  22,
+                                              "ResultReuseInformation":  {
+                                                                             "ReusedPreviousResult":  false
+                                                                         }
+                                          },
+                           "WorkGroup":  "primary",
+                           "EngineVersion":  {
+                                                 "SelectedEngineVersion":  "AUTO",
+                                                 "EffectiveEngineVersion":  "Athena engine version 3"
+                                             },
+                           "SubstatementType":  "SELECT"
+                       }
+}

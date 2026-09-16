@@ -1,0 +1,10 @@
+{
+  "synthetic_data_only": true,
+  "all_23_golden_contracts_pass": true,
+  "negative_behaviour_verified": true,
+  "source_to_target_reconciled": true,
+  "business_outputs_present": true,
+  "publication_gate_published": true,
+  "no_redshift_runtime_left": true,
+  "passed": true
+}

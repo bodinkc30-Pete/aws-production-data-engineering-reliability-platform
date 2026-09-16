@@ -1,0 +1,16 @@
+{
+    "part":  19,
+    "run_id":  34867388809,
+    "branch":  "part19-dms-proof",
+    "head_sha":  "9195184612305cdd039b059251048e71f325e4ca",
+    "overall_conclusion":  "success",
+    "dms_cdc_policy":  "success",
+    "regression":  "success",
+    "terraform_validate":  "success",
+    "repository_hygiene":  "success",
+    "streaming_reliability_policy":  "success",
+    "event_ingestion_policy":  "success",
+    "terraform_authenticated":  "skipped",
+    "authenticated_aws_runtime":  false,
+    "aws_runtime_status":  "NOT_RUN_SESSION_EXPIRED_COST_NOT_APPROVED"
+}

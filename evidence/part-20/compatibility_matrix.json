@@ -1,0 +1,180 @@
+{
+  "BACKWARD": {
+    "add_optional": {
+      "accepted": true,
+      "errors": []
+    },
+    "remove_required": {
+      "accepted": false,
+      "errors": [
+        "v1:required_field_removed:amount"
+      ]
+    },
+    "type_change": {
+      "accepted": false,
+      "errors": [
+        "v1:type_changed:amount"
+      ]
+    },
+    "reordered": {
+      "accepted": true,
+      "errors": []
+    }
+  },
+  "BACKWARD_ALL": {
+    "add_optional": {
+      "accepted": true,
+      "errors": []
+    },
+    "remove_required": {
+      "accepted": false,
+      "errors": [
+        "v1:required_field_removed:amount"
+      ]
+    },
+    "type_change": {
+      "accepted": false,
+      "errors": [
+        "v1:type_changed:amount"
+      ]
+    },
+    "reordered": {
+      "accepted": true,
+      "errors": []
+    }
+  },
+  "DISABLED": {
+    "add_optional": {
+      "accepted": false,
+      "errors": [
+        "versioning_disabled"
+      ]
+    },
+    "remove_required": {
+      "accepted": false,
+      "errors": [
+        "versioning_disabled"
+      ]
+    },
+    "type_change": {
+      "accepted": false,
+      "errors": [
+        "versioning_disabled"
+      ]
+    },
+    "reordered": {
+      "accepted": false,
+      "errors": [
+        "versioning_disabled"
+      ]
+    }
+  },
+  "FORWARD": {
+    "add_optional": {
+      "accepted": true,
+      "errors": []
+    },
+    "remove_required": {
+      "accepted": false,
+      "errors": [
+        "v1:producer_stopped_required_field:amount"
+      ]
+    },
+    "type_change": {
+      "accepted": false,
+      "errors": [
+        "v1:type_changed:amount"
+      ]
+    },
+    "reordered": {
+      "accepted": true,
+      "errors": []
+    }
+  },
+  "FORWARD_ALL": {
+    "add_optional": {
+      "accepted": true,
+      "errors": []
+    },
+    "remove_required": {
+      "accepted": false,
+      "errors": [
+        "v1:producer_stopped_required_field:amount"
+      ]
+    },
+    "type_change": {
+      "accepted": false,
+      "errors": [
+        "v1:type_changed:amount"
+      ]
+    },
+    "reordered": {
+      "accepted": true,
+      "errors": []
+    }
+  },
+  "FULL": {
+    "add_optional": {
+      "accepted": true,
+      "errors": []
+    },
+    "remove_required": {
+      "accepted": false,
+      "errors": [
+        "v1:producer_stopped_required_field:amount",
+        "v1:required_field_removed:amount"
+      ]
+    },
+    "type_change": {
+      "accepted": false,
+      "errors": [
+        "v1:type_changed:amount"
+      ]
+    },
+    "reordered": {
+      "accepted": true,
+      "errors": []
+    }
+  },
+  "FULL_ALL": {
+    "add_optional": {
+      "accepted": true,
+      "errors": []
+    },
+    "remove_required": {
+      "accepted": false,
+      "errors": [
+        "v1:producer_stopped_required_field:amount",
+        "v1:required_field_removed:amount"
+      ]
+    },
+    "type_change": {
+      "accepted": false,
+      "errors": [
+        "v1:type_changed:amount"
+      ]
+    },
+    "reordered": {
+      "accepted": true,
+      "errors": []
+    }
+  },
+  "NONE": {
+    "add_optional": {
+      "accepted": true,
+      "errors": []
+    },
+    "remove_required": {
+      "accepted": true,
+      "errors": []
+    },
+    "type_change": {
+      "accepted": true,
+      "errors": []
+    },
+    "reordered": {
+      "accepted": true,
+      "errors": []
+    }
+  }
+}

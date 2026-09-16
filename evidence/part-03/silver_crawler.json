@@ -1,0 +1,54 @@
+{
+    "Crawler": {
+        "Name": "p09-silver-crawler",
+        "Role": "p09-dev-glue-role",
+        "Targets": {
+            "S3Targets": [
+                {
+                    "Path": "s3://REDACTED_PROJECT_BUCKET/silver/",
+                    "Exclusions": [
+                        "**/.keep",
+                        "**/_metrics/**"
+                    ],
+                    "SampleSize": 1
+                }
+            ],
+            "JdbcTargets": [],
+            "MongoDBTargets": [],
+            "DynamoDBTargets": [],
+            "CatalogTargets": [],
+            "DeltaTargets": [],
+            "IcebergTargets": [],
+            "HudiTargets": []
+        },
+        "DatabaseName": "p09_de_reliability",
+        "Classifiers": [],
+        "RecrawlPolicy": {
+            "RecrawlBehavior": "CRAWL_EVERYTHING"
+        },
+        "SchemaChangePolicy": {
+            "UpdateBehavior": "UPDATE_IN_DATABASE",
+            "DeleteBehavior": "LOG"
+        },
+        "LineageConfiguration": {
+            "CrawlerLineageSettings": "ENABLE"
+        },
+        "State": "READY",
+        "TablePrefix": "silver_",
+        "CrawlElapsedTime": 0,
+        "CreationTime": "2026-09-11T08:25:51+07:00",
+        "LastUpdated": "2026-09-11T08:34:30+07:00",
+        "LastCrawl": {
+            "Status": "SUCCEEDED",
+            "LogGroup": "/aws-glue/crawlers",
+            "LogStream": "p09-silver-crawler",
+            "MessagePrefix": "a51106a6-de73-4da3-adc2-0e89cb3df261",
+            "StartTime": "2026-09-11T08:25:52+07:00"
+        },
+        "Version": 2,
+        "LakeFormationConfiguration": {
+            "UseLakeFormationCredentials": false,
+            "AccountId": ""
+        }
+    }
+}

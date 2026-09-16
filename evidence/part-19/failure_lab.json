@@ -1,0 +1,12 @@
+{
+  "part": 19,
+  "runtime": "deterministic_simulation",
+  "connection_loss_preserved_state": true,
+  "duplicate_change_ignored": true,
+  "missed_delete_detected": true,
+  "restart_from_checkpoint_recovered": true,
+  "schema_addition_allowed": true,
+  "breaking_schema_rejected": true,
+  "reconciliation_passed_after_recovery": true,
+  "passed": true
+}

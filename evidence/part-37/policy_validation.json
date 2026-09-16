@@ -1,0 +1,13 @@
+{
+  "part": 37,
+  "required_tags_valid": true,
+  "cost_proof_valid": true,
+  "failure_lab_valid": true,
+  "ci_gate_present": true,
+  "billing_data_verified": false,
+  "authenticated_aws_runtime": false,
+  "persistent_resources_created": false,
+  "incremental_aws_resource_cost": 0,
+  "errors": [],
+  "passed": true
+}

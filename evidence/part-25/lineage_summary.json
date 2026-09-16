@@ -1,0 +1,16 @@
+{
+  "part": 25,
+  "models": [
+    "fct_orders",
+    "int_order_enriched",
+    "stg_customers",
+    "stg_orders"
+  ],
+  "model_count": 4,
+  "source_count": 2,
+  "exposure_count": 1,
+  "fct_orders_depends_on": [
+    "model.p09_analytics.int_order_enriched"
+  ],
+  "lineage_present": true
+}
