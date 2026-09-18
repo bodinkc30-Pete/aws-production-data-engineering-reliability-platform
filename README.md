@@ -1,3 +1,9 @@
+## Current public checkpoint (reviewed 2026-09-18)
+
+The latest public hosted-CI run **35141237575** at commit **4913eed** completed the regression suite with **640 passed**. The OIDC claim-proof step was skipped in that run, so this is not fresh proof of an AWS deployment.
+
+The maintenance baseline records **612 regression tests** at **v2.0.1**; that older checkpoint is retained for traceability. The historical Part 11 “no remote” statement refers to an earlier milestone and should not be read as the current CI status.
+
 # AWS Production Data Engineering & Reliability Platform
 
 > AWS Data Engineering portfolio for **Retail / Vending / Payment** data, centered on **SQL + Python** pipelines and production-style reliability on AWS.
