@@ -2,6 +2,8 @@
 
 ## Evidence follow-up - 3 December 2026
 
+Fresh local regression: 640/640 passed after correcting missing dbt artifact preparation and isolating dependency files from the safety scanner. Initial failed run preserved. [Local RCA and recovery proof](docs/maintenance/LOCAL_REGRESSION_RECOVERY_20261203.md).
+
 Hosted CI 47082593016 on 3 Dec: 640 tests passed, Terraform validate passed; authenticated Terraform and OIDC skipped. All 29 historical PNGs visually reviewed. No new AWS runtime claimed. [Evidence and limitations](docs/maintenance/FOLLOWUP_ACCEPTANCE_20261203.md).
 
 
