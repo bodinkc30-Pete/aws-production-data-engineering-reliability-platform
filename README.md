@@ -391,3 +391,13 @@ Machine-readable AWS evidence is captured during each Part and sanitized before 
 `PROJECT_09_AWS_PRODUCTION_DATA_ENGINEERING_RELIABILITY_PLATFORM_FINAL_HANDOFF_2026-09-16.md`
 
 The platform is COMPLETE. Part 0-38 are CLOSED and Extended Phase 2 is CLOSED. The 2026-09-11 handoff remains historical only; do not restart Part 0 or invent Part 39 without an explicitly approved new roadmap. See [Maintenance Runbook](docs/maintenance/MAINTENANCE_RUNBOOK.md). The internal immutable maintenance baseline is v2.0.1 at commit 653e230. The public GitHub repository is published from a sanitized current-tree snapshot and intentionally excludes private Git history containing historical cloud-account identifiers.
+
+## Evidence audit — 4 December 2026
+
+dbt preparation completed and 640 regression tests passed. The acceptance log reports recovery_and_reconciliation_passed=true. The workflow overview includes policy checks; a skipped OIDC claim job is not counted as an authenticated cloud check.
+
+[Evidence register, execution scope and remaining gaps](docs/maintenance/evidence-audit-20261204/EVIDENCE.md) | [Original CI run](https://github.com/bodinkc30-Pete/aws-production-data-engineering-reliability-platform/actions/runs/47111254816) | [Selected execution log](docs/maintenance/evidence-audit-20261204/selected-execution-log.txt)
+
+![Actual GitHub Actions screenshot](docs/maintenance/evidence-audit-20261204/ci-direct.png)
+
+The linked register distinguishes native UI screenshots, log-view captures, simulations and unverified production controls.
