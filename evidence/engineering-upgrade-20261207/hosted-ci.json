@@ -1,0 +1,163 @@
+{
+  "run_id": 47810797324,
+  "headSha": "dd9a3624ade69e3f65e78c005cf27c74a619ff11",
+  "status": "completed",
+  "conclusion": "success",
+  "jobs": [
+    {
+      "name": "event-ingestion-policy",
+      "conclusion": "success",
+      "status": "completed"
+    },
+    {
+      "name": "environment-policy",
+      "conclusion": "success",
+      "status": "completed"
+    },
+    {
+      "name": "dms-cdc-policy",
+      "conclusion": "success",
+      "status": "completed"
+    },
+    {
+      "name": "project-finalization",
+      "conclusion": "success",
+      "status": "completed"
+    },
+    {
+      "name": "terraform-validate",
+      "conclusion": "success",
+      "status": "completed"
+    },
+    {
+      "name": "enterprise-acceptance-v2",
+      "conclusion": "success",
+      "status": "completed"
+    },
+    {
+      "name": "iceberg-lakehouse-policy",
+      "conclusion": "success",
+      "status": "completed"
+    },
+    {
+      "name": "regression",
+      "conclusion": "success",
+      "status": "completed"
+    },
+    {
+      "name": "airflow-orchestration-policy",
+      "conclusion": "success",
+      "status": "completed"
+    },
+    {
+      "name": "cross-engine-reconciliation-policy",
+      "conclusion": "success",
+      "status": "completed"
+    },
+    {
+      "name": "metadata-lineage-policy",
+      "conclusion": "success",
+      "status": "completed"
+    },
+    {
+      "name": "maintenance-health",
+      "conclusion": "success",
+      "status": "completed"
+    },
+    {
+      "name": "schema-contract-policy",
+      "conclusion": "success",
+      "status": "completed"
+    },
+    {
+      "name": "redshift-workload-policy",
+      "conclusion": "success",
+      "status": "completed"
+    },
+    {
+      "name": "dlq-operational-policy",
+      "conclusion": "success",
+      "status": "completed"
+    },
+    {
+      "name": "incident-routing-policy",
+      "conclusion": "success",
+      "status": "completed"
+    },
+    {
+      "name": "scd2-warehouse-policy",
+      "conclusion": "success",
+      "status": "completed"
+    },
+    {
+      "name": "backup-restore-dr-policy",
+      "conclusion": "success",
+      "status": "completed"
+    },
+    {
+      "name": "kms-secret-lifecycle-policy",
+      "conclusion": "success",
+      "status": "completed"
+    },
+    {
+      "name": "streaming-reliability-policy",
+      "conclusion": "success",
+      "status": "completed"
+    },
+    {
+      "name": "data-contract-release-policy",
+      "conclusion": "success",
+      "status": "completed"
+    },
+    {
+      "name": "replay-backfill-policy",
+      "conclusion": "success",
+      "status": "completed"
+    },
+    {
+      "name": "repository-hygiene",
+      "conclusion": "success",
+      "status": "completed"
+    },
+    {
+      "name": "athena-optimization-policy",
+      "conclusion": "success",
+      "status": "completed"
+    },
+    {
+      "name": "oidc-policy",
+      "conclusion": "success",
+      "status": "completed"
+    },
+    {
+      "name": "finops-cost-control-policy",
+      "conclusion": "success",
+      "status": "completed"
+    },
+    {
+      "name": "dbt-analytics-policy",
+      "conclusion": "success",
+      "status": "completed"
+    },
+    {
+      "name": "lake-formation-governance-policy",
+      "conclusion": "success",
+      "status": "completed"
+    },
+    {
+      "name": "data-observability-policy",
+      "conclusion": "success",
+      "status": "completed"
+    },
+    {
+      "name": "oidc-claim-proof",
+      "conclusion": "skipped",
+      "status": "completed"
+    },
+    {
+      "name": "terraform-authenticated",
+      "conclusion": "skipped",
+      "status": "completed"
+    }
+  ]
+}

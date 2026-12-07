@@ -1,6 +1,6 @@
 ## Offline engineering upgrade - 7 December 2026
 
-Locked Python 3.12 regression runtime; 659 local tests passed (640 baseline + 19 new). Eight recovery reconciliation defects fixed, and a separate local PyArrow Parquet-to-DuckDB handoff demonstrates transactional rollback, retry, idempotent rerun, late-record backfill and conflict rejection. [Engineering evidence](evidence/engineering-upgrade-20261207/EVIDENCE.md) | [Incident runbook](runbooks/engineering-curated-ops.md). Local alerts only; no fresh AWS execution. Hosted CI pending.
+Locked Python 3.12 regression runtime; 659 local tests passed (640 baseline + 19 new). Eight recovery reconciliation defects fixed, and a separate local PyArrow Parquet-to-DuckDB handoff demonstrates transactional rollback, retry, idempotent rerun, late-record backfill and conflict rejection. [Engineering evidence](evidence/engineering-upgrade-20261207/EVIDENCE.md) | [Incident runbook](runbooks/engineering-curated-ops.md). Local alerts only; no fresh AWS execution. Hosted CI recovered: 29 jobs passed, 2 authenticated conditional jobs skipped ([run 47810797324](https://github.com/bodinkc30-Pete/aws-production-data-engineering-reliability-platform/actions/runs/47810797324)).
 
 ## Current public checkpoint (reviewed 2026-09-18)
 
