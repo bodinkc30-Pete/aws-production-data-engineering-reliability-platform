@@ -2,7 +2,7 @@ name: project-09-ci-cd
 
 on:
   push:
-    branches: [main]
+    branches: [main, upgrade/p07-engineering-standard]
   pull_request:
     branches: [main]
   workflow_dispatch:
@@ -31,23 +31,31 @@ permissions:
 jobs:
   regression:
     runs-on: ubuntu-latest
+    env:
+      UV_PROJECT_ENVIRONMENT: ${{ runner.temp }}/p07-locked-env
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-python@v7
         with:
           python-version: '3.12'
-      - name: Install test dependencies
-        run: python -m pip install --upgrade pytest numpy pyarrow -r requirements/part32-openlineage.txt
+      - name: Install pinned uv
+        run: python -m pip install uv==0.12.10
+      - name: Install locked regression dependencies
+        env:
+          UV_PROJECT_ENVIRONMENT: ${{ runner.temp }}/p07-locked-env
+        run: uv sync --locked
       - name: Prepare Part 32 dbt artifacts for regression
         env:
           P09_DBT_DUCKDB_PATH: ${{ runner.temp }}/p09-part32-regression.duckdb
-        run: python scripts/prepare_part32_dbt_artifacts.py
+        run: uv run --locked python scripts/prepare_part32_dbt_artifacts.py
       - name: Full regression
-        run: python -m pytest tests -q --disable-warnings --junitxml=evidence/part-11/ci_full_regression.xml
+        run: uv run --locked python -m pytest tests -q --disable-warnings --junitxml=evidence/part-11/ci_full_regression.xml
+      - name: Local curated warehouse incident drill
+        run: uv run --locked python scripts/run_engineering_curated_ops.py
       - name: Production-style acceptance
         env:
           P09_REGRESSION_JUNIT: evidence/part-11/ci_full_regression.xml
-        run: python scripts/run_part11_acceptance.py
+        run: uv run --locked python scripts/run_part11_acceptance.py
 
   repository-hygiene:
     runs-on: ubuntu-latest

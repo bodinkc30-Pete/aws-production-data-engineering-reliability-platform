@@ -1,0 +1,7 @@
+{"run_id": "p07-local-e318e723ac90", "utc": "2026-12-07T11:06:37.637036+00:00", "event": "START", "mode": "LOCAL_SYNTHETIC", "input_rows": 2}
+{"run_id": "p07-local-e318e723ac90", "utc": "2026-12-07T11:06:37.810205+00:00", "event": "ALERT_LOCAL", "attempt": 1, "error": "INJECTED_LOAD_FAILURE", "fault_model": "DB_UNAVAILABLE", "rolled_back_rows": 0, "retryable": true, "max_retries": 3}
+{"run_id": "p07-local-e318e723ac90", "utc": "2026-12-07T11:06:37.910394+00:00", "event": "RETRY_RECOVERED", "attempt": 2, "rows": 2, "inserted": 2, "replayed": 0, "amount": "300.00", "status": "PASS"}
+{"run_id": "p07-local-e318e723ac90", "utc": "2026-12-07T11:06:37.917340+00:00", "event": "RERUN", "rows": 2, "inserted": 0, "replayed": 2, "amount": "300.00", "status": "PASS"}
+{"run_id": "p07-local-e318e723ac90", "utc": "2026-12-07T11:06:37.933302+00:00", "event": "BACKFILL", "rows": 1, "inserted": 1, "replayed": 0, "amount": "50.00", "status": "PASS"}
+{"run_id": "p07-local-e318e723ac90", "utc": "2026-12-07T11:06:37.937303+00:00", "event": "ALERT_LOCAL", "error": "CONFLICTING_REPLAY", "error_type": "RECONCILIATION_MISMATCH", "retryable": false, "max_retries": 0, "decision": "NO_RETRY_FIX_ROOT_CAUSE"}
+{"run_id": "p07-local-e318e723ac90", "utc": "2026-12-07T11:06:37.937303+00:00", "event": "VERIFIED", "rows": 3, "total": "350.00", "status": "PASS", "cloud_calls": 0}

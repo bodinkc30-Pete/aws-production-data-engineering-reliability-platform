@@ -48,7 +48,8 @@ def _amount(value: str | None) -> Decimal | None:
     if value is None or str(value).strip() == "":
         return None
     try:
-        return Decimal(str(value).strip())
+        parsed = Decimal(str(value).strip())
+        return parsed if parsed.is_finite() else None
     except Exception:
         return None
 
@@ -104,10 +105,27 @@ def classify_retry(error_type: str) -> dict[str, object]:
     }
 
 
+def _recovery_key_amounts(rows: list[dict[str, str]]) -> dict[str, Decimal] | None:
+    """Require a unique nonblank transaction key and finite exact amount."""
+    result: dict[str, Decimal] = {}
+    for row in rows:
+        key = row.get("transaction_id")
+        amount = _amount(row.get("amount"))
+        if not isinstance(key, str) or not key.strip() or key in result or amount is None:
+            return None
+        result[key] = amount
+    return result
+
+
 def reconcile_recovery(source: list[dict[str, str]], target: list[dict[str, str]]) -> ReconciliationResult:
     src = _profile(source)
     tgt = _profile(target)
+    source_map = _recovery_key_amounts(source)
+    target_map = _recovery_key_amounts(target)
     passed = all([
+        source_map is not None,
+        target_map is not None,
+        source_map == target_map,
         src["row_count"] == tgt["row_count"],
         src["amount_total"] == tgt["amount_total"],
         src["distinct_keys"] == tgt["distinct_keys"],

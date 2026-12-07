@@ -1,0 +1,60 @@
+FF.F.FFFFF.                                                              [100%]
+================================== FAILURES ===================================
+________________ test_balanced_but_wrong_candidate[candidate0] ________________
+tests\test_engineering_recovery_contracts.py:16: in test_balanced_but_wrong_candidate
+    assert not reconcile_recovery([row("A", "10"), row("B", "20")], candidate).passed
+E   AssertionError: assert not True
+E    +  where True = ReconciliationResult(source_rows=2, target_rows=2, source_amount='30', target_amount='30', distinct_source_keys=2, distinct_target_keys=2, source_missing_amounts=0, target_missing_amounts=0, passed=True).passed
+E    +    where ReconciliationResult(source_rows=2, target_rows=2, source_amount='30', target_amount='30', distinct_source_keys=2, distinct_target_keys=2, source_missing_amounts=0, target_missing_amounts=0, passed=True) = reconcile_recovery([{'amount': '10', 'transaction_id': 'A'}, {'amount': '20', 'transaction_id': 'B'}], [{'amount': '20', 'transaction_id': 'A'}, {'amount': '10', 'transaction_id': 'B'}])
+________________ test_balanced_but_wrong_candidate[candidate1] ________________
+tests\test_engineering_recovery_contracts.py:16: in test_balanced_but_wrong_candidate
+    assert not reconcile_recovery([row("A", "10"), row("B", "20")], candidate).passed
+E   AssertionError: assert not True
+E    +  where True = ReconciliationResult(source_rows=2, target_rows=2, source_amount='30', target_amount='30', distinct_source_keys=2, distinct_target_keys=2, source_missing_amounts=0, target_missing_amounts=0, passed=True).passed
+E    +    where ReconciliationResult(source_rows=2, target_rows=2, source_amount='30', target_amount='30', distinct_source_keys=2, distinct_target_keys=2, source_missing_amounts=0, target_missing_amounts=0, passed=True) = reconcile_recovery([{'amount': '10', 'transaction_id': 'A'}, {'amount': '20', 'transaction_id': 'B'}], [{'amount': '10', 'transaction_id': 'X'}, {'amount': '20', 'transaction_id': 'Y'}])
+__________________ test_invalid_amount_never_reconciles[bad] __________________
+tests\test_engineering_recovery_contracts.py:22: in test_invalid_amount_never_reconciles
+    assert not reconcile_recovery(rows, rows).passed
+E   AssertionError: assert not True
+E    +  where True = ReconciliationResult(source_rows=1, target_rows=1, source_amount='0', target_amount='0', distinct_source_keys=1, distinct_target_keys=1, source_missing_amounts=0, target_missing_amounts=0, passed=True).passed
+E    +    where ReconciliationResult(source_rows=1, target_rows=1, source_amount='0', target_amount='0', distinct_source_keys=1, distinct_target_keys=1, source_missing_amounts=0, target_missing_amounts=0, passed=True) = reconcile_recovery([{'amount': 'bad', 'transaction_id': 'A'}], [{'amount': 'bad', 'transaction_id': 'A'}])
+_______________ test_invalid_amount_never_reconciles[Infinity] ________________
+tests\test_engineering_recovery_contracts.py:22: in test_invalid_amount_never_reconciles
+    assert not reconcile_recovery(rows, rows).passed
+E   AssertionError: assert not True
+E    +  where True = ReconciliationResult(source_rows=1, target_rows=1, source_amount='Infinity', target_amount='Infinity', distinct_source_keys=1, distinct_target_keys=1, source_missing_amounts=0, target_missing_amounts=0, passed=True).passed
+E    +    where ReconciliationResult(source_rows=1, target_rows=1, source_amount='Infinity', target_amount='Infinity', distinct_source_keys=1, distinct_target_keys=1, source_missing_amounts=0, target_missing_amounts=0, passed=True) = reconcile_recovery([{'amount': 'Infinity', 'transaction_id': 'A'}], [{'amount': 'Infinity', 'transaction_id': 'A'}])
+_______________ test_invalid_amount_never_reconciles[-Infinity] _______________
+tests\test_engineering_recovery_contracts.py:22: in test_invalid_amount_never_reconciles
+    assert not reconcile_recovery(rows, rows).passed
+E   AssertionError: assert not True
+E    +  where True = ReconciliationResult(source_rows=1, target_rows=1, source_amount='-Infinity', target_amount='-Infinity', distinct_source_keys=1, distinct_target_keys=1, source_missing_amounts=0, target_missing_amounts=0, passed=True).passed
+E    +    where ReconciliationResult(source_rows=1, target_rows=1, source_amount='-Infinity', target_amount='-Infinity', distinct_source_keys=1, distinct_target_keys=1, source_missing_amounts=0, target_missing_amounts=0, passed=True) = reconcile_recovery([{'amount': '-Infinity', 'transaction_id': 'A'}], [{'amount': '-Infinity', 'transaction_id': 'A'}])
+___________________ test_invalid_amount_never_reconciles[ ] ___________________
+tests\test_engineering_recovery_contracts.py:22: in test_invalid_amount_never_reconciles
+    assert not reconcile_recovery(rows, rows).passed
+E   AssertionError: assert not True
+E    +  where True = ReconciliationResult(source_rows=1, target_rows=1, source_amount='0', target_amount='0', distinct_source_keys=1, distinct_target_keys=1, source_missing_amounts=0, target_missing_amounts=0, passed=True).passed
+E    +    where ReconciliationResult(source_rows=1, target_rows=1, source_amount='0', target_amount='0', distinct_source_keys=1, distinct_target_keys=1, source_missing_amounts=0, target_missing_amounts=0, passed=True) = reconcile_recovery([{'amount': ' ', 'transaction_id': 'A'}], [{'amount': ' ', 'transaction_id': 'A'}])
+______________________ test_duplicate_keys_on_both_sides ______________________
+tests\test_engineering_recovery_contracts.py:27: in test_duplicate_keys_on_both_sides
+    assert not reconcile_recovery(rows, rows).passed
+E   AssertionError: assert not True
+E    +  where True = ReconciliationResult(source_rows=2, target_rows=2, source_amount='30', target_amount='30', distinct_source_keys=1, distinct_target_keys=1, source_missing_amounts=0, target_missing_amounts=0, passed=True).passed
+E    +    where ReconciliationResult(source_rows=2, target_rows=2, source_amount='30', target_amount='30', distinct_source_keys=1, distinct_target_keys=1, source_missing_amounts=0, target_missing_amounts=0, passed=True) = reconcile_recovery([{'amount': '10', 'transaction_id': 'A'}, {'amount': '20', 'transaction_id': 'A'}], [{'amount': '10', 'transaction_id': 'A'}, {'amount': '20', 'transaction_id': 'A'}])
+_______________________ test_missing_key_on_both_sides ________________________
+tests\test_engineering_recovery_contracts.py:32: in test_missing_key_on_both_sides
+    assert not reconcile_recovery(rows, rows).passed
+E   AssertionError: assert not True
+E    +  where True = ReconciliationResult(source_rows=1, target_rows=1, source_amount='10', target_amount='10', distinct_source_keys=1, distinct_target_keys=1, source_missing_amounts=0, target_missing_amounts=0, passed=True).passed
+E    +    where ReconciliationResult(source_rows=1, target_rows=1, source_amount='10', target_amount='10', distinct_source_keys=1, distinct_target_keys=1, source_missing_amounts=0, target_missing_amounts=0, passed=True) = reconcile_recovery([{'amount': '10', 'transaction_id': ''}], [{'amount': '10', 'transaction_id': ''}])
+=========================== short test summary info ===========================
+FAILED tests/test_engineering_recovery_contracts.py::test_balanced_but_wrong_candidate[candidate0]
+FAILED tests/test_engineering_recovery_contracts.py::test_balanced_but_wrong_candidate[candidate1]
+FAILED tests/test_engineering_recovery_contracts.py::test_invalid_amount_never_reconciles[bad]
+FAILED tests/test_engineering_recovery_contracts.py::test_invalid_amount_never_reconciles[Infinity]
+FAILED tests/test_engineering_recovery_contracts.py::test_invalid_amount_never_reconciles[-Infinity]
+FAILED tests/test_engineering_recovery_contracts.py::test_invalid_amount_never_reconciles[ ]
+FAILED tests/test_engineering_recovery_contracts.py::test_duplicate_keys_on_both_sides
+FAILED tests/test_engineering_recovery_contracts.py::test_missing_key_on_both_sides
+8 failed, 3 passed in 0.16s
