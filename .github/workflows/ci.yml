@@ -31,8 +31,6 @@ permissions:
 jobs:
   regression:
     runs-on: ubuntu-latest
-    env:
-      UV_PROJECT_ENVIRONMENT: ${{ runner.temp }}/p07-locked-env
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-python@v7
@@ -40,9 +38,10 @@ jobs:
           python-version: '3.12'
       - name: Install pinned uv
         run: python -m pip install uv==0.12.10
+      - name: Configure external locked environment
+        shell: bash
+        run: echo "UV_PROJECT_ENVIRONMENT=$RUNNER_TEMP/p07-locked-env" >> "$GITHUB_ENV"
       - name: Install locked regression dependencies
-        env:
-          UV_PROJECT_ENVIRONMENT: ${{ runner.temp }}/p07-locked-env
         run: uv sync --locked
       - name: Prepare Part 32 dbt artifacts for regression
         env:

@@ -14,12 +14,21 @@ Local drill p07-local-e318e723ac90: injected failure rolls back, one retry recov
 ![After actual browser log viewer](after-log-view.png)
 ![Local operations drill log viewer](ops-log-view.png)
 
-Hosted CI acceptance pending.
+## CI configuration incident
+
+[Failed run 47807024078](https://github.com/bodinkc30-Pete/aws-production-data-engineering-reliability-platform/actions/runs/47807024078): invalid workflow, line 35 column 31, unrecognized named-value runner in runner.temp at job-level env. No jobs started. Move external environment configuration to a Bash step using RUNNER_TEMP and GITHUB_ENV; add a regression check for placement and ordering. Hosted rerun pending.
+
+![Actual GitHub Actions failure](ci-failed.png)
+
+
+Local retest revealed one phone-heuristic false positive inside a canonical uv SHA-256 digest. Only the phone heuristic now excludes canonical hash fields in uv.lock; all other checks retain raw input. Added a regression proving real phone-pattern strings outside such hashes still trigger detection, including in malformed hashes and other files. Tree safety scan returned zero findings. Full locked regression: 659 passed. Previous 657-pass screenshot is retained as the earlier checkpoint.
 
 ## SHA-256 (committed evidence bytes)
 - after-log-view.png: adda70a4280e71004174202f0c44f708625f8c41b5f2ca7ac617de0cbb4ca2f7
 - before-log-view.png: 5d4baced824cc9b3affc46092d6972e82bba0fb62131d46d56ede9a68852eecb
 - before-regression.txt: 337c50a9b2b0647fbee52bf7625399cc3b100a92a678c1bcb5f61864bbfaea72
+- ci-failed.png: 12d8eda15b1aa957887286370eccf897f6bced873c65251c5eb3462923a9e221
+- ci-fix-regression.txt: 7cf5433a50927143af7076a7ece7be07260b34148c25ce209408de3150bba9d2
 - locked-regression.txt: d9d05887504e4bbd296c7291031a97adeb9fd2313efa70197b37492d8c84d38b
 - ops-drill.jsonl: 190ea8068c0ec98c651f14f22ed75f95e7265422ae38d4e5853f54c73c5d38bf
 - ops-log-view.png: c2cd4405ae98176ff30ff7ec3057fd89170ea342cf90e537d47da15c6c4db5bc

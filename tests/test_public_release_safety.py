@@ -42,3 +42,17 @@ def test_public_policy_declares_sanitized_snapshot_provenance():
     assert policy["source_baseline_release"] == "v2.0.1"
     assert policy["source_baseline_commit"] == "653e230c5a80fff90232ad56b4e16ff393f95111"
     assert policy["source_baseline_ci_run"] == 35070068492
+
+def test_lock_sha256_phone_false_positive_is_narrowly_excluded():
+    from scripts.validate_public_release_safety import THAI_PHONE_RE, phone_scan_text
+
+    synthetic_phone_pattern = "08" + "12345678"
+    digest = "a" * 27 + synthetic_phone_pattern + "b" * 27
+    lock_text = 'hash = "sha256:' + digest + '"'
+    assert len(digest) == 64
+    assert THAI_PHONE_RE.search(lock_text)
+    assert not THAI_PHONE_RE.search(phone_scan_text(lock_text, "uv.lock"))
+    assert THAI_PHONE_RE.search(phone_scan_text(lock_text, "other.txt"))
+    assert THAI_PHONE_RE.search(phone_scan_text(lock_text + "\nphone = " + synthetic_phone_pattern, "uv.lock"))
+    malformed = 'hash = "sha256:' + digest[:-1] + '"'
+    assert THAI_PHONE_RE.search(phone_scan_text(malformed, "uv.lock"))

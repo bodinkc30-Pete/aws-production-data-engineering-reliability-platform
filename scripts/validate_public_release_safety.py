@@ -51,6 +51,14 @@ def load_text(path: Path) -> str | None:
         return None
     return raw.decode("utf-8-sig", errors="ignore")
 
+def phone_scan_text(text: str, relative_path: str) -> str:
+    # Only the phone heuristic ignores canonical uv artifact SHA-256 fields.
+    # All credential, email and regulated-identifier rules still see raw text.
+    if relative_path == "uv.lock":
+        return re.sub(r'\bhash\s*=\s*"sha256:[0-9a-f]{64}"', 'hash = "<sha256>"', text)
+    return text
+
+
 def scan_tree(policy: dict) -> list[dict]:
     findings: list[dict] = []
     allowed_domains = set(policy.get("allowed_email_domains", []))
@@ -69,7 +77,7 @@ def scan_tree(policy: dict) -> list[dict]:
             if domain.lower() not in allowed_domains:
                 findings.append({"rule": "personal_email", "file": rel})
                 break
-        if THAI_PHONE_RE.search(text):
+        if THAI_PHONE_RE.search(phone_scan_text(text, rel)):
             findings.append({"rule": "personal_phone", "file": rel})
         if CONTEXT_ID_RE.search(text):
             findings.append({"rule": "regulated_identifier", "file": rel})
