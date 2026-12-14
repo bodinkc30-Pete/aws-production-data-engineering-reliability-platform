@@ -38,7 +38,7 @@ def test_financial_governance_boundary():
 
 def test_s3_infrastructure_controls_declared():
     tf = (ROOT / "infra" / "terraform" / "modules" / "data_lake" / "main.tf").read_text(encoding="utf-8-sig")
-    for token in ["aws_s3_bucket_public_access_block", 'sse_algorithm = "AES256"', 'status = "Enabled"', "noncurrent_version_expiration"]:
+    for token in ["aws_s3_bucket_public_access_block", 'sse_algorithm     = "aws:kms"', "kms_master_key_id = var.kms_key_arn", 'status = "Enabled"', "noncurrent_version_expiration"]:
         assert token in tf
 
 

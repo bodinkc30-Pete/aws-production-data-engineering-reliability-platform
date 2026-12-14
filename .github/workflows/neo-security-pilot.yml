@@ -2,7 +2,7 @@ name: NEO Terraform security pilot
 
 on:
   push:
-    branches: [upgrade/neo-cicd-hosted]
+    branches: [upgrade/neo-cicd-kms]
   workflow_dispatch:
 
 permissions:
