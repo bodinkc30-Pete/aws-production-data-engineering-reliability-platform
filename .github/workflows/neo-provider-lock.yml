@@ -26,6 +26,7 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
+          terraform -chdir=infra/terraform get -no-color
           terraform -chdir=infra/terraform providers lock -platform=linux_amd64 -platform=windows_amd64
           grep -Eq 'version[[:space:]]*=[[:space:]]*"6.64.0"' infra/terraform/.terraform.lock.hcl
           git diff -- infra/terraform/.terraform.lock.hcl
