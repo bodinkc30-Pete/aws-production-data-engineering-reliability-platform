@@ -5,3 +5,7 @@ This separate branch proposes customer-managed SSE-KMS for both bucket modules. 
 Before deployment: verify key ownership, region, enabled state, key policy and grants; validate backup/restore permissions, vault encryption and cross-region key strategy; confirm object migration (default encryption does not rewrite historical objects), cost and rollback. Validate allowed/denied operations in an authorized isolated account. Existing remote state gates remain; AWS exchange restricted to main. Do not enable or run apply without approval. Static checks do not certify runtime security.
 
 References: https://docs.aws.amazon.com/AmazonS3/latest/userguide/UsingKMSEncryption.html and https://docs.aws.amazon.com/aws-backup/latest/devguide/s3-backups.html
+
+## Hosted provider validation candidate
+
+Dedicated branch runs Terraform 1.16.1 format/init/validate with backend disabled. Root uses the existing provider lockfile in readonly mode; the standalone recovery module resolves its declared provider range. No plan, apply, AWS credentials or state changes. Runtime/key-policy acceptance remains separate.
