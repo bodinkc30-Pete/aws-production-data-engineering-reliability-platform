@@ -2,7 +2,7 @@ name: NEO Terraform security pilot
 
 on:
   push:
-    branches: [upgrade/neo-cicd-kms-validation]
+    branches: [upgrade/neo-cicd-provider-lock]
   workflow_dispatch:
 
 permissions:
@@ -33,7 +33,8 @@ jobs:
           terraform -chdir=infra/terraform validate -no-color
       - name: Initialize recovery module without backend and validate
         run: |
-          terraform -chdir=infra/terraform/modules/backup_restore_dr init -backend=false -input=false
+          cp infra/terraform/.terraform.lock.hcl infra/terraform/modules/backup_restore_dr/.terraform.lock.hcl
+          terraform -chdir=infra/terraform/modules/backup_restore_dr init -backend=false -input=false -lockfile=readonly
           terraform -chdir=infra/terraform/modules/backup_restore_dr validate -no-color
   security-scan:
     runs-on: ubuntu-latest

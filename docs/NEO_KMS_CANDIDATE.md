@@ -9,3 +9,5 @@ References: https://docs.aws.amazon.com/AmazonS3/latest/userguide/UsingKMSEncryp
 ## Hosted provider validation candidate
 
 Dedicated branch runs Terraform 1.16.1 format/init/validate with backend disabled. Root uses the existing provider lockfile in readonly mode; the standalone recovery module resolves its declared provider range. No plan, apply, AWS credentials or state changes. Runtime/key-policy acceptance remains separate.
+
+Provider lock verification: hosted run 49294921532 successfully generated signed Linux/Windows hashes for existing AWS provider 6.64.0; root and recovery module init (readonly) and validate passed. Downloaded artifact 16754336480; verified original hashes preserved and only additional h1 hashes added. Committed reviewed root lock; CI copies it to the standalone recovery module, preserving the existing module-lock ignore policy. No backend or AWS API operation. Final branch CI must validate committed lock.
