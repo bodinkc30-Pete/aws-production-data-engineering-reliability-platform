@@ -2,7 +2,7 @@ name: NEO Terraform security pilot
 
 on:
   push:
-    branches: [upgrade/neo-cicd-provider-lock]
+    branches: [upgrade/neo-reusable-qa-security]
   workflow_dispatch:
 
 permissions:
@@ -65,3 +65,14 @@ jobs:
           path: ${{ runner.temp }}/trivy-report.txt
           if-no-files-found: warn
           retention-days: 7
+
+  neo-qa:
+    needs: ["provider-validation", "security-scan"]
+    if: always()
+    permissions:
+      contents: read
+    uses: bodinkc30-Pete/data-engineering-portfolio/.github/workflows/neo-qa-reusable.yml@b2e22066be52edfd3610a0cce9703a9dfca82e26
+    with:
+      gate_sha: b2e22066be52edfd3610a0cce9703a9dfca82e26
+      required_jobs: '["provider-validation","security-scan"]'
+      observed_jobs: ${{ format('{{"provider-validation":"{0}","security-scan":"{1}"}}', needs['provider-validation'].result, needs['security-scan'].result) }}
