@@ -610,3 +610,45 @@ jobs:
           terraform -chdir=infra/terraform init -input=false
           terraform -chdir=infra/terraform plan -input=false -out=tfplan
           terraform -chdir=infra/terraform apply -input=false tfplan
+
+  infrastructure-change-hold:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Hold infrastructure changes pending P07-B review
+        if: github.event_name == 'pull_request'
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          git cat-file -e "$BASE_SHA^{commit}"
+          git cat-file -e "$GITHUB_SHA^{commit}"
+          if git diff --quiet "$BASE_SHA" "$GITHUB_SHA" -- infra/; then
+            echo "No changes under infra/."
+          else
+            code=$?
+            if [ "$code" -ne 1 ]; then exit "$code"; fi
+            echo "::error::Infrastructure changes held pending independent P07-B review."
+            exit 1
+          fi
+      - name: Non-PR scope
+        if: github.event_name != 'pull_request'
+        run: echo "Infrastructure change hold applies to PRs; no release authorization."
+
+  neo-qa:
+    needs: ["regression", "repository-hygiene", "environment-policy", "terraform-validate", "event-ingestion-policy", "streaming-reliability-policy", "dms-cdc-policy", "schema-contract-policy", "replay-backfill-policy", "dlq-operational-policy", "iceberg-lakehouse-policy", "athena-optimization-policy", "dbt-analytics-policy", "scd2-warehouse-policy", "redshift-workload-policy", "cross-engine-reconciliation-policy", "airflow-orchestration-policy", "data-observability-policy", "incident-routing-policy", "metadata-lineage-policy", "data-contract-release-policy", "lake-formation-governance-policy", "kms-secret-lifecycle-policy", "finops-cost-control-policy", "backup-restore-dr-policy", "enterprise-acceptance-v2", "project-finalization", "maintenance-health", "oidc-policy", "infrastructure-change-hold"]
+    if: always()
+    permissions:
+      contents: read
+    uses: bodinkc30-Pete/data-engineering-portfolio/.github/workflows/neo-qa-reusable.yml@b2e22066be52edfd3610a0cce9703a9dfca82e26
+    with:
+      gate_sha: b2e22066be52edfd3610a0cce9703a9dfca82e26
+      required_jobs: '["regression","repository-hygiene","environment-policy","terraform-validate","event-ingestion-policy","streaming-reliability-policy","dms-cdc-policy","schema-contract-policy","replay-backfill-policy","dlq-operational-policy","iceberg-lakehouse-policy","athena-optimization-policy","dbt-analytics-policy","scd2-warehouse-policy","redshift-workload-policy","cross-engine-reconciliation-policy","airflow-orchestration-policy","data-observability-policy","incident-routing-policy","metadata-lineage-policy","data-contract-release-policy","lake-formation-governance-policy","kms-secret-lifecycle-policy","finops-cost-control-policy","backup-restore-dr-policy","enterprise-acceptance-v2","project-finalization","maintenance-health","oidc-policy","infrastructure-change-hold"]'
+      observed_jobs: ${{ format('{{"regression":"{0}","repository-hygiene":"{1}","environment-policy":"{2}","terraform-validate":"{3}","event-ingestion-policy":"{4}","streaming-reliability-policy":"{5}","dms-cdc-policy":"{6}","schema-contract-policy":"{7}","replay-backfill-policy":"{8}","dlq-operational-policy":"{9}","iceberg-lakehouse-policy":"{10}","athena-optimization-policy":"{11}","dbt-analytics-policy":"{12}","scd2-warehouse-policy":"{13}","redshift-workload-policy":"{14}","cross-engine-reconciliation-policy":"{15}","airflow-orchestration-policy":"{16}","data-observability-policy":"{17}","incident-routing-policy":"{18}","metadata-lineage-policy":"{19}","data-contract-release-policy":"{20}","lake-formation-governance-policy":"{21}","kms-secret-lifecycle-policy":"{22}","finops-cost-control-policy":"{23}","backup-restore-dr-policy":"{24}","enterprise-acceptance-v2":"{25}","project-finalization":"{26}","maintenance-health":"{27}","oidc-policy":"{28}","infrastructure-change-hold":"{29}"}}', needs['regression'].result, needs['repository-hygiene'].result, needs['environment-policy'].result, needs['terraform-validate'].result, needs['event-ingestion-policy'].result, needs['streaming-reliability-policy'].result, needs['dms-cdc-policy'].result, needs['schema-contract-policy'].result, needs['replay-backfill-policy'].result, needs['dlq-operational-policy'].result, needs['iceberg-lakehouse-policy'].result, needs['athena-optimization-policy'].result, needs['dbt-analytics-policy'].result, needs['scd2-warehouse-policy'].result, needs['redshift-workload-policy'].result, needs['cross-engine-reconciliation-policy'].result, needs['airflow-orchestration-policy'].result, needs['data-observability-policy'].result, needs['incident-routing-policy'].result, needs['metadata-lineage-policy'].result, needs['data-contract-release-policy'].result, needs['lake-formation-governance-policy'].result, needs['kms-secret-lifecycle-policy'].result, needs['finops-cost-control-policy'].result, needs['backup-restore-dr-policy'].result, needs['enterprise-acceptance-v2'].result, needs['project-finalization'].result, needs['maintenance-health'].result, needs['oidc-policy'].result, needs['infrastructure-change-hold'].result) }}
