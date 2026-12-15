@@ -17,3 +17,18 @@ variable "bucket_arn" {
     error_message = "bucket_arn must be an S3 bucket ARN."
   }
 }
+
+variable "kms_key_arn" {
+  type        = string
+  description = "Existing customer-managed KMS key ARN in the bucket region; this module does not create a key."
+
+  validation {
+    condition     = can(regex("^arn:aws:kms:[a-z0-9-]+:[0-9]{12}:key/[A-Za-z0-9-]+$", var.kms_key_arn))
+    error_message = "Supply an existing KMS key ARN, not an alias."
+  }
+}
+
+variable "aws_region" {
+  type        = string
+  description = "Region of the S3 bucket and customer-managed key."
+}

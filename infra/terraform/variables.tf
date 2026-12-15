@@ -33,3 +33,13 @@ variable "retention_days" {
     error_message = "retention_days must be between 1 and 365."
   }
 }
+
+variable "kms_key_arn" {
+  type        = string
+  description = "Existing customer-managed KMS key ARN in the bucket region; this module does not create a key."
+
+  validation {
+    condition     = can(regex("^arn:aws:kms:[a-z0-9-]+:[0-9]{12}:key/[A-Za-z0-9-]+$", var.kms_key_arn))
+    error_message = "Supply an existing KMS key ARN, not an alias."
+  }
+}

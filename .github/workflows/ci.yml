@@ -570,7 +570,7 @@ jobs:
             if (payload.sub !== expected) core.setFailed('OIDC immutable subject mismatch');
             if (payload.environment !== process.env.TARGET_ENVIRONMENT) core.setFailed('OIDC environment mismatch');
   terraform-authenticated:
-    if: github.event_name == 'workflow_dispatch' && inputs.aws_exchange
+    if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main' && inputs.aws_exchange
     permissions:
       contents: read
       id-token: write
@@ -593,6 +593,7 @@ jobs:
         env:
           TF_VAR_environment: ${{ inputs.target_environment }}
           TF_VAR_project_bucket_name: ${{ vars.PROJECT_BUCKET_NAME }}
+          TF_VAR_kms_key_arn: ${{ vars.DATA_LAKE_KMS_KEY_ARN }}
         run: |
           terraform -chdir=infra/terraform init -backend=false -input=false
           terraform -chdir=infra/terraform plan -input=false
@@ -606,6 +607,7 @@ jobs:
         env:
           TF_VAR_environment: ${{ inputs.target_environment }}
           TF_VAR_project_bucket_name: ${{ vars.PROJECT_BUCKET_NAME }}
+          TF_VAR_kms_key_arn: ${{ vars.DATA_LAKE_KMS_KEY_ARN }}
         run: |
           terraform -chdir=infra/terraform init -input=false
           terraform -chdir=infra/terraform plan -input=false -out=tfplan
