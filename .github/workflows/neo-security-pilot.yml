@@ -2,7 +2,9 @@ name: NEO Terraform security pilot
 
 on:
   push:
-    branches: [upgrade/neo-reusable-qa-security]
+    branches: [main, upgrade/neo-reusable-qa-security, upgrade/neo-p07-pr-security-readiness]
+  pull_request:
+    branches: [main]
   workflow_dispatch:
 
 permissions:
